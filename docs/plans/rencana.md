@@ -1,6 +1,6 @@
 # Rencana kerja
 
-Diperbarui 8 Desember 2026 malam (dijeda, lihat bagian "Jeda"). Tujuan: paham percakapan sehari-hari bahasa Sunda dan bisa membalas, lalu memperdalam lewat jalur sekolah (SD, SMP, SMA, kuliah). Undak-usuk (lemes, loma, kasar) adalah prioritas karena dipakai saat berbicara dengan keluarga dan orang yang dihormati.
+Diperbarui 9 Desember 2026 (dijeda lagi, lihat bagian "Jeda kedua").
 
 ## Status
 
@@ -19,6 +19,17 @@ Diperbarui 8 Desember 2026 malam (dijeda, lihat bagian "Jeda"). Tujuan: paham pe
 Lihat bagian "Progres workflow riset" di bawah.
 
 `src/lib/content/index.ts` memuat kedua folder itu lewat `import.meta.glob`, jadi file yang belum ada tidak merusak situs. Setelah semua file lengkap, kembalikan ke import statis supaya tipe diperiksa penuh.
+
+## Jeda kedua (9 Desember 2026)
+
+Dijeda lagi atas permintaan user setelah satu bagian (no. 16, 22, 23) selesai: PR #18, #19 dan #20 di-merge setelah uji gabungan. Tidak ada PR terbuka dan tidak ada sub sesi yang berjalan. Dilanjutkan setelah user bilang "lanjut".
+
+Urutan saat dilanjutkan:
+
+1. No. 24 `jalur-sekolah`: tahap SD, SMP, SMA (sesi `jalur-bangun`).
+2. No. 25 `kinerja-muatan`: setiap halaman memuat satu berkas JavaScript sekitar 793 kB berisi seluruh materi (diukur 9 Desember, sudah ada sebelum PR #18 sampai #20). Pecah supaya halaman hanya memuat materi yang dipakainya (sesi baru atau `kamus-halaman`).
+3. No. 20 satukan komponen latihan dan dialog yang dobel (`jalur-bangun`), no. 17 pelajaran kuliah (`verif-kuliah`), no. 12 `penanda-sunda`, no. 10 `kritikus`.
+4. Temuan dari PR #18: 27 entri kamus berlabel sumber yang berbeda dari tabel situs (mis. `bantal`, `cageur`, `jalma`, `kakara`, `mastaka`) bisa diperiksa ulang oleh sesi `verif-undak-usuk`.
 
 ## Jeda (8 Desember 2026, malam) dan lanjutan (9 Desember)
 
@@ -55,15 +66,16 @@ Sejak 8 Desember sisa pekerjaan dikerjakan per tugas sempit di sub sesi Claude C
 | 13  | Kosakata kata tanya, penunjuk, kata depan, hari dan bulan (G1, G9, G10)                                | [celah-kosakata](./tugas/celah-kosakata.md)       | medium | -                                                   | selesai                                      | [#13](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/13) |
 | 14  | Dialog sehari-hari tambahan (G7)                                                                       | [celah-dialog](./tugas/celah-dialog.md)           | medium | -                                                   | selesai                                      | [#16](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/16) |
 | 15  | Latihan pola, angka dan jam (G4, G8)                                                                   | [latihan-pola](./tugas/latihan-pola.md)           | high   | -                                                   | selesai                                      | [#17](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/17) |
-| 16  | Pelajaran D13 sampai D22, halaman ulasan Leitner, ekspor progres                                       | [jalur-lanjut](./tugas/jalur-lanjut.md)           | high   | - (sesi `jalur-bangun`)                             | berjalan (sesi `jalur-bangun`)               | -                                                                    |
+| 16  | Pelajaran D13 sampai D22, halaman ulasan Leitner, ekspor progres                                       | [jalur-lanjut](./tugas/jalur-lanjut.md)           | high   | - (sesi `jalur-bangun`)                             | selesai                                      | [#20](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/20) |
 | 17  | Pelajaran tahap kuliah                                                                                 | belum ada brief                                   | high   | 3, 24 (sebaiknya sesi `verif-kuliah` dipakai ulang) | antre                                        | -                                                                    |
 | 18  | Riset video YouTube untuk mendengar dan meniru percakapan                                              | [riset-video](./tugas/riset-video.md)             | medium | -                                                   | selesai; semua video perlu ditonton user     | [#6](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/6)   |
 | 19  | Pasang "Dengar dan tiru" (video) per pelajaran dan halaman `/video/`, berlabel belum ditinjau          | [video-pasang](./tugas/video-pasang.md)           | high   | -                                                   | selesai; semua video berlabel belum ditinjau | [#9](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/9)   |
 | 20  | Satukan komponen latihan dan dialog yang dobel (temuan `jalur-bangun`)                                 | belum ada brief                                   | low    | 16 (sesi `jalur-bangun`)                            | antre                                        | -                                                                    |
 | 21  | Rapikan tampilan video, siapkan status tinjauan user                                                   | [video-rapikan](./tugas/video-rapikan.md)         | medium | -                                                   | selesai                                      | [#14](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/14) |
-| 22  | Selaraskan label tingkat kamus dengan tabel undak-usuk situs                                           | [kamus-label](./tugas/kamus-label.md)             | medium | - (sesi `kamus-halaman`)                            | berjalan (sesi `kamus-halaman`)              | -                                                                    |
-| 23  | Halaman `/undak-usuk/` terlalu panjang di ponsel (bagian Aturan dan Sebutan keluarga)                  | [undak-usuk-ponsel](./tugas/undak-usuk-ponsel.md) | high   | -                                                   | berjalan (sesi `ux-teks`)                    | -                                                                    |
-| 24  | Pelajaran tahap SD, SMP, SMA (pengayaan)                                                               | [jalur-sekolah](./tugas/jalur-sekolah.md)         | high   | 16 (sesi `jalur-bangun`)                            | antre                                        | -                                                                    |
+| 22  | Selaraskan label tingkat kamus dengan tabel undak-usuk situs                                           | [kamus-label](./tugas/kamus-label.md)             | medium | - (sesi `kamus-halaman`)                            | selesai                                      | [#18](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/18) |
+| 23  | Halaman `/undak-usuk/` terlalu panjang di ponsel (bagian Aturan dan Sebutan keluarga)                  | [undak-usuk-ponsel](./tugas/undak-usuk-ponsel.md) | high   | -                                                   | selesai                                      | [#19](https://github.com/faiz-muttaqin/belajar-bahasa-sunda/pull/19) |
+| 24  | Pelajaran tahap SD, SMP, SMA (pengayaan)                                                               | [jalur-sekolah](./tugas/jalur-sekolah.md)         | high   | - (sesi `jalur-bangun`)                             | antre, dijeda                                | -                                                                    |
+| 25  | Pecah berkas JavaScript materi (793 kB di setiap halaman)                                              | belum ada brief                                   | high   | -                                                   | antre                                        | -                                                                    |
 
 Izin dari user (8 Desember): boleh mengunduh atau meng-clone dokumen ajar dan data kamus untuk referensi pribadi; dokumen ajar tetap di `data-local/` dan tidak di-commit. Masih butuh dari user: KI/KD resmi Bahasa Sunda SMA/SMK bila ada (opsional, taruh di `~/Downloads`); tinjauan penutur asli di akhir.
 
