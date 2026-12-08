@@ -5,6 +5,8 @@ const pages = [
 	'/pelajaran/',
 	'/pelajaran/d01/',
 	'/pelajaran/d04/',
+	'/pelajaran/d05/',
+	'/pelajaran/d11/',
 	'/pelajaran/d12/',
 	'/partikel/',
 	'/tata-basa/',

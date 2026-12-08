@@ -9,6 +9,7 @@
 	import DialogPelajaran from '#lib/components/learning/DialogPelajaran.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import HafalAksi from '#lib/components/learning/HafalAksi.svelte';
+	import LatihanPola from '#lib/components/learning/LatihanPola.svelte';
 	import LatihanSoal from '#lib/components/learning/LatihanSoal.svelte';
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import ReviewCards from '#lib/components/learning/ReviewCards.svelte';
@@ -18,6 +19,8 @@
 	import { LEVEL_LABELS } from '#lib/content/index.js';
 	import {
 		dialoguesOf,
+		drillKey,
+		drillsForLesson,
 		exercisesOf,
 		lessonById,
 		lessonCode,
@@ -43,6 +46,15 @@
 	let pola = $derived(lesson.pola.map(resolvePola));
 	let dialog = $derived(dialoguesOf(lesson));
 	let soal = $derived(exercisesOf(lesson));
+	let latihPola = $derived(drillsForLesson(lesson.id));
+	let skorPola = $derived(
+		progres.siap
+			? latihPola.filter((d) => progres.data.latihan[drillKey(d.id)] === 'benar').length
+			: 0
+	);
+	let dijawabPola = $derived(
+		progres.siap ? latihPola.filter((d) => progres.data.latihan[drillKey(d.id)]).length : 0
+	);
 	let video = $derived(videoUntukPelajaran(kodeDariId(lesson.id)));
 	let selesai = $derived(progres.siap && progres.sudahSelesai(lesson.id));
 	let belumSelesai = $derived(
@@ -63,6 +75,7 @@
 			{ id: 'ulasan', label: 'Ulasan', ada: ulasan.length > 0 },
 			{ id: 'hafalkan', label: 'Hafalkan', ada: hafal.length > 0 },
 			{ id: 'pola', label: 'Pahami polanya', ada: pola.length > 0 },
+			{ id: 'latih-pola', label: 'Latih polanya', ada: latihPola.length > 0 },
 			{ id: 'kenali', label: 'Kenali', ada: kenal.length > 0 },
 			{ id: 'dialog', label: 'Dialog', ada: dialog.length > 0 },
 			{ id: 'latihan', label: 'Latihan', ada: soal.length > 0 },
@@ -249,6 +262,30 @@
 					<SourceLinks ids={p.block.sources} />
 				</div>
 			{/each}
+		</section>
+	{/if}
+
+	{#if latihPola.length > 0}
+		<section id="latih-pola" class="scroll-mt-20 space-y-4" aria-labelledby="latih-pola-h">
+			<div class="space-y-2">
+				<h2 id="latih-pola-h" class="text-2xl font-bold">Latih polanya</h2>
+				<CaraBadge cara="pola" />
+				<p class="text-muted-foreground">
+					Satu soal per kartu. Alasan tiap jawaban menyebut aturan atau pengecualiannya. Tanpa
+					JavaScript, jawabannya ada di balik “Lihat jawaban dan alasannya”.
+				</p>
+				{#if progres.siap}
+					<p class="font-medium" aria-live="polite">
+						Percobaan terakhir: benar {skorPola} dari {dijawabPola} yang sudah dijawab ({latihPola.length}
+						soal).
+					</p>
+				{/if}
+			</div>
+			<ol class="space-y-4">
+				{#each latihPola as d, n (d.id)}
+					<LatihanPola drill={d} nomor={n + 1} />
+				{/each}
+			</ol>
 		</section>
 	{/if}
 
