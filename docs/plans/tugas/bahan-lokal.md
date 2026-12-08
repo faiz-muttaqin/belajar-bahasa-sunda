@@ -1,14 +1,32 @@
 # bahan-lokal: olah bahan lokal yang belum dipakai
 
-Sub sesi: Sonnet, effort medium. Port: 4190 (e2e). Aturan bersama: [README.md](./README.md).
+Sesi `sapopoe` dipakai ulang (Sonnet, effort medium). Tanpa port (dokumen dan skrip). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan
 
-Mengolah bahan di `data-local/` yang belum dipakai (lihat [bahan-lokal.md](../../research/bahan-lokal.md)): modul PKB adegan kecap (pembentukan kata, berguna untuk bagian "pola"), modul frasa dan kalimat, soal SAS SD kelas 6, silabus SD kelas II, dan teks buku Pamekar SMP VII dan VIII (belum diambil; halaman dokumen.pub bisa dibaca seperti buku lain).
+Mengolah bahan di `data-local/` yang belum dipakai (lihat [bahan-lokal.md](../../research/bahan-lokal.md)) menjadi bahan siap pakai untuk tugas berikutnya: `latihan-pola` (contoh pembentukan kata), `jalur-lanjut` (pelajaran D13 ke atas dan tahap sekolah), dan `celah-dialog`.
+
+## Bahan
+
+- Modul PKB adegan kecap (pembentukan kata), modul frasa dan kalimat, modul aksara dan sajak (`data-local/modul/`).
+- Soal SAS SD kelas 6, silabus SD kelas II (`data-local/soal/`, `data-local/kurikulum/`).
+- Kamus Indonesia-Sunda-Cerbon Balai Bahasa (`data-local/kamus/`, sudah kamu unduh).
+- Teks buku Pamekar SMP VII dan VIII: belum diambil. Tambahkan ke `scripts/siapkan-bahan.py` (bagian `BOOKS`) bila halamannya bisa dibaca seperti buku SD dan SMA, lalu jalankan.
 
 ## Lingkup
 
-Akan dirinci setelah `jalur-desain` (bahan dipakai sesuai celah jalur). Hasil awal cukup berupa catatan di `docs/research/` tentang apa yang bisa diambil dari tiap bahan.
+Boleh diubah: berkas baru `docs/research/bahan-lokal-olah.md`, `docs/research/bahan-lokal.md` (inventaris), `scripts/siapkan-bahan.py`, brief ini. Tidak mengubah materi situs; teks buku dan modul tetap di `data-local/` dan tidak di-commit.
+
+## Langkah
+
+1. Untuk setiap bahan: apa isinya, bagian mana yang berguna, untuk tugas mana, dan contoh singkat yang sudah dicek (nomor halaman). Jangan menyalin teks panjang ke repo (repo publik); cukup daftar kata, pola dan rujukan halaman.
+2. Daftar contoh pembentukan kata (N-, di-, -keun, -an, -ar-, rajékan, pang-...-keun) dari modul adegan kecap, dengan halaman, untuk `latihan-pola`.
+3. Daftar teks bacaan dan dialog di Pamekar SMP VII dan VIII (judul, topik, halaman, ragam loma atau lemes) untuk `jalur-lanjut` dan `celah-dialog`.
+4. Perbarui inventaris `bahan-lokal.md`.
+
+## Selesai jika
+
+Catatan lengkap, `bun run lint` lulus, PR dibuka ke `main`.
 
 ## Temuan di luar lingkup
 
@@ -17,3 +35,4 @@ Akan dirinci setelah `jalur-desain` (bahan dipakai sesuai celah jalur). Hasil aw
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: dirinci sesi utama setelah `jalur-bangun` dan `sapopoe` di-merge.

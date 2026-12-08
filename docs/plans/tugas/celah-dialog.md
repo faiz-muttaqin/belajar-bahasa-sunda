@@ -1,6 +1,6 @@
 # celah-dialog: dialog sehari-hari tambahan
 
-Sub sesi: Sonnet, effort medium. Port: 4185 (e2e). Aturan bersama: [README.md](./README.md).
+Sesi `verif-undak-usuk` dipakai ulang (Sonnet, effort medium). Port: 4185 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan
 
@@ -14,7 +14,8 @@ Boleh diubah: `src/lib/content/dialogues.ts`, `src/lib/content/sources.ts`, cata
 
 1. Dasarkan dialog pada sumber yang dibaca langsung (buku Pamekar di `data-local/buku/`, buku frasa, contoh di sumber web). Dialog yang disusun sendiri wajib ditandai "Disusun untuk latihan, bukan kutipan percakapan nyata".
 2. Setiap kata lemes dicek arahnya; jalankan `bun run audit:undak-usuk`.
-3. Laporkan id dialog baru dan pelajaran D13 sampai D22 yang cocok di PR.
+3. Kosakata sehari-hari baru ada di `jenjang/sapopoe.ts` (PR #10): pakai kata dari sana. Catatan dari PR itu: dialog lama menulis `mengkol` dan `stasion`, padahal Balai dan Pamekar memberi `méngkol` dan `setatsion`; samakan di dialog yang kamu sentuh.
+4. Laporkan id dialog baru dan pelajaran D13 sampai D22 yang cocok di PR.
 
 ## Selesai jika
 
