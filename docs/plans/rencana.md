@@ -43,18 +43,18 @@ Tiga workflow Claude Code dihentikan karena cakupannya melebar dan agen saling t
 
 ### `sunda-jenjang-research` (run `wf_c20ce9c7-086`)
 
-| Topik                 | Berkas                | Tulis                                                         | Periksa                    | Perbaiki                                         |
-| --------------------- | --------------------- | ------------------------------------------------------------- | -------------------------- | ------------------------------------------------ |
-| SD                    | `jenjang/sd.ts`       | selesai: 45 unit dari KI/KD resmi, 19 istilah                 | -                          | -                                                |
-| SMP                   | `jenjang/smp.ts`      | selesai: 21 unit dari KI/KD resmi, 16 istilah                 | -                          | -                                                |
-| SMA                   | `jenjang/sma.ts`      | selesai: 22 unit dari buku Pamekar, 12 istilah                | -                          | -                                                |
-| Kuliah                | `jenjang/kuliah.ts`   | selesai: 12 unit, 25 tata basa, 5 tema 173 istilah, 61 sumber | terhenti di tengah         | belum                                            |
-| Babasan dan paribasa  | `jenjang/babasan.ts`  | selesai: 83 babasan, 107 paribasa, 29 sumber                  | terhenti di tengah         | belum                                            |
-| Kecap anteuran        | `jenjang/anteuran.ts` | selesai: 9 tema, 178 kata                                     | selesai (24 dan 22 temuan) | selesai                                          |
-| Alam                  | `jenjang/alam.ts`     | selesai: 13 tema, 359 kata, 30 sumber                         | belum                      | belum                                            |
-| Kehidupan sehari-hari | `jenjang/sapopoe.ts`  | belum ada berkas                                              | -                          | -                                                |
-| Bahasa gaul dan chat  | `jenjang/gaul.ts`     | selesai: 6 tema, 136 kata                                     | selesai                    | selesai ([catatan](../research/jenjang/gaul.md)) |
-| Kritikus kelengkapan  | -                     | belum                                                         | -                          | -                                                |
+| Topik                 | Berkas                | Tulis                                                         | Periksa                             | Perbaiki                                            |
+| --------------------- | --------------------- | ------------------------------------------------------------- | ----------------------------------- | --------------------------------------------------- |
+| SD                    | `jenjang/sd.ts`       | selesai: 45 unit dari KI/KD resmi, 19 istilah                 | -                                   | -                                                   |
+| SMP                   | `jenjang/smp.ts`      | selesai: 21 unit dari KI/KD resmi, 16 istilah                 | -                                   | -                                                   |
+| SMA                   | `jenjang/sma.ts`      | selesai: 22 unit dari buku Pamekar, 12 istilah                | -                                   | -                                                   |
+| Kuliah                | `jenjang/kuliah.ts`   | selesai: 12 unit, 25 tata basa, 5 tema 173 istilah, 61 sumber | terhenti di tengah                  | belum                                               |
+| Babasan dan paribasa  | `jenjang/babasan.ts`  | selesai: 83 babasan, 107 paribasa, 32 sumber                  | selesai (dicocokkan ke teks sumber) | selesai ([catatan](../research/jenjang/babasan.md)) |
+| Kecap anteuran        | `jenjang/anteuran.ts` | selesai: 9 tema, 178 kata                                     | selesai (24 dan 22 temuan)          | selesai                                             |
+| Alam                  | `jenjang/alam.ts`     | selesai: 13 tema, 359 kata, 30 sumber                         | belum                               | belum                                               |
+| Kehidupan sehari-hari | `jenjang/sapopoe.ts`  | belum ada berkas                                              | -                                   | -                                                   |
+| Bahasa gaul dan chat  | `jenjang/gaul.ts`     | selesai: 6 tema, 136 kata                                     | selesai                             | selesai ([catatan](../research/jenjang/gaul.md))    |
+| Kritikus kelengkapan  | -                     | belum                                                         | -                                   | -                                                   |
 
 ### `sunda-undak-usuk` (run `wf_8a10ab9a-5bb`)
 

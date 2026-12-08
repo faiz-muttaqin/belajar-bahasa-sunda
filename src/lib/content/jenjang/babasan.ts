@@ -20,7 +20,9 @@ import type { Idiom, Source } from '../types.js';
  * sources write without diacritics). Examples marked "contoh disusun" were composed for this
  * site; the others are quoted from the source named in the note.
  *
- * Every URL below was fetched and read on 2026-12-08.
+ * Verified on 2026-12-08: every entry was matched against the text of the sources it
+ * cites, and citations that did not contain the saying were removed. Not yet checked by a
+ * native speaker. Method and results: docs/research/jenjang/babasan.md.
  */
 export const idiomSources: Source[] = [
 	{
@@ -118,7 +120,7 @@ export const idiomSources: Source[] = [
 			'70 peribahasa Sunda pendek dan artinya dalam kehidupan sehari-hari (Mamikos Info, 2025)',
 		url: 'https://mamikos.com/info/peribahasa-sunda-pendek-dan-artinya-pljr/',
 		author: 'Bella Carla (Mamikos Info), merangkum detikJabar, Kompas dan Kumparan',
-		note: 'Paribasa dengan arti Indonesia, sebagian dengan arti harfiah (mapatahan ngojay ka meri, kawas nanggeuy endog beubeureumna, nyeungeut damar di suhunan, sato busana daging). Beberapa entri tercampur dengan kalimat arti, jadi dipakai sebagai pendukung.'
+		note: 'Paribasa dengan arti Indonesia (haripeut ku teuteureuyeun, adat kakurung ku iga, anjing ngagogoan kalong, bengkung ngariung). Judulnya menyebut 70, tetapi halaman yang terbaca saat verifikasi hanya memuat 42, dan beberapa tercampur dengan kalimat arti. Dipakai sebagai pendukung.'
 	},
 	{
 		id: 'bp-src-pamekar-5',
@@ -238,6 +240,27 @@ export const idiomSources: Source[] = [
 		url: 'https://docs.google.com/document/d/1K5-n9mFzm7zEX7vxnclhwSZPrdReQi8X/export?format=pdf',
 		author: 'Penyusun soal tidak disebut',
 		note: 'Soal 31: "ngomongna hadé, padahal maksudna ngahina" dengan pilihan indit sirib, hawar biwir, getas harupateun, handap lanyap; soal 32: batok bulu eusi madu. Bacaannya tentang murid SMP, tetapi kelas tidak disebut.'
+	},
+	{
+		id: 'bp-src-kompas',
+		title: '50 contoh paribasa Sunda dan artinya (Kompas.com Skola, 2024)',
+		url: 'https://www.kompas.com/skola/read/2024/11/20/130000469/50-contoh-paribasa-sunda-dan-artinya?page=all',
+		author: 'Kompas.com',
+		note: 'Paribasa dengan arti Indonesia (mapatahan ngojay ka meri, neukteuk curuk dina pingping, kawas nanggeuy endog beubeureumna, nyeungeut damar di suhunan, sato busana daging).'
+	},
+	{
+		id: 'bp-src-bundalia',
+		title: 'Babasan jeung paribasa basa Sunda (blog YasPeMaInsidi, 2012)',
+		url: 'https://bundaliainsidi.blogspot.com/2012/02/babasan-jeung-paribasa-basa-sunda.html',
+		author: 'Blog sekolah (YasPeMaInsidi)',
+		note: 'Daftar panjang dengan arti Sunda (hujan cipanon, lembur singkur mandala singkah).'
+	},
+	{
+		id: 'bp-src-esensihati',
+		title: 'Peribahasa Sunda dan artinya, bagian 11 (blog Lantunan Kata, 2015)',
+		url: 'http://esensihati.blogspot.com/2015/06/peribahasa-sunda-dan-artinya-part-11.html',
+		author: 'Blog pribadi',
+		note: 'Arti Indonesia untuk rempug jukung.'
 	}
 ];
 
@@ -531,7 +554,7 @@ export const idioms: Idiom[] = [
 		id: 'bp-dogdog-pangrewong',
 		kind: 'babasan',
 		su: 'dogdog pangréwong',
-		meaning: 'omongan tambahan saja, tidak penting',
+		meaning: 'sekadar omongan tambahan, ikut menimpali atau menambah-nambah cerita',
 		literal: 'gendang dogdog pengiring',
 		level: 'sd',
 		note: 'Rangkuman kelas 6 SD menulis dogdog parewong.',
@@ -546,7 +569,7 @@ export const idioms: Idiom[] = [
 		level: 'sd',
 		example: {
 			su: 'Ulah élmu ajug, nyarék batur ngaroko padahal sorangan ngaroko.',
-			id: 'Jangan seperti ajug, melarang orang merokok padahal sendiri merokok.',
+			id: 'Jangan cuma pandai menasihati: melarang orang merokok padahal sendiri merokok.',
 			note: DISUSUN
 		},
 		note: 'Gambaran ajug (menerangi sekeliling, bagian bawahnya sendiri gelap) dari pengetahuan umum, tidak disebut sumber.',
@@ -1121,8 +1144,8 @@ export const idioms: Idiom[] = [
 			id: 'Dulu ini kampung terpencil, belum ada jalan aspal.',
 			note: DISUSUN
 		},
-		note: 'Soal SD kelas 6 menanyakan artinya tanpa kunci; arti dari pengetahuan umum, perlu dicek.',
-		sources: ['bp-src-soal-sd6-sumatif']
+		note: 'Bentuk lengkapnya lembur singkur, mandala singkah. Soal SD kelas 6 juga menanyakan artinya.',
+		sources: ['bp-src-soal-sd6-sumatif', 'bp-src-bundalia']
 	},
 	{
 		id: 'bp-hujan-cipanon',
@@ -1136,8 +1159,8 @@ export const idioms: Idiom[] = [
 			id: 'Saat perpisahan itu penuh air mata.',
 			note: DISUSUN
 		},
-		note: 'Kisi-kisi kelas IX menanyakan artinya tanpa kunci; arti dari pengetahuan umum, perlu dicek.',
-		sources: ['bp-src-soal-smp9-pas']
+		note: 'Kisi-kisi kelas IX juga menanyakan artinya.',
+		sources: ['bp-src-soal-smp9-pas', 'bp-src-bundalia']
 	},
 	{
 		id: 'bp-beres-roes',
@@ -1566,7 +1589,7 @@ export const idioms: Idiom[] = [
 			id: 'Kita satu kelas harus selalu kompak.',
 			note: DISUSUN
 		},
-		note: 'Varian: ka cai kudu saleuwi (Masduki); salogak di akhir (Natawisastra, soal MTs). Muncul di Rancagé V, soal SD kelas 6 dan kisi-kisi SMP kelas IX.',
+		note: 'Varian: ka cai kudu saleuwi (Masduki); salogak di akhir (Natawisastra). Muncul di Rancagé V, soal SD kelas 6 dan kisi-kisi SMP kelas IX.',
 		sources: [
 			'bp-src-suwiki-paribasa',
 			'bp-src-mamikos',
@@ -1637,12 +1660,7 @@ export const idioms: Idiom[] = [
 		su: 'Landung kandungan, laér aisan',
 		meaning: 'bijaksana dan lapang pikiran dalam menghadapi masalah; mengayomi orang lain',
 		literal: 'panjang kandungan, panjang gendongan',
-		sources: [
-			'bp-src-suwiki-paribasa',
-			'bp-src-mamikos',
-			'bp-src-masduki-2015',
-			'bp-src-suherman-2017'
-		]
+		sources: ['bp-src-suwiki-paribasa', 'bp-src-masduki-2015', 'bp-src-suherman-2017']
 	},
 	{
 		id: 'bp-lauk-buruk-milu-mijah',
@@ -1681,7 +1699,7 @@ export const idioms: Idiom[] = [
 		su: 'Marebutkeun paisan kosong',
 		meaning: 'memperebutkan hal yang tidak ada gunanya',
 		literal: 'memperebutkan pepes kosong',
-		sources: ['bp-src-suwiki-paribasa', 'bp-src-mamikos']
+		sources: ['bp-src-suwiki-paribasa']
 	},
 	{
 		id: 'bp-mindingan-beungeut-ku-saweuy',
@@ -1689,8 +1707,8 @@ export const idioms: Idiom[] = [
 		su: 'Mindingan beungeut ku saweuy',
 		meaning: 'menutupi hati yang buruk dengan sikap manis; benci tetapi pura-pura suka',
 		literal: 'menutupi muka dengan saweuy',
-		note: 'Wikipédia: benci tapi pura-pura suka; Mamikos: tutur manis untuk menutupi hati buruk. Arti kata saweuy tidak dijelaskan.',
-		sources: ['bp-src-suwiki-paribasa', 'bp-src-mamikos', 'bp-src-natawisastra']
+		note: 'Wikipédia: benci tapi pura-pura suka. Natawisastra: api-api suka (sama dengan abang-abang lambé). Arti kata saweuy tidak dijelaskan.',
+		sources: ['bp-src-suwiki-paribasa', 'bp-src-natawisastra']
 	},
 	{
 		id: 'bp-mipit-kudu-amit',
@@ -1755,7 +1773,7 @@ export const idioms: Idiom[] = [
 			id: 'Menceritakan aib keluarga kepada orang lain sama saja dengan mencelakakan keluarga sendiri.',
 			note: DISUSUN
 		},
-		sources: ['bp-src-suwiki-paribasa', 'bp-src-mamikos']
+		sources: ['bp-src-suwiki-paribasa', 'bp-src-kompas']
 	},
 	{
 		id: 'bp-ngadek-sacekna-nilas-saplasna',
@@ -1999,7 +2017,7 @@ export const idioms: Idiom[] = [
 			note: DISUSUN
 		},
 		note: 'Muncul sebagai pilihan jawaban di soal SMP kelas VIII (uncal tara ridueun ku tanduk).',
-		sources: ['bp-src-sb-paribasa-u', 'bp-src-mamikos', 'bp-src-soal-smp8-pat']
+		sources: ['bp-src-sb-paribasa-u', 'bp-src-soal-smp8-pat']
 	},
 	{
 		id: 'bp-ulah-unggut-kalinduan',
@@ -2052,8 +2070,7 @@ export const idioms: Idiom[] = [
 			id: 'Kalau pemimpinnya jujur, rakyatnya ikut jujur. Bawahan meniru atasan.',
 			note: DISUSUN
 		},
-		note: 'Mamikos memuat paribasa yang dekat: mun kiruh ti girang komo ka hilirna.',
-		sources: ['bp-src-sb-paribasa-c', 'bp-src-suherman-2017', 'bp-src-mamikos']
+		sources: ['bp-src-sb-paribasa-c', 'bp-src-suherman-2017']
 	},
 	{
 		id: 'bp-cara-gaang-katincak',
@@ -2116,7 +2133,7 @@ export const idioms: Idiom[] = [
 			id: 'Yang butuh itu kita, jadi kita yang harus datang.',
 			note: DISUSUN
 		},
-		sources: ['bp-src-sb-paribasa-c', 'bp-src-mamikos']
+		sources: ['bp-src-sb-paribasa-c']
 	},
 	{
 		id: 'bp-dagang-oncom-rancatan-emas',
@@ -2158,7 +2175,7 @@ export const idioms: Idiom[] = [
 			id: 'Dipinjami sedikit, sekarang minta lebih banyak. Diberi hati minta jantung.',
 			note: DISUSUN
 		},
-		sources: ['bp-src-sb-paribasa-d', 'bp-src-mamikos']
+		sources: ['bp-src-sb-paribasa-d']
 	},
 	{
 		id: 'bp-dihin-pinasti-anyar-pinanggih',
@@ -2207,7 +2224,7 @@ export const idioms: Idiom[] = [
 			note: DISUSUN
 		},
 		note: 'Juga contoh paribasa dalam definisi LBSS (lewat Wikipédia).',
-		sources: ['bp-src-suwiki-paribasa', 'bp-src-mamikos', 'bp-src-soal-mts9-usbn']
+		sources: ['bp-src-suwiki-paribasa', 'bp-src-soal-mts9-usbn', 'bp-src-kompas']
 	},
 	{
 		id: 'bp-nyiuk-cai-ku-ayakan',
@@ -2384,15 +2401,10 @@ export const idioms: Idiom[] = [
 		kind: 'paribasa',
 		su: 'Sareundeuk saigel, sabobot sapihanéan, sabata sarimbagan',
 		meaning: 'seia sekata, bersatu tanpa perselisihan',
-		literal: 'seayun setarian, seberat sepikulan, sebata sebentuk',
+		literal: 'seayun setarian, sebata secetakan (sabobot sapihanéan belum jelas)',
 		level: 'sd',
-		note: 'Bacaan harfiah disusun dari pengetahuan umum dan belum pasti. Daptar Wikipédia memuat bentuk pendek sabata sarimbangan.',
-		sources: [
-			'bp-src-rancage-5',
-			'bp-src-masduki-2015',
-			'bp-src-suherman-2017',
-			'bp-src-suwiki-daptar'
-		]
+		note: 'Bacaan harfiah disusun dari pengetahuan umum dan belum pasti.',
+		sources: ['bp-src-rancage-5', 'bp-src-masduki-2015', 'bp-src-suherman-2017']
 	},
 	{
 		id: 'bp-sapapait-samamanis',
@@ -2413,7 +2425,7 @@ export const idioms: Idiom[] = [
 		id: 'bp-rempug-jukung-sauyunan',
 		kind: 'paribasa',
 		su: 'Rempug jukung sauyunan',
-		meaning: 'bersatu padu, kompak bekerja bersama',
+		meaning: 'bersatu padu, kompak dan saling menolong',
 		literal: 'sepakat (seperti satu) perahu, seia',
 		level: 'sd',
 		example: {
@@ -2421,8 +2433,8 @@ export const idioms: Idiom[] = [
 			id: 'Mari kita bersatu padu membangun Bandung kita.',
 			note: 'Dikutip dari kawih dalam Pamekar V (bentuk pendek rempug jukung).'
 		},
-		note: 'Pamekar V menanyakan artinya tanpa kunci; arti disusun dari konteks bacaan Hirup sauyunan dan pengetahuan umum, perlu dicek.',
-		sources: ['bp-src-pamekar-5']
+		note: 'Sumber yang memberi arti (rukun saling tolong-menolong, bentuk pendek rempug jukung) hanya blog. Pamekar V menanyakan artinya tanpa kunci.',
+		sources: ['bp-src-pamekar-5', 'bp-src-esensihati']
 	},
 	{
 		id: 'bp-kudu-boga-pikir-rangkepan',
@@ -2453,17 +2465,17 @@ export const idioms: Idiom[] = [
 		literal: 'harta (hanya) sampiran, nyawa (hanya) titipan',
 		level: 'sma',
 		note: 'Dipakai di teks Pamekar XII. Varian: umur gagaduhan, banda sasampiran (soal SMP kelas VIII); umur gagaduhan, banda sasampeuran (Suherman).',
-		sources: ['bp-src-mamikos', 'bp-src-pamekar-12', 'bp-src-suherman-2017', 'bp-src-soal-smp8-pat']
+		sources: ['bp-src-pamekar-12', 'bp-src-suherman-2017', 'bp-src-soal-smp8-pat']
 	},
 	{
 		id: 'bp-ngeupeul-ngahuapan-maneh',
 		kind: 'paribasa',
 		su: 'Ngeupeul ngahuapan manéh',
 		meaning:
-			'bertindak untuk kepentingan sendiri, mengambil peran yang mestinya dilakukan orang lain',
+			'menasihati orang lain demi keuntungan diri sendiri; juga mengurus sendiri hal yang semestinya dibawakan orang lain',
 		literal: 'mengepal (nasi) lalu menyuapi diri sendiri',
 		level: 'smp',
-		note: 'Arti disusun dari konteks Pamekar XII (orang yang langsung berpidato tanpa dipersilakan pembawa acara) dan Natawisastra (sinonim bubu ngawaregan cocok: menasihati dengan pamrih). Perlu dicek penutur asli. Juga di kisi-kisi USBN MTs.',
+		note: 'Natawisastra (sama dengan bubu ngawaregan cocok): mapatahan nu kalawan pangarah, menasihati dengan pamrih. Pamekar XII memakainya untuk orang yang punya maksud lalu langsung berpidato sendiri tanpa dipersilakan pembawa acara; arti kedua disimpulkan dari konteks itu. Juga di kisi-kisi USBN MTs.',
 		sources: ['bp-src-pamekar-12', 'bp-src-natawisastra', 'bp-src-soal-mts9-usbn']
 	},
 	{
@@ -2486,8 +2498,9 @@ export const idioms: Idiom[] = [
 		kind: 'paribasa',
 		su: 'Ngajul béntang ku asiwung',
 		meaning: 'menginginkan sesuatu yang mustahil',
-		literal: 'menjolok bintang dengan lidi',
+		literal: 'menjolok bintang dengan asiwung (kapas)',
 		level: 'smp',
+		note: 'Asiwung sebagai kapas dari pengetahuan umum, belum dicek.',
 		sources: ['bp-src-soal-smp7-kisi', 'bp-src-soal-mts-um']
 	},
 	{
@@ -2548,7 +2561,7 @@ export const idioms: Idiom[] = [
 			id: 'Ibunya menjaga bayinya dengan sangat hati-hati.',
 			note: DISUSUN
 		},
-		sources: ['bp-src-mamikos']
+		sources: ['bp-src-kompas']
 	},
 	{
 		id: 'bp-nyeungeut-damar-di-suhunan',
@@ -2556,7 +2569,7 @@ export const idioms: Idiom[] = [
 		su: 'Nyeungeut damar di suhunan',
 		meaning: 'pamer kedermawanan kepada orang luar tetapi pelit kepada keluarga sendiri',
 		literal: 'menyalakan pelita di bubungan atap',
-		sources: ['bp-src-mamikos', 'bp-src-suherman-2017']
+		sources: ['bp-src-suherman-2017', 'bp-src-kompas']
 	},
 	{
 		id: 'bp-silih-asih-silih-asah-silih-asuh',
@@ -2593,7 +2606,7 @@ export const idioms: Idiom[] = [
 		su: 'Sato busana daging, jalma busana élmu',
 		meaning: 'nilai binatang ada pada dagingnya, nilai manusia ada pada ilmunya',
 		literal: 'binatang berpakaian daging, manusia berpakaian ilmu',
-		sources: ['bp-src-mamikos']
+		sources: ['bp-src-kompas']
 	},
 	{
 		id: 'bp-manuk-hiber-ku-jangjangna',
@@ -2639,17 +2652,16 @@ export const idioms: Idiom[] = [
 	{
 		id: 'bp-ari-diarah-supana',
 		kind: 'paribasa',
-		su: 'Ari diarah supana, kudu dipiara catangna',
+		su: 'Ari diarah supana, kudu dijaga catangna',
 		meaning: 'apa yang memberi hasil kepada kita harus dirawat baik-baik',
-		literal: 'kalau diharapkan jamurnya, harus dipelihara batang kayunya',
-		note: 'Wikipédia: kudu dijaga catangna.',
-		sources: ['bp-src-mamikos', 'bp-src-suwiki-babasan-paribasa']
+		literal: 'kalau diharapkan jamurnya, harus dijaga batang kayunya',
+		sources: ['bp-src-suwiki-babasan-paribasa']
 	},
 	{
 		id: 'bp-pangeran-tara-nanggeuy-ti-bongkokna',
 		kind: 'paribasa',
 		su: 'Pangéran mah tara nanggeuy ti bongkokna',
-		meaning: 'Tuhan tidak akan mengangkat derajat orang yang tidak berusaha dan tidak taat',
+		meaning: 'Tuhan tidak berpihak pada orang yang berdosa atau tidak taat',
 		literal: 'Tuhan tidak pernah menatang dari bagian bungkuknya',
 		note: 'Sumber berbeda: Wikipédia (bentuk Allah mah ...) memberi arti Allah tidak memihak orang yang berdosa; Mamikos memberi arti Tuhan tidak mengangkat derajat orang yang tidak taat beribadah. Bacaan harfiah belum pasti.',
 		sources: ['bp-src-suwiki-babasan-paribasa', 'bp-src-mamikos']
