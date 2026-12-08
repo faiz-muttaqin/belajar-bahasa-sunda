@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { Snippet } from 'svelte';
 	import type { VocabItem } from '#lib/content/index.js';
 	import Catatan from './Catatan.svelte';
 	import RegisterBadge from './RegisterBadge.svelte';
@@ -8,8 +9,21 @@
 	 * Vocabulary rows: Sundanese word, meaning (with example and note), speech level, other form.
 	 * A table on wide containers; on narrow ones (phones) each row becomes a stacked card so the
 	 * speech level is visible without scrolling sideways (CSS: `.tabel-bertumpuk` in layout.css).
+	 *
+	 * `aksi` (optional) adds a last cell per row, for example a "Sudah hafal" button or a dictionary
+	 * link in a lesson. Without it the table is unchanged.
 	 */
-	let { items, caption }: { items: readonly VocabItem[]; caption: string } = $props();
+	let {
+		items,
+		caption,
+		aksi,
+		aksiJudul = 'Aksi'
+	}: {
+		items: readonly VocabItem[];
+		caption: string;
+		aksi?: Snippet<[VocabItem, number]>;
+		aksiJudul?: string;
+	} = $props();
 </script>
 
 <div class="tabel-bertumpuk rounded-xl border">
@@ -21,6 +35,7 @@
 				<th scope="col" class="px-4 py-2">Arti dan contoh</th>
 				<th scope="col" class="px-4 py-2">Tingkat</th>
 				<th scope="col" class="px-4 py-2">Bentuk lain</th>
+				{#if aksi}<th scope="col" class="px-4 py-2">{aksiJudul}</th>{/if}
 			</tr>
 		</thead>
 		<tbody>
@@ -48,6 +63,9 @@
 					<td class="k-lain px-4 py-2" data-label="Bentuk lain">
 						{#if i.alt}<Su gaya="polos">{i.alt}</Su>{/if}
 					</td>
+					{#if aksi}
+						<td class="k-aksi col-span-full px-4 py-2">{@render aksi(i, n)}</td>
+					{/if}
 				</tr>
 			{/each}
 		</tbody>

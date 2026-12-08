@@ -8,12 +8,14 @@ import Layers from '@lucide/svelte/icons/layers';
 import Sparkles from '@lucide/svelte/icons/sparkles';
 import Waypoints from '@lucide/svelte/icons/waypoints';
 import GraduationCap from '@lucide/svelte/icons/graduation-cap';
+import Route from '@lucide/svelte/icons/route';
 import Quote from '@lucide/svelte/icons/quote';
 import type { SectionId } from '#lib/navigation.js';
 
 /** One icon per section, reused in the tab bar, menu, sidebar and page intros. */
 export const sectionIcons: Record<SectionId, Component> = {
 	beranda: House,
+	pelajaran: Route,
 	partikel: Sparkles,
 	'tata-basa': Waypoints,
 	'undak-usuk': Layers,

@@ -2,6 +2,7 @@ import type { Path } from '$app/types';
 
 /** Section pages as literals, checked against the real routes below. */
 export type SectionPath =
+	| 'pelajaran/'
 	| 'partikel/'
 	| 'tata-basa/'
 	| 'undak-usuk/'
@@ -15,6 +16,7 @@ export const sectionPathsExist: SectionPath extends Path ? true : never = true;
 
 export type SectionId =
 	| 'beranda'
+	| 'pelajaran'
 	| 'partikel'
 	| 'tata-basa'
 	| 'undak-usuk'
@@ -41,6 +43,14 @@ export const sections: readonly Section[] = [
 		label: 'Beranda',
 		path: '/',
 		summary: 'Halaman awal dan urutan belajar yang disarankan.',
+		inTabBar: false
+	},
+	{
+		id: 'pelajaran',
+		label: 'Pelajaran',
+		path: 'pelajaran/',
+		summary:
+			'Pelajaran berurutan dari sapaan sampai percakapan utuh, dengan penanda mana yang dihafal dan mana yang berpola.',
 		inTabBar: true
 	},
 	{

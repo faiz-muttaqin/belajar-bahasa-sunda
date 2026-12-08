@@ -1,12 +1,28 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import { sectionIcons } from '#lib/components/layout/section-icons.js';
+	import { lessonById, lessons } from '#lib/content/pelajaran/index.js';
 	import { sections } from '#lib/navigation.js';
+	import { lanjutan } from '#lib/pelajaran/progres.js';
+	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import { SITE_NAME } from '#lib/site.js';
 
 	const path = sections.filter((s) => s.id !== 'beranda' && s.id !== 'tentang');
+
+	// Prerendered HTML always offers "Mulai dari D01"; saved progress is read after mount.
+	onMount(() => progres.start());
+	const first = lessons[0];
+	let next = $derived(
+		lanjutan(
+			progres.data,
+			lessons.map((l) => l.id)
+		)
+	);
+	let target = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
+	let lanjut = $derived(progres.siap && next.mode === 'lanjut');
 </script>
 
 <PageIntro
@@ -21,6 +37,30 @@
 		</p>
 	{/snippet}
 </PageIntro>
+
+{#if first}
+	<section class="mt-8 max-w-[60ch]" aria-labelledby="mulai-h">
+		<h2 id="mulai-h" class="sr-only">Mulai belajar</h2>
+		{#if progres.siap && next.mode === 'selesai'}
+			<p class="font-semibold">Dua belas pelajaran pertama sudah selesai.</p>
+			<a
+				href={resolve('pelajaran/')}
+				class="mt-3 inline-flex min-h-11 items-center rounded-lg bg-primary px-5 font-semibold text-primary-foreground"
+				>Lihat semua pelajaran</a
+			>
+		{:else}
+			{@const t = target ?? first}
+			<a
+				href={resolve(`pelajaran/${t.id}/`)}
+				class="inline-flex min-h-11 items-center rounded-lg bg-primary px-5 font-semibold text-primary-foreground"
+			>
+				{lanjut ? 'Lanjutkan' : 'Mulai dari'}
+				{t.id.toUpperCase()}
+			</a>
+			<p class="mt-2 text-muted-foreground">{t.id.toUpperCase()} {t.title}</p>
+		{/if}
+	</section>
+{/if}
 
 <section class="mt-10 max-w-[60ch] rounded-2xl bg-secondary/70 p-6">
 	<h2 class="text-xl font-semibold">Contoh: <Su gaya="polos">téh</Su> bukan teh</h2>

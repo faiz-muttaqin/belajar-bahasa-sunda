@@ -2,6 +2,10 @@ import { expect, test } from '@playwright/test';
 
 const pages = [
 	'/',
+	'/pelajaran/',
+	'/pelajaran/d01/',
+	'/pelajaran/d04/',
+	'/pelajaran/d12/',
 	'/partikel/',
 	'/tata-basa/',
 	'/undak-usuk/',

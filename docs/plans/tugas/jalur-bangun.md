@@ -34,8 +34,17 @@ Uji rujukan lulus untuk D01 sampai D12, pemeriksaan README lulus termasuk `bun r
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- **Tidak ada id yang hilang atau salah** di D01 sampai D12: semua rujukan di bagian 3.3 terselesaikan ke materi yang ada (uji `pelajaran.spec.ts`).
+- **Kata tanya D03 tidak punya butir kosakata** (celah G1). Dirujuk lewat varian baru `{ type: 'grammar' }` yang diuji terhadap teks `g:kalimat-tanya` ("naon = apa"). Bila tema `kata-tanya` dibuat (G1), ganti rujukannya ke `v:kata-tanya/...` dan hapus varian itu bila tak terpakai lagi.
+- **Teks `rule` dan `exceptions` tiap blok pola** ditulis ulang dari kolom aturan dan pengecualian di tabel 1.3 dokumen rancangan, bukan dari kutipan baru. Tetap perlu ditinjau penutur atau sesi pemeriksa materi; sumbernya mengikuti kolom "Sumber" tabel itu.
+- **Contoh pola** tidak disalin ke pelajaran: halaman menampilkan tiga contoh pertama dari `GrammarPoint` yang ditunjuk. Pola D06 memakai `exampleRefs` ke `v:angka`.
+- **Duplikasi UI**: `LatihanSoal.svelte` dan `DialogPelajaran.svelte` meniru isi `routes/latihan/+page.svelte` dan `routes/percakapan/+page.svelte` (halaman itu di luar lingkup). Tugas lanjutan sebaiknya mengekstrak komponen bersama.
+- **`VocabTable`** mendapat prop opsional `aksi` dan `aksiJudul` (kolom tindakan per baris). Tanpa prop itu tampilan tidak berubah.
+- **Aturan 5.4 butir 3** (semua pasangan `levels` dan semua unit dirujuk): diuji untuk D01 sampai D12 dengan peta bagian 3.6 yang persis; pemeriksaan penuh ditandai `skip` sampai D13 sampai D22 dan tahap sekolah ada (`jalur-lanjut`).
+- **Ulasan Leitner** (halaman ulasan, antrean jatuh tempo) belum ada; `jawabButir` dan `jumlahJatuhTempo` di `src/lib/pelajaran/progres.ts` sudah siap dan diuji untuk tugas itu.
+- Latihan hanya berjalan dengan JavaScript; halaman memberi tahu lewat `noscript`.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama; dirinci setelah user menyetujui rancangan.
+- 2026-12-08 (sub sesi jalur-bangun): selesai. Tipe dan data D01 sampai D12 (`src/lib/content/pelajaran/`), uji rujukan, `src/lib/pelajaran/progres*.ts` (kunci `sunda:progres:v1`, kotak 1, 3, 7, 14, 30 hari), `src/lib/kamus.ts` (`KAMUS_AKTIF = false`), komponen `CaraBadge`, `LessonCard`, `ReviewCards`, `HafalAksi`, `LatihanSoal`, `DialogPelajaran`, rute `/pelajaran/` dan `/pelajaran/[id]/`, tombol Mulai atau Lanjutkan di beranda, "Pelajaran" menggantikan "Beranda" di tab bar. Pemeriksaan lokal: `check`, `lint`, `test:unit` (110 lulus, 1 skip), e2e di port 4197 dan `cek:tampilan` (0 masalah) lulus. Panduan modern-web-guidance dipakai untuk kartu ulasan (`details`, `search-hidden-content`, `accordion`). Tersisa: ditinjau sesi utama; tidak ada unduhan.
