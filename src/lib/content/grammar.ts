@@ -157,7 +157,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'prefiks-nasal',
 		title: 'Prefiks nasal N- (kata kerja aktif)',
 		explanation:
-			'Mirip me- dalam bahasa Indonesia. Huruf awal kata dasar berubah: t menjadi n (tutup, nutup), c dan s menjadi ny (cokot, nyokot; sisi, nyisi), p dan b menjadi m (pacul, macul; bawa, mawa), k menjadi ng (karang, ngarang). Kata dasar berawalan vokal mendapat ng- (inum, nginum). Kata berawalan b, d, g, h, j, l, r, w biasanya mendapat nga- (dahar, ngadahar). Beberapa kata kerja umum tidak memakai prefiks (dahar, diuk).',
+			'Mirip me- dalam bahasa Indonesia. Huruf awal kata dasar berubah: t menjadi n (tutup, nutup), c dan s menjadi ny (cokot, nyokot; sisi, nyisi), p dan b menjadi m (pacul, macul; bawa, mawa), k menjadi ng (karang, ngarang). Kata dasar berawalan vokal mendapat ng- (inum, nginum). Kata berawalan d, g, h, j, l dan w biasanya mendapat nga- (degung, ngadegung; wuluku, ngawuluku). Sumber berbeda soal huruf lain: Wikipédia Sunda "Rarangkén N-" memasukkan b, m, n dan y ke nga- dan menyebut b lebih sering menjadi ngab- (balik, ngabalik) daripada m- (baca, maca); w kadang ng- (wétan, ngétan) tetapi lebih sering ngaw-. Wikipedia Inggris memasukkan r. Pahami huruf b dan w lewat contoh. Beberapa kata kerja umum tidak memakai prefiks (dahar, diuk).',
 		pattern: 'N- + kata dasar',
 		examples: [
 			{ su: 'cokot, nyokot', id: 'ambil, mengambil', note: 'Dari Denafri dkk. 2019.' },
@@ -170,7 +170,7 @@ export const grammar: GrammarPoint[] = [
 				note: 'Dari Mamikos.'
 			}
 		],
-		sources: ['wikipedia-sundanese', 'denafri-2019-afiks', 'mamikos-kalimat']
+		sources: ['wikipedia-sundanese', 'denafri-2019-afiks', 'mamikos-kalimat', 'kuliah-wiki-rk-n']
 	},
 	{
 		id: 'di-ka',
@@ -228,7 +228,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'ka-an',
 		title: 'Konfiks ka-...-an (kena, kelewat)',
 		explanation:
-			'ka-...-an sering berarti "terkena" atau "kelewat", mirip ke-...-an Indonesia: kahujanan = kehujanan, kasiangan = kesiangan, katiisan = kedinginan. Bentuk ini tidak dibahas rinci di sumber yang berhasil dibaca; contoh berdasar pengetahuan umum dan perlu dicek.',
+			'ka-...-an sering berarti "terkena" atau "kelewat", mirip ke-...-an Indonesia: kahujanan = kehujanan, kabeurangan = kesiangan, katiisan = kedinginan. Wikipédia Sunda "Rarangkén ka--an" memuat tiga makna utama: kata benda abstrak (kaéndahan, kageulisan), tempat atau wilayah (kacamatan, kabupatén) dan kata kerja atau sifat "tidak sengaja" (kakotoran, kacopétan, kapeutingan, kabeurangan, katiisan). Padanan Indonesia (kesiangan, kedinginan) adalah terjemahan kami, bukan kutipan.',
 		pattern: 'ka- + kata dasar + -an',
 		examples: [
 			{
@@ -238,13 +238,13 @@ export const grammar: GrammarPoint[] = [
 				note: 'Contoh disusun; perlu cek.'
 			},
 			{
-				su: 'Hapunten, abdi kasiangan.',
+				su: 'Hapunten, abdi kabeurangan.',
 				id: 'Maaf, saya kesiangan.',
-				literal: 'maaf, saya KA-siang-AN',
-				note: 'Contoh disusun; perlu cek.'
+				literal: 'maaf, saya KA-beurang-AN (beurang = siang)',
+				note: 'Kalimat disusun; kabeurangan ada di daftar Wikipédia Sunda "Rarangkén ka--an" (kasiangan tidak ada di sumber).'
 			}
 		],
-		sources: ['denafri-2019-afiks']
+		sources: ['denafri-2019-afiks', 'kuliah-wiki-rk-ka-an']
 	},
 	{
 		id: 'sa-pang-banding',
@@ -284,7 +284,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'jamak-ar',
 		title: 'Jamak dengan sisipan -ar- / -al-',
 		explanation:
-			'Bahasa Sunda menandai jamak (pelaku atau sifat yang banyak) dengan sisipan -ar- setelah konsonan pertama, bukan dengan pengulangan seperti bahasa Indonesia. budak = anak, barudak = anak-anak. Jika kata dasar berawalan l, atau ada r sesudahnya, sisipan menjadi -al- (bageur, balageur). Pada kata berawalan vokal, ar- menjadi awalan (alus, aralus).',
+			'Bahasa Sunda menandai jamak (pelaku atau sifat yang banyak) dengan sisipan -ar- setelah konsonan pertama, bukan dengan pengulangan seperti bahasa Indonesia. budak = anak, barudak = anak-anak. Sisipan menjadi -al- jika kata dasar berawalan l (lieur, lalieur), berakhir r (bageur, balageur; dahar, dalahar) atau memuat gugus konsonan dengan r seperti br, tr, kr, pr (gombrang, galombrang). Bila r berada di awal suku kata berikutnya, tetap -ar- (curiga, caruriga, bukan caluriga; kuru, karuru). Pada kata berawalan vokal, ar- menjadi awalan (alus, aralus; asup, arasup).',
 		pattern: 'K + ar + sisa kata',
 		examples: [
 			{
@@ -305,7 +305,7 @@ export const grammar: GrammarPoint[] = [
 				note: 'Contoh disusun; perlu cek.'
 			}
 		],
-		sources: ['wikipedia-sundanese', 'denafri-2019-afiks', 'wahya-2021-fatis']
+		sources: ['wikipedia-sundanese', 'denafri-2019-afiks', 'wahya-2021-fatis', 'kuliah-wiki-rk-ar']
 	},
 	{
 		id: 'na-nu',

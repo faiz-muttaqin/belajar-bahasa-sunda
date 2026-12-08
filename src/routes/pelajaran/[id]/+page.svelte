@@ -5,6 +5,7 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import CaraBadge from '#lib/components/learning/CaraBadge.svelte';
 	import Catatan from '#lib/components/learning/Catatan.svelte';
+	import DengarTiru from '#lib/components/learning/DengarTiru.svelte';
 	import DialogPelajaran from '#lib/components/learning/DialogPelajaran.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import HafalAksi from '#lib/components/learning/HafalAksi.svelte';
@@ -27,6 +28,7 @@
 		reviewItems,
 		type Lesson
 	} from '#lib/content/pelajaran/index.js';
+	import { kodeDariId, videoUntukPelajaran } from '#lib/content/video.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import type { PageProps } from './$types';
 
@@ -41,6 +43,7 @@
 	let pola = $derived(lesson.pola.map(resolvePola));
 	let dialog = $derived(dialoguesOf(lesson));
 	let soal = $derived(exercisesOf(lesson));
+	let video = $derived(videoUntukPelajaran(kodeDariId(lesson.id)));
 	let selesai = $derived(progres.siap && progres.sudahSelesai(lesson.id));
 	let belumSelesai = $derived(
 		progres.siap ? lesson.requires.filter((id) => !progres.sudahSelesai(id)) : []
@@ -62,7 +65,8 @@
 			{ id: 'pola', label: 'Pahami polanya', ada: pola.length > 0 },
 			{ id: 'kenali', label: 'Kenali', ada: kenal.length > 0 },
 			{ id: 'dialog', label: 'Dialog', ada: dialog.length > 0 },
-			{ id: 'latihan', label: 'Latihan', ada: soal.length > 0 }
+			{ id: 'latihan', label: 'Latihan', ada: soal.length > 0 },
+			{ id: 'dengar-tiru', label: 'Dengar dan tiru', ada: video.length > 0 }
 		].filter((x) => x.ada)
 	);
 </script>
@@ -291,6 +295,10 @@
 				{/each}
 			</ol>
 		</section>
+	{/if}
+
+	{#if video.length > 0}
+		<DengarTiru videos={video} />
 	{/if}
 
 	<section class="space-y-4 border-t pt-8" aria-labelledby="penutup-h">

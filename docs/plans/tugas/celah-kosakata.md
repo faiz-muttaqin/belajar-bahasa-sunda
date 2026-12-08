@@ -1,6 +1,6 @@
 # celah-kosakata: kata tanya, penunjuk, kata depan, hari dan bulan
 
-Sub sesi: Sonnet, effort medium. Port: 4186 (e2e). Bisa berjalan bersamaan dengan tugas yang tidak menyentuh `vocab.ts`. Aturan bersama: [README.md](./README.md).
+Sub sesi: Sesi `rapikan-data` dipakai ulang (Sonnet, effort medium). Port: 4186 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan
 
@@ -16,6 +16,7 @@ Boleh diubah: `src/lib/content/vocab.ts` (tema baru) atau berkas tema baru di `s
 2. Tulis dari sumber yang dibaca langsung, tandai tingkat bahasa dan pasangan loma atau lemes, lalu verifikasi dengan metode README.
 3. Laporkan di PR nama tema dan kata yang bisa dirujuk jalur (notasi `v:tema/kata`), supaya `jalur-lanjut` bisa memakainya.
 4. Temuan `jalur-bangun`: kata tanya di D03 sementara dirujuk lewat varian `{ type: 'grammar' }` di `src/lib/content/pelajaran/dasar.ts`. Setelah tema kata tanya ada, ganti rujukan D03 ke tema baru dan hapus varian itu bila tak terpakai (berkas pelajaran masuk lingkup untuk perubahan ini saja).
+5. Dari tinjauan PR #8: di tema `angka`, angka 12 masih `su: 'dua belas'` (dengan `alt: 'dua welas'`) karena dirujuk D06, sedangkan 13 dan 15 sudah memakai `welas`. Samakan: jadikan `dua welas` bentuk utama dan `dua belas` varian, lalu ganti rujukan D06 di `src/lib/content/pelajaran/dasar.ts`. Untuk 11, Coolsma menulis `sawelas`; putuskan bentuk utama dengan sumber.
 
 ## Selesai jika
 

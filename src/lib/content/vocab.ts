@@ -93,16 +93,48 @@ export const vocab: VocabTheme[] = [
 			{ su: 'dalapan', id: 'delapan', register: 'netral' },
 			{ su: 'salapan', id: 'sembilan', register: 'netral' },
 			{ su: 'sapuluh', id: 'sepuluh', register: 'netral' },
-			{ su: 'sabelas', id: 'sebelas', register: 'netral' },
-			{ su: 'dua belas', id: 'dua belas', register: 'netral' },
+			{
+				su: 'sabelas',
+				id: 'sebelas',
+				register: 'netral',
+				note: 'Coolsma 1913 (bab Telwoord) menulis sawelas; sabelas dari Wikivoyage. Belasan dibentuk dengan welas (11 sampai 19), tilu welas = 13.'
+			},
+			{
+				su: 'dua belas',
+				id: 'dua belas',
+				register: 'netral',
+				alt: 'dua welas',
+				note: 'Coolsma 1913 (lema WELAS) menulis doewa welas untuk 12; belas adalah varian yang kurang lazim di kamus itu. Wikivoyage menulis dua balas.'
+			},
 			{
 				su: 'tilu welas',
 				id: 'tiga belas',
 				register: 'netral',
-				note: '13 sampai 19 memakai welas (lima welas = 15). GNFI menyebut aturan khusus belasan; bentuk welas dari pengetahuan umum, perlu cek.'
+				alt: 'tilu belas',
+				note: 'Welas adalah pembentuk angka 11 sampai 19 (Coolsma 1913, lema WELAS). Lema BELAS di kamus itu hanya merujuk ke welas dengan keterangan welas lebih lazim, jadi belas adalah varian; Wikivoyage menulis tilu belas.'
 			},
-			{ su: 'lima welas', id: 'lima belas', register: 'netral' },
+			{
+				su: 'lima welas',
+				id: 'lima belas',
+				register: 'netral',
+				alt: 'lima belas',
+				note: 'Coolsma 1913 mencontohkan tanggal salapan welas (19). Varian belas seperti pada tilu welas.'
+			},
 			{ su: 'dua puluh', id: 'dua puluh', register: 'netral' },
+			{
+				su: 'salikur',
+				id: 'dua puluh satu',
+				register: 'netral',
+				alt: 'dua likur (22), tilu likur (23)',
+				note: 'Coolsma 1913 (lema LIKOER): likur membentuk 21 sampai 29, salikur = 21, dua likur = 22; Wikivoyage memuat salikur, dua likur, tilu likur.'
+			},
+			{
+				su: 'salawé',
+				id: 'dua puluh lima',
+				register: 'netral',
+				alt: 'lima likur',
+				note: 'Coolsma 1913: 25 punya sebutan sendiri salawe, orang juga berkata lima likur. Wikivoyage memuat salawe.'
+			},
 			{ su: 'saratus', id: 'seratus', register: 'netral' },
 			{ su: 'sarébu', id: 'seribu', register: 'netral' },
 			{
@@ -115,7 +147,13 @@ export const vocab: VocabTheme[] = [
 			{ su: 'satengah', id: 'setengah', register: 'netral', note: 'Pengetahuan umum.' },
 			{ su: 'sabaraha', id: 'berapa', register: 'netral' }
 		],
-		sources: ['wikipedia-sundanese', 'haibunda-110', 'gnfi-100', 'wikivoyage-sunda']
+		sources: [
+			'wikipedia-sundanese',
+			'haibunda-110',
+			'gnfi-100',
+			'wikivoyage-sunda',
+			'alam-coolsma-1913'
+		]
 	},
 	{
 		id: 'waktu',
