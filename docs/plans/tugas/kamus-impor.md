@@ -34,8 +34,13 @@ Data dan skrip ada, laporan bentrokan ada, pemeriksaan README lulus, PR dibuka.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Entri kaikki tidak punya arti Indonesia (glosa Inggris saja); halaman `/kamus/` perlu menampilkannya dengan jelas.
+- Wikikamus memberi `dahar` label panengah dan `neda` sedeng, berbeda dari tabel situs (loma, lemesSorangan). Perlu keputusan sesi utama soal label sedeng/panengah di halaman kamus.
+- Hibersunda menaruh `sim kuring` di kolom loma, kemungkinan salah ketik; belum dicek ke sundapedia. `levels.ts` tidak diubah.
+- Arti parameter `sk`, `hsl`, `hl` di templat `{{suword}}` Wikikamus belum diperiksa.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: unduhan (izin user): `undakUsukBasa.json` dari https://raw.githubusercontent.com/hiberin/hibersunda/main/undakUsukBasa.json (54.585 byte, commit 4e46c8d383) dan `LICENSE.md` repo itu; `kaikki.org-dictionary-Sundanese.jsonl` dari https://kaikki.org/dictionary/Sundanese/ (3.952.727 byte, 3.414 baris); lema Sunda Wikikamus lewat MediaWiki API, 2.822 halaman, `lema.json` 1.530.223 byte dan `kategori-tingkat.json` 13.255 byte (sempat HTTP 429, skrip menunggu `Retry-After`). Semua di `data/third-party/<sumber>/` dengan README. Repo hibersunda tidak di-clone, hanya berkas JSON-nya.
+- 2026-12-08: skrip di `scripts/kamus/`, hasil `static/data/kamus.json` (6.919 entri gabungan), tipe `src/lib/content/kamus/types.ts`, tes `src/lib/content/kamus/kamus.spec.ts`, laporan `docs/research/kamus-impor.md` dan `kamus-impor-bentrokan.json`. Tersisa: pemeriksaan penuh dan PR.
