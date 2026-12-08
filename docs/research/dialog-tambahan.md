@@ -8,7 +8,7 @@ Tugas `celah-dialog` (celah G7). Sembilan dialog baru di `src/lib/content/dialog
 | ---------------- | --------------------------------------- | ------- | -------------------------------------------------- |
 | `warung-nasi`    | memesan makanan di warung nasi          | lemes   | D13 (makanan, rasa, warung makan)                  |
 | `angkot`         | naik angkot                             | lemes   | D12 (ulangan) atau tema arah dan transportasi      |
-| `janji-pangggih` | janji bertemu kakak sepupu lewat telpon | lemes   | D19 (telepon dan chat)                             |
+| `janji-panggih`  | janji bertemu kakak sepupu lewat telpon | lemes   | D19 (telepon dan chat)                             |
 | `cuaca`          | membicarakan cuaca dengan tetangga      | lemes   | D16 (sifat dan perbandingan) atau tema cuaca (S05) |
 | `ka-dokter`      | memeriksakan anak ke dokter             | lemes   | D14 (tubuh, sehat dan sakit)                       |
 | `meuli-papakean` | membeli baju di toko                    | lemes   | D13 atau D16 (tawar-menawar, sifat)                |

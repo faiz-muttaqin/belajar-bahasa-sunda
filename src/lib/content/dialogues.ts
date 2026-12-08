@@ -568,7 +568,7 @@ export const dialogues: Dialogue[] = [
 		sources: ['sapopoe-balai-kamus', 'sapopoe-pamekar-3', 'sapopoe-suwiki-angkot', 'haibunda-110']
 	},
 	{
-		id: 'janji-pangggih',
+		id: 'janji-panggih',
 		title: 'Membuat janji bertemu',
 		situation: `Ani (muda) mengajak Téh Ratna, kakak sepupunya, bertemu akhir pekan lewat telepon. Ani memakai lemes untuk dirinya; Téh Ratna membalas loma yang akrab. ${COMPOSED}`,
 		register: 'lemes',

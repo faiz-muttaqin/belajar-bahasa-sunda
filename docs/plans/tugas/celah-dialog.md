@@ -28,4 +28,4 @@ Dialog terverifikasi, audit undak-usuk tanpa temuan baru, pemeriksaan README lul
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
-- 2026-12-08: sembilan dialog baru (warung-nasi, angkot, janji-pangggih, cuaca, ka-dokter, meuli-papakean, di-sakola, di-kantor, wanohkeun-diri), tanya-jalan disamakan ejaannya. Catatan: docs/research/dialog-tambahan.md. Audit tanpa temuan baru.
+- 2026-12-08: sembilan dialog baru (warung-nasi, angkot, janji-panggih, cuaca, ka-dokter, meuli-papakean, di-sakola, di-kantor, wanohkeun-diri), tanya-jalan disamakan ejaannya. Catatan: docs/research/dialog-tambahan.md. Audit tanpa temuan baru.
