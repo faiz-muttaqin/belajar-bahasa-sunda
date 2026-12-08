@@ -13,3 +13,6 @@ bun.lockb
 
 # Workflow scripts kept verbatim as run (see docs/plans/rencana.md)
 /docs/workflows/
+
+# Raw third-party data, kept byte for byte as downloaded
+/data/third-party/

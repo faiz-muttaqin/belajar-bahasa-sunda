@@ -1,0 +1,484 @@
+{
+	"antar": [
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "bantal",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "kajang",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "anggel",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "siang",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "cageur",
+			"rincian": "hibersunda: loma/lemes; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "calana",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "ngagugu",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "jalma",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "sapertos",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "ical",
+			"rincian": "hibersunda: lemes/loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "ngajuru",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "nembé",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "sangu",
+			"rincian": "hibersunda: loma; kaikki: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "kuring",
+			"rincian": "hibersunda: loma; kaikki: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "sim kuring",
+			"rincian": "hibersunda: loma; wikikamus: lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "leungit",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "nyaho",
+			"rincian": "hibersunda: loma; wikikamus: kasar; kaikki: kasar"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "pariksa",
+			"rincian": "hibersunda: loma; wikikamus: lemes/loma"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "poho",
+			"rincian": "hibersunda: loma; wikikamus: loma/lemes"
+		},
+		{
+			"jenis": "tingkat berbeda antarsumber",
+			"sunda": "suku",
+			"rincian": "hibersunda: lemes; wikikamus: loma"
+		}
+	],
+	"lawan": [
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "heueuh",
+			"rincian": "tabel (ya): loma; impor: kasar [wikikamus+kaikki]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mawa",
+			"rincian": "tabel (bawa): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mariksa",
+			"rincian": "tabel (tanya): lemesBatur; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "maot",
+			"rincian": "tabel (meninggal): lemesSorangan; impor: lainnya (panengah) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "pupus",
+			"rincian": "tabel (meninggal): lemesBatur; impor: lainnya (sedeng) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "tilar dunya",
+			"rincian": "tabel (meninggal): lemesBatur; impor: lainnya (sedeng) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "paéh",
+			"rincian": "tabel (meninggal): kasar; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "ngedeng",
+			"rincian": "tabel (uu-v-berbaring): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "nyaneut",
+			"rincian": "tabel (uu-v-minum-teh): loma; impor: lainnya (panengah) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "nyaneut",
+			"rincian": "tabel (uu-v-minum-teh): lemesSorangan; impor: lainnya (panengah) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "halabhab",
+			"rincian": "tabel (uu-v-haus): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "bubuang",
+			"rincian": "tabel (uu-v-buang-air-besar): loma; impor: lainnya (sedeng) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "modol",
+			"rincian": "tabel (uu-v-buang-air-besar): kasar; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "hitut",
+			"rincian": "tabel (uu-v-kentut): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "teureuy",
+			"rincian": "tabel (uu-v-menelan): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "ngégél",
+			"rincian": "tabel (uu-v-menggigit): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mangku",
+			"rincian": "tabel (uu-v-memangku): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mireungeuh",
+			"rincian": "tabel (uu-v-melihat-sekilas): loma; impor: lainnya (panengah) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mireungeuh",
+			"rincian": "tabel (uu-v-melihat-sekilas): lemesSorangan; impor: lainnya (panengah) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "ningal",
+			"rincian": "tabel (uu-v-menengok): lemesBatur; impor: lainnya (sedeng) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "leumpang",
+			"rincian": "tabel (uu-v-berjalan-kaki): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kaluar",
+			"rincian": "tabel (uu-v-keluar): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "wanoh",
+			"rincian": "tabel (uu-v-kenal): loma; impor: lainnya (panengah) [wikikamus], lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "udul",
+			"rincian": "tabel (uu-v-keguguran): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "buka",
+			"rincian": "tabel (uu-v-berbuka): loma; impor: lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "apal",
+			"rincian": "tabel (uu-v-hafal): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "apal",
+			"rincian": "tabel (uu-v-hafal): lemesBatur; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "mikir",
+			"rincian": "tabel (uu-v-berpikir): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "ngajar",
+			"rincian": "tabel (uu-v-mengajar): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "nurut",
+			"rincian": "tabel (uu-v-menurut): loma; impor: lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "nurut",
+			"rincian": "tabel (uu-v-melaksanakan): loma; impor: lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "raksa",
+			"rincian": "tabel (uu-v-melindungi): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "hidep saréréa",
+			"rincian": "tabel (uu-o-kalian): loma; impor: lemes [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "beuheung",
+			"rincian": "tabel (uu-o-leher): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "beuteung",
+			"rincian": "tabel (uu-o-perut): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "bujur",
+			"rincian": "tabel (uu-o-pantat): loma; impor: lainnya (sedeng) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "birit",
+			"rincian": "tabel (uu-o-pantat): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "buuk",
+			"rincian": "tabel (uu-o-rambut): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "gado",
+			"rincian": "tabel (uu-o-dagu): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "halis",
+			"rincian": "tabel (uu-o-alis): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kuku",
+			"rincian": "tabel (uu-o-kuku): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "sungut",
+			"rincian": "tabel (uu-o-mulut): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "tuur",
+			"rincian": "tabel (uu-o-lutut): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kanyeri",
+			"rincian": "tabel (uu-o-penyakit): loma; impor: lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "késang",
+			"rincian": "tabel (uu-o-keringat): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kongkorong",
+			"rincian": "tabel (uu-o-kalung): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "samping",
+			"rincian": "tabel (uu-o-kain): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "sisir",
+			"rincian": "tabel (uu-o-sisir): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kamar mandi",
+			"rincian": "tabel (uu-o-kamar-mandi): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "simbut",
+			"rincian": "tabel (uu-o-selimut): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "muriang",
+			"rincian": "tabel (uu-o-demam): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "bingung",
+			"rincian": "tabel (uu-o-bingung): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "ngeunah",
+			"rincian": "tabel (uu-o-enak): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "sayogi",
+			"rincian": "tabel (uu-o-siap): lemesSorangan; impor: lainnya (lemes dusun) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "sayogi",
+			"rincian": "tabel (uu-o-siap): lemesBatur; impor: lainnya (lemes dusun) [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "sono",
+			"rincian": "tabel (uu-o-rindu): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "deukeut",
+			"rincian": "tabel (uu-o-dekat): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "katuhu",
+			"rincian": "tabel (uu-o-kanan): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kénca",
+			"rincian": "tabel (uu-o-kiri): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kakara",
+			"rincian": "tabel (uu-o-baru-saja): loma; impor: lemesBatur [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "karék",
+			"rincian": "tabel (uu-o-baru-saja): loma; impor: lemesBatur [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "taun",
+			"rincian": "tabel (uu-o-tahun): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "waktu",
+			"rincian": "tabel (uu-o-ketika): lemesSorangan; impor: loma [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "saeutik",
+			"rincian": "tabel (uu-o-sedikit): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "saeutik",
+			"rincian": "tabel (uu-o-sedikit): lemesBatur; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "éléh",
+			"rincian": "tabel (uu-o-kalah): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "perlu",
+			"rincian": "tabel (uu-o-perlu): loma; impor: lemesSorangan [hibersunda]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "harti",
+			"rincian": "tabel (uu-o-arti): lemesSorangan; impor: loma [hibersunda+wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "papatah",
+			"rincian": "tabel (uu-o-nasihat): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "piwuruk",
+			"rincian": "tabel (uu-o-nasihat): lemesBatur; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "naon",
+			"rincian": "tabel (uu-o-apa): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "naon",
+			"rincian": "tabel (uu-o-apa): lemesBatur; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kumaha",
+			"rincian": "tabel (uu-o-bagaimana): lemesSorangan; impor: loma [wikikamus]"
+		},
+		{
+			"jenis": "tingkat beda dari tabel",
+			"sunda": "kumaha",
+			"rincian": "tabel (uu-o-bagaimana): lemesBatur; impor: loma [wikikamus]"
+		}
+	],
+	"ringkas": {
+		"bentukDiLevels": 1840,
+		"adaDiImpor": 1452,
+		"tidakAdaDiImpor": 388,
+		"tingkatSama": 1279,
+		"tingkatBeda": 74,
+		"tanpaTingkatDiImpor": 99
+	}
+}
