@@ -29,9 +29,15 @@ Pemeriksaan README lulus termasuk `bun run build && bun run cek:tampilan -- --po
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- **Jam**: Wikivoyage menyediakan bagian "Clock time" tetapi kosong untuk bahasa Sunda; satu-satunya pola jam di sumber adalah `tabuh` + angka + bagian hari (Mamikos). Jadi tidak ada latihan setengah jam, seperempat jam atau menit. Nama hari dan bulan (G9) juga tidak dilatih sebelum dicocokkan dengan Pamekar atau Wikipédia Sunda.
+- **Pilihan jawaban salah** ditulis sendiri sebagai pengecoh (bentuk yang melanggar aturan, misalnya `ngakol` untuk `takol`); hanya jawaban benar, contoh dan alasan yang datang dari materi atau sumber. Perlu ditinjau penutur.
+- **Latihan untuk pelajaran yang belum ada** (-ar- untuk D14 dan S10, rajékan untuk S10 dan K02) sudah ditulis tetapi belum tampil sampai pelajaran itu dibangun (`jalur-lanjut`); kodenya terdaftar di `PLANNED_LESSONS`.
+- Uji tidak memeriksa bahwa `grammarId` sebuah latihan ada di blok pola pelajarannya, supaya tidak bergantung pada `dasar.ts` yang sedang diubah `rapikan-data`. Pemeriksaan itu bisa ditambahkan setelah perubahan itu di-merge.
+- Hasil latihan pola disimpan di rekaman `latihan` yang sama dengan latihan membalas, dengan awalan `pola:` pada kuncinya, jadi data lama tidak berubah dan tidak ada format baru.
+- Jawaban ketik dibandingkan tanpa memperhatikan aksen, huruf besar dan spasi berlebih (é dan e dianggap sama); selisih é dan e tetap diajarkan di D01 dan di tabel jawaban.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
 - 2026-12-08: dirinci sesi utama setelah `jalur-bangun` dan `sapopoe` di-merge.
+- 2026-12-08 (sub sesi jalur-bangun, dipakai ulang): selesai. Tipe `PatternDrill` (jenis ditambah `baca-angka`, ditambah `lessons`, `choiceLang`), `latihan-pola.ts` dengan 53 latihan bersumber: D05 9, D06 8, D10 6, D11 11, D12 7, D14 dan S10 6 (-ar-), S10 dan K02 6 (rajékan). Komponen `LatihanPola.svelte`, bagian "Latih polanya" di halaman pelajaran, hasil di `latihan` dengan kunci `pola:<id>`. `dasar.ts` tidak diubah. Pemeriksaan lokal: `check`, `lint`, `test:unit` (141 lulus, 1 skip), e2e di port 4184 (42 lulus) dan `cek:tampilan` (0 masalah) lulus; tangkapan layar D05 dan D11 dilihat sendiri. Sumber baru yang diambil: Wikivoyage Sundanese phrasebook (teks mentah, hanya dibaca untuk memeriksa angka dan jam, tidak disimpan di repo).

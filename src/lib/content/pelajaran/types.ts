@@ -98,3 +98,40 @@ export type Lesson = {
 
 /** Most new items to memorise in one lesson. Raise it only if the learner asks for a heavier load. */
 export const MAX_HAFAL_PER_LESSON = 16;
+
+/** What a pattern drill asks for. */
+export type DrillKind =
+	/** Pick the correct form among choices. */
+	| 'pilih-bentuk'
+	/** Apply a rule to a base word (typed, or chosen when `choices` is given). */
+	| 'ubah-bentuk'
+	/** Name the base word behind a derived form. */
+	| 'tebak-dasar'
+	/** Read or write a number, a price or a clock time. */
+	| 'baca-angka';
+
+/**
+ * A drill for a pattern (design section 5.1, gap G4 and G8). Words come from the site material or
+ * from the cited sources; `why` states the rule or exception behind the answer. Drills are mapped
+ * to lessons from `latihan-pola.ts` itself, so lesson data is never edited for them.
+ */
+export type PatternDrill = {
+	/** Unique and stable: the progress key is `pola:<id>`. */
+	id: string;
+	/** The `GrammarPoint.id` (or `uuRules` id) this drill practises. */
+	grammarId: string;
+	/** Lessons that show the drill. Codes of planned lessons (D13 and later) are allowed. */
+	lessons: string[];
+	kind: DrillKind;
+	/** Indonesian instruction; `*kata*` marks Sundanese words (see `penanda-sunda.ts`). */
+	prompt: string;
+	/** Accepted correct answers. With `choices`, each must be one of them. */
+	answers: string[];
+	/** Shown as buttons when present; without them the answer is typed. */
+	choices?: string[];
+	/** Language of the choices: Sundanese words (default) or Indonesian text and numbers. */
+	choiceLang?: 'su' | 'id';
+	/** One sentence naming the rule or exception behind the answer. */
+	why: string;
+	sources: string[];
+};

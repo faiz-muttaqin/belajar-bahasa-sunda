@@ -213,3 +213,13 @@ export function reviewItems(lesson: Lesson, perLesson = 5, mixedMax = 20): Resol
 export function lessonSources(lesson: Lesson): string[] {
 	return uniq([...lesson.sources, ...lesson.pola.flatMap((p) => p.sources)]);
 }
+
+export {
+	PLANNED_LESSONS,
+	drillById,
+	drillKey,
+	drillsForLesson,
+	isCorrect,
+	normaliseAnswer,
+	patternDrills
+} from './latihan-pola.js';
