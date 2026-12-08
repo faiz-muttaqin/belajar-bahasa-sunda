@@ -136,22 +136,18 @@ export const dasar: Lesson[] = [
 				cara: 'hafal',
 				title: 'Sepuluh kata tanya',
 				items: [
-					{
-						type: 'grammar',
-						id: 'kalimat-tanya',
-						words: [
-							{ su: 'naon', id: 'apa' },
-							{ su: 'saha', id: 'siapa' },
-							{ su: 'iraha', id: 'kapan' },
-							{ su: 'di mana', id: 'di mana' },
-							{ su: 'ka mana', id: 'ke mana' },
-							{ su: 'ti mana', id: 'dari mana' },
-							{ su: 'kumaha', id: 'bagaimana' },
-							{ su: 'sabaraha', id: 'berapa' },
-							{ su: 'naha / kunaon', id: 'kenapa' },
-							{ su: 'mana', id: 'yang mana' }
-						]
-					}
+					vocab('kata-tanya', [
+						'naon',
+						'saha',
+						'iraha',
+						'di mana',
+						'ka mana',
+						'ti mana',
+						'kumaha',
+						'sabaraha',
+						'naha / kunaon',
+						'mana'
+					])
 				]
 			},
 			{
@@ -338,8 +334,8 @@ export const dasar: Lesson[] = [
 				grammarIds: ['sa-pang-banding'],
 				exampleRefs: [
 					vocab('angka', [
-						'sabelas',
-						'dua belas',
+						'sawelas',
+						'dua welas',
 						'tilu welas',
 						'lima welas',
 						'dua puluh',
