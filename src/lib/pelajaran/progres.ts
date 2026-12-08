@@ -154,7 +154,10 @@ export type Lanjutan =
 export function lanjutan(p: Progres, urutan: readonly string[]): Lanjutan {
 	const first = urutan[0];
 	if (first === undefined) return { mode: 'selesai' };
-	const adaProgres = p.terakhir !== undefined || Object.keys(p.selesai).length > 0;
+	// Only lessons of this path count: opening an enrichment lesson does not move "Lanjutkan".
+	const adaProgres =
+		(p.terakhir !== undefined && urutan.includes(p.terakhir)) ||
+		Object.keys(p.selesai).some((id) => urutan.includes(id));
 	if (!adaProgres) return { mode: 'mulai', id: first };
 	if (p.terakhir && urutan.includes(p.terakhir) && !(p.terakhir in p.selesai))
 		return { mode: 'lanjut', id: p.terakhir };

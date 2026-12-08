@@ -109,12 +109,12 @@ export type VideoTinjau = {
 };
 
 /**
- * Lesson codes: `D01` to `D22` for the basic path; `S`, `M`, `A` for the SD, SMP and SMA stages
- * until those lessons exist (then they split into `S01` and so on).
+ * Lesson codes: `D01` to `D22` for the basic path, `S01` to `S10` (SD), `M01` to `M06` (SMP) and
+ * `A01` to `A08` (SMA) for the enrichment stages.
  */
 export type KodePelajaran = string;
 
-export const KODE_PELAJARAN = /^(D(0[1-9]|1\d|2[0-2])|S|M|A)$/;
+export const KODE_PELAJARAN = /^(D(0[1-9]|1\d|2[0-2])|S(0[1-9]|10)|M0[1-6]|A0[1-8])$/;
 
 export type Video = {
 	/** Order of the research table: `V01` to `V41`. Stable; the lesson map uses it. */
@@ -660,7 +660,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'Sangkuriang, sasakala Tangkuban Parahu',
 		hasText: 'belum-dicek',
-		lessons: ['S', 'M'],
+		lessons: ['S07', 'M04'],
 		note: 'Tuturan dongéng, satu penutur. Cocok untuk telinga, bukan percakapan.',
 		checkedOn: CEK
 	},
@@ -676,7 +676,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'pemenang FTBI Jawa Barat 2024, tingkat SMP',
 		hasText: 'belum-dicek',
-		lessons: ['M'],
+		lessons: ['M04'],
 		note: 'Unggah resmi Balai Bahasa; pembawaan lomba biasanya jelas.',
 		checkedOn: CEK
 	},
@@ -693,7 +693,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'materi paguneman kelas 7',
 		hasText: 'belum-dicek',
-		lessons: ['D12', 'M'],
+		lessons: ['D12', 'M01'],
 		note: 'Pembahasan paguneman; ada contoh dialog menurut judul.',
 		checkedOn: CEK
 	},
@@ -710,7 +710,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		isi: 'paguneman kelas 7 oleh TV Disdikpora Karawang',
 		dialect: 'Karawang (dugaan dari kanal)',
 		hasText: 'belum-dicek',
-		lessons: ['M'],
+		lessons: ['M01'],
 		note: 'Kanal dinas pendidikan; dialek Karawang mungkin berbeda dari Priangan.',
 		checkedOn: CEK
 	},
@@ -742,7 +742,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'contoh negosiasi kelas X',
 		hasText: 'belum-dicek',
-		lessons: ['A'],
+		lessons: ['A02'],
 		note: 'Tugas siswa: kualitas ucapan tidak pasti.',
 		checkedOn: CEK
 	},
@@ -775,7 +775,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'tema kulawarga kelas 1',
 		hasText: 'belum-dicek',
-		lessons: ['D07', 'S'],
+		lessons: ['D07', 'S02'],
 		note: 'Sangat pendek; ucapan kosakata keluarga.',
 		checkedOn: CEK
 	},
@@ -791,7 +791,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'dialog bahasa Sunda kelas III',
 		hasText: 'belum-dicek',
-		lessons: ['S'],
+		lessons: ['S07'],
 		note: 'Judul: dialog kelas III; baru diunggah.',
 		checkedOn: CEK
 	},
@@ -808,7 +808,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'lemes',
 		isi: 'Kalawarta TVRI Jawa Barat',
 		hasText: 'belum-dicek',
-		lessons: ['A'],
+		lessons: ['A03'],
 		note: 'Judul Kalawarta kemungkinan buletin berbahasa Sunda dari TVRI Jawa Barat; belum dipastikan seluruhnya bahasa Sunda. Ragam lemes resmi.',
 		checkedOn: CEK
 	},
@@ -824,7 +824,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		ragam: 'belum-dicek',
 		isi: 'contoh warta untuk Pasanggiri tingkat provinsi',
 		hasText: 'belum-dicek',
-		lessons: ['A'],
+		lessons: ['A03'],
 		note: 'Contoh dari bahasasunda.id untuk lomba; ragam resmi.',
 		checkedOn: CEK
 	}
@@ -888,9 +888,12 @@ export const PETA_PELAJARAN: Record<KodePelajaran, string[]> = {
 	D20: ['V12', 'V24', 'V20'],
 	D21: ['V27'],
 	D22: ['V14', 'V15', 'V16', 'V17'],
-	S: ['V38', 'V39', 'V31'],
-	M: ['V33', 'V34', 'V32', 'V31'],
-	A: ['V36', 'V40', 'V41']
+	S02: ['V38'],
+	S07: ['V39', 'V31'],
+	M01: ['V33', 'V34'],
+	M04: ['V32', 'V31'],
+	A02: ['V36'],
+	A03: ['V40', 'V41']
 };
 
 /**
@@ -931,9 +934,9 @@ export function videoByKode(kode: string): Video | undefined {
 	return byKode.get(kode);
 }
 
-/** Lesson page id (`d04`, `s02`) to the code used in the map (`D04`, `S`). */
+/** Lesson page id (`d04`, `s02`) to the code used in the map (`D04`, `S02`). */
 export function kodeDariId(lessonId: string): KodePelajaran {
-	return /^d\d\d$/i.test(lessonId) ? lessonId.toUpperCase() : lessonId.charAt(0).toUpperCase();
+	return lessonId.toUpperCase();
 }
 
 /** Videos for one lesson in map order. Empty when the lesson has none. */

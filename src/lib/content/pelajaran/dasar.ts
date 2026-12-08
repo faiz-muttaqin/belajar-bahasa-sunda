@@ -113,6 +113,25 @@ export const dasar: Lesson[] = [
 					}
 				],
 				sources: ['wikipedia-sundanese', 'kuliah-wiki-tatakrama']
+			},
+			{
+				cara: 'pola',
+				title: 'Kata ganti dari lemes sampai kasar',
+				grammarIds: ['kuliah-kecap-gaganti'],
+				rule: 'Kata ganti dibedakan menurut orang dan tingkat tutur: "saya" abdi (lemes), kuring atau urang (loma), aing (kasar); "kamu" anjeun (lemes), manéh (loma), sia (kasar); "dia" anjeunna (lemes), manéhna (loma).',
+				exceptions: [
+					{
+						su: 'aranjeun, maranéh',
+						id: 'Orang kedua jamak: aranjeun (lemes) dan maranéh (loma); orang ketiga jamak aranjeunna dan maranéhna.'
+					},
+					{
+						su: 'si éta',
+						id: 'Bentuk kasar untuk "dia" di daftar pasangan; tidak ada bentuk kasar untuk "mereka" di sumber yang dibaca.'
+					}
+				],
+				tentative:
+					'Kata ganti kasar (aing, sia) dikenali saja dan tidak dipakai kepada orang yang dihormati. Kepada orang tua lebih sopan memakai sebutan keluarga daripada anjeun (pengetahuan umum, perlu cek).',
+				sources: ['kuliah-wiki-kecap', 'kuliah-sudaryat-2005', 'wikipedia-sundanese']
 			}
 		],
 		dialogueIds: ['kenalan', 'tetangga'],

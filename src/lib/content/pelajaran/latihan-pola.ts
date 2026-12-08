@@ -5,6 +5,7 @@
  * from D13 on are planned lessons that do not exist yet; their drills wait until those lessons
  * are built (see `PLANNED_LESSONS`).
  */
+import { idioms } from '../index.js';
 import type { PatternDrill } from './types.js';
 
 /** Codes of lessons planned in the design but not built yet (D13 to D22, S, M, A, K). */
@@ -56,12 +57,136 @@ const RAJEKAN = [
 	'kuliah-wikt-dwipurwa'
 ];
 
+// Textbook-style drills (meaning of fixed expressions, synonyms and antonyms). The idiom drills are
+// built from the idiom data itself, so meaning and sources always match the babasan file, which was
+// checked against the Pamekar textbooks and other sources.
+const D21_IDIOMS = [
+	'bp-amis-budi',
+	'bp-gede-hulu',
+	'bp-beurat-birit',
+	'bp-ateul-biwir',
+	'bp-apal-cangkem',
+	'bp-sapapait-samamanis',
+	'bp-cikaracak-ninggang-batu',
+	'bp-ulah-kumeok-memeh-dipacok'
+];
+
+const idiomDrills: PatternDrill[] = D21_IDIOMS.flatMap((id, i) => {
+	const self = idioms.find((x) => x.id === id);
+	const others = [3, 5]
+		.map((step) => idioms.find((x) => x.id === D21_IDIOMS[(i + step) % D21_IDIOMS.length]))
+		.filter((x) => x !== undefined);
+	if (!self || others.length < 2) return [];
+	return [
+		pilih({
+			id: `arti-${id.replace(/^bp-/, '')}`,
+			grammarId: 'kuliah-harti',
+			lessons: ['d21'],
+			kind: 'arti-ungkapan',
+			prompt: `Apa arti ${self.kind === 'babasan' ? 'babasan' : 'paribasa'} *${self.su}*?`,
+			choiceLang: 'id',
+			benar: self.meaning,
+			salah: others.map((x) => x.meaning),
+			why: `*${self.su}* berarti: ${self.meaning}.`,
+			sources: self.sources
+		})
+	];
+});
+
+const PAMEKAR_III = ['sapopoe-pamekar-3'];
+const HARTI = ['kuliah-sudaryat-2005', 'kuliah-wiki-kekecapan'];
+const KATA_GANTI = ['kuliah-wiki-kecap', 'kuliah-sudaryat-2005', 'wikipedia-sundanese'];
+const KALIMAH_PASIF = ['kuliah-wiki-kalimah', 'kuliah-sudaryat-2005'];
+
+const bukuDrills: PatternDrill[] = [
+	pilih({
+		id: 'harti-antonim-poek',
+		grammarId: 'kuliah-harti',
+		lessons: ['s09'],
+		kind: 'arti-ungkapan',
+		prompt: 'Pilih lawan kata (kecap sabalikna) dari *poék* (gelap).',
+		benar: 'caang',
+		salah: ['peuting', 'tiis'],
+		why: 'Buku Pamekar SD kelas III memberi contoh kecap sabalikna: lawan *poék* adalah *caang*.',
+		sources: PAMEKAR_III
+	}),
+	pilih({
+		id: 'harti-antonim-beurang',
+		grammarId: 'kuliah-harti',
+		lessons: ['s09', 'a07'],
+		kind: 'arti-ungkapan',
+		prompt: 'Pilih lawan kata (kecap sabalikna) dari *beurang* (siang).',
+		benar: 'peuting',
+		salah: ['soré', 'caang'],
+		why: 'Kecap sabalikna (antonim): *beurang* lawannya *peuting*.',
+		sources: HARTI
+	}),
+	pilih({
+		id: 'harti-sinonim-beunghar',
+		grammarId: 'kuliah-harti',
+		lessons: ['a07'],
+		kind: 'arti-ungkapan',
+		prompt: 'Pilih persamaan kata (kecap saharti) dari *beunghar* (kaya).',
+		benar: 'sugih',
+		salah: ['pinter', 'kolot'],
+		why: 'Kecap saharti (sinonim): *beunghar* sama artinya dengan *jegud* dan *sugih*.',
+		sources: HARTI
+	}),
+	pilih({
+		id: 'pasif-dibeuli-ku',
+		grammarId: 'kuliah-kalimah-pasif',
+		lessons: ['m03'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih bentuk pasif: *Daging ___ ku Titi.* (Daging dibeli oleh Titi.)',
+		benar: 'dibeuli',
+		salah: ['meuli', 'kabeuli'],
+		why: 'Kalimat pasif memakai *di-* dengan pelaku *ku*: *Daging dibeuli ku Titi*.',
+		sources: KALIMAH_PASIF
+	}),
+	pilih({
+		id: 'gaganti-kamu-lemes',
+		grammarId: 'kuliah-kecap-gaganti',
+		lessons: ['d02', 'a02'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih kata ganti lemes untuk "kamu" (kepada yang sebaya atau yang dihormati).',
+		benar: 'anjeun',
+		salah: ['manéh', 'sia'],
+		why: 'Untuk "kamu": *anjeun* (lemes), *manéh* (loma), *sia* (kasar). Kepada orang tua lebih sopan memakai sebutan (Bapa, Ibu).',
+		sources: KATA_GANTI
+	}),
+	pilih({
+		id: 'gaganti-saya-lemes',
+		grammarId: 'kuliah-kecap-gaganti',
+		lessons: ['d02', 'a02'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih kata ganti lemes untuk "saya" (untuk dirimu sendiri).',
+		benar: 'abdi',
+		salah: ['kuring', 'aing'],
+		why: 'Untuk "saya": *abdi* atau *sim kuring* (lemes), *kuring* atau *urang* (loma), *aing* (kasar).',
+		sources: KATA_GANTI
+	}),
+	pilih({
+		id: 'gaganti-kasar-sia',
+		grammarId: 'kuliah-kecap-gaganti',
+		lessons: ['d02', 'a02'],
+		kind: 'pilih-bentuk',
+		prompt:
+			'Mana kata ganti kasar untuk "kamu", yang dikenali tetapi tidak dipakai kepada orang yang dihormati?',
+		benar: 'sia',
+		salah: ['anjeun', 'manéh'],
+		why: '*sia* adalah kasar; *manéh* loma dan *anjeun* lemes.',
+		sources: KATA_GANTI
+	})
+];
+
 export const patternDrills: PatternDrill[] = [
+	...idiomDrills,
+	...bukuDrills,
 	// ---------------------------------------------------------------- D05 ingkar dan waktu
 	pilih({
 		id: 'ingkar-teu-tiasa',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih kata ingkar: *Abdi ___ tiasa dongkap.* (Saya tidak bisa datang.)',
 		benar: 'teu',
@@ -72,7 +197,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ingkar-lain-benda',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt:
 			'Pilih kata ingkar: *Asep mah kuliah di UGM, ___ di UNY.* (Asep kuliah di UGM, bukan di UNY.)',
@@ -84,7 +209,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ingkar-ulah-poho',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt:
 			'Pilih kata larangan: *___ poho mawa payung, bisi hujan.* (Jangan lupa bawa payung, takut hujan.)',
@@ -96,7 +221,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ingkar-teu-acan',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih bentuk lemes untuk "belum": *Naha Ibu téh ___ tuang?* (Kenapa Ibu belum makan?)',
 		benar: 'teu acan',
@@ -107,7 +232,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ingkar-pengecualian-lain-dahar',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Bagaimana mengatakan "tidak makan"?',
 		benar: 'teu dahar',
@@ -118,7 +243,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ingkar-lemes-lain',
 		grammarId: 'negasi',
-		lessons: ['d05'],
+		lessons: ['d05', 's07', 'm03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih bentuk lemes dari *lain* (bukan).',
 		benar: 'sanés',
@@ -129,7 +254,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'waktu-geus-konci',
 		grammarId: 'aspek',
-		lessons: ['d05'],
+		lessons: ['d05', 's06', 'm02'],
 		kind: 'pilih-bentuk',
 		prompt:
 			'Pilih kata bantu: *Manéh ___ manggihan konci motor?* (Kamu sudah menemukan kunci motor?)',
@@ -141,7 +266,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'waktu-bade-wangsul',
 		grammarId: 'aspek',
-		lessons: ['d05'],
+		lessons: ['d05', 's06', 'm02'],
 		kind: 'pilih-bentuk',
 		prompt:
 			'Pilih kata bantu: *Abdi ___ wangsul tabuh opat sonten.* (Saya akan pulang pukul empat sore.)',
@@ -153,7 +278,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'waktu-nuju-keur',
 		grammarId: 'aspek',
-		lessons: ['d05'],
+		lessons: ['d05', 's06', 'm02'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih pasangan loma dari *nuju* dalam "*Nuju naon?*" (Sedang apa?).',
 		benar: 'keur',
@@ -417,7 +542,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'di-dileueut',
 		grammarId: 'di-ka',
-		lessons: ['d11'],
+		lessons: ['d11', 'm03', 's10'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih bentuk pasif: *Mangga ___ heula cikopina.* (Silakan diminum dulu kopinya.)',
 		benar: 'dileueut',
@@ -428,7 +553,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'ka-katincak',
 		grammarId: 'di-ka',
-		lessons: ['d11'],
+		lessons: ['d11', 'm03', 's10'],
 		kind: 'ubah-bentuk',
 		prompt: 'Pilih bentuk "terinjak" (tidak sengaja) dari *tincak*.',
 		benar: 'katincak',
@@ -439,7 +564,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'di-pengecualian-digawe',
 		grammarId: 'di-ka',
-		lessons: ['d11'],
+		lessons: ['d11', 'm03', 's10'],
 		kind: 'pilih-bentuk',
 		prompt: 'Mana yang berawalan *di-* tetapi artinya aktif?',
 		benar: 'digawé (bekerja)',
@@ -452,7 +577,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'perintah-geura-panto',
 		grammarId: 'perintah-ajakan',
-		lessons: ['d12'],
+		lessons: ['d12', 'm01', 's07'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih pembuka: *___ tutup panto, loba nyamuk!* (Cepat tutup pintu, banyak nyamuk!)',
 		benar: 'Geura',
@@ -463,7 +588,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'perintah-heula-calik',
 		grammarId: 'perintah-ajakan',
-		lessons: ['d12'],
+		lessons: ['d12', 'm01', 's07'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih penutup: *Mangga calik ___ di dieu.* (Silakan duduk dulu di sini.)',
 		benar: 'heula',
@@ -474,7 +599,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'perintah-atuh-hayu',
 		grammarId: 'perintah-ajakan',
-		lessons: ['d12'],
+		lessons: ['d12', 'm01', 's07'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih kata pelunak: *Hayu ___ urang dahar bareng!* (Ayo dong kita makan bareng!)',
 		benar: 'atuh',
@@ -485,7 +610,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'perintah-cing-coba',
 		grammarId: 'perintah-ajakan',
-		lessons: ['d12'],
+		lessons: ['d12', 'm01', 's07'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pembuka mana yang berarti "coba"?',
 		benar: 'cing',
@@ -686,7 +811,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'hubung-bisi',
 		grammarId: 'penghubung',
-		lessons: ['d18'],
+		lessons: ['d18', 's06', 's09', 'm02', 'a03'],
 		kind: 'pilih-bentuk',
 		prompt:
 			'Pilih kata hubung: *Ulah poho mawa payung, ___ hujan.* (Jangan lupa bawa payung, takut hujan.)',
@@ -698,7 +823,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'hubung-upami',
 		grammarId: 'penghubung',
-		lessons: ['d18'],
+		lessons: ['d18', 's06', 's09', 'm02', 'a03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih bentuk lemes dari *lamun* (kalau).',
 		benar: 'upami',
@@ -709,7 +834,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'hubung-nanging',
 		grammarId: 'penghubung',
-		lessons: ['d18'],
+		lessons: ['d18', 's06', 's09', 'm02', 'a03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Pilih bentuk lemes dari *tapi* (tetapi).',
 		benar: 'nanging',
@@ -720,7 +845,7 @@ export const patternDrills: PatternDrill[] = [
 	pilih({
 		id: 'hubung-mah',
 		grammarId: 'penghubung',
-		lessons: ['d18'],
+		lessons: ['d18', 's06', 's09', 'm02', 'a03'],
 		kind: 'pilih-bentuk',
 		prompt: 'Klausa syarat sering ditutup partikel apa? *Lamun hujan ___, urang henteu indit.*',
 		benar: 'mah',

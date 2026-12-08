@@ -4,11 +4,13 @@ import {
 	allGrammar,
 	allLevels,
 	allVocab,
+	curriculum,
 	idioms,
 	particles,
 	uuRules
 } from '../index.js';
 import type {
+	CurriculumUnit,
 	Dialogue,
 	Example,
 	GrammarPoint,
@@ -18,12 +20,13 @@ import type {
 	VocabItem
 } from '../types.js';
 import { dasar } from './dasar.js';
+import { sekolah } from './sekolah.js';
 import type { Cara, ItemRef, Lesson, PolaBlock } from './types.js';
 
 export * from './types.js';
 
-/** Every lesson in path order. Later stages (school, university) are added here as they are built. */
-export const lessons: Lesson[] = [...dasar].sort((a, b) => a.seq - b.seq);
+/** Every lesson in path order. The university stage (K01 to K07) is added when it is built. */
+export const lessons: Lesson[] = [...dasar, ...sekolah].sort((a, b) => a.seq - b.seq);
 
 const byId = new Map(lessons.map((l) => [l.id, l]));
 
@@ -58,6 +61,7 @@ const idiomById = new Map(idioms.map((i) => [i.id, i]));
 const grammarById = new Map<string, GrammarPoint>(
 	[...allGrammar, ...uuRules].map((g) => [g.id, g])
 );
+const unitById = new Map(curriculum.map((u) => [u.id, u]));
 const dialogueById = new Map(allDialogues.map((d) => [d.id, d]));
 const exerciseById = new Map(allExercises.map((e) => [e.id, e]));
 
@@ -239,3 +243,45 @@ export function resolveKey(key: string): ResolvedItem | undefined {
 	}
 	return undefined;
 }
+
+/** A whole vocabulary theme shown in a school lesson. */
+export type ResolvedTheme = {
+	id: string;
+	title: string;
+	description?: string;
+	cara: 'hafal' | 'kenal';
+	rows: ResolvedItem[];
+};
+
+/** The themes of a school lesson, memorise themes first, then recognise-only themes. */
+export function themesOf(lesson: Lesson): ResolvedTheme[] {
+	const make = (id: string, cara: 'hafal' | 'kenal'): ResolvedTheme[] => {
+		const t = themeById.get(id);
+		return t
+			? [
+					{
+						id,
+						title: t.title,
+						description: t.description,
+						cara,
+						rows: t.items.map((item) => ({ key: `v:${id}/${item.su}`, item }))
+					}
+				]
+			: [];
+	};
+	return [
+		...(lesson.themeIds ?? []).flatMap((id) => make(id, 'hafal')),
+		...(lesson.kenalThemeIds ?? []).flatMap((id) => make(id, 'kenal'))
+	];
+}
+
+/** Curriculum units a lesson covers, in the order the lesson lists them. */
+export function unitsOf(lesson: Lesson): CurriculumUnit[] {
+	return (lesson.unitIds ?? []).flatMap((id) => {
+		const u = unitById.get(id);
+		return u ? [u] : [];
+	});
+}
+
+/** True for the stages that follow the school curriculum and are offered as enrichment. */
+export const isEnrichment = (lesson: Pick<Lesson, 'stage'>) => lesson.stage !== 'dasar';

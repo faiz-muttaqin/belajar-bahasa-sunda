@@ -85,6 +85,8 @@ export type Lesson = {
 	unitIds?: string[];
 	/** Whole vocabulary themes (not single items), for the school stages. */
 	themeIds?: string[];
+	/** Whole vocabulary themes that only need recognising (terms, not for speaking). */
+	kenalThemeIds?: string[];
 	/** A remark that belongs to the lesson, with its reason (for example why all items are lemes). */
 	note?: string;
 	/** Sources for the new claims in this lesson (rule, exceptions). */
@@ -103,7 +105,9 @@ export type DrillKind =
 	/** Name the base word behind a derived form. */
 	| 'tebak-dasar'
 	/** Read or write a number, a price or a clock time. */
-	| 'baca-angka';
+	| 'baca-angka'
+	/** Pick the meaning of a word or fixed expression, or a synonym or antonym (textbook style). */
+	| 'arti-ungkapan';
 
 /**
  * A drill for a pattern (design section 5.1, gap G4 and G8). Words come from the site material or

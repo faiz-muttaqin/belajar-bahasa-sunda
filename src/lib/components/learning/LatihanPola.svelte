@@ -24,7 +24,8 @@
 		'pilih-bentuk': 'Pilih bentuk',
 		'ubah-bentuk': 'Ubah bentuk',
 		'tebak-dasar': 'Tebak kata dasar',
-		'baca-angka': 'Angka dan jam'
+		'baca-angka': 'Angka dan jam',
+		'arti-ungkapan': 'Arti kata atau ungkapan'
 	};
 
 	let jawaban = $state<string | undefined>(undefined);

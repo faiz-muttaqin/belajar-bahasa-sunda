@@ -4,7 +4,7 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import { sectionIcons } from '#lib/components/layout/section-icons.js';
-	import { lessonById, lessons } from '#lib/content/pelajaran/index.js';
+	import { lessonById, lessonsByStage } from '#lib/content/pelajaran/index.js';
 	import { sections } from '#lib/navigation.js';
 	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
@@ -14,11 +14,13 @@
 
 	// Prerendered HTML always offers "Mulai dari D01"; saved progress is read after mount.
 	onMount(() => progres.start());
-	const first = lessons[0];
+	// "Mulai" and "Lanjutkan" follow the Dasar path; the school stages are enrichment.
+	const dasar = lessonsByStage('dasar');
+	const first = dasar[0];
 	let next = $derived(
 		lanjutan(
 			progres.data,
-			lessons.map((l) => l.id)
+			dasar.map((l) => l.id)
 		)
 	);
 	let target = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
