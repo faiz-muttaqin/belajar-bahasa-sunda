@@ -1,0 +1,22 @@
+# AGENTS.md: Belajar Bahasa Sunda
+
+Personal Sundanese learning site for Indonesian speakers. Goal: understand everyday conversation and reply.
+
+## Stack (same as ../belajar-bahasa-arab)
+
+- SvelteKit 3 + Svelte 5 runes + TypeScript strict + `adapter-static` + Bun + Vite 8 + Tailwind v4 + selected shadcn-svelte components.
+- Root `+layout.ts`: `prerender = true`, `trailingSlash = 'always'`. Every page must prerender to readable static HTML.
+- No `svelte.config.js`; use `#lib` imports with explicit `.js` extensions; `$app/state`, not `$app/stores`.
+- No server, database or auth. Settings in `localStorage` only.
+- UI shell (layout, theme, ui components) is copied from the Arabic project. Keep it in sync by hand when useful; do not import across repos.
+
+## Content
+
+- Content lives in `src/lib/content/*.ts` and follows `types.ts`. Every item cites ids from `sources.ts`; `content.spec.ts` enforces this.
+- Material comes from internet research, not a teacher. Never invent a word or meaning without a source; where sources disagree or a gloss is from general knowledge, say so in `note`. Record research in `docs/research/`.
+- Spelling: use é (e taling) and eu as in standard Sundanese orthography. Mark speech level (loma, lemes, kasar) on vocabulary and dialogues.
+- Indonesian UI text, no em dashes.
+
+## Checks
+
+`bun run check`, `bun run lint`, `bun run test:unit`, `bun run build`, `bun run test:e2e` (needs `bun run browsers:install`). `bun run verify` runs all.
