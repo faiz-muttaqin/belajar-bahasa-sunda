@@ -640,7 +640,22 @@ Komponen baru yang dibutuhkan: `LessonCard`, `CaraBadge` (teks penanda, bukan ha
 4. Data D13 sampai D22 dan tahap sekolah.
 5. Ulasan Leitner dan ekspor progres.
 
-## 6. Pertanyaan terbuka untuk user
+## 6. Keputusan user (8 Desember 2026)
+
+User menyetujui semua usulan sesi utama atas sepuluh pertanyaan terbuka di bawah. Ringkasnya:
+
+1. **Tiga penanda** `hafal`, `pola`, `kenal` dipakai.
+2. **Beban** 10 sampai 16 butir hafalan baru per pelajaran, 20 sampai 30 menit; disesuaikan nanti bila terasa berat.
+3. **Lemes sejak D01**, arah hormat di D02, sesuai tujuan bercakap dengan keluarga.
+4. **Tahap SD sampai kuliah dibuka sejak awal**, diberi label "pengayaan", tidak dikunci sampai D12.
+5. **Pengulangan berjarak** dengan kotak Leitner 1, 3, 7, 14, 30 hari di `localStorage`.
+6. **Angka belasan memakai `welas`.** Coolsma 1913 (`alam-coolsma-1913`), lema WELAS: pembentuk angka 11 sampai 19 (sawelas, dua welas); lema BELAS: varian dari `welas` yang lebih umum dipakai. `belas` dicatat sebagai varian (tugas `rapikan-data`).
+7. **Audio tidak dijanjikan** untuk sekarang.
+8. **Tanpa tautan cadangan ke Wikikamus**: kamus sedang diimpor (`kamus-impor`); tautan `/kamus/?q=` dimatikan sampai `kamus-halaman` di-merge.
+9. **Tab bar ponsel**: "Pelajaran" menggantikan "Beranda"; Beranda tetap ada di menu dan berisi tombol "Mulai" atau "Lanjutkan".
+10. **Tahap kuliah** dibangun sebagai tugas terpisah sesudah `verif-kuliah`.
+
+## 6a. Pertanyaan terbuka (sudah dijawab, lihat bagian 6)
 
 1. **Tiga penanda atau dua?** `kenal` saya tambahkan di samping `hafal` dan `pola`. Cukup dua (`hafal` dan `pola`) bila `kenal` terasa berlebihan, dan butir `kenal` menjadi `hafal` ringan.
 2. **Beban per pelajaran.** 10 sampai 16 butir hafalan baru dan 20 sampai 30 menit: terlalu banyak atau terlalu sedikit untuk kebiasaan belajarmu?

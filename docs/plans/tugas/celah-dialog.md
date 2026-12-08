@@ -1,0 +1,29 @@
+# celah-dialog: dialog sehari-hari tambahan
+
+Sub sesi: Sonnet, effort medium. Port: 4185 (e2e). Aturan bersama: [README.md](./README.md).
+
+## Tujuan
+
+Menutup celah G7 di bagian 4 [jalur-pelajaran.md](../jalur-pelajaran.md): 8 sampai 10 dialog baru untuk memesan makanan, naik angkot, janji bertemu, membicarakan cuaca, ke dokter, belanja pakaian, di sekolah atau kantor, dan perkenalan lengkap. Campuran loma dan lemes sesuai situasi, dengan arah hormat yang benar.
+
+## Lingkup
+
+Boleh diubah: `src/lib/content/dialogues.ts`, `src/lib/content/sources.ts`, catatan riset `docs/research/dialog-tambahan.md`, brief ini.
+
+## Langkah
+
+1. Dasarkan dialog pada sumber yang dibaca langsung (buku Pamekar di `data-local/buku/`, buku frasa, contoh di sumber web). Dialog yang disusun sendiri wajib ditandai "Disusun untuk latihan, bukan kutipan percakapan nyata".
+2. Setiap kata lemes dicek arahnya; jalankan `bun run audit:undak-usuk`.
+3. Laporkan id dialog baru dan pelajaran D13 sampai D22 yang cocok di PR.
+
+## Selesai jika
+
+Dialog terverifikasi, audit undak-usuk tanpa temuan baru, pemeriksaan README lulus, PR dibuka.
+
+## Temuan di luar lingkup
+
+(isi oleh sub sesi)
+
+## Log
+
+- 2026-12-08: brief dibuat oleh sesi utama.

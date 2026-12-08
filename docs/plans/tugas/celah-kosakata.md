@@ -1,0 +1,29 @@
+# celah-kosakata: kata tanya, penunjuk, kata depan, hari dan bulan
+
+Sub sesi: Sonnet, effort medium. Port: 4186 (e2e). Bisa berjalan bersamaan dengan tugas yang tidak menyentuh `vocab.ts`. Aturan bersama: [README.md](./README.md).
+
+## Tujuan
+
+Menutup celah G1, G9 dan G10 di bagian 4 [jalur-pelajaran.md](../jalur-pelajaran.md): tema kosakata untuk kata tanya (naon, saha, iraha, di mana, ka mana, ti mana, kumaha, sabaraha, naha, mana), kata ganti penunjuk (ieu, éta, itu; dieu, dinya, ditu; kieu, kitu), kata depan dan kata sambung (di, ka, ti, jeung, ku, sareng, dan bentuk lemesnya), serta nama hari dan bulan. Setiap kata bersumber; nama hari dan bulan jangan diisi dari ingatan (kandidat sumber: Wikivoyage, Wikikamus, Coolsma, buku Pamekar di `data-local/buku/`).
+
+## Lingkup
+
+Boleh diubah: `src/lib/content/vocab.ts` (tema baru) atau berkas tema baru di `src/lib/content/jenjang/` beserta pendaftarannya di `index.ts`, `src/lib/content/sources.ts`, catatan riset `docs/research/jenjang/celah-kosakata.md`, brief ini.
+
+## Langkah
+
+1. Cek tumpang tindih dengan tema yang ada (`sapaan`, `waktu`, `angka`, `alam-wanci`) dan dengan `levels.ts`.
+2. Tulis dari sumber yang dibaca langsung, tandai tingkat bahasa dan pasangan loma atau lemes, lalu verifikasi dengan metode README.
+3. Laporkan di PR nama tema dan kata yang bisa dirujuk jalur (notasi `v:tema/kata`), supaya `jalur-lanjut` bisa memakainya.
+
+## Selesai jika
+
+Tema terverifikasi, pemeriksaan README lulus, PR dibuka.
+
+## Temuan di luar lingkup
+
+(isi oleh sub sesi)
+
+## Log
+
+- 2026-12-08: brief dibuat oleh sesi utama.
