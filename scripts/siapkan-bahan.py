@@ -45,7 +45,7 @@ BOOKS = {
 
 
 def page_text(url: str) -> str:
-    request = urllib.request.Request(url, headers={'User-Agent': 'belajar-sunda-personal/0.1'})
+    request = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; reader/1.0)'})
     raw = urllib.request.urlopen(request, timeout=60).read().decode('utf-8', 'ignore')
     raw = re.sub(r'(?s)<(script|style).*?</\1>', ' ', raw)
     text = html.unescape(re.sub(r'<[^>]+>', '\n', raw))
