@@ -10,7 +10,7 @@ Diperbarui 8 Desember 2026 (antrean sub sesi). Tujuan: paham percakapan sehari-h
 | Materi dasar: partikel, tata basa, undak-usuk, kosakata, dialog   | Selesai, draf (riset internet, belum dicek penutur asli)                                                                         |
 | Halaman jenjang, babasan, kosakata per tema, undak-usuk diperluas | Selesai (UI)                                                                                                                     |
 | Materi jenjang dan undak-usuk                                     | SD, SMP, SMA, undak-usuk, gaul, anteuran, alam, babasan terisi; sapopoé belum; kuliah dan sebagian undak-usuk belum diverifikasi |
-| Impor kamus Indonesia-Sunda                                       | Dilanjutkan sebagai tugas `kamus-impor`, menunggu izin unduh                                                                     |
+| Impor kamus Indonesia-Sunda                                       | Dilanjutkan sebagai tugas `kamus-impor`, izin unduh sudah ada                                                                    |
 | Pelajaran berjenjang (hafalan dan pola)                           | Baru: tugas `jalur-desain` lalu `jalur-bangun`                                                                                   |
 | Tampilan teks Sunda dan Indonesia                                 | Baru: tugas `ux-teks`                                                                                                            |
 
@@ -24,20 +24,20 @@ Lihat bagian "Progres workflow riset" di bawah.
 
 Sejak 8 Desember sisa pekerjaan dikerjakan per tugas sempit di sub sesi Claude Code (Sonnet, effort per tugas), bukan dengan workflow. Brief tiap tugas dan aturan bersamanya ada di [docs/plans/tugas/](./tugas/README.md). Sesi utama meninjau PR, menjalankan pemeriksaan (termasuk `bun run cek:tampilan`), me-merge, lalu memperbarui tabel ini. Paling banyak dua sub sesi berjalan bersamaan, dengan berkas yang tidak bertumpuk.
 
-| No  | Tugas                                                                             | Brief                                           | Effort | Bergantung pada      | Status        | PR  |
-| --- | --------------------------------------------------------------------------------- | ----------------------------------------------- | ------ | -------------------- | ------------- | --- |
-| 1   | Pembeda teks Sunda dan Indonesia, penjelasan dan contoh; tabel kosakata di ponsel | [ux-teks](./tugas/ux-teks.md)                   | high   | -                    | berjalan      | -   |
-| 2   | Rancangan pelajaran berjenjang, hafalan dan pola                                  | [jalur-desain](./tugas/jalur-desain.md)         | high   | -                    | berjalan      | -   |
-| 3   | Verifikasi materi kuliah                                                          | [verif-kuliah](./tugas/verif-kuliah.md)         | medium | -                    | antre         | -   |
-| 4   | Impor data kamus                                                                  | [kamus-impor](./tugas/kamus-impor.md)           | medium | izin unduh dari user | menunggu izin | -   |
-| 5   | Halaman pelajaran berjenjang                                                      | [jalur-bangun](./tugas/jalur-bangun.md)         | high   | 1, 2 disetujui       | antre         | -   |
-| 6   | Halaman kamus dua arah                                                            | [kamus-halaman](./tugas/kamus-halaman.md)       | medium | 1, 4                 | antre         | -   |
-| 7   | Kosakata kehidupan sehari-hari                                                    | [sapopoe](./tugas/sapopoe.md)                   | medium | 2 (daftar celah)     | antre         | -   |
-| 8   | Verifikasi kamus dan latihan undak-usuk                                           | [verif-undak-usuk](./tugas/verif-undak-usuk.md) | medium | 4 (pembanding)       | antre         | -   |
-| 9   | Olah bahan lokal yang belum dipakai                                               | [bahan-lokal](./tugas/bahan-lokal.md)           | medium | 2                    | antre         | -   |
-| 10  | Pemeriksa kelengkapan                                                             | [kritikus](./tugas/kritikus.md)                 | high   | semua                | antre         | -   |
+| No  | Tugas                                                                             | Brief                                           | Effort | Bergantung pada    | Status   | PR  |
+| --- | --------------------------------------------------------------------------------- | ----------------------------------------------- | ------ | ------------------ | -------- | --- |
+| 1   | Pembeda teks Sunda dan Indonesia, penjelasan dan contoh; tabel kosakata di ponsel | [ux-teks](./tugas/ux-teks.md)                   | high   | -                  | berjalan | -   |
+| 2   | Rancangan pelajaran berjenjang, hafalan dan pola                                  | [jalur-desain](./tugas/jalur-desain.md)         | high   | -                  | berjalan | -   |
+| 3   | Verifikasi materi kuliah                                                          | [verif-kuliah](./tugas/verif-kuliah.md)         | medium | -                  | antre    | -   |
+| 4   | Impor data kamus                                                                  | [kamus-impor](./tugas/kamus-impor.md)           | medium | - (izin unduh ada) | antre    | -   |
+| 5   | Halaman pelajaran berjenjang                                                      | [jalur-bangun](./tugas/jalur-bangun.md)         | high   | 1, 2 disetujui     | antre    | -   |
+| 6   | Halaman kamus dua arah                                                            | [kamus-halaman](./tugas/kamus-halaman.md)       | medium | 1, 4               | antre    | -   |
+| 7   | Kosakata kehidupan sehari-hari                                                    | [sapopoe](./tugas/sapopoe.md)                   | medium | 2 (daftar celah)   | antre    | -   |
+| 8   | Verifikasi kamus dan latihan undak-usuk                                           | [verif-undak-usuk](./tugas/verif-undak-usuk.md) | medium | 4 (pembanding)     | antre    | -   |
+| 9   | Olah bahan lokal yang belum dipakai                                               | [bahan-lokal](./tugas/bahan-lokal.md)           | medium | 2                  | antre    | -   |
+| 10  | Pemeriksa kelengkapan                                                             | [kritikus](./tugas/kritikus.md)                 | high   | semua              | antre    | -   |
 
-Butuh dari user: izin unduh data kamus (tugas 4); KI/KD resmi Bahasa Sunda SMA/SMK bila ada (opsional, taruh di `~/Downloads`); tinjauan penutur asli di akhir.
+Izin dari user (8 Desember): boleh mengunduh atau meng-clone dokumen ajar dan data kamus untuk referensi pribadi; dokumen ajar tetap di `data-local/` dan tidak di-commit. Masih butuh dari user: KI/KD resmi Bahasa Sunda SMA/SMK bila ada (opsional, taruh di `~/Downloads`); tinjauan penutur asli di akhir.
 
 ## Impor kamus
 
