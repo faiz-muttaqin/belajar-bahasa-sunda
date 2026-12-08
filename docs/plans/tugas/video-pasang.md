@@ -33,8 +33,17 @@ Pemeriksaan README lulus termasuk `bun run build && bun run cek:tampilan -- --po
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+**Usulan untuk sesi utama saat merge** (berkas ini tidak disentuh sub sesi):
+
+- `src/lib/navigation.ts`: tambah menu "Video" menuju `/video/` (usulan deskripsi: "Video YouTube untuk mendengar dan menirukan percakapan, belum ditinjau"). `PageIntro` di `/video/` sengaja tidak memakai `section`, karena `SectionId` belum punya `video`; setelah menu ditambah, beri ikon (mis. `play` atau `headphones`) dan isi `section="video"`.
+- `/tentang/`, bagian "Data" (usulan teks): "Situs ini tidak memuat apa pun dari YouTube saat halaman dibuka. Halaman Video dan bagian Dengar dan tiru hanya berisi teks dan tautan biasa. Pemutar dari youtube-nocookie.com baru dibuat saat kamu menekan Putar di sini; sejak itu YouTube dan Google menerima data perangkatmu. Daftar video belum ditinjau: semua dipilih dari judul, kanal dan durasi, dan belum ada yang ditonton."
+- Judul dan kanal dari oEmbed ternyata memuat spasi ganda atau spasi di ujung pada tujuh entri (V04, V14, V26, V28, V32, V40 dan kanal contoh Rais Nada). Dokumen riset memadatkannya; `video.ts` menyimpan aslinya dan `scripts/cek-video.ts` membandingkan persis. Tidak perlu mengubah dokumen riset.
+- Pemutar memakai `autoplay=1` (tidak ada di usulan riset) supaya satu klik cukup; pemutar dibuat setelah klik, jadi tidak menambah permintaan sebelum klik. Hapus parameternya di `embedUrl` (`video.ts`) bila tidak diinginkan.
+- Kode pelajaran S, M, A dipetakan ke tahap, bukan ke S02, M04 dan seterusnya. Saat pelajaran tahap sekolah dibangun, pecah `PETA_PELAJARAN` per pelajaran. V02 (satu jam, bank bahan) tidak ada di peta mana pun, sesuai dokumen riset; hanya tampil di `/video/`.
+- CLI `modern-web-guidance` kehabisan waktu (pemeriksaan paket npm), jadi panduannya tidak terambil. HTML/CSS memakai fitur standar: `aspect-video`, `<select>` asli, `<ul>`/`<article>`.
+- Pemeriksaan tautan manual: `bun scripts/cek-video.ts` (butuh jaringan, tidak masuk `verify`). Dijalankan 8 Desember 2026: 45 tautan, 0 masalah.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama atas keputusan user "pasang sekarang".
+- 2026-12-08 (sub sesi `video-pasang`): selesai. `video.ts` (41 video, 4 kanal, peta pelajaran, uji `video.spec.ts`), komponen `VideoKartu`, `DengarTiru`, `LangkahTiru`, `TinjauBadge`, bagian "Dengar dan tiru" di halaman pelajaran, rute `/video/` dengan saringan, tes e2e `tests/e2e/video.e2e.ts`, skrip `scripts/cek-video.ts`. Pemeriksaan: check, lint, unit (132 lulus), e2e port 4181 (36 lulus), `cek:tampilan` 78 halaman 0 masalah; tangkapan layar ponsel dan desktop dilihat. Tersisa untuk sesi utama: menu, catatan `/tentang/`, tracker.
