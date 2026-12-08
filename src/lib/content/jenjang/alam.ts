@@ -14,6 +14,9 @@ import type { Source, VocabTheme } from '../types.js';
  * the note. Colour and taste intensifiers (hideung lestreng, amis kareueut) live in
  * anteuran.ts. Words already in vocab.ts (cau, lauk, hayam, amis, lada, haseum, sawah,
  * isuk-isuk, beurang, soré, peuting) are not repeated unless the meaning differs.
+ *
+ * Verified on 2026-12-08 against the text of the cited sources; not yet checked by a native
+ * speaker. Method and results: docs/research/jenjang/alam.md.
  */
 export const alamSources: Source[] = [
 	{
@@ -837,7 +840,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'mengeong',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma mencatat éong sebagai tiruan bunyi kucing; bentuk ngéong disimpulkan dari situ, perlu dicek.'
+				note: 'Coolsma mencatat éyong (suara kucing mengeong); bentuk ngéong dari pengetahuan umum, perlu dicek.'
 			},
 			{
 				su: 'ngabérélé',
@@ -2550,7 +2553,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Udara mendadak jadi gerah.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Coolsma: perasaan sesak, gelisah. Sukabumiupdate menyebutnya sangat panas.'
+				note: 'Coolsma: perasaan sesak, gelisah. Pamekar Kelas I memakainya untuk hawa panas yang pengap.'
 			},
 			{
 				su: 'tiris',
@@ -3269,7 +3272,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Makanannya enak sekali.',
 					note: 'contoh disusun'
 				},
-				note: 'Adjar: raos = enak (halus). Wiktionary: raos juga berarti merasa atau mencicipi.'
+				note: 'Adjar: raos = enak (halus).'
 			},
 			{
 				su: 'pait',
