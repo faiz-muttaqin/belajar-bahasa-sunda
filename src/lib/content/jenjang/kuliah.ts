@@ -16,6 +16,12 @@ import type { CurriculumUnit, GrammarPoint, Source, VocabTheme } from '../types.
  * hand; doubtful readings are listed in docs/research/jenjang/kuliah.md. Examples marked
  * "contoh disusun" were composed for this site; the others are quoted from the source named
  * in the note.
+ *
+ * Verified 8 December 2026 against the full text of the cited sources (web pages, the archive.org
+ * OCR texts, and the PDFs of the Unpad guidebook, Sudaryat 2009, Heryadi 2014, Moriyama 1996 and
+ * Metahumaniora 2025). Every term, example and note claim was matched with its source; the
+ * mismatches found were corrected. Method, counts and the weak points that remain are in the
+ * "Verifikasi" section of docs/research/jenjang/kuliah.md.
  */
 
 const DISUSUN = 'contoh disusun';
@@ -48,7 +54,7 @@ export const kuliahSources: Source[] = [
 		title: 'Unsur fungsional klausa dalam bahasa Sunda (Sosiohumaniora 11(2), 2009)',
 		url: 'https://journals.unpad.ac.id/sosiohumaniora/article/view/5418',
 		author: 'Yayat Sudaryat',
-		note: 'Tiga unsur klausa (predikasi, subjek, komplementasi); tipe predikat verbal dan nonverbal; subjek psikologis, gramatikal, logis dengan contoh kalimat Sunda.'
+		note: 'Tiga unsur klausa (predikasi, subjek, komplementasi); tipe predikat verbal dan nonverbal; subjek psikologis, gramatikal, logis dengan contoh kalimat Sunda. URL adalah halaman artikel (hanya abstrak); isi dibaca dari PDF yang tertaut.'
 	},
 	{
 		id: 'kuliah-coolsma-1985',
@@ -155,6 +161,34 @@ export const kuliahSources: Source[] = [
 		url: 'https://su.wikipedia.org/wiki/Rarangk%C3%A9n_sang-',
 		author: 'Wikipédia Sunda',
 		note: 'sang- keadaan (sanghareup, sangigir) yang menjadi nyang- (nyanghareup).'
+	},
+	{
+		id: 'kuliah-wiki-rk-si',
+		title: 'Rarangkén si- (Wikipédia Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Rarangk%C3%A9n_si-',
+		author: 'Wikipédia Sunda',
+		note: 'si- membentuk kata kerja aktif: "melakukan" (sideku, sidakep) dan "melakukan untuk diri sendiri" (sibeungeut, sidéang).'
+	},
+	{
+		id: 'kuliah-wiki-rk-ba',
+		title: 'Rarangkén ba- (Wikipédia Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Rarangk%C3%A9n_ba-',
+		author: 'Wikipédia Sunda',
+		note: 'ba- membentuk kata kerja aktif "melakukan" (bajoang, balayar, badarat, barempug).'
+	},
+	{
+		id: 'kuliah-wiki-rk-para',
+		title: 'Rarangkén para- (Wikipédia Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Rarangk%C3%A9n_para-',
+		author: 'Wikipédia Sunda',
+		note: 'para- membentuk kata benda berarti "banyak" atau "semua" (paramitra, parasadérék, paraibu). Artikel pendek tanpa rujukan.'
+	},
+	{
+		id: 'kuliah-wiki-rk-per',
+		title: 'Rarangkén per- (Wikipédia Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Rarangk%C3%A9n_per-',
+		author: 'Wikipédia Sunda',
+		note: 'per- membentuk kata benda berarti "yang menjadi" (pertanda, perlambang). Artikel pendek tanpa rujukan.'
 	},
 	{
 		id: 'kuliah-wiki-rk-ar',
@@ -324,7 +358,7 @@ export const kuliahSources: Source[] = [
 			'Ragam dialek geografis nama jenis makanan dan minuman tradisional di Kecamatan Majalaya, Kabupaten Bandung (Widyariset 17(1), 2014)',
 		url: 'https://ejournal.brin.go.id/widyariset/article/view/16505',
 		author: 'Toni Heryadi',
-		note: 'Gejala metatesis, protesis, epentesis, aferesis, sinkop, apokop pada nama makanan, dan ambang persentase beda ragam wicara (21-30%) dan dialek (51-80%).'
+		note: 'Gejala metatesis, protesis, epentesis, aferesis, sinkop, apokop pada nama makanan, dan ambang persentase beda ragam wicara (21-30%) dan dialek (51-80%). URL adalah halaman artikel (hanya abstrak); isi dibaca dari PDF yang tertaut di halaman itu.'
 	},
 	{
 		id: 'kuliah-moriyama-1996',
@@ -332,7 +366,7 @@ export const kuliahSources: Source[] = [
 			"Discovering the 'Language' and the 'Literature' of West Java (Southeast Asian Studies 34(1), 1996)",
 		url: 'https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/56588',
 		author: 'Mikihiro Moriyama',
-		note: 'Sejarah kamus Sunda abad 19 (De Wilde 1841, Rigg 1862) dan cara sarjana Belanda menetapkan bahasa Sunda "murni" sebagai bahasa sekolah.'
+		note: 'Sejarah kamus Sunda abad 19 (De Wilde 1841, Rigg 1862) dan cara sarjana Belanda menetapkan bahasa Sunda "murni" sebagai bahasa sekolah. URL adalah halaman repositori; teks dibaca dari PDF yang tertaut.'
 	},
 	{
 		id: 'kuliah-wiki-aksara-baku',
@@ -381,7 +415,7 @@ export const kuliahSources: Source[] = [
 		title: 'Kamus (Wikipédia Sunda)',
 		url: 'https://su.wikipedia.org/wiki/Kamus',
 		author: 'Wikipédia Sunda',
-		note: 'Jenis kamus (ékabasa, dwibasa, tribasa, énsiklopédis), unsur kamus, leksikografi, perkembangan kamus Sunda (Sacadibrata, LBSS 1976, Danadibrata).'
+		note: 'Jenis kamus (ékabasa, dwibasa, anéka basa; mini, kecil, besar), unsur kamus, leksikografi, perkembangan kamus Sunda (Sacadibrata, LBSS 1976, Danadibrata).'
 	},
 	{
 		id: 'kuliah-wiki-rigg',
@@ -742,7 +776,7 @@ export const kuliahUnits: CurriculumUnit[] = [
 		summary:
 			'Tahu jenis kamus dan unsur entri kamus, dan bisa memakai kamus-kamus Sunda penting (Rigg 1862, Coolsma, Danadibrata, LBSS) dengan sadar akan ejaan dan zamannya.',
 		topics: [
-			'Jenis kamus: ékabasa, dwibasa, tribasa, énsiklopédis',
+			'Jenis kamus menurut bahasa: ékabasa, dwibasa, anéka basa (tiga bahasa atau lebih); menurut isi: mini, kecil, besar',
 			'Unsur kamus: léma, ucapan dan éjahan, warna kecap, wangenan, conto',
 			'Kamus Sunda abad 19: De Wilde 1841, Rigg 1862, Coolsma 1884 dan 1913',
 			'Kamus berbahasa Sunda pertama: Sacadibrata 1949 dan 1954',
@@ -820,7 +854,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-vokal',
 		title: 'Tujuh vokal: a, i, u, é, e, eu, o',
 		explanation:
-			'Bahasa Sunda punya tujuh vokal: a, i, u, é /ɛ/ (e taling, seperti e pada "bebek"), e /ə/ (pepet, seperti e pada "kemarin"), eu /ɨ/ dan o. Bunyi eu tidak ada dalam bahasa Indonesia: ucapkan seperti e pepet, tetapi lidah ditarik ke belakang dan bibir tidak dibulatkan. Sudaryat menyebut eu satu bunyi vokal yang ditulis dengan dua huruf. Menurut Wikipedia, di Bandung eu cenderung terdengar [ɤ], di Tangerang [ɯ]. Karena ejaan Indonesia hanya punya satu huruf e, tulisan Sunda membedakan é dan e dengan tanda; banyak sumber daring menghilangkan tanda ini, jadi kenali kata dari konteks. Dalam Aksara Sunda ketiga vokal ini punya rarangkén sendiri (panéléng, pamepet, paneuleung). Menurut Kamus Élmuning, semua vokal bisa muncul di awal, tengah dan akhir kata, kecuali e pepet yang tidak dipakai di akhir kata, sehingga kata serapan seperti métode diucapkan dan ditulis métodeu.',
+			'Bahasa Sunda punya tujuh vokal: a, i, u, é /ɛ/ (e taling, seperti e pada "bebek"), e /ə/ (pepet, seperti e pada "kemarin"), eu /ɨ/ dan o. Bunyi eu tidak ada dalam bahasa Indonesia: ucapkan seperti e pepet, tetapi lidah ditarik ke belakang dan bibir tidak dibulatkan (perbandingan dengan kata Indonesia dan petunjuk cara ucap ini penjelasan umum, bukan kutipan sumber). Sudaryat menyebut eu satu bunyi vokal yang ditulis dengan dua huruf. Lambang bunyi eu berbeda antarsumber: Wikipedia bahasa Inggris menulis fonem /ɨ/ dengan realisasi [ɯ], [ɘ] atau [ɤ] (di Bandung /ɤ/, di Tangerang /ɯ/), tabel abjadnya memakai [ɤ], Wikipédia Sunda (Aksara Sunda Baku) menulis [ɤ] untuk paneuleung, sedangkan tabel Kamus Élmuning memakai lambang lain (tercetak seperti /Ò/ di teks OCR) dan menulis e pepet sebagai /ə/. Situs ini memakai /ɨ/ sebagai lambang fonem. Karena ejaan Indonesia hanya punya satu huruf e, tulisan Sunda membedakan é dan e dengan tanda; banyak sumber daring menghilangkan tanda ini, jadi kenali kata dari konteks. Dalam Aksara Sunda ketiga vokal ini punya rarangkén sendiri (panéléng, pamepet, paneuleung). Menurut Kamus Élmuning, semua vokal bisa muncul di awal, tengah dan akhir kata, kecuali e pepet yang tidak dipakai di akhir kata, sehingga kata serapan seperti métode diucapkan dan ditulis métodeu.',
 		pattern: 'a, i, u, é /ɛ/, e /ə/, eu /ɨ/, o',
 		examples: [
 			{
@@ -831,7 +865,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 			{
 				su: 'métode > métodeu',
 				id: 'kata serapan dengan e pepet di akhir berubah menjadi eu',
-				note: 'Dari Kamus Élmuning (distribusi vokal). Bacaan OCR, lihat catatan riset.'
+				note: 'Dari Kamus Élmuning (distribusi vokal): vokal /ə/ tidak bisa di akhir kata, dan kata serapan seperti métode diucapkan dan ditulis métodeu. Dicocokkan dengan gambar halaman 29 buku.'
 			},
 			{
 				su: 'Manéhna keur meuli peuyeum.',
@@ -905,7 +939,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-rarangken-hareup',
 		title: 'Rarangkén hareup (awalan): inventaris dan fungsi',
 		explanation:
-			'Kamus Élmuning mendaftar awalan ba-, di-, ka-, N-, pa-, pang-, per-, pi-, sa-, sang-, si-, ti-, ting-; Wikipédia menambah barang-, silih-, pada-, para-. Fungsinya: di- membentuk pasif (dibaca) tetapi juga aktif "memakai" (dibaju, disapatu) dan beberapa kata kerja aktif (digawé, diajar). ka- membentuk pasif tak sengaja (katincak) atau "bisa di-" (kabawa, karasa), kata benda (kanyaho, kahayang) dan bilangan tingkat (kahiji). pa- membentuk pelaku (patani, pamingpin) dan alat (panakol). pi- membentuk hasil (piwuruk, pituduh) dan sifat "suka akan" (piduit). barang- = melakukan tanpa objek tertentu (barangbeuli, barangdahar). silih- = saling (silihtajong). ti- = tidak sengaja (titajong, tibalik). (pa)ting- = banyak pelaku atau berulang (patinggorowok, patingburinyay). pada- = banyak yang melakukan (padamelong) atau sama-sama (padabeunghar). para- = jamak orang (parasadérék). sang- membentuk keadaan dan biasanya menjadi nyang- (sanghareup > nyanghareup). si- = melakukan untuk diri sendiri (sibeungeut, sidéang). ba- (balayar, barempug) dan per- (pertanda, perbawa) sudah tidak produktif.',
+			'Kamus Élmuning mendaftar awalan ba-, di-, ka-, N-, pa-, pang-, per-, pi-, sa-, sang-, si-, ti-, ting-; Wikipédia menambah barang-, silih-, pada-, para-. Fungsinya: di- membentuk pasif (dibaca) tetapi juga aktif "memakai" (dibaju, disapatu) dan beberapa kata kerja aktif (digawé, diajar). ka- membentuk pasif tak sengaja (katincak) atau "bisa di-" (kabawa, karasa), kata benda (kanyaho, kahayang) dan bilangan tingkat (kahiji). pa- membentuk pelaku (patani, pamingpin) dan alat (panakol). pi- membentuk hasil (piwuruk, pituduh) dan sifat "suka akan" (piduit). barang- = melakukan tanpa objek tertentu (barangbeuli, barangdahar). silih- = saling (silihtajong). ti- = tidak sengaja (titajong, tibalik). (pa)ting- = banyak pelaku atau berulang (patinggorowok, patingburinyay). pada- = banyak yang melakukan (padamelong) atau sama-sama (padabeunghar). para- = "banyak" atau "semua" (paramitra, parasadérék). sang- membentuk keadaan dan biasanya menjadi nyang- (sanghareup > nyanghareup). si- = melakukan untuk diri sendiri (sibeungeut, sidéang). ba- (balayar, barempug) dan per- (pertanda, perlambang) sudah tidak produktif.',
 		pattern: 'rarangkén hareup + wangun dasar',
 		examples: [
 			{
@@ -942,7 +976,11 @@ export const kuliahGrammar: GrammarPoint[] = [
 			'kuliah-wiki-rk-ti',
 			'kuliah-wiki-rk-ting',
 			'kuliah-wiki-rk-pada',
-			'kuliah-wiki-rk-sang'
+			'kuliah-wiki-rk-sang',
+			'kuliah-wiki-rk-si',
+			'kuliah-wiki-rk-ba',
+			'kuliah-wiki-rk-para',
+			'kuliah-wiki-rk-per'
 		]
 	},
 	{
@@ -1063,8 +1101,8 @@ export const kuliahGrammar: GrammarPoint[] = [
 			},
 			{
 				su: 'digawé, dudupak, hampang birit',
-				id: 'bekerja, menyepak-nyepak, rajin (harfiah: ringan pantat)',
-				note: 'Contoh kecap jembar dari Kamus Élmuning; glos dudupak dari Ardiwinata.'
+				id: 'bekerja, menyepak-nyepak, mudah disuruh (harfiah: ringan pantat)',
+				note: 'Contoh kecap jembar dari Kamus Élmuning; glos dudupak dari Ardiwinata; glos hampang birit "babari dititah" dari Kamus Élmuning.'
 			},
 			{
 				su: 'Suratna parantos diserat ku Bapa.',
@@ -1126,7 +1164,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-kantetan',
 		title: 'Kecap kantétan: rakitan dalit dan rakitan anggang',
 		explanation:
-			'Kecap kantétan (kata majemuk) dibentuk dari dua unsur (cakal + cakal, kecap + kecap, atau campuran) dan punya arti sendiri. Wikipédia memberi tiga uji: katanseselan (tidak bisa disisipi kata lain), katanmulangan (urutan tidak bisa dibalik: gedé hulu berbeda dengan hulu gedé), katanjembaran (tidak bisa diperluas sebagian: panghuleng jentulna, bukan panghulengna jentul). Ada dua jenis: kantétan yang unsurnya sudah lebur sehingga artinya tidak bisa ditebak (panonpoé, kacapiring) dan kantétan yang arti unsurnya masih terlihat (sangu konéng, kacang héjo, indung bapa). Hati-hati: label "rakitan dalit" dan "rakitan anggang" dipakai terbalik antarsumber. Wikipédia menyebut yang lebur rakitan dalit (éksoséntris), Kamus Élmuning (teks OCR) menyebut yang lebur kantétan anggang tetapi di bagian lain menyamakan éndoséntris dengan rakitan dalit. Pegang contohnya, lalu cek istilah di buku yang dipakai dosen. Cara membentuk: kecap + kecap (beureum panon), kecap + cakal (anjang sono), cakal + cakal (huleng jentul, pakan kundang), kecap + morfém unik (hésé béléké, bérés roés).',
+			'Kecap kantétan (kata majemuk) dibentuk dari dua unsur (cakal + cakal, kecap + kecap, atau campuran) dan punya arti sendiri. Wikipédia memberi tiga uji: katanseselan (tidak bisa disisipi kata lain), katanmulangan (urutan tidak bisa dibalik: gedé hulu berbeda dengan hulu gedé), katanjembaran (kedua unsur tidak bisa diperluas sendiri-sendiri, harus bersama; Wikipédia memberi huleng jentul > panghuleng jentulna, panghulengna jentul, huleng pangjentulna tanpa menjelaskan mana yang tidak lazim). Ada dua jenis: kantétan yang unsurnya sudah lebur sehingga artinya tidak bisa ditebak (panonpoé, kacapiring) dan kantétan yang arti unsurnya masih terlihat (sangu konéng, kacang héjo, indung bapa). Hati-hati: label "rakitan dalit" dan "rakitan anggang" dipakai terbalik antarsumber. Wikipédia menyebut yang lebur rakitan dalit (éksoséntris), Kamus Élmuning (teks OCR) menyebut yang lebur kantétan anggang tetapi di bagian lain menyamakan éndoséntris dengan rakitan dalit. Pegang contohnya, lalu cek istilah di buku yang dipakai dosen. Cara membentuk: kecap + kecap (beureum panon), kecap + cakal (anjang sono), cakal + cakal (huleng jentul, pakan kundang), kecap + morfém unik (hésé béléké, bérés roés).',
 		pattern: 'unsur 1 + unsur 2 = arti baru',
 		examples: [
 			{
@@ -1242,7 +1280,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-kecap-gaganti',
 		title: 'Kecap gaganti jalma menurut undak-usuk',
 		explanation:
-			'Kata ganti Sunda dibedakan menurut orang, jumlah, dan tingkat tutur. Orang pertama tunggal: sim kuring (lemes, resmi), abdi (lemes, tidak resmi), kuring, déwék, urang (loma), kami atau kaula (loma, meninggikan diri, seperti tokoh raja dalam cerita), aing (kasar). Orang kedua tunggal: bapa, ibu dan sapaan kekerabatan lain (lemes, kepada yang dihormati), anjeun (lemes, kepada yang sebaya), manéh atau silaing (loma), sia (kasar). Orang kedua jamak: aranjeun (lemes), maranéh (loma), hidep saréréa (lemes, kepada yang lebih muda). Orang ketiga: mantenna (lemes, kepada yang sangat dihormati), anjeunna (lemes), manéhna atau inyana (loma); jamak aranjeunna dan maranéhna. Kata ganti milik: pun untuk milik sendiri yang merendah (pun biang, ibu saya), tuang untuk milik lawan bicara yang dihormati (tuang putra, putra Anda), dan -na. Dialek Banten punya bentuk lain (dia, kumanéh untuk "kamu"). Kecap panuduh: ieu, éta, itu (dekat, agak jauh, jauh), dieu, dinya, ditu, kieu, kitu.',
+			'Kata ganti Sunda dibedakan menurut orang, jumlah, dan tingkat tutur. Orang pertama tunggal: sim kuring (lemes, resmi), abdi (lemes, tidak resmi), kuring, déwék, urang (loma), kami atau kaula (loma, "ngaluhurkeun ajén sorangan", meninggikan nilai diri sendiri), aing (kasar). Orang kedua tunggal: bapa, ibu dan sapaan kekerabatan lain (lemes, kepada yang dihormati), anjeun (lemes, kepada yang sebaya), manéh atau silaing (loma), sia (kasar). Orang kedua jamak: aranjeun (lemes), maranéh (loma), hidep saréréa (lemes, kepada yang lebih muda). Orang ketiga: mantenna (lemes, kepada yang sangat dihormati), anjeunna (lemes), manéhna atau inyana (loma); jamak aranjeunna dan maranéhna. Kata ganti milik: pun untuk milik sendiri yang merendah (pun biang, ibu saya), tuang untuk milik lawan bicara yang dihormati (tuang putra, putra Anda), dan -na. Dialek Banten punya bentuk lain (dia, kumanéh untuk "kamu"). Kecap panuduh wacana (diletakkan sebelum kata yang diterangkan) adalah ieu, éta, itu, dan kieu, kitu; kecap panuduh luar wacana menunjuk tempat: dieu (dekat), dinya (agak dekat), ditu (jauh).',
 		pattern: 'jalma kahiji/kadua/katilu × tunggal/loba × lemes/loma/kasar',
 		examples: [
 			{
@@ -1521,7 +1559,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-kalimah-pasif',
 		title: 'Ragam kalimah pasif (kalimah dipigawé)',
 		explanation:
-			'Dalam kalimah dipigawé jejer menjadi penderita (pangrandap). Bentuknya lebih beragam daripada di- Indonesia: (1) di- dengan pelaku ku: Daging dibeuli ku Titi; bisa digabung -keun atau -an (diseratkeun, diseratan) dan -ar- untuk pelaku banyak (dibaraca). (2) ka-: tidak sengaja (katincak) atau "bisa di-" (kabaca, kabawa). (3) ti-: kejadian tidak sengaja pada diri pelaku (tidagor, titajong). (4) ka-...-an: kena sesuatu tanpa sengaja (kacopétan, kadiukan). (5) -in-: pasif hasil dalam ragam tulis (tinulis, sinerat). (6) dipang-...-keun: pasif kalimat dwilaju, "dibuatkan untuk" (dipangmeulikeun). (7) pada-: dikenai banyak orang (padamelong). (8) Perintah pasif tanpa di-: bawaan, alungkeun. Pelaku dengan ku juga bisa diletakkan di depan: Ku manéhna mobil téh dibawa ka kota (Sudaryat 2009). Dalam percakapan, pasif sering terdengar lebih halus daripada aktif.',
+			'Dalam kalimah dipigawé jejer menjadi penderita (pangrandap). Bentuknya lebih beragam daripada di- Indonesia: (1) di- dengan pelaku ku: Daging dibeuli ku Titi; bisa digabung -keun atau -an (diseratkeun, diseratan) dan -ar- untuk pelaku banyak (dibaraca). (2) ka-: tidak sengaja (katincak) atau "bisa di-" (kabaca, kabawa). (3) ti-: kejadian tidak sengaja pada diri pelaku (tidagor, titajong). (4) ka-...-an: kena sesuatu tanpa sengaja (kacopétan, kadiukan). (5) -in-: pasif hasil dalam ragam tulis (tinulis, sinerat). (6) dipang-...-keun: pasif kalimat dwilaju, "dibuatkan untuk" (dipangmeulikeun). (7) pada-: dikenai banyak orang (padamelong). (8) Perintah pasif tanpa di-: bawaan, alungkeun. Pelaku dengan ku juga bisa diletakkan di depan: Ku manéhna mobil téh dibawa ka kota (Sudaryat 2009).',
 		pattern: 'J (pangrandap) + di-/ka-/ti-/-in-/ka-...-an + C + (ku + palaku)',
 		examples: [
 			{
@@ -1561,7 +1599,8 @@ export const kuliahGrammar: GrammarPoint[] = [
 			'kuliah-wiki-rk-ti',
 			'kuliah-wiki-rk-ka-an',
 			'kuliah-wiki-rk-in',
-			'kuliah-wiki-rk-pada'
+			'kuliah-wiki-rk-pada',
+			'kuliah-wiki-rundayan'
 		]
 	},
 	{
@@ -1573,7 +1612,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 			{
 				su: 'Jeuh aing mah endung jasa jadi doang jelma nu kedul!',
 				id: 'Aku benar-benar tidak mau jadi orang yang malas!',
-				note: 'Dialek Banten, dari Wikipedia Banten Sundanese.'
+				note: 'Dialek Banten, dari Wikipedia Banten Sundanese. Kata doang di sini diberi arti "seperti" di tabel kosakata Wikipedia yang sama, tetapi perannya dalam kalimat ini tidak dijelaskan; terjemahan mengikuti terjemahan Inggris Wikipedia.'
 			},
 			{
 				su: 'Ah urang mah embung pisan jadi jelema nu ngedul téh.',
@@ -1651,7 +1690,7 @@ export const kuliahGrammar: GrammarPoint[] = [
 		id: 'kuliah-harti',
 		title: 'Harti: relasi makna, perubahan makna, dan pakeman basa',
 		explanation:
-			'Kamus Élmuning membedakan harti léksikal (makna kata seperti di kamus) dan harti gramatikal (makna yang muncul dari pertemuan unsur, misalnya dari rarangkén), serta harti saujratna (denotatif, langsung) dan harti injeuman (konotatif, kiasan). Relasi makna: kecap saharti (sinonim: beunghar = jegud = sugih), kecap sabalikna (antonim: beurang x peuting), kecap sangaran (homonim: manah "hati" dan manah "memanah"), kecap sasora (homofon: bang x bank), kecap sawangun (homograf), kecap sawengku (hiponim: malati, campaka, dahlia termasuk kembang), kecap anékaharti (polisemi: korban = wadal, barang persembahan, orang yang menderita, orang yang celaka). Parobahan harti: ngajembaran (meluas: bapa dari "ayah" menjadi juga sapaan lelaki terhormat), ngaheureutan (menyempit: sarjana dari "orang berilmu" menjadi gelar perguruan tinggi), ngaluhuran (ameliorasi), ngahandapan (peyorasi), matukeurkeun (sinestesia). Pakeman basa: babasan adalah frasa tetap dengan arti kiasan (hampang birit = rajin), paribasa adalah kalimat tetap yang berisi perbandingan hidup, kekecapan adalah ungkapan tetap tanpa arti kiasan.',
+			'Kamus Élmuning membedakan harti léksikal (makna kata seperti di kamus) dan harti gramatikal (makna yang muncul dari pertemuan unsur, misalnya dari rarangkén), serta harti saujratna (denotatif, langsung) dan harti injeuman (konotatif, kiasan). Relasi makna: kecap saharti (sinonim: beunghar = jegud = sugih), kecap sabalikna (antonim: beurang x peuting), kecap sangaran (homonim: manah "hati" dan manah "memanah"), kecap sasora (homofon: bang x bank), kecap sawangun (homograf), kecap sawengku (hiponim: malati, campaka, dahlia termasuk kembang), kecap anékaharti (polisemi: korban = wadal, barang persembahan, orang yang menderita, orang yang celaka). Parobahan harti: ngajembaran (meluas: bapa dari "ayah" menjadi juga sapaan lelaki terhormat), ngaheureutan (menyempit: sarjana dari "orang berilmu" menjadi gelar perguruan tinggi), ngaluhuran (ameliorasi), ngahandapan (peyorasi), matukeurkeun (sinestesia). Pakeman basa: babasan adalah frasa tetap dengan arti kiasan (hampang birit = mudah disuruh), paribasa adalah kalimat tetap yang berisi perbandingan hidup, kekecapan adalah ungkapan tetap tanpa arti kiasan.',
 		examples: [
 			{
 				su: 'beunghar = jegud = sugih',
