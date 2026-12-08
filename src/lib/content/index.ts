@@ -137,12 +137,21 @@ export const allExercises: ReplyExercise[] = [...replyExercises, ...uuExercises]
 
 const byId = new Map(allSources.map((s) => [s.id, s]));
 
+/** Several files cite the same work under their own id; list each URL once. */
+function uniqueByUrl(list: readonly Source[]): Source[] {
+	return [...new Map(list.map((s) => [s.url, s])).values()];
+}
+
+export const uniqueSources: Source[] = uniqueByUrl(allSources);
+
 /** Resolve source ids to source records; unknown ids are dropped (a unit test forbids them). */
 export function sourcesFor(ids: readonly string[]): Source[] {
-	return [...new Set(ids)].flatMap((id) => {
-		const s = byId.get(id);
-		return s ? [s] : [];
-	});
+	return uniqueByUrl(
+		ids.flatMap((id) => {
+			const s = byId.get(id);
+			return s ? [s] : [];
+		})
+	);
 }
 
 export const REGISTER_LABELS: Record<Register, string> = {

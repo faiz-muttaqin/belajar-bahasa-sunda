@@ -11,6 +11,8 @@ import {
 	idioms,
 	loadedModules,
 	particles,
+	sourcesFor,
+	uniqueSources,
 	uuRules
 } from './index.js';
 
@@ -60,6 +62,12 @@ describe('content', () => {
 			}
 		});
 	}
+
+	it('lists a work once even when several files cite it', () => {
+		const urls = sourcesFor(allSources.map((s) => s.id)).map((s) => s.url);
+		expect(urls.length).toBe(new Set(urls).size);
+		expect(uniqueSources.length).toBe(urls.length);
+	});
 
 	it('grammar and speech-level rule ids do not collide (both are page anchors)', () => {
 		const ids = [...allGrammar, ...uuRules].map((g) => g.id);

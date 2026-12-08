@@ -1,6 +1,6 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
-	import { allSources as sources } from '#lib/content/index.js';
+	import { uniqueSources as sources } from '#lib/content/index.js';
 </script>
 
 <PageIntro
@@ -25,7 +25,7 @@
 	<section class="space-y-3">
 		<h2 class="text-xl font-semibold">Sumber</h2>
 		<ul class="list-disc space-y-2 ps-5">
-			{#each sources as s (s.id)}
+			{#each sources as s (s.url)}
 				<li>
 					<a
 						href={s.url}

@@ -29,7 +29,7 @@ File konten: `src/lib/content/undak-usuk/kamus-lain.ts` (`uuOtherSources`, `uuOt
 | uu-os-bahasasundajr      | Blog bahasasundajr                                                                                                      | curl                                                                                                             | Kalimat perkenalan dalam tiga tingkat ("Ari sia saha?" / "Ari manéh saha?" / "Dupi salira téh, saha?").                                                                                                                                                                                               |
 | uu-os-kats-1982          | Kats dan Soeriadiradja, Tata Bahasa dan Ungkapan Bahasa Sunda (Djambatan 1982, terjemahan edisi 1927), Internet Archive | Teks OCR (`_djvu.txt`) dari archive.org, bab 1.1 Tingkat Bahasa (putaran kedua)                                  | Sumber ilmiah yang berdiri sendiri. Daftar kasar / lemes dengan perubahan bunyi (payung / pajeng, kari / kantun, kira / kinten, saniskara / saniskanten, hawatir / hawatos), tabel sedeng / lemes (isin / lingsem, kurang / kirang), kasar pisan (bacot, babatok), bagan kata ganti (hidep, silaing). |
 | uu-os-wikikamus-kinten   | Wikikamus basa Sunda, "kinten"                                                                                          | `action=raw` (putaran kedua)                                                                                     | kinten = kira, basa hormat, dua contoh kalimat; merujuk kamus Danadibrata.                                                                                                                                                                                                                            |
-| uu-os-wikikamus-ajrih    | Wikikamus basa Sunda, "ajrih"                                                                                           | `action=raw` (putaran kedua)                                                                                     | ajrih = "lemesna tina éra" (dari Coolsma), bukan lemes untuk sieun.                                                                                                                                                                                                                                   |
+| uu-os-wikikamus-ajrih    | Wikikamus basa Sunda, "ajrih"                                                                                           | `action=raw` (putaran kedua)                                                                                     | ajrih = "lemesna tina éra" (dari Coolsma).                                                                                                                                                                                                                                                            |
 
 ## Sumber yang gagal atau tidak dipakai
 
@@ -85,7 +85,7 @@ Hanya satu entri yang diisi `kasar`: mulut = bacot. Kats menyebut bacot (mulut) 
 ## Yang sengaja tidak dimasukkan
 
 - **capé (lelah):** Wikipédia memberi palay untuk keur batur, padahal palay berarti "ingin". Kemungkinan salah; tidak dimasukkan sampai dicek. Putaran kedua: Wikikamus hanya melabeli capé "basa loma" tanpa pasangan lemes; pencarian "lungsé" tidak menemukan sumber; Kats tidak memuat capé.
-- **sieun (takut):** tidak ada bentuk lemes di sumber yang dibaca. Yang ada: inggis, risi menjadi rémpan (dimasukkan sebagai "takut, waswas") dan gimir menjadi rentag manah (Wikipédia, Sastra Jingga; tidak dimasukkan karena batas 220 entri dan tidak ada glos Indonesia di sumber). **ajrih bukan lemes untuk sieun:** Wikikamus (dari Coolsma) mencatat ajrih sebagai "lemesna tina éra"; ini dicatat di entri malu.
+- **sieun (takut):** tidak ada bentuk lemes di sumber yang dibaca. Yang ada: inggis, risi menjadi rémpan (dimasukkan sebagai "takut, waswas") dan gimir menjadi rentag manah (Wikipédia, Sastra Jingga; tidak dimasukkan karena batas 220 entri dan tidak ada glos Indonesia di sumber). **ajrih:** Wikikamus (dari Coolsma) mencatatnya sebagai "lemesna tina éra" dengan contoh ajrihing gawé = sieun ku gawé. Apakah juga lemes untuk sieun belum jelas; dicatat di entri malu.
 - **Tenggorokan (genggerong / tikoro) dan dada (dada / payun):** hanya di Mamikos dan tampak janggal.
 - **bangga menjadi sesah:** ada di Wikipédia dan Arifin, tetapi sesah berarti susah. Kemungkinan salah.
 - **ieu, éta, kitu, kieu, ogé, ka, ti, di:** tidak ada di tabel mana pun. Kemungkinan sama di semua tingkat, tetapi tidak ada sumber yang menyatakannya. Wikikamus melabeli ieu dan kitu "basa loma" tanpa menyebut pasangan lemes; contoh kalimat lemes di sumber lain tetap memakai ieu (mis. "Mangga ieu caina dileueut heula", detikJabar).
@@ -169,3 +169,16 @@ Pasangan yang mirip tetapi beda kelas kata (benda di sini, kerja di sana): ludah
 10. mahal: apakah "awis" boleh dipakai untuk barang milik sendiri (lihat koreksi levels.ts nomor 1)?
 11. kinten-kinten: apakah lazim untuk "kira-kira" dalam percakapan dengan orang tua, dan apakah loma-nya "kira-kira" atau "meureun"?
 12. saniskanten: apakah masih umum, atau cukup "sadayana"?
+
+## Penerapan temuan pemeriksa (8 Desember 2026)
+
+38 temuan dari dua pemeriksa sudah diterapkan ke `kamus-lain.ts` (baris ganda antarberkas sudah dibereskan agen sebelumnya).
+
+- Label kelas kata di kolom arti dihapus supaya seragam dengan tabel lain.
+- Baris benda `salat` dan `puasa` dihapus karena bentuknya sama persis dengan baris kata kerja.
+- Karya yang sama di beberapa berkas kini ditampilkan sekali (disatukan berdasarkan URL di `index.ts`).
+- Sumber baru yang dicek langsung: su.wiktionary `hidep`.
+
+Koreksi yang mungkin diperlukan di `levels.ts`: entri istri menulis `tuang rayi`, Wikipédia menulis `rai`.
+
+Masih perlu penutur asli: bentuk lemes untuk `mulut` sendiri, `weuteuh` untuk "baru", `tengku` untuk lutut, dan apakah `ajrih` dipakai untuk "takut".

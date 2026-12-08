@@ -106,7 +106,7 @@ export const uuOtherSources: Source[] = [
 		title: '10 kosakata bahasa Sunda yang sebenarnya kasar, tapi nggak disadari banyak orang',
 		url: 'https://mojok.co/terminal/kosakata-bahasa-sunda-kasar-tapi-nggak-disadari-banyak-orang/',
 		author: 'Erfransdo (Mojok)',
-		note: 'aing dan sia kasar; beungeut, dahar, saré terdengar tidak sopan bila dipakai ke orang tua; "kirang terang" sebagai ganti "teu nyaho".'
+		note: 'aing dan sia kasar; dahar dan saré tidak sopan bila dipakai ke orang tua; beungeut bisa menjadi umpatan; "kirang terang" sebagai ganti "teu nyaho".'
 	},
 	{
 		id: 'uu-os-bahasasundajr',
@@ -135,13 +135,19 @@ export const uuOtherSources: Source[] = [
 		url: 'https://su.wiktionary.org/wiki/ajrih',
 		author: 'Wikikamus basa Sunda',
 		note: 'ajrih = "lemesna tina éra"; merujuk kamus Coolsma.'
+	},
+	{
+		id: 'uu-os-wikikamus-hidep',
+		title: 'hidep (Wikikamus basa Sunda)',
+		url: 'https://su.wiktionary.org/wiki/hidep',
+		note: 'Sapaan kepada anak atau yang dianggap anak, lebih halus dari manéh.'
 	}
 ];
 
 export const uuOtherLevels: LevelEntry[] = [
 	{
 		id: 'uu-o-kami',
-		meaning: '[kata ganti] kami, kita (jamak)',
+		meaning: 'kami, kita (jamak)',
 		loma: 'urang, kuring saréréa',
 		lemesSorangan: 'abdi sadayana',
 		note: 'urang bisa berarti "kita" termasuk lawan bicara. Kecap sulur mencatat kami sebagai kata ganti orang pertama tunggal, bukan "kami" seperti bahasa Indonesia.',
@@ -149,15 +155,15 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kalian',
-		meaning: '[kata ganti] kalian',
+		meaning: 'kalian',
 		loma: 'maranéh, hidep saréréa',
 		lemesBatur: 'aranjeun',
-		note: 'Contoh di Kecap sulur: "Geus waktuna hidep saréréa diajar hirup mandiri."',
+		note: 'hidep saréréa hanya dipakai orang tua atau guru kepada anak-anak (lihat entri kamu ke anak); ke sebaya pakai maranéh, ke yang dihormati aranjeun. Contoh di Kecap sulur: "Geus waktuna hidep saréréa diajar hirup mandiri." (Sudah waktunya kalian belajar hidup mandiri.)',
 		sources: ['uu-os-suwiki-kecap-sulur']
 	},
 	{
 		id: 'uu-o-sendiri',
-		meaning: '[kata ganti] sendiri (diri sendiri)',
+		meaning: 'sendiri (diri sendiri)',
 		loma: 'sorangan',
 		lemesSorangan: 'sorangan',
 		lemesBatur: 'nyalira',
@@ -165,19 +171,21 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kamu-ke-anak',
-		meaning: '[kata ganti] kamu (dari orang tua atau guru ke anak)',
+		meaning: 'kamu (dari orang tua atau guru ke anak)',
 		loma: 'hidep',
-		note: 'Sumber memakai hidep dari orang dewasa ke anak (Kecap sulur; buku Pamekar menyapa murid dengan hidep). CNN menyebutnya pengganti manéh. Kats (bagan kata ganti) mencatat "awak, hidep" dipakai orang tua kepada yang lebih muda, dan silaing hanya antara sesama laki-laki atau kepada istri sendiri. Jadi hidep hanya untuk ke bawah; ke orang tua sendiri pakai sapaan seperti Bapa atau Mamah (Pamekar IV).',
+		note: 'Tingkatnya diperdebatkan: tabel Wikipédia menaruh hidep di loma, CNN menyebutnya lemes, Wikikamus menyebutnya lebih halus dari manéh. Yang jelas, hidep adalah sapaan dari orang dewasa ke anak (Kecap sulur; buku Pamekar menyapa murid dengan hidep; Kats), jadi hanya untuk ke bawah. Kepada orang tua sendiri pakai sapaan seperti Bapa atau Mamah (Pamekar IV).',
 		sources: [
 			'uu-os-suwiki-kecap-sulur',
 			'uu-os-cnn-aing-maneh',
 			'uu-os-pamekar-4',
-			'uu-os-kats-1982'
+			'uu-os-kats-1982',
+			'uu-os-suwiki-tatakrama',
+			'uu-os-wikikamus-hidep'
 		]
 	},
 	{
 		id: 'uu-o-akang',
-		meaning: '[sapaan] kakak laki-laki, Akang',
+		meaning: 'kakak laki-laki, Akang',
 		loma: 'akang, aa',
 		lemesSorangan: 'akang',
 		lemesBatur: 'engkang',
@@ -186,7 +194,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kakak',
-		meaning: '[benda] kakak (saudara yang lebih tua)',
+		meaning: 'kakak (saudara yang lebih tua)',
 		loma: 'lanceuk',
 		lemesSorangan: 'pun lanceuk',
 		lemesBatur: 'tuang raka',
@@ -195,16 +203,17 @@ export const uuOtherLevels: LevelEntry[] = [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
 			'uu-os-arifin-2016',
-			'uu-os-detik-pancakaki'
+			'uu-os-detik-pancakaki',
+			'uu-os-mamikos-tubuh'
 		]
 	},
 	{
 		id: 'uu-o-adik',
-		meaning: '[benda] adik',
+		meaning: 'adik',
 		loma: 'adi',
 		lemesSorangan: 'pun adi',
 		lemesBatur: 'tuang rai',
-		note: 'Wikipédia: pun adi / tuang rai. Arifin dan blog: kolom keur sorangan "adi", keur batur "rai, rayi".',
+		note: 'Wikipédia: pun adi / tuang rai. Arifin dan blog: untuk diri sendiri "adi", untuk orang lain "rai, rayi". Entri istri menulis rayi; Wikipédia menulis rai untuk adik dan istri.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -214,7 +223,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bapak',
-		meaning: '[benda] bapak, ayah',
+		meaning: 'bapak, ayah',
 		loma: 'bapa',
 		lemesSorangan: 'pun bapa',
 		lemesBatur: 'tuang rama',
@@ -228,7 +237,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kakek',
-		meaning: '[benda] kakek',
+		meaning: 'kakek',
 		loma: 'aki',
 		lemesSorangan: 'pun aki',
 		lemesBatur: 'tuang éyang',
@@ -242,7 +251,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-nenek',
-		meaning: '[benda] nenek',
+		meaning: 'nenek',
 		loma: 'nini',
 		lemesSorangan: 'pun nini',
 		lemesBatur: 'tuang éyang',
@@ -255,7 +264,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-cucu',
-		meaning: '[benda] cucu',
+		meaning: 'cucu',
 		loma: 'incu',
 		lemesSorangan: 'pun incu',
 		lemesBatur: 'tuang putu',
@@ -268,7 +277,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-keponakan',
-		meaning: '[benda] keponakan',
+		meaning: 'keponakan',
 		loma: 'alo',
 		lemesSorangan: 'pun alo',
 		lemesBatur: 'kapiputra',
@@ -282,7 +291,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-paman',
-		meaning: '[benda] paman (adik ayah atau ibu)',
+		meaning: 'paman (adik ayah atau ibu)',
 		loma: 'paman, emang',
 		lemesSorangan: 'pun paman',
 		lemesBatur: 'tuang rama',
@@ -291,7 +300,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bibi',
-		meaning: '[benda] bibi (adik perempuan ayah atau ibu)',
+		meaning: 'bibi (adik perempuan ayah atau ibu)',
 		loma: 'bibi',
 		lemesSorangan: 'pun bibi',
 		lemesBatur: 'tuang ibu, tuang bibi',
@@ -300,11 +309,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-suami',
-		meaning: '[benda] suami',
+		meaning: 'suami',
 		loma: 'salaki',
 		lemesSorangan: 'pun lanceuk',
 		lemesBatur: 'carogé, tuang raka',
-		note: 'Untuk suami sendiri tabel memberi pun lanceuk (harfiah "kakak saya"). Mamikos 170 memberi caroge dan pameget sebagai lemes untuk suami.',
+		note: 'Untuk suami sendiri tabel memberi pun lanceuk (harfiah "kakak saya"). Mamikos 170 memberi carogé (ditulis caroge) dan pameget sebagai lemes untuk suami.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -314,7 +323,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sulung',
-		meaning: '[benda] anak sulung',
+		meaning: 'anak sulung',
 		loma: 'cikal',
 		lemesSorangan: 'anak cikal',
 		lemesBatur: 'putra pangageungna',
@@ -328,7 +337,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-saudara',
-		meaning: '[benda] saudara, kerabat',
+		meaning: 'saudara, kerabat',
 		loma: 'baraya, dulur',
 		lemesSorangan: 'wargi, réréhan',
 		lemesBatur: 'wargi',
@@ -337,7 +346,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bukan-saudara',
-		meaning: '[benda] orang lain (bukan kerabat)',
+		meaning: 'orang lain (bukan kerabat)',
 		loma: 'deungeun-deungeun',
 		lemesSorangan: 'nu sanés, sanés wargi',
 		lemesBatur: 'nu sanés, sanés wargi',
@@ -345,7 +354,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-menantu',
-		meaning: '[benda] menantu',
+		meaning: 'menantu',
 		loma: 'minantu',
 		lemesSorangan: 'minantu',
 		lemesBatur: 'mantu',
@@ -353,7 +362,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mertua',
-		meaning: '[benda] mertua',
+		meaning: 'mertua',
 		loma: 'mitoha',
 		lemesSorangan: 'mertua',
 		lemesBatur: 'mertua',
@@ -362,7 +371,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tiri',
-		meaning: '[sifat] tiri (indung téré, bapa téré)',
+		meaning: 'tiri (indung téré, bapa téré)',
 		loma: 'téré',
 		lemesSorangan: 'téré',
 		lemesBatur: 'kawalon',
@@ -375,7 +384,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tua',
-		meaning: '[sifat] tua; orang tua',
+		meaning: 'tua; orang tua',
 		loma: 'kolot',
 		lemesSorangan: 'kolot',
 		lemesBatur: 'sepuh',
@@ -384,7 +393,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-muda',
-		meaning: '[sifat] muda',
+		meaning: 'muda',
 		loma: 'ngora',
 		lemesSorangan: 'ngora',
 		lemesBatur: 'anom',
@@ -397,7 +406,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sebaya',
-		meaning: '[sifat] sebaya',
+		meaning: 'sebaya',
 		loma: 'pantar, sapantar',
 		lemesSorangan: 'sapantar',
 		lemesBatur: 'sayuswa',
@@ -406,7 +415,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-teman',
-		meaning: '[benda] teman',
+		meaning: 'teman',
 		loma: 'batur, babaturan',
 		lemesSorangan: 'babaturan',
 		lemesBatur: 'rérencangan',
@@ -415,7 +424,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tamu',
-		meaning: '[benda] tamu',
+		meaning: 'tamu',
 		loma: 'sémah',
 		lemesSorangan: 'tamu',
 		lemesBatur: 'tamu',
@@ -423,7 +432,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-perempuan',
-		meaning: '[benda] perempuan',
+		meaning: 'perempuan',
 		loma: 'awéwé',
 		lemesSorangan: 'awéwé',
 		lemesBatur: 'istri',
@@ -432,7 +441,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-laki-laki',
-		meaning: '[benda] laki-laki',
+		meaning: 'laki-laki',
 		loma: 'lalaki',
 		lemesSorangan: 'lalaki',
 		lemesBatur: 'pameget',
@@ -440,7 +449,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-orang',
-		meaning: '[benda] orang, manusia',
+		meaning: 'orang, manusia',
 		loma: 'jalma, jelema',
 		lemesSorangan: 'jalmi',
 		lemesBatur: 'jalmi',
@@ -448,7 +457,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-almarhum',
-		meaning: '[sifat] almarhum',
+		meaning: 'almarhum',
 		loma: 'marhum',
 		lemesSorangan: 'marhum, jenatna',
 		lemesBatur: 'marhum, suargi',
@@ -456,7 +465,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hamil',
-		meaning: '[sifat] hamil',
+		meaning: 'hamil',
 		loma: 'reuneuh',
 		lemesSorangan: 'kakandungan',
 		lemesBatur: 'bobot, ngandeg',
@@ -469,7 +478,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-badan',
-		meaning: '[benda] badan, tubuh, diri',
+		meaning: 'badan, tubuh, diri',
 		loma: 'awak, badan, diri',
 		lemesSorangan: 'awak, badan, diri',
 		lemesBatur: 'salira, sarira',
@@ -478,7 +487,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-leher',
-		meaning: '[benda] leher',
+		meaning: 'leher',
 		loma: 'beuheung',
 		lemesSorangan: 'beuheung',
 		lemesBatur: 'tenggek',
@@ -486,11 +495,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-muka',
-		meaning: '[benda] muka, wajah',
+		meaning: 'muka, wajah',
 		loma: 'beungeut',
 		lemesSorangan: 'beungeut',
 		lemesBatur: 'pameunteu, raray',
-		note: 'Mojok dan Mamikos 170 menyebut beungeut terdengar kasar bila dipakai untuk orang tua.',
+		note: 'Mojok: beungeut bisa dipakai sebagai umpatan ("Beungeut sia!"). Mamikos 170 menaruhnya di daftar kasar. Untuk wajah orang yang dihormati pakai pameunteu atau raray.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -501,7 +510,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-perut',
-		meaning: '[benda] perut',
+		meaning: 'perut',
 		loma: 'beuteung',
 		lemesSorangan: 'beuteung, padaharan',
 		lemesBatur: 'patuangan, lambut',
@@ -516,7 +525,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pantat',
-		meaning: '[benda] pantat',
+		meaning: 'pantat',
 		loma: 'birit, bujur',
 		lemesSorangan: 'birit, bujur',
 		lemesBatur: 'imbit',
@@ -524,7 +533,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-betis',
-		meaning: '[benda] betis',
+		meaning: 'betis',
 		loma: 'bitis',
 		lemesSorangan: 'bitis',
 		lemesBatur: 'wentis',
@@ -532,7 +541,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bibir',
-		meaning: '[benda] bibir',
+		meaning: 'bibir',
 		loma: 'biwir',
 		lemesSorangan: 'biwir',
 		lemesBatur: 'lambey',
@@ -542,12 +551,13 @@ export const uuOtherLevels: LevelEntry[] = [
 			'uu-os-sastrajingga-2012',
 			'uu-os-arifin-2016',
 			'uu-os-mamikos-tubuh',
-			'uu-os-pamekar-2'
+			'uu-os-pamekar-2',
+			'uu-os-mamikos-170'
 		]
 	},
 	{
 		id: 'uu-o-pusar',
-		meaning: '[benda] pusar',
+		meaning: 'pusar',
 		loma: 'bujal',
 		lemesSorangan: 'bujal, puseur',
 		lemesBatur: 'udel',
@@ -560,7 +570,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-rambut',
-		meaning: '[benda] rambut',
+		meaning: 'rambut',
 		loma: 'buuk',
 		lemesSorangan: 'buuk',
 		lemesBatur: 'rambut',
@@ -569,7 +579,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-telinga',
-		meaning: '[benda] telinga',
+		meaning: 'telinga',
 		loma: 'ceuli',
 		lemesSorangan: 'ceuli',
 		lemesBatur: 'cepil',
@@ -584,7 +594,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-dagu',
-		meaning: '[benda] dagu',
+		meaning: 'dagu',
 		loma: 'gado',
 		lemesSorangan: 'gado',
 		lemesBatur: 'angkeut',
@@ -592,7 +602,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-alis',
-		meaning: '[benda] alis',
+		meaning: 'alis',
 		loma: 'halis',
 		lemesSorangan: 'halis',
 		lemesBatur: 'kening',
@@ -607,7 +617,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hati',
-		meaning: '[benda] hati, perasaan',
+		meaning: 'hati, perasaan',
 		loma: 'haté',
 		lemesSorangan: 'haté',
 		lemesBatur: 'manah',
@@ -616,7 +626,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-gigi',
-		meaning: '[benda] gigi',
+		meaning: 'gigi',
 		loma: 'huntu',
 		lemesSorangan: 'huntu',
 		lemesBatur: 'waos',
@@ -630,7 +640,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hidung',
-		meaning: '[benda] hidung',
+		meaning: 'hidung',
 		loma: 'irung',
 		lemesSorangan: 'irung',
 		lemesBatur: 'pangambung',
@@ -644,7 +654,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kuku',
-		meaning: '[benda] kuku',
+		meaning: 'kuku',
 		loma: 'kuku',
 		lemesSorangan: 'kuku',
 		lemesBatur: 'tanggay',
@@ -652,7 +662,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lidah',
-		meaning: '[benda] lidah',
+		meaning: 'lidah',
 		loma: 'létah',
 		lemesSorangan: 'létah',
 		lemesBatur: 'ilat',
@@ -665,7 +675,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mata',
-		meaning: '[benda] mata',
+		meaning: 'mata',
 		loma: 'panon',
 		lemesSorangan: 'panon',
 		lemesBatur: 'soca',
@@ -680,7 +690,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-paha',
-		meaning: '[benda] paha',
+		meaning: 'paha',
 		loma: 'pingping',
 		lemesSorangan: 'pingping',
 		lemesBatur: 'paha',
@@ -694,7 +704,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pipi',
-		meaning: '[benda] pipi',
+		meaning: 'pipi',
 		loma: 'pipi',
 		lemesSorangan: 'pipi',
 		lemesBatur: 'damis',
@@ -708,7 +718,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-jari',
-		meaning: '[benda] jari',
+		meaning: 'jari',
 		loma: 'ramo',
 		lemesSorangan: 'ramo',
 		lemesBatur: 'réma',
@@ -722,7 +732,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-suara',
-		meaning: '[benda] suara',
+		meaning: 'suara',
 		loma: 'sora',
 		lemesSorangan: 'sora',
 		lemesBatur: 'soanten',
@@ -730,7 +740,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kaki',
-		meaning: '[benda] kaki',
+		meaning: 'kaki',
 		loma: 'suku',
 		lemesSorangan: 'suku',
 		lemesBatur: 'sampéan',
@@ -745,12 +755,12 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mulut',
-		meaning: '[benda] mulut',
+		meaning: 'mulut',
 		loma: 'sungut',
-		lemesSorangan: 'sungut',
+		lemesSorangan: 'sungut, cangkem',
 		lemesBatur: 'baham',
 		kasar: 'bacot',
-		note: 'Wikipédia memberi "sungut, cangkem" di kolom keur sorangan; Arifin dan blog hanya "cangkem". Mamikos 170 menaruh sungut dan ngabangus di daftar kasar. Kats memberi sungut sebagai kata umum dan bacot sebagai "kasar pisan" (makian, asalnya untuk binatang); jangan dipakai. Aman: sungut untuk diri sendiri, baham untuk orang lain; cangkem dan bangus perlu cek.',
+		note: 'Ketiga tabel memberi cangkem untuk diri sendiri (Wikipédia juga sungut). Mamikos 170 menaruh sungut dan ngabangus di daftar kasar. Kats: sungut kata umum, bacot "kasar pisan" (makian, asalnya untuk binatang) sehingga jangan dipakai. Bentuk yang paling sopan untuk mulut sendiri perlu dicek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -762,7 +772,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bahu',
-		meaning: '[benda] bahu',
+		meaning: 'bahu',
 		loma: 'taktak',
 		lemesSorangan: 'taktak',
 		lemesBatur: 'taraju',
@@ -775,7 +785,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-dahi',
-		meaning: '[benda] dahi',
+		meaning: 'dahi',
 		loma: 'tarang',
 		lemesSorangan: 'tarang',
 		lemesBatur: 'taar',
@@ -789,7 +799,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-punggung',
-		meaning: '[benda] punggung',
+		meaning: 'punggung',
 		loma: 'tonggong',
 		lemesSorangan: 'tonggong',
 		lemesBatur: 'pungkur',
@@ -803,16 +813,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lutut',
-		meaning: '[benda] lutut',
+		meaning: 'lutut',
 		loma: 'tuur',
 		lemesSorangan: 'tuur',
-		lemesBatur: 'deku, tengku',
-		note: 'Wikipédia: deku. Mamikos: tengku. Sumber berbeda, perlu cek.',
+		lemesBatur: 'deku',
+		note: 'Mamikos memberi tengku; tidak ditemukan di sumber lain, perlu cek.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-mamikos-tubuh']
 	},
 	{
 		id: 'uu-o-penyakit',
-		meaning: '[benda] penyakit',
+		meaning: 'penyakit',
 		loma: 'kasakit, kanyeri',
 		lemesSorangan: 'kasakit, kanyeri',
 		lemesBatur: 'kasawat',
@@ -820,7 +830,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-air-mata',
-		meaning: '[benda] air mata',
+		meaning: 'air mata',
 		loma: 'cipanon',
 		lemesSorangan: 'cipanon',
 		lemesBatur: 'cisoca, ciséér',
@@ -828,7 +838,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-keringat',
-		meaning: '[benda] keringat',
+		meaning: 'keringat',
 		loma: 'késang',
 		lemesSorangan: 'késang, karinget',
 		lemesBatur: 'karinget',
@@ -836,7 +846,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-ludah',
-		meaning: '[benda] ludah',
+		meaning: 'ludah',
 		loma: 'ciduh',
 		lemesSorangan: 'ciduh',
 		lemesBatur: 'ludah',
@@ -844,7 +854,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-muntah',
-		meaning: '[benda] muntahan',
+		meaning: 'muntahan',
 		loma: 'utah',
 		lemesSorangan: 'utah',
 		lemesBatur: 'luga',
@@ -852,7 +862,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-air-seni',
-		meaning: '[benda] air seni',
+		meaning: 'air seni',
 		loma: 'cikiih',
 		lemesSorangan: 'cikahampangan',
 		lemesBatur: 'cikahampangan',
@@ -861,7 +871,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-ingus',
-		meaning: '[benda] ingus',
+		meaning: 'ingus',
 		loma: 'lého',
 		lemesSorangan: 'lého',
 		lemesBatur: 'umbel',
@@ -869,7 +879,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tinja',
-		meaning: '[benda] tinja, kotoran',
+		meaning: 'tinja, kotoran',
 		loma: 'tai',
 		lemesSorangan: 'kokotor',
 		lemesBatur: 'kokotor',
@@ -877,11 +887,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pakaian',
-		meaning: '[benda] pakaian, baju',
+		meaning: 'pakaian, baju',
 		loma: 'baju, pakéan',
 		lemesSorangan: 'baju, anggoan',
 		lemesBatur: 'raksukan, anggoan',
-		note: 'Contoh blog: "Bapa sasauran palay dipanggaleuhkeun raksukan" / "Abdi nyarios hoyong dipangmeserkeun anggoan" / "Kuring nyarita hayang dipangmeulikeun pakéan".',
+		note: 'Contoh blog: "Bapa sasauran palay dipanggaleuhkeun raksukan" / "Abdi nyarios hoyong dipangmésérkeun anggoan" / "Kuring nyarita hayang dipangmeulikeun pakéan". anggoan: Arifin dan blog menaruhnya untuk orang lain, husnuliistri memakainya untuk diri sendiri, Wikipédia tidak memuatnya. Aman: raksukan untuk orang lain, baju atau anggoan untuk diri sendiri.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -891,7 +901,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-celana',
-		meaning: '[benda] celana',
+		meaning: 'celana',
 		loma: 'calana',
 		lemesSorangan: 'calana',
 		lemesBatur: 'lancingan',
@@ -904,7 +914,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-gelang',
-		meaning: '[benda] gelang',
+		meaning: 'gelang',
 		loma: 'geulang',
 		lemesSorangan: 'geulang',
 		lemesBatur: 'pinggel',
@@ -912,7 +922,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kalung',
-		meaning: '[benda] kalung',
+		meaning: 'kalung',
 		loma: 'kongkorong',
 		lemesSorangan: 'kongkorong, kangkalung',
 		lemesBatur: 'kangkalung',
@@ -920,7 +930,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-payung',
-		meaning: '[benda] payung',
+		meaning: 'payung',
 		loma: 'payung',
 		lemesSorangan: 'payung',
 		lemesBatur: 'pajeng',
@@ -934,7 +944,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kain',
-		meaning: '[benda] kain panjang, sarung batik (samping)',
+		meaning: 'kain panjang, sarung batik (samping)',
 		loma: 'samping',
 		lemesSorangan: 'samping, sinjang',
 		lemesBatur: 'sinjang',
@@ -942,7 +952,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sisir',
-		meaning: '[benda] sisir',
+		meaning: 'sisir',
 		loma: 'sisir',
 		lemesSorangan: 'sisir, pamérés',
 		lemesBatur: 'pamérés',
@@ -950,16 +960,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-topi',
-		meaning: '[benda] topi',
+		meaning: 'topi',
 		loma: 'topi, dudukuy',
-		lemesSorangan: 'topi',
+		lemesSorangan: 'topi, dudukuy',
 		lemesBatur: 'tudung, langgukan',
-		note: 'Wikipédia hanya memberi topi / topi / tudung; langgukan dan dudukuy dari Arifin dan blog.',
+		note: 'Wikipédia hanya memberi topi / topi / tudung; langgukan dan dudukuy dari Arifin dan blog. dudukuy = caping atau topi anyaman (pengetahuan umum).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-bantal',
-		meaning: '[benda] bantal',
+		meaning: 'bantal',
 		loma: 'anggel',
 		lemesSorangan: 'anggel, bantal',
 		lemesBatur: 'bantal',
@@ -967,7 +977,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kakus',
-		meaning: '[benda] kakus, WC',
+		meaning: 'kakus, WC',
 		loma: 'ciling, pacilingan',
 		lemesSorangan: 'kakus',
 		lemesBatur: 'jamban',
@@ -976,16 +986,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kamar-mandi',
-		meaning: '[benda] kamar mandi',
+		meaning: 'kamar mandi',
 		loma: 'pancuran, kamar mandi',
-		lemesSorangan: 'jamban',
+		lemesSorangan: 'jamban, kamar mandi',
 		lemesBatur: 'jamban',
-		note: 'Pamekar IV: "Wa Jéjén nuju siram di jamban".',
+		note: 'Pamekar IV: "Wa Jéjén nuju siram di jamban" (orang lain), tetapi "Abdi badé ... di kamer mandi" (diri sendiri).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-arifin-2016', 'uu-os-pamekar-4']
 	},
 	{
 		id: 'uu-o-dapur',
-		meaning: '[benda] dapur',
+		meaning: 'dapur',
 		loma: 'dapur',
 		lemesSorangan: 'dapur',
 		lemesBatur: 'pawon',
@@ -993,7 +1003,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kamar-tidur',
-		meaning: '[benda] kamar tidur',
+		meaning: 'kamar tidur',
 		loma: 'enggon, kamar',
 		lemesSorangan: 'pamondokan',
 		lemesBatur: 'pangkuleman',
@@ -1002,7 +1012,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-nasi',
-		meaning: '[benda] nasi',
+		meaning: 'nasi',
 		loma: 'sangu, kéjo',
 		lemesSorangan: 'sangu',
 		lemesBatur: 'sangu',
@@ -1011,7 +1021,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-selimut',
-		meaning: '[benda] selimut',
+		meaning: 'selimut',
 		loma: 'simbut',
 		lemesSorangan: 'simbut',
 		lemesBatur: 'kampuh',
@@ -1019,7 +1029,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-batuk',
-		meaning: '[benda] batuk',
+		meaning: 'batuk',
 		loma: 'batuk',
 		lemesSorangan: 'batuk',
 		lemesBatur: 'gohgoy',
@@ -1028,7 +1038,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pegal',
-		meaning: '[sifat] pegal',
+		meaning: 'pegal',
 		loma: 'cangkeul',
 		lemesSorangan: 'cangkeul',
 		lemesBatur: 'pegel',
@@ -1036,7 +1046,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lapar',
-		meaning: '[sifat] lapar',
+		meaning: 'lapar',
 		loma: 'lapar',
 		lemesSorangan: 'lapar, hoyong neda',
 		lemesBatur: 'palay tuang',
@@ -1045,7 +1055,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-obat',
-		meaning: '[benda] obat',
+		meaning: 'obat',
 		loma: 'obat, ubar',
 		lemesSorangan: 'obat, ubar',
 		lemesBatur: 'landong',
@@ -1054,11 +1064,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-parah',
-		meaning: '[sifat] parah (sakit)',
+		meaning: 'parah (sakit)',
 		loma: 'parna',
 		lemesSorangan: 'répot',
 		lemesBatur: 'wales',
-		note: 'Pamekar IV: "Bu Guru teu damang wales di rumah sakit".',
+		note: 'répot di sini berarti parah (untuk sakit sendiri), bukan hanya repot; lihat entri repot. Pamekar IV: "Bu Guru teu damang wales di rumah sakit".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1068,7 +1078,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pusing',
-		meaning: '[sifat] pusing',
+		meaning: 'pusing',
 		loma: 'rieut',
 		lemesSorangan: 'rieut',
 		lemesBatur: 'puyeng',
@@ -1076,7 +1086,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pilek',
-		meaning: '[benda] pilek',
+		meaning: 'pilek',
 		loma: 'salésma',
 		lemesSorangan: 'salésma',
 		lemesBatur: 'pileg',
@@ -1084,7 +1094,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kenyang',
-		meaning: '[sifat] kenyang',
+		meaning: 'kenyang',
 		loma: 'seubeuh',
 		lemesSorangan: 'sesek, wareg',
 		lemesBatur: 'wareg',
@@ -1092,7 +1102,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mengantuk',
-		meaning: '[sifat] mengantuk',
+		meaning: 'mengantuk',
 		loma: 'tunduh',
 		lemesSorangan: 'tunduh',
 		lemesBatur: 'palay kulem',
@@ -1101,7 +1111,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-demam',
-		meaning: '[sifat] demam',
+		meaning: 'demam',
 		loma: 'muriang',
 		lemesSorangan: 'muriang',
 		lemesBatur: 'nyenyepan',
@@ -1109,16 +1119,21 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sembuh',
-		meaning: '[sifat] sembuh, pulih',
-		loma: 'waras',
-		lemesSorangan: 'cageur',
+		meaning: 'sembuh, pulih',
+		loma: 'waras, cageur',
+		lemesSorangan: 'pangéstu',
 		lemesBatur: 'damang',
-		note: 'Hanya di tabel Arifin dan blog. Lihat juga entri sehat di levels.',
-		sources: ['uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
+		note: 'Sumber berbeda: Arifin dan blog (baris waras) menaruh cageur di kolom diri sendiri; Wikipédia, Wikikamus, Mamikos 170 dan entri sehat menaruh cageur di loma, dengan pangéstu untuk diri sendiri.',
+		sources: [
+			'uu-os-sastrajingga-2012',
+			'uu-os-arifin-2016',
+			'uu-os-suwiki-tatakrama',
+			'uu-os-mamikos-170'
+		]
 	},
 	{
 		id: 'uu-o-marah',
-		meaning: '[sifat] marah',
+		meaning: 'marah',
 		loma: 'ambek',
 		lemesSorangan: 'ambek',
 		lemesBatur: 'bendu, wera',
@@ -1126,7 +1141,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-gembira',
-		meaning: '[sifat] gembira, senang',
+		meaning: 'gembira, senang',
 		loma: 'atoh, bungah, gumbira',
 		lemesSorangan: 'bingah',
 		lemesBatur: 'bingah',
@@ -1139,7 +1154,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-baik-hati',
-		meaning: '[sifat] baik hati',
+		meaning: 'baik hati',
 		loma: 'bageur',
 		lemesSorangan: 'bageur',
 		lemesBatur: 'saé manah',
@@ -1147,7 +1162,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-suka',
-		meaning: '[sifat] suka, gemar',
+		meaning: 'suka, gemar',
 		loma: 'beuki',
 		lemesSorangan: 'beuki, seneng',
 		lemesBatur: 'sedep',
@@ -1155,7 +1170,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bingung',
-		meaning: '[sifat] bingung',
+		meaning: 'bingung',
 		loma: 'bingung',
 		lemesSorangan: 'bingung',
 		lemesBatur: 'éwed',
@@ -1163,20 +1178,20 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bersedia',
-		meaning: '[modal] mau, bersedia (daék)',
-		loma: 'daék, purun',
+		meaning: 'mau, bersedia (daék)',
+		loma: 'daék',
 		lemesSorangan: 'daék, purun',
 		lemesBatur: 'kersa',
-		note: 'Beda dengan hayang (ingin). Lawannya embung / alim / teu kersa (lihat levels).',
+		note: 'Beda dengan hayang (ingin). Lawannya embung / alim / teu kersa (lihat levels). Tabel modalitas Wikipédia juga memuat baris purun / purun / kersa; tabel rasa haté dan blog menaruh purun hanya untuk diri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-malu',
-		meaning: '[sifat] malu',
+		meaning: 'malu',
 		loma: 'éra',
 		lemesSorangan: 'isin',
 		lemesBatur: 'lingsem',
-		note: 'Kats memberi pola yang sama: éra (umum), isin (sedeng, untuk diri sendiri), lingsem (lemes, untuk orang lain). Wikikamus (dari kamus Coolsma) mencatat ajrih sebagai "lemesna tina éra", juga dalam arti segan atau enggan; ajrih bukan lemes untuk sieun (takut) seperti yang kadang diduga.',
+		note: 'Kats memberi pola yang sama: éra (umum), isin (sedeng, untuk diri sendiri), lingsem (lemes, untuk orang lain). Wikikamus (dari Coolsma) mencatat ajrih sebagai "lemesna tina éra", dengan contoh ajrihing gawé = sieun ku gawé, kedul. Apakah ajrih juga dipakai sebagai lemes untuk sieun (takut) belum jelas dari sumber; perlu cek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1187,16 +1202,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-enak',
-		meaning: '[sifat] enak, nyaman',
+		meaning: 'enak, nyaman',
 		loma: 'ngeunah, genah',
-		lemesSorangan: 'raos',
+		lemesSorangan: 'raos, ngeunah',
 		lemesBatur: 'raos',
-		note: 'Tabel memberi genah menjadi raos / raos, tetapi ngeunah tetap ngeunah untuk diri sendiri dan raos untuk orang lain.',
+		note: 'Wikipédia: genah menjadi raos / raos; ngeunah tetap ngeunah untuk diri sendiri dan raos untuk orang lain.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-kasihan',
-		meaning: '[sifat] kasihan, iba',
+		meaning: 'kasihan, iba',
 		loma: 'karunya, watir, hawatir',
 		lemesSorangan: 'watir',
 		lemesBatur: 'hawatos',
@@ -1210,7 +1225,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-heran',
-		meaning: '[sifat] heran',
+		meaning: 'heran',
 		loma: 'hélok',
 		lemesSorangan: 'héran',
 		lemesBatur: 'hémeng',
@@ -1218,7 +1233,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-waswas',
-		meaning: '[sifat] takut, waswas',
+		meaning: 'takut, waswas',
 		loma: 'inggis, risi',
 		lemesSorangan: 'inggis, risi',
 		lemesBatur: 'rémpan',
@@ -1227,10 +1242,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-rasa',
-		meaning: '[benda] rasa, perasaan',
+		meaning: 'rasa, perasaan',
 		loma: 'rasa, rumasa',
 		lemesSorangan: 'raos, rumaos',
 		lemesBatur: 'raos, rumaos',
+		note: 'Bentuknya sama dengan kata kerja merasa.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1240,7 +1256,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-repot',
-		meaning: '[sifat] repot',
+		meaning: 'repot',
 		loma: 'ripuh',
 		lemesSorangan: 'ripuh, répot',
 		lemesBatur: 'répot',
@@ -1248,7 +1264,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-siap',
-		meaning: '[sifat] siap, sedia',
+		meaning: 'siap, sedia',
 		loma: 'sadia, sayaga',
 		lemesSorangan: 'sayagi, sayogi',
 		lemesBatur: 'sayagi, sayogi',
@@ -1263,7 +1279,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-khawatir',
-		meaning: '[sifat] khawatir',
+		meaning: 'khawatir',
 		loma: 'salempang, hariwang',
 		lemesSorangan: 'salempang',
 		lemesBatur: 'salempang, rejag manah',
@@ -1271,7 +1287,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sedih',
-		meaning: '[sifat] sedih',
+		meaning: 'sedih',
 		loma: 'sedih',
 		lemesSorangan: 'sedih',
 		lemesBatur: 'sedih, sungkawa',
@@ -1279,7 +1295,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tenang-hati',
-		meaning: '[sifat] senang, tenang hati',
+		meaning: 'senang, tenang hati',
 		loma: 'senang',
 		lemesSorangan: 'senang',
 		lemesBatur: 'raos manah',
@@ -1287,7 +1303,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-rindu',
-		meaning: '[sifat] rindu',
+		meaning: 'rindu',
 		loma: 'sono',
 		lemesSorangan: 'sono',
 		lemesBatur: 'honeng',
@@ -1295,7 +1311,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-berani',
-		meaning: '[sifat] berani',
+		meaning: 'berani',
 		loma: 'wani',
 		lemesSorangan: 'wantun',
 		lemesBatur: 'wantun',
@@ -1303,7 +1319,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sebelah',
-		meaning: '[keterangan] sebelah, belah (pihak)',
+		meaning: 'sebelah, belah (pihak)',
 		loma: 'beulah',
 		lemesSorangan: 'palih',
 		lemesBatur: 'palih',
@@ -1312,15 +1328,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-dekat',
-		meaning: '[sifat] dekat',
+		meaning: 'dekat',
 		loma: 'deukeut',
-		lemesSorangan: 'caket',
+		lemesSorangan: 'caket, deukeut',
 		lemesBatur: 'caket',
+		note: 'Sumber berbeda: Wikipédia memakai deukeut untuk diri sendiri dan caket hanya untuk orang lain; Arifin dan blog memakai caket untuk keduanya.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-di-samping',
-		meaning: '[keterangan] di samping',
+		meaning: 'di samping',
 		loma: 'gigireun',
 		lemesSorangan: 'gigireun',
 		lemesBatur: 'gédéngeun',
@@ -1328,7 +1345,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-depan',
-		meaning: '[keterangan] depan',
+		meaning: 'depan',
 		loma: 'hareup',
 		lemesSorangan: 'payun',
 		lemesBatur: 'payun',
@@ -1342,7 +1359,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-jauh',
-		meaning: '[sifat] jauh',
+		meaning: 'jauh',
 		loma: 'jauh',
 		lemesSorangan: 'tebih',
 		lemesBatur: 'tebih',
@@ -1350,7 +1367,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-dalam',
-		meaning: '[keterangan] dalam, di dalam',
+		meaning: 'dalam, di dalam',
 		loma: 'jero',
 		lemesSorangan: 'lebet',
 		lemesBatur: 'lebet',
@@ -1359,7 +1376,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kanan',
-		meaning: '[keterangan] kanan',
+		meaning: 'kanan',
 		loma: 'katuhu',
 		lemesSorangan: 'katuhu',
 		lemesBatur: 'tengen',
@@ -1368,7 +1385,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kiri',
-		meaning: '[keterangan] kiri',
+		meaning: 'kiri',
 		loma: 'kénca, kédé',
 		lemesSorangan: 'kénca',
 		lemesBatur: 'kiwa',
@@ -1382,7 +1399,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-belakang',
-		meaning: '[keterangan] belakang',
+		meaning: 'belakang',
 		loma: 'tukang',
 		lemesSorangan: 'pengker, pungkur',
 		lemesBatur: 'pengker, pungkur',
@@ -1390,7 +1407,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-dahulu',
-		meaning: '[keterangan] dahulu, dulu',
+		meaning: 'dahulu, dulu',
 		loma: 'baheula, baréto',
 		lemesSorangan: 'kapungkur, kapengker',
 		lemesBatur: 'kapungkur',
@@ -1403,7 +1420,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-siang',
-		meaning: '[benda] siang',
+		meaning: 'siang',
 		loma: 'beurang',
 		lemesSorangan: 'siang',
 		lemesBatur: 'siang',
@@ -1411,7 +1428,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bulan',
-		meaning: '[benda] bulan (hitungan waktu)',
+		meaning: 'bulan (hitungan waktu)',
 		loma: 'bulan',
 		lemesSorangan: 'sasih',
 		lemesBatur: 'sasih',
@@ -1426,7 +1443,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sore',
-		meaning: '[benda] sore',
+		meaning: 'sore',
 		loma: 'soré, burit',
 		lemesSorangan: 'sonten',
 		lemesBatur: 'sonten',
@@ -1434,18 +1451,18 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-cepat',
-		meaning: '[sifat] cepat, segera',
+		meaning: 'cepat, segera',
 		loma: 'gancang, téréh, geuwat',
-		lemesSorangan: 'énggal',
+		lemesSorangan: 'énggal, geuwat',
 		lemesBatur: 'énggal',
 		note: 'Wikipédia: geuwat tetap geuwat untuk diri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-lama',
-		meaning: '[sifat] lama',
+		meaning: 'lama',
 		loma: 'lila, heubeul, lawas',
-		lemesSorangan: 'lami',
+		lemesSorangan: 'lami, heubeul',
 		lemesBatur: 'lami',
 		note: 'Wikipédia: heubeul tetap heubeul untuk diri sendiri.',
 		sources: [
@@ -1457,7 +1474,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-besok',
-		meaning: '[keterangan] besok; pagi',
+		meaning: 'besok; pagi',
 		loma: 'isuk, isukan',
 		lemesSorangan: 'énjing',
 		lemesBatur: 'énjing',
@@ -1471,7 +1488,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-baru-saja',
-		meaning: '[keterangan] baru saja',
+		meaning: 'baru saja',
 		loma: 'kakara, karék',
 		lemesSorangan: 'nembé',
 		lemesBatur: 'nembé',
@@ -1484,7 +1501,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kadang',
-		meaning: '[keterangan] kadang-kadang',
+		meaning: 'kadang-kadang',
 		loma: 'kalan-kalan, sakapeung',
 		lemesSorangan: 'sawaktos-waktos',
 		lemesBatur: 'sawaktos-waktos',
@@ -1492,7 +1509,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-malam',
-		meaning: '[benda] malam',
+		meaning: 'malam',
 		loma: 'peuting, malem',
 		lemesSorangan: 'wengi',
 		lemesBatur: 'wengi',
@@ -1506,11 +1523,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hari',
-		meaning: '[benda] hari',
+		meaning: 'hari',
 		loma: 'poé',
 		lemesSorangan: 'dinten',
 		lemesBatur: 'dinten',
-		note: 'Mamikos 170: "dinten ieu" (halus) vs "ieu poé".',
+		note: '"dinten ieu" (halus) dan "poé ieu" (loma). Mamikos 170 menulis "ieu poé", urutan yang tidak lazim.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1520,7 +1537,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tahun',
-		meaning: '[benda] tahun',
+		meaning: 'tahun',
 		loma: 'taun',
 		lemesSorangan: 'taun, warsih',
 		lemesBatur: 'warsih',
@@ -1528,7 +1545,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-waktu',
-		meaning: '[benda] waktu',
+		meaning: 'waktu',
 		loma: 'waktu',
 		lemesSorangan: 'waktos',
 		lemesBatur: 'waktos',
@@ -1536,15 +1553,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-ketika',
-		meaning: '[sambung] ketika, saat',
+		meaning: 'ketika, saat',
 		loma: 'sabot, basa',
 		lemesSorangan: 'waktu, nalika, waktos',
 		lemesBatur: 'nalika, waktos',
+		note: 'Wikipédia menaruh waktu di kolom diri sendiri, padahal di entri waktu kata waktu adalah loma dan lemesnya waktos. Yang aman untuk lemes: nalika atau waktos.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
 		id: 'uu-o-sesudah',
-		meaning: '[sambung] sesudah',
+		meaning: 'sesudah',
 		loma: 'sanggeus, sabada',
 		lemesSorangan: 'saparantos',
 		lemesBatur: 'saparantos',
@@ -1552,7 +1570,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sebelum',
-		meaning: '[sambung] sebelum',
+		meaning: 'sebelum',
 		loma: 'méméh, saméméh',
 		lemesSorangan: 'sateuacan',
 		lemesBatur: 'sateuacan',
@@ -1561,7 +1579,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-habis',
-		meaning: '[sifat] habis',
+		meaning: 'habis',
 		loma: 'béak',
 		lemesSorangan: 'séép',
 		lemesBatur: 'séép',
@@ -1574,7 +1592,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-berat',
-		meaning: '[sifat] berat',
+		meaning: 'berat',
 		loma: 'beurat',
 		lemesSorangan: 'abot',
 		lemesBatur: 'abot',
@@ -1587,7 +1605,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-cukup',
-		meaning: '[sifat] cukup',
+		meaning: 'cukup',
 		loma: 'cukup, mahi',
 		lemesSorangan: 'cekap',
 		lemesBatur: 'cekap',
@@ -1595,7 +1613,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sedikit',
-		meaning: '[bilangan] sedikit',
+		meaning: 'sedikit',
 		loma: 'saeutik, saemét',
 		lemesSorangan: 'saeutik, sakedik',
 		lemesBatur: 'saeutik, sakedik',
@@ -1604,7 +1622,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-semua',
-		meaning: '[bilangan] semua, semua orang',
+		meaning: 'semua, semua orang',
 		loma: 'kabéh, kabéhanana, saréréa',
 		lemesSorangan: 'sadayana',
 		lemesBatur: 'sadayana',
@@ -1613,7 +1631,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-segala',
-		meaning: '[bilangan] segala, segala sesuatu',
+		meaning: 'segala, segala sesuatu',
 		loma: 'sagala, saniskara',
 		lemesSorangan: 'sagala, saniskanten',
 		lemesBatur: 'saniskanten',
@@ -1622,7 +1640,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kurang',
-		meaning: '[sifat] kurang',
+		meaning: 'kurang',
 		loma: 'kurang',
 		lemesSorangan: 'kirang',
 		lemesBatur: 'kirang',
@@ -1637,7 +1655,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lebih',
-		meaning: '[keterangan] lebih',
+		meaning: 'lebih',
 		loma: 'leuwih',
 		lemesSorangan: 'langkung',
 		lemesBatur: 'langkung',
@@ -1645,7 +1663,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hanya',
-		meaning: '[keterangan] hanya',
+		meaning: 'hanya',
 		loma: 'ngan',
 		lemesSorangan: 'mung',
 		lemesBatur: 'mung',
@@ -1653,7 +1671,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-separuh',
-		meaning: '[bilangan] separuh, sebagian',
+		meaning: 'separuh, sebagian',
 		loma: 'paro, saparo, sawaréh',
 		lemesSorangan: 'sapalih',
 		lemesBatur: 'sapalih',
@@ -1661,7 +1679,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sama',
-		meaning: '[sifat] sama',
+		meaning: 'sama',
 		loma: 'sarua',
 		lemesSorangan: 'sami, sarupi',
 		lemesBatur: 'sami, sarupi',
@@ -1669,7 +1687,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-salah-satu',
-		meaning: '[bilangan] salah satu, salah seorang',
+		meaning: 'salah satu, salah seorang',
 		loma: 'salah saurang',
 		lemesSorangan: 'salah sawios',
 		lemesBatur: 'salah sawios',
@@ -1677,7 +1695,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pirang-pirang',
-		meaning: '[bilangan] banyak sekali, berapa-berapa',
+		meaning: 'banyak sekali, berpuluh-puluh',
 		loma: 'pirang-pirang',
 		lemesSorangan: 'pinten-pinten',
 		lemesBatur: 'pinten-pinten',
@@ -1686,7 +1704,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bagus',
-		meaning: '[sifat] bagus, baik',
+		meaning: 'bagus, baik',
 		loma: 'alus, hadé',
 		lemesSorangan: 'saé',
 		lemesBatur: 'saé',
@@ -1699,15 +1717,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-baru',
-		meaning: '[sifat] baru',
+		meaning: 'baru',
 		loma: 'anyar',
 		lemesSorangan: 'weuteuh',
 		lemesBatur: 'weuteuh',
+		note: 'Wikipédia memberi weuteuh. Dalam ungkapan seperti Taun Énggal dipakai énggal (pengetahuan umum, perlu cek).',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
 		id: 'uu-o-hati-hati',
-		meaning: '[keterangan] hati-hati',
+		meaning: 'hati-hati',
 		loma: 'ati-ati, kadé',
 		lemesSorangan: 'ati-ati',
 		lemesBatur: 'atos-atos',
@@ -1715,7 +1734,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mudah',
-		meaning: '[sifat] mudah',
+		meaning: 'mudah',
 		loma: 'babari, gampang',
 		lemesSorangan: 'gampil',
 		lemesBatur: 'gampil',
@@ -1730,7 +1749,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-beda',
-		meaning: '[sifat] beda',
+		meaning: 'beda',
 		loma: 'béda',
 		lemesSorangan: 'bénten',
 		lemesBatur: 'bénten',
@@ -1738,7 +1757,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kalah',
-		meaning: '[sifat] kalah',
+		meaning: 'kalah',
 		loma: 'éléh',
 		lemesSorangan: 'éléh',
 		lemesBatur: 'kawon',
@@ -1746,7 +1765,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-rajin',
-		meaning: '[sifat] rajin',
+		meaning: 'rajin',
 		loma: 'getol',
 		lemesSorangan: 'getol',
 		lemesBatur: 'kersaan',
@@ -1754,7 +1773,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-jelek',
-		meaning: '[sifat] jelek, buruk',
+		meaning: 'jelek, buruk',
 		loma: 'goréng, joré',
 		lemesSorangan: 'goréng',
 		lemesBatur: 'awon',
@@ -1762,7 +1781,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hidup',
-		meaning: '[sifat] hidup',
+		meaning: 'hidup',
 		loma: 'hirup',
 		lemesSorangan: 'hirup',
 		lemesBatur: 'jumeneng',
@@ -1770,7 +1789,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sangat',
-		meaning: '[keterangan] sangat',
+		meaning: 'sangat',
 		loma: 'kacida',
 		lemesSorangan: 'kalintang',
 		lemesBatur: 'kalintang',
@@ -1784,7 +1803,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kuat',
-		meaning: '[sifat] kuat, mampu',
+		meaning: 'kuat, mampu',
 		loma: 'kuat, duga',
 		lemesSorangan: 'kiat, kaduga',
 		lemesBatur: 'kiat',
@@ -1797,7 +1816,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hilang',
-		meaning: '[sifat] hilang',
+		meaning: 'hilang',
 		loma: 'leungit',
 		lemesSorangan: 'leungit',
 		lemesBatur: 'ical',
@@ -1811,7 +1830,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tidak-begitu',
-		meaning: '[keterangan] tidak begitu, tidak terlalu',
+		meaning: 'tidak begitu, tidak terlalu',
 		loma: 'teu pati',
 		lemesSorangan: 'teu patos',
 		lemesBatur: 'teu patos',
@@ -1819,7 +1838,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-perlu',
-		meaning: '[modal] perlu, butuh',
+		meaning: 'perlu, butuh',
 		loma: 'perlu, butuh',
 		lemesSorangan: 'perlu',
 		lemesBatur: 'peryogi',
@@ -1827,7 +1846,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-salah',
-		meaning: '[sifat] salah',
+		meaning: 'salah',
 		loma: 'salah',
 		lemesSorangan: 'lepat',
 		lemesBatur: 'lepat',
@@ -1841,7 +1860,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-selamat',
-		meaning: '[sifat] selamat',
+		meaning: 'selamat',
 		loma: 'salamet',
 		lemesSorangan: 'salamet',
 		lemesBatur: 'wilujeng',
@@ -1856,10 +1875,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sisa',
-		meaning: '[benda] sisa',
+		meaning: 'sisa',
 		loma: 'sésa, kari',
 		lemesSorangan: 'kantun',
 		lemesBatur: 'kantun',
+		note: 'Bentuk lemesnya sama dengan entri tertinggal (kari / kantun).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1869,7 +1889,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-miskin',
-		meaning: '[sifat] miskin',
+		meaning: 'miskin',
 		loma: 'malarat, miskin',
 		lemesSorangan: 'jalmi teu gaduh',
 		lemesBatur: 'teu kagungan nanaon',
@@ -1878,7 +1898,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-uang',
-		meaning: '[benda] uang',
+		meaning: 'uang',
 		loma: 'duit',
 		lemesSorangan: 'artos',
 		lemesBatur: 'artos',
@@ -1893,16 +1913,21 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-harga',
-		meaning: '[benda] harga',
+		meaning: 'harga',
 		loma: 'harga',
 		lemesSorangan: 'harga',
 		lemesBatur: 'pangaos',
 		note: 'Mamikos memakai "Sabaraha hargana?" (loma).',
-		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
+		sources: [
+			'uu-os-suwiki-tatakrama',
+			'uu-os-sastrajingga-2012',
+			'uu-os-arifin-2016',
+			'uu-os-mamikos-tubuh'
+		]
 	},
 	{
 		id: 'uu-o-utang',
-		meaning: '[benda] utang',
+		meaning: 'utang',
 		loma: 'hutang',
 		lemesSorangan: 'hutang',
 		lemesBatur: 'sambetan',
@@ -1910,7 +1935,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kabar',
-		meaning: '[benda] kabar, berita',
+		meaning: 'kabar, berita',
 		loma: 'béja, warta, iber',
 		lemesSorangan: 'wartos',
 		lemesBatur: 'wartos',
@@ -1924,7 +1949,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-arti',
-		meaning: '[benda] arti',
+		meaning: 'arti',
 		loma: 'harti',
 		lemesSorangan: 'harti, hartos',
 		lemesBatur: 'hartos',
@@ -1938,7 +1963,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-nasihat',
-		meaning: '[benda] nasihat',
+		meaning: 'nasihat',
 		loma: 'naséhat, papatah',
 		lemesSorangan: 'naséhat, papatah',
 		lemesBatur: 'piwuruk, piwejang',
@@ -1946,7 +1971,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mimpi',
-		meaning: '[benda] mimpi',
+		meaning: 'mimpi',
 		loma: 'impi',
 		lemesSorangan: 'impén',
 		lemesBatur: 'impén',
@@ -1954,7 +1979,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-surat',
-		meaning: '[benda] surat',
+		meaning: 'surat',
 		loma: 'surat',
 		lemesSorangan: 'serat',
 		lemesBatur: 'serat, tetesan',
@@ -1962,7 +1987,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-maksud',
-		meaning: '[benda] maksud',
+		meaning: 'maksud',
 		loma: 'maksud',
 		lemesSorangan: 'maksad',
 		lemesBatur: 'maksad',
@@ -1970,7 +1995,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-pikiran',
-		meaning: '[benda] pikiran',
+		meaning: 'pikiran',
 		loma: 'pikir',
 		lemesSorangan: 'pikir',
 		lemesBatur: 'manah',
@@ -1978,7 +2003,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-makam',
-		meaning: '[benda] makam',
+		meaning: 'makam',
 		loma: 'astana',
 		lemesSorangan: 'pasaréan',
 		lemesBatur: 'pajaratan, makam',
@@ -1986,7 +2011,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-hal',
-		meaning: '[benda] hal, perkara',
+		meaning: 'hal, perkara',
 		loma: 'hal, perkara',
 		lemesSorangan: 'perkawis',
 		lemesBatur: 'perkawis',
@@ -1999,40 +2024,24 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-izin',
-		meaning: '[benda] izin',
+		meaning: 'izin',
 		loma: 'idin',
 		lemesSorangan: 'widi',
 		lemesBatur: 'widi',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
-		id: 'uu-o-salat',
-		meaning: '[benda] salat',
-		loma: 'salat, solat',
-		lemesSorangan: 'sambéang',
-		lemesBatur: 'netepan',
-		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
-	},
-	{
-		id: 'uu-o-puasa',
-		meaning: '[benda] puasa',
-		loma: 'puasa',
-		lemesSorangan: 'puasa',
-		lemesBatur: 'saum',
-		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
-	},
-	{
 		id: 'uu-o-lebaran',
-		meaning: '[benda] Lebaran',
+		meaning: 'Lebaran',
 		loma: 'lebaran',
 		lemesSorangan: 'boboran siam',
 		lemesBatur: 'boboran siam',
-		note: 'Bulan puasa: bulan puasa menjadi sasih siam.',
+		note: 'Bulan puasa dalam lemes: sasih siam (Wikipédia).',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
 		id: 'uu-o-jarang',
-		meaning: '[keterangan] jarang',
+		meaning: 'jarang',
 		loma: 'arang, langka, carang',
 		lemesSorangan: 'awis, awis-awis',
 		lemesBatur: 'awis, awis-awis',
@@ -2041,7 +2050,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-boleh',
-		meaning: '[modal] boleh, dapat',
+		meaning: 'boleh, dapat',
 		loma: 'beunang',
 		lemesSorangan: 'kénging',
 		lemesBatur: 'kénging',
@@ -2050,15 +2059,16 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-mungkin',
-		meaning: '[modal] mungkin, bisa jadi',
+		meaning: 'mungkin, bisa jadi (ada kemungkinan)',
 		loma: 'boa, palangsiang, bisa jadi',
 		lemesSorangan: 'tiasa jadi',
 		lemesBatur: 'tiasa jadi',
+		note: 'Untuk dugaan ("barangkali") lihat entri meureun / panginten.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-pernah',
-		meaning: '[modal] pernah',
+		meaning: 'pernah',
 		loma: 'kungsi',
 		lemesSorangan: 'kantos',
 		lemesBatur: 'kantos',
@@ -2071,7 +2081,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-semoga',
-		meaning: '[modal] semoga',
+		meaning: 'semoga',
 		loma: 'muga, mangka, sing',
 		lemesSorangan: 'mugi',
 		lemesBatur: 'mugi',
@@ -2080,24 +2090,30 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-barangkali',
-		meaning: '[modal] barangkali, mungkin',
+		meaning: 'barangkali, kiranya (dugaan)',
 		loma: 'meureun',
 		lemesSorangan: 'panginten',
 		lemesBatur: 'panginten',
+		note: 'Untuk "bisa jadi" lihat entri boa / tiasa jadi.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
 		id: 'uu-o-kira',
-		meaning: '[keterangan] kira, kira-kira',
+		meaning: 'kira, kira-kira',
 		loma: 'kira, kira-kira',
 		lemesSorangan: 'kinten, kinten-kinten',
 		lemesBatur: 'kinten, kinten-kinten',
-		note: 'Kats: kira menjadi kinten ("kira, duga"). Wikikamus: kinten = kira, basa hormat, dengan contoh "Kinten-kinten naon waé anu badé dicandak ku anjeun?" dan "Abdi kinten anjeunna teu cios dongkap" (saya kira beliau tidak jadi datang). Bentuk ulang kira-kira di kolom loma adalah kesimpulan dari pola itu (asumsi). Kats juga memberi watara menjadi watawis.',
-		sources: ['uu-os-kats-1982', 'uu-os-wikikamus-kinten']
+		note: 'Mamikos 170: kinten-kinten = kira-kira (lemes). Wikipédia: kira, ngira menjadi nginten (kata kerja "mengira") untuk diri sendiri dan orang lain. Kats: kira menjadi kinten. Contoh Wikikamus: "Kinten-kinten naon waé anu badé dicandak ku anjeun?" dan "Abdi kinten anjeunna teu cios dongkap" (saya kira beliau tidak jadi datang; menurut tabel kata, untuk anjeunna lebih tepat sumping). Kats juga memberi watara menjadi watawis.',
+		sources: [
+			'uu-os-kats-1982',
+			'uu-os-wikikamus-kinten',
+			'uu-os-mamikos-170',
+			'uu-os-suwiki-tatakrama'
+		]
 	},
 	{
 		id: 'uu-o-sering',
-		meaning: '[keterangan] sering',
+		meaning: 'sering',
 		loma: 'mindeng, remen',
 		lemesSorangan: 'sering',
 		lemesBatur: 'sering',
@@ -2105,7 +2121,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tentu',
-		meaning: '[modal] tentu, pasti',
+		meaning: 'tentu, pasti',
 		loma: 'pasti, tangtu, puguh',
 		lemesSorangan: 'tangtos',
 		lemesBatur: 'tangtos, kantenan',
@@ -2118,7 +2134,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sanggup',
-		meaning: '[modal] sanggup',
+		meaning: 'sanggup',
 		loma: 'sanggup',
 		lemesSorangan: 'sanggem',
 		lemesBatur: 'sanggem',
@@ -2126,11 +2142,11 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-jangan',
-		meaning: '[modal] jangan',
+		meaning: 'jangan',
 		loma: 'ulah, entong, tong',
 		lemesSorangan: 'teu kénging',
 		lemesBatur: 'teu kénging',
-		note: 'tong dipakai sehari-hari ("Tong hilap nya" di Mamikos).',
+		note: 'tong dipakai sehari-hari ("Tong hilap nya" di Mamikos; campuran: tong loma, hilap lemes).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2140,7 +2156,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-supaya',
-		meaning: '[sambung] supaya',
+		meaning: 'supaya',
 		loma: 'ambéh, supaya, sangkan',
 		lemesSorangan: 'supados',
 		lemesBatur: 'supados',
@@ -2153,7 +2169,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-atau',
-		meaning: '[sambung] atau',
+		meaning: 'atau',
 		loma: 'atawa',
 		lemesSorangan: 'atanapi',
 		lemesBatur: 'atanapi',
@@ -2166,7 +2182,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kalau-kalau',
-		meaning: '[sambung] kalau-kalau, takut nanti',
+		meaning: 'kalau-kalau, takut nanti',
 		loma: 'bisi',
 		lemesSorangan: 'bilih',
 		lemesBatur: 'bilih',
@@ -2174,7 +2190,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sebab',
-		meaning: '[sambung] sebab, karena',
+		meaning: 'sebab, karena',
 		loma: 'lantaran, sabab, alatan, pédah',
 		lemesSorangan: 'jalaran, sabab, ku margi',
 		lemesBatur: 'margi, ku margi, réhing',
@@ -2188,7 +2204,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kecuali',
-		meaning: '[sambung] kecuali',
+		meaning: 'kecuali',
 		loma: 'iwal, kajaba, jaba',
 		lemesSorangan: 'anging, kajaba',
 		lemesBatur: 'anging, kajabi',
@@ -2202,7 +2218,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-biarlah',
-		meaning: '[sambung] biarlah, tidak apa-apa',
+		meaning: 'biarlah, tidak apa-apa',
 		loma: 'kajeun, keun baé',
 		lemesSorangan: 'sawios',
 		lemesBatur: 'sawios',
@@ -2211,7 +2227,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-seperti',
-		meaning: '[sambung] seperti',
+		meaning: 'seperti',
 		loma: 'kawas, saperti, jiga, sabangun',
 		lemesSorangan: 'jiga, sapertos',
 		lemesBatur: 'sapertos, sakarupi',
@@ -2224,7 +2240,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kalau',
-		meaning: '[sambung] kalau, jika',
+		meaning: 'kalau, jika',
 		loma: 'lamun, upama',
 		lemesSorangan: 'upami',
 		lemesBatur: 'upami',
@@ -2237,7 +2253,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lebih-baik',
-		meaning: '[sambung] lebih baik',
+		meaning: 'lebih baik',
 		loma: 'mending, leuwih hadé',
 		lemesSorangan: 'langkung saé',
 		lemesBatur: 'langkung saé',
@@ -2245,7 +2261,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-walaupun',
-		meaning: '[sambung] walaupun',
+		meaning: 'walaupun',
 		loma: 'najan, sanajan, parandéné',
 		lemesSorangan: 'sanaos',
 		lemesBatur: 'sanaos',
@@ -2253,7 +2269,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-sampai',
-		meaning: '[sambung] sampai',
+		meaning: 'sampai',
 		loma: 'nepi ka, semet',
 		lemesSorangan: 'dugi ka',
 		lemesBatur: 'dugi ka',
@@ -2261,7 +2277,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-siapa-tahu',
-		meaning: '[sambung] siapa tahu, kiranya',
+		meaning: 'siapa tahu, kiranya',
 		loma: 'sugan, manawa',
 		lemesSorangan: 'manawi',
 		lemesBatur: 'manawi',
@@ -2275,7 +2291,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tetapi',
-		meaning: '[sambung] tetapi',
+		meaning: 'tetapi',
 		loma: 'tapi',
 		lemesSorangan: 'nanging',
 		lemesBatur: 'nanging',
@@ -2283,7 +2299,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lalu',
-		meaning: '[sambung] lalu, terus',
+		meaning: 'lalu, terus',
 		loma: 'terus, tuluy, laju',
 		lemesSorangan: 'teras, lajeng',
 		lemesBatur: 'teras, lajeng',
@@ -2291,7 +2307,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bahwa',
-		meaning: '[sambung] bahwa',
+		meaning: 'bahwa',
 		loma: 'yén',
 		lemesSorangan: 'wiréh, réh',
 		lemesBatur: 'wiréh, réh',
@@ -2299,7 +2315,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-untuk',
-		meaning: '[depan] untuk',
+		meaning: 'untuk',
 		loma: 'keur, pikeun, ajang',
 		lemesSorangan: 'kanggo',
 		lemesBatur: 'kanggo, haturan',
@@ -2308,7 +2324,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-adapun',
-		meaning: '[sambung] adapun, kalau (pembuka topik atau pertanyaan)',
+		meaning: 'adapun, kalau (pembuka topik atau pertanyaan)',
 		loma: 'ari',
 		lemesSorangan: 'dupi',
 		lemesBatur: 'dupi',
@@ -2322,7 +2338,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-tambah',
-		meaning: '[keterangan] tambah, lagi',
+		meaning: 'tambah, lagi',
 		loma: 'tambah, émboh',
 		lemesSorangan: 'tambih',
 		lemesBatur: 'tambih, wuwuh',
@@ -2330,7 +2346,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-lain',
-		meaning: '[sifat] lain, yang lain',
+		meaning: 'lain, yang lain',
 		loma: 'séjén',
 		lemesSorangan: 'séjén, sanés',
 		lemesBatur: 'sanés',
@@ -2339,7 +2355,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-apa',
-		meaning: '[tanya] apa',
+		meaning: 'apa',
 		loma: 'naon',
 		lemesSorangan: 'naon',
 		lemesBatur: 'naon',
@@ -2348,7 +2364,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-siapa',
-		meaning: '[tanya] siapa',
+		meaning: 'siapa',
 		loma: 'saha',
 		lemesSorangan: 'saha',
 		lemesBatur: 'saha',
@@ -2357,7 +2373,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-bagaimana',
-		meaning: '[tanya] bagaimana',
+		meaning: 'bagaimana',
 		loma: 'kumaha',
 		lemesSorangan: 'kumaha',
 		lemesBatur: 'kumaha',
@@ -2366,7 +2382,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-ke-mana',
-		meaning: '[tanya] ke mana, di mana, dari mana',
+		meaning: 'ke mana, di mana, dari mana',
 		loma: 'ka mana, di mana, ti mana',
 		lemesSorangan: 'ka mana, di mana, ti mana',
 		lemesBatur: 'ka mana, di mana, ti mana',
@@ -2375,7 +2391,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-kapan',
-		meaning: '[tanya] kapan',
+		meaning: 'kapan',
 		loma: 'iraha',
 		lemesSorangan: 'iraha',
 		lemesBatur: 'iraha',
@@ -2384,7 +2400,7 @@ export const uuOtherLevels: LevelEntry[] = [
 	},
 	{
 		id: 'uu-o-berapa',
-		meaning: '[tanya] berapa',
+		meaning: 'berapa',
 		loma: 'sabaraha',
 		lemesSorangan: 'sabaraha',
 		lemesBatur: 'sabaraha',
