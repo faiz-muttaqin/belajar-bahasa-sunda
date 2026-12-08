@@ -50,7 +50,7 @@
 		{video.channel} · {video.duration} · {video.format}
 	</p>
 	<ul class="flex flex-wrap gap-2 text-xs font-semibold" aria-label="Keterangan video">
-		<li><TinjauBadge /></li>
+		{#if video.review.status === 'belum-ditinjau'}<li><TinjauBadge /></li>{/if}
 		<li class="rounded-full border px-2.5 py-0.5">{TINGKAT_LABELS[video.tingkat]}</li>
 		<li class="rounded-full border px-2.5 py-0.5">
 			Ragam: {RAGAM_LABELS[video.ragam]}{video.ragam === 'belum-dicek' ? '' : ' (dugaan)'}
@@ -58,6 +58,7 @@
 		<li class="rounded-full border px-2.5 py-0.5">{TEKS_LABELS[video.hasText]}</li>
 	</ul>
 	<Catatan teks={video.note} />
+	{#if video.review.catatan}<Catatan label="Tinjauan" teks={video.review.catatan} />{/if}
 
 	<div class="flex flex-wrap gap-3">
 		<a
@@ -78,13 +79,6 @@
 			</button>
 		{/if}
 	</div>
-
-	{#if siap && !main}
-		<p class="text-xs text-pretty text-muted-foreground">
-			Tombol ini memuat pemutar dari youtube-nocookie.com. YouTube dan Google menerima data
-			perangkatmu sejak video diputar. Sebelum itu situs ini tidak menghubungi YouTube.
-		</p>
-	{/if}
 
 	{#if main}
 		<iframe

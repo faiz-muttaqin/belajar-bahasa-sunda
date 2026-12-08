@@ -5,7 +5,7 @@
  * spaces (double or trailing); never retype or tidy them. `scripts/cek-video.ts` compares them.
  * Nobody has watched these videos yet: every entry is `belum-ditinjau`, and `ragam`, `tingkat`,
  * `hasText` and `isi` are guesses from the title, channel and duration. The user watches them
- * later and says which to keep or drop.
+ * later and says which to keep or drop; record that in `TINJAUAN`, not in the data below.
  *
  * Privacy: the site never loads anything from YouTube on its own. A video is a plain link until
  * the reader presses "Putar di sini" (see `VideoKartu.svelte`).
@@ -86,8 +86,27 @@ export const TEKS_LABELS: Record<AdaTeks, string> = {
 	'belum-dicek': 'Teks belum dicek'
 };
 
-/** Review state. Only `belum-ditinjau` exists until the user has watched the videos. */
-export type Tinjauan = 'belum-ditinjau';
+/**
+ * Review state. `belum-ditinjau`: nobody has watched it (shown with that label). `dipakai`: the
+ * user watched it and keeps it (label gone). `dibuang`: the user dropped it (shown nowhere).
+ */
+export type StatusTinjauan = 'belum-ditinjau' | 'dipakai' | 'dibuang';
+
+/** The user's verdict on one video; see `TINJAUAN`. */
+export type Tinjauan = {
+	status: Exclude<StatusTinjauan, 'belum-ditinjau'>;
+	/** What the user said, for example "ucapan jelas, tempo pas". */
+	catatan?: string;
+	/** Date of the verdict, `YYYY-MM-DD`. */
+	tanggal: string;
+};
+
+/** A video with its review state filled in. */
+export type VideoTinjau = {
+	status: StatusTinjauan;
+	catatan?: string;
+	tanggal?: string;
+};
 
 /**
  * Lesson codes: `D01` to `D22` for the basic path; `S`, `M`, `A` for the SD, SMP and SMA stages
@@ -126,7 +145,8 @@ export type Video = {
 	note: string;
 	/** Date the oEmbed check passed, `YYYY-MM-DD`. */
 	checkedOn: string;
-	review: Tinjauan;
+	/** Filled in from `TINJAUAN`; `belum-ditinjau` when the user has not given a verdict. */
+	review: VideoTinjau;
 	/** Start and end of the chosen cut, in seconds. */
 	startSeconds?: number;
 	endSeconds?: number;
@@ -142,7 +162,8 @@ export type Kanal = {
 
 const CEK = '2026-12-08';
 
-export const videos: Video[] = [
+/** Researched data only. Never put a verdict here; use `TINJAUAN`. */
+const daftarMentah: Omit<Video, 'review'>[] = [
 	{
 		kode: 'V01',
 		id: 'ZhQN2HyADnk',
@@ -157,8 +178,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D01', 'D03'],
 		note: 'Judul menjanjikan percakapan sehari-hari; kanal sama punya versi 1 jam dan 20 menit.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V02',
@@ -174,8 +194,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: [],
 		note: 'Satu jam: pakai sebagai bank bahan, jangan ditonton sekali duduk. Cari bab yang sesuai pelajaran.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V03',
@@ -191,8 +210,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D01'],
 		note: 'Hasil pencarian menyebut frasa ini lazim dipakai anak muda; ragam kemungkinan loma.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V04',
@@ -208,8 +226,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D01'],
 		note: 'Seri bernomor (#1); daftar kalimat, cocok untuk menirukan satu kalimat sekali.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V05',
@@ -225,8 +242,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D04'],
 		note: 'Topiknya mah, atuh, téa, téh: sama dengan inti D04.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V06',
@@ -242,8 +258,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D02'],
 		note: 'Cocok untuk membangun rasa arah hormat kata ganti.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V07',
@@ -259,8 +274,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D02'],
 		note: 'Pembanding untuk video di atas; bandingkan apakah penjelasannya sejalan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V08',
@@ -276,8 +290,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D03'],
 		note: 'Judul: wawanohan basa Sunda; cocok dengan kata tanya dan perkenalan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V09',
@@ -293,8 +306,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D06'],
 		note: 'Percakapan membeli; cocok dengan harga dan pasar.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V10',
@@ -310,8 +322,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D06', 'D13'],
 		note: 'Judul menyebut situasi warung; pendek, mudah ditiru.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V11',
@@ -327,8 +338,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D12'],
 		note: 'Situasi bertamu sama dengan dialog `bertamu` di D12.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V12',
@@ -344,8 +354,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D01', 'D20'],
 		note: 'Ucapan Lebaran; berguna sebelum silaturahmi keluarga.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V13',
@@ -361,8 +370,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D15'],
 		note: 'Tanggapan emosi dan seruan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V14',
@@ -378,8 +386,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D08', 'D22'],
 		note: 'Seri bernomor (#6); contoh kalimat lemes untuk dituruti sebagai pola.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V15',
@@ -396,8 +403,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D08', 'D22'],
 		note: 'Judul menyebut paguneman: peluang melihat loma dan lemes dalam dialog.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V16',
@@ -414,8 +420,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D02', 'D22'],
 		note: 'Sama dengan pembagian ragam yang dipakai di situs.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V17',
@@ -431,8 +436,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D22'],
 		note: 'Cukup panjang; pakai untuk mengenali beda kasar, loma dan lemes.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V18',
@@ -448,8 +452,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D19'],
 		note: 'Tugas sekolah: dialog telepon, mungkin dibacakan murid.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V19',
@@ -465,8 +468,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D19'],
 		note: 'Sangat pendek; cocok untuk tiru satu kali.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V20',
@@ -482,8 +484,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D20'],
 		note: 'Judul menyebut basa Sunda dan Budi Dalton, tokoh budaya Sunda. Panjang dan cepat: dengar dengan sengaja, per potongan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V21',
@@ -499,8 +500,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D04'],
 		note: 'Judul: belajar ngomong Sunda; penutur Sunda mengajar orang luar. Sifat hiburan; kebenaran perlu dicek.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V22',
@@ -517,8 +517,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D17', 'D18'],
 		note: 'Kanal nasional; kualitas bahasa Sunda perlu dinilai user.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V23',
@@ -534,8 +533,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D07', 'D08'],
 		note: 'Judul: keluarga berbahasa Sunda di rumah: dekat dengan tujuan percakapan keluarga.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V24',
@@ -551,8 +549,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D20'],
 		note: 'Judul menyebut persiapan pulang kampung; sesuai dengan silaturahmi.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V25',
@@ -568,8 +565,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D04'],
 		note: 'Hiburan, bukan pelajaran. Berguna mengenali intonasi dan partikel.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V26',
@@ -585,8 +581,7 @@ export const videos: Video[] = [
 		hasText: 'indonesia',
 		lessons: ['D12'],
 		note: 'Judul menyebut subtitle Indonesia: calon terbaik untuk dengar dengan teks.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V27',
@@ -603,8 +598,7 @@ export const videos: Video[] = [
 		hasText: 'indonesia',
 		lessons: ['D15', 'D21'],
 		note: 'Ragam pedalangan, bukan sehari-hari. Berguna untuk irama, humor dan babasan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V28',
@@ -620,8 +614,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D07', 'D15'],
 		note: 'Situasi rumah tangga: nada keluarga. Mungkin tanpa teks.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V29',
@@ -637,8 +630,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D15'],
 		note: 'Komedi percakapan dua tokoh; mungkin tanpa teks.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V30',
@@ -654,8 +646,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D12'],
 		note: 'Judul menyebut penghargaan dari Balai Bahasa: indikasi kualitas bahasa, tetap perlu ditonton.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V31',
@@ -671,8 +662,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['S', 'M'],
 		note: 'Tuturan dongéng, satu penutur. Cocok untuk telinga, bukan percakapan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V32',
@@ -688,8 +678,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['M'],
 		note: 'Unggah resmi Balai Bahasa; pembawaan lomba biasanya jelas.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V33',
@@ -706,8 +695,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D12', 'M'],
 		note: 'Pembahasan paguneman; ada contoh dialog menurut judul.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V34',
@@ -724,8 +712,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['M'],
 		note: 'Kanal dinas pendidikan; dialek Karawang mungkin berbeda dari Priangan.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V35',
@@ -741,8 +728,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D06'],
 		note: 'Dialog menawar; tepat untuk pelajaran harga.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V36',
@@ -758,8 +744,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['A'],
 		note: 'Tugas siswa: kualitas ucapan tidak pasti.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V37',
@@ -776,8 +761,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D14'],
 		note: 'Animasi pendek berdialog; sakit sesuai D14.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V38',
@@ -793,8 +777,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['D07', 'S'],
 		note: 'Sangat pendek; ucapan kosakata keluarga.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V39',
@@ -810,8 +793,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['S'],
 		note: 'Judul: dialog kelas III; baru diunggah.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V40',
@@ -828,8 +810,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['A'],
 		note: 'Judul Kalawarta kemungkinan buletin berbahasa Sunda dari TVRI Jawa Barat; belum dipastikan seluruhnya bahasa Sunda. Ragam lemes resmi.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	},
 	{
 		kode: 'V41',
@@ -845,8 +826,7 @@ export const videos: Video[] = [
 		hasText: 'belum-dicek',
 		lessons: ['A'],
 		note: 'Contoh dari bahasasunda.id untuk lomba; ragam resmi.',
-		checkedOn: CEK,
-		review: 'belum-ditinjau'
+		checkedOn: CEK
 	}
 ];
 
@@ -912,6 +892,38 @@ export const PETA_PELAJARAN: Record<KodePelajaran, string[]> = {
 	M: ['V33', 'V34', 'V32', 'V31'],
 	A: ['V36', 'V40', 'V41']
 };
+
+/**
+ * The user's verdicts, the one place to edit after watching. Key is the video code, for example:
+ *
+ *   V03: { status: 'dipakai', catatan: 'ucapan jelas', tanggal: '2026-12-20' },
+ *   V25: { status: 'dibuang', catatan: 'terlalu cepat', tanggal: '2026-12-20' }
+ *
+ * `dipakai` drops the "Belum ditinjau" label; `dibuang` hides the video from lessons and `/video/`.
+ * Videos without an entry stay `belum-ditinjau`.
+ */
+export const TINJAUAN: Record<string, Tinjauan> = {};
+
+/** Merge verdicts into the data. Pure, so the three states can be tested with sample verdicts. */
+export function terapkanTinjauan(
+	daftar: readonly Omit<Video, 'review'>[],
+	tinjauan: Readonly<Record<string, Tinjauan>>
+): Video[] {
+	return daftar.map((v) => {
+		const t = tinjauan[v.kode];
+		return { ...v, review: t ? { ...t } : { status: 'belum-ditinjau' } };
+	});
+}
+
+/** Every researched video, including dropped ones. Only the checks and the link script need this. */
+export const semuaVideo: Video[] = terapkanTinjauan(daftarMentah, TINJAUAN);
+
+/** Videos that may be shown anywhere: everything except `dibuang`. */
+export function yangTampil(daftar: readonly Video[]): Video[] {
+	return daftar.filter((v) => v.review.status !== 'dibuang');
+}
+
+export const videos: Video[] = yangTampil(semuaVideo);
 
 const byKode = new Map(videos.map((v) => [v.kode, v]));
 

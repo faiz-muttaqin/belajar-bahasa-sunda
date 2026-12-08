@@ -19,8 +19,10 @@ Pemeriksaan README lulus termasuk `bun run build && bun run cek:tampilan -- --po
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Cara user memberi tinjauan: cukup tambah baris di `TINJAUAN` di `src/lib/content/video.ts`, misalnya `V03: { status: 'dipakai', catatan: 'ucapan jelas', tanggal: '2026-12-20' }` atau `V25: { status: 'dibuang', tanggal: '2026-12-20' }`. Video tanpa baris tetap "Belum ditinjau". `dibuang` hilang dari pelajaran dan `/video/` (peta pelajaran ikut), tetapi tetap ada di `semuaVideo` untuk uji dan `scripts/cek-video.ts`.
+- Teks "Belum ada celah untuk D05, D09, D10, D11" di pengantar `/video/` masih statis; perbarui bila video baru ditambahkan untuk pelajaran itu.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama setelah meninjau PR #9.
+- 2026-12-08 (sub sesi `video-pasang`, dipakai ulang): selesai. Keterangan privasi sekali di kepala "Dengar dan tiru" dan pengantar `/video/`, tidak di kartu. Status `belum-ditinjau`, `dipakai`, `dibuang` lewat `TINJAUAN` (+ `terapkanTinjauan`, `yangTampil`, `semuaVideo`); label hanya untuk yang belum ditinjau, catatan user tampil di kartu, `dibuang` disembunyikan. Uji unit (136 lulus), e2e (36 lulus), cek:tampilan 0 masalah; tangkapan layar D01 ponsel gelap dilihat.

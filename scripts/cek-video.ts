@@ -8,12 +8,12 @@
  * Exit code 1 when a video is gone, cannot be embedded (401, 403, 404) or its title or channel
  * changed. Only public video ids are sent to YouTube.
  */
-import { kanal, videos } from '../src/lib/content/video.ts';
+import { kanal, semuaVideo } from '../src/lib/content/video.ts';
 
 type Target = { label: string; id: string; title: string; channel?: string };
 
 const targets: Target[] = [
-	...videos.map((v) => ({ label: v.kode, id: v.id, title: v.title, channel: v.channel })),
+	...semuaVideo.map((v) => ({ label: v.kode, id: v.id, title: v.title, channel: v.channel })),
 	...kanal.map((k) => ({
 		label: `kanal ${k.name}`,
 		id: k.contoh.id,

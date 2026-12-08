@@ -7,29 +7,32 @@ import {
 	embedUrl,
 	kanal,
 	kodeDariId,
+	semuaVideo,
+	terapkanTinjauan,
 	videoUntukPelajaran,
 	videos,
-	watchUrl
+	watchUrl,
+	yangTampil,
+	type Tinjauan
 } from './video.js';
 
 const tanggal = (s: string) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s));
 
 describe('videos', () => {
 	it('are the 41 researched videos, each with a unique 11 character id and code', () => {
-		expect(videos).toHaveLength(41);
-		expect(new Set(videos.map((v) => v.id)).size).toBe(41);
-		expect(new Set(videos.map((v) => v.kode)).size).toBe(41);
-		for (const v of videos) {
+		expect(semuaVideo).toHaveLength(41);
+		expect(new Set(semuaVideo.map((v) => v.id)).size).toBe(41);
+		expect(new Set(semuaVideo.map((v) => v.kode)).size).toBe(41);
+		for (const v of semuaVideo) {
 			expect(v.id, v.kode).toMatch(/^[A-Za-z0-9_-]{11}$/);
 			expect(v.kode).toMatch(/^V\d\d$/);
 		}
 	});
 
-	it('keep oEmbed titles and channels, and are all marked as not reviewed', () => {
-		for (const v of videos) {
+	it('keep oEmbed titles and channels', () => {
+		for (const v of semuaVideo) {
 			expect(v.title.length, v.kode).toBeGreaterThan(5);
 			expect(v.channel.length, v.kode).toBeGreaterThan(1);
-			expect(v.review, v.kode).toBe('belum-ditinjau');
 			expect(v.duration, v.kode).toMatch(/^(\d+:)?\d{1,2}:\d{2}$/);
 			expect(v.note.length, v.kode).toBeGreaterThan(10);
 			expect(KATEGORI).toContain(v.kategori);
@@ -37,7 +40,7 @@ describe('videos', () => {
 	});
 
 	it('have valid check dates and lesson codes', () => {
-		for (const v of videos) {
+		for (const v of semuaVideo) {
 			expect(tanggal(v.checkedOn), `${v.kode} ${v.checkedOn}`).toBe(true);
 			for (const code of v.lessons) expect(code, v.kode).toMatch(KODE_PELAJARAN);
 		}
@@ -89,12 +92,12 @@ describe('lesson map', () => {
 			expect(code).toMatch(KODE_PELAJARAN);
 			expect(list.length, code).toBeLessThanOrEqual(4);
 			for (const k of list) {
-				const v = videos.find((x) => x.kode === k);
+				const v = semuaVideo.find((x) => x.kode === k);
 				expect(v, `${code} -> ${k}`).toBeDefined();
 				expect(v?.lessons, `${k} lists ${code}`).toContain(code);
 			}
 		}
-		for (const v of videos)
+		for (const v of semuaVideo)
 			for (const code of v.lessons)
 				expect(PETA_PELAJARAN[code], `${v.kode} in ${code}`).toContain(v.kode);
 	});
@@ -116,5 +119,41 @@ describe('addresses', () => {
 		);
 		expect(embedUrl({ id: 'abcdefghijk', startSeconds: 30 })).toContain('start=30');
 		expect(watchUrl({ id: 'abcdefghijk', startSeconds: 30 })).toContain('&t=30s');
+	});
+});
+
+describe('review status', () => {
+	const mentah = semuaVideo.slice(0, 3).map((v) => ({ ...v }));
+	const [a, b, c] = mentah.map((v) => v.kode) as [string, string, string];
+	const contoh: Record<string, Tinjauan> = {
+		[a]: { status: 'dipakai', catatan: 'ucapan jelas', tanggal: '2026-12-20' },
+		[b]: { status: 'dibuang', catatan: 'terlalu cepat', tanggal: '2026-12-20' }
+	};
+	const hasil = terapkanTinjauan(mentah, contoh);
+
+	it('gives a video without a verdict the status belum-ditinjau', () => {
+		expect(hasil.find((v) => v.kode === c)?.review).toEqual({ status: 'belum-ditinjau' });
+	});
+
+	it('keeps a used video, with the note and date', () => {
+		expect(hasil.find((v) => v.kode === a)?.review).toEqual(contoh[a]);
+		expect(yangTampil(hasil).map((v) => v.kode)).toContain(a);
+	});
+
+	it('hides a dropped video', () => {
+		expect(hasil.find((v) => v.kode === b)?.review.status).toBe('dibuang');
+		expect(yangTampil(hasil).map((v) => v.kode)).not.toContain(b);
+		expect(yangTampil(hasil)).toHaveLength(2);
+	});
+
+	it('the real verdicts name existing videos, valid dates, and dropped ones are never shown', () => {
+		for (const v of semuaVideo) {
+			expect(['belum-ditinjau', 'dipakai', 'dibuang']).toContain(v.review.status);
+			if (v.review.status !== 'belum-ditinjau') expect(tanggal(v.review.tanggal ?? '')).toBe(true);
+		}
+		const dibuang = semuaVideo.filter((v) => v.review.status === 'dibuang').map((v) => v.kode);
+		expect(videos.map((v) => v.kode).filter((k) => dibuang.includes(k))).toEqual([]);
+		for (const code of Object.keys(PETA_PELAJARAN))
+			for (const v of videoUntukPelajaran(code)) expect(dibuang).not.toContain(v.kode);
 	});
 });

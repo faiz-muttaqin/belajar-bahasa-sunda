@@ -14,6 +14,7 @@
 		LANDASAN,
 		PETA_PELAJARAN,
 		kanal,
+		videoUntukPelajaran,
 		videos,
 		watchUrl,
 		type Kategori
@@ -23,6 +24,7 @@
 
 	/** Lesson codes that have videos, in path order, with a label and (for built lessons) a link. */
 	const pelajaran = Object.keys(PETA_PELAJARAN)
+		.filter((kode) => videoUntukPelajaran(kode).length > 0)
 		.sort((a, b) => (a.length === b.length ? a.localeCompare(b) : b.length - a.length))
 		.map((kode) => {
 			const lesson = kode.startsWith('D') ? lessonById(kode.toLowerCase()) : undefined;
@@ -35,7 +37,7 @@
 					: tahap
 						? `Tahap ${LEVEL_LABELS[tahap]} (${kode})`
 						: `${kode} (pelajaran belum dibuat)`,
-				jumlah: PETA_PELAJARAN[kode]?.length ?? 0
+				jumlah: videoUntukPelajaran(kode).length
 			};
 		});
 
@@ -43,6 +45,9 @@
 		.map(([nama, daftar]) => ({ nama, jumlah: daftar?.length ?? 0 }))
 		.filter((k) => k.jumlah >= 3)
 		.sort((a, b) => b.jumlah - a.jumlah);
+
+	const belumDitinjau = videos.filter((v) => v.review.status === 'belum-ditinjau').length;
+	const dipakai = videos.length - belumDitinjau;
 
 	let siap = $state(false);
 	onMount(() => {
@@ -71,7 +76,7 @@
 <!-- eslint-disable svelte/no-navigation-without-resolve -- every href here is an absolute https URL to an outside site (YouTube, a publisher), never an app route -->
 <PageIntro
 	title="Video"
-	description="Video YouTube untuk membiasakan telinga dan meniru percakapan bahasa Sunda: tutorial, dialog, podcast, film, dongéng, video ajar dan warta. Semua belum ditinjau."
+	description="Video YouTube untuk membiasakan telinga dan meniru percakapan bahasa Sunda: tutorial, dialog, podcast, film, dongéng, video ajar dan warta. Tiap video diberi status tinjauan."
 >
 	{#snippet lead()}
 		<p>
@@ -88,14 +93,20 @@
 		</h2>
 		<p>
 			Daftar ini dikurasi dari judul, kanal dan durasi, lalu tautannya dicek lewat oEmbed YouTube
-			pada 8 Desember 2026. <strong>Belum ada video yang ditonton.</strong> Karena itu setiap video berlabel
-			“Belum ditinjau”. Tingkat, ragam dan keterangan teks di kartu hanyalah dugaan dari judul.
+			pada 8 Desember 2026. Tingkat, ragam dan keterangan teks di kartu hanyalah dugaan dari judul.
+			{#if dipakai === 0}
+				<strong>Belum ada video yang ditonton.</strong> Karena itu setiap video berlabel “Belum ditinjau”.
+			{:else}
+				<strong>{dipakai} dari {videos.length} video sudah ditonton dan dipakai</strong>; sisanya
+				{belumDitinjau} video berlabel “Belum ditinjau”. Video yang dibuang tidak ditampilkan.
+			{/if}
 		</p>
 		<p>
-			Pemilik situs akan menonton dan menandai mana yang dipakai atau dibuang. Sampai itu terjadi,
-			tonton dulu sebelum menirukan: ucapan murid, dialek daerah lain atau ragam kasar bisa terbawa
-			ke ucapanmu. Sudah diketahui ada celah: belum ada video untuk D05, D09, D10 dan D11, dan belum
-			ada yang khusus tentang berbicara dengan mertua atau orang tua dengan bahasa lemes.
+			Pemilik situs menonton dan menandai mana yang dipakai atau dibuang. Untuk video berlabel
+			“Belum ditinjau”, tonton dulu sebelum menirukan: ucapan murid, dialek daerah lain atau ragam
+			kasar bisa terbawa ke ucapanmu. Sudah diketahui ada celah: belum ada video untuk D05, D09, D10
+			dan D11, dan belum ada yang khusus tentang berbicara dengan mertua atau orang tua dengan
+			bahasa lemes.
 		</p>
 		<h3 class="text-xl font-semibold">Privasi</h3>
 		<p>

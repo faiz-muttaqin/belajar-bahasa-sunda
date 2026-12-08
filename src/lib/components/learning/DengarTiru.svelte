@@ -15,13 +15,21 @@
 		Biasakan telinga dengan penutur asli, lalu tirukan. Video ini pelengkap, bukan pengganti
 		berbicara dengan keluarga.
 	</p>
-	<div class="space-y-2 rounded-lg border-2 border-chart-3/60 bg-chart-3/10 p-4">
-		<p class="flex flex-wrap items-center gap-2 font-semibold"><TinjauBadge /> Tonton dulu</p>
-		<p class="text-sm text-pretty">
-			Daftar ini dipilih dari judul, kanal dan durasi. Belum ada yang ditonton. Ucapan, dialek atau
-			ragamnya bisa berbeda dari yang diajarkan di sini, jadi nilai sendiri sebelum menirukan.
-		</p>
-	</div>
+	{#if videos.some((v) => v.review.status === 'belum-ditinjau')}
+		<div class="space-y-2 rounded-lg border-2 border-chart-3/60 bg-chart-3/10 p-4">
+			<p class="flex flex-wrap items-center gap-2 font-semibold"><TinjauBadge /> Tonton dulu</p>
+			<p class="text-sm text-pretty">
+				Video berlabel ini dipilih dari judul, kanal dan durasi. Belum ada yang ditonton. Ucapan,
+				dialek atau ragamnya bisa berbeda dari yang diajarkan di sini, jadi nilai sendiri sebelum
+				menirukan.
+			</p>
+		</div>
+	{/if}
+	<p class="text-sm text-pretty text-muted-foreground">
+		<span class="font-semibold">Privasi:</span> halaman ini tidak menghubungi YouTube. Tautan “Buka di
+		YouTube” membuka situs YouTube. Bila JavaScript aktif, tombol “Putar di sini” memuat pemutar dari
+		youtube-nocookie.com saat ditekan, dan sejak itu YouTube dan Google menerima data perangkatmu.
+	</p>
 	<h3 class="text-xl font-semibold">Satu putaran, 10 sampai 15 menit</h3>
 	<LangkahTiru />
 	<h3 class="text-xl font-semibold">Video untuk pelajaran ini</h3>
