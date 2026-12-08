@@ -1,13 +1,19 @@
 <script lang="ts">
 	import type { VocabItem } from '#lib/content/index.js';
+	import Catatan from './Catatan.svelte';
 	import RegisterBadge from './RegisterBadge.svelte';
+	import Su from './Su.svelte';
 
-	/** Vocabulary rows: Sundanese, meaning (with example and note), level badge, other form. */
+	/**
+	 * Vocabulary rows: Sundanese word, meaning (with example and note), speech level, other form.
+	 * A table on wide containers; on narrow ones (phones) each row becomes a stacked card so the
+	 * speech level is visible without scrolling sideways (CSS: `.tabel-bertumpuk` in layout.css).
+	 */
 	let { items, caption }: { items: readonly VocabItem[]; caption: string } = $props();
 </script>
 
-<div class="overflow-x-auto rounded-xl border">
-	<table class="w-full min-w-[36rem] text-left">
+<div class="tabel-bertumpuk rounded-xl border">
+	<table class="tabel-kata w-full text-left">
 		<caption class="sr-only">{caption}</caption>
 		<thead class="bg-muted text-sm">
 			<tr>
@@ -20,24 +26,28 @@
 		<tbody>
 			{#each items as i, n (n)}
 				<tr class="border-t align-top">
-					<td lang="su" class="px-4 py-2">
-						{i.su}
+					<th scope="row" class="k-kata px-4 py-2 text-left">
+						<Su gaya="polos" class="text-lg">{i.su}</Su>
 						{#if i.class}<span class="block text-xs font-normal text-muted-foreground"
 								>kecap {i.class}</span
 							>{/if}
-					</td>
-					<td class="px-4 py-2">
+					</th>
+					<td class="k-arti px-4 py-2">
 						{i.id}
 						{#if i.example}
-							<span class="mt-1 block text-sm">
-								<span lang="su" class="italic">{i.example.su}</span>
-								<span class="text-muted-foreground">{i.example.id}</span>
-							</span>
+							<div class="mt-1 border-s-2 border-primary/40 ps-3 text-sm">
+								<Su tag="p" gaya="polos">{i.example.su}</Su>
+								<p><span class="sr-only">Artinya: </span>{i.example.id}</p>
+							</div>
 						{/if}
-						{#if i.note}<span class="mt-1 block text-sm text-muted-foreground">{i.note}</span>{/if}
+						{#if i.note}<Catatan teks={i.note} class="mt-1" />{/if}
 					</td>
-					<td class="px-4 py-2"><RegisterBadge register={i.register} /></td>
-					<td lang="su" class="px-4 py-2">{i.alt ?? ''}</td>
+					<td class="k-tingkat px-4 py-2" data-label="Tingkat">
+						<RegisterBadge register={i.register} />
+					</td>
+					<td class="k-lain px-4 py-2" data-label="Bentuk lain">
+						{#if i.alt}<Su gaya="polos">{i.alt}</Su>{/if}
+					</td>
 				</tr>
 			{/each}
 		</tbody>

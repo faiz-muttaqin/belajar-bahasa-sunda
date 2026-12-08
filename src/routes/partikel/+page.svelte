@@ -2,8 +2,11 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
+	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import RegisterBadge from '#lib/components/learning/RegisterBadge.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
+	import TeksCampur from '#lib/components/learning/TeksCampur.svelte';
 	import { particles } from '#lib/content/index.js';
 
 	let q = $state('');
@@ -33,9 +36,8 @@
 	{#each particles as p (p.id)}
 		<a
 			href="#{p.id}"
-			lang="su"
 			class="inline-flex min-h-11 items-center rounded-full border px-4 hover:border-primary"
-			>{p.word}</a
+			><Su gaya="polos">{p.word}</Su></a
 		>
 	{/each}
 </nav>
@@ -48,17 +50,17 @@
 	{#each shown as p (p.id)}
 		<article id={p.id} class="max-w-3xl scroll-mt-20 space-y-4 border-t pt-8">
 			<header class="flex flex-wrap items-baseline gap-x-4 gap-y-2">
-				<h2 lang="su" class="text-3xl font-bold">{p.word}</h2>
+				<Su tag="h2" gaya="polos" class="text-3xl font-bold">{p.word}</Su>
 				<span class="text-muted-foreground">≈ {p.idEquivalent}</span>
 				<RegisterBadge register={p.register} />
 			</header>
-			<p>{p.function}</p>
+			<Penjelasan teks={p.function} />
 			<ExampleList examples={p.examples} />
 			{#if p.pitfalls?.length}
 				<div class="rounded-lg bg-chart-3/10 px-4 py-3">
 					<p class="font-semibold">Awas keliru</p>
 					<ul class="mt-1 list-disc space-y-1 ps-5">
-						{#each p.pitfalls as t, i (i)}<li>{t}</li>{/each}
+						{#each p.pitfalls as t, i (i)}<li><TeksCampur teks={t} /></li>{/each}
 					</ul>
 				</div>
 			{/if}

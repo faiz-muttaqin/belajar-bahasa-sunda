@@ -1,6 +1,8 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
+	import TeksCampur from '#lib/components/learning/TeksCampur.svelte';
 	import { replyExercises, uuExercises } from '#lib/content/index.js';
 
 	const sets = [
@@ -80,7 +82,7 @@
 				{@const choice = picked[ex.id]}
 				<li class="space-y-4 border-t pt-8">
 					<p class="text-sm text-muted-foreground">{n + 1}. {ex.context}</p>
-					<p lang="su" class="text-xl">{ex.prompt.su}</p>
+					<Su tag="p" gaya="polos" class="text-xl">{ex.prompt.su}</Su>
 					{#if choice !== undefined}<p class="text-muted-foreground">
 							Artinya: {ex.prompt.id}
 						</p>{/if}
@@ -99,12 +101,12 @@
 									isPicked && !c.correct && 'border-destructive bg-destructive/10'
 								]}
 							>
-								<span lang="su" class="block">{c.su}</span>
+								<Su gaya="polos" class="block">{c.su}</Su>
 								{#if choice !== undefined}
 									<span class="block text-sm">{c.id}</span>
 									<span class="mt-1 block text-sm text-muted-foreground">
 										{c.correct ? 'Tepat.' : 'Kurang tepat.'}
-										{c.why}
+										<TeksCampur teks={c.why} />
 									</span>
 								{/if}
 							</button>

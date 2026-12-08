@@ -1,7 +1,9 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
+	import Catatan from '#lib/components/learning/Catatan.svelte';
 	import RegisterBadge from '#lib/components/learning/RegisterBadge.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
 	import { dialogues, uuDialogues } from '#lib/content/index.js';
 
 	const groups = [
@@ -79,15 +81,15 @@
 								>
 								{#if hideMeaning}
 									<details class="rounded-lg bg-muted/50 px-4 py-2">
-										<summary lang="su" class="cursor-pointer text-lg">{line.su}</summary>
-										<p>{line.id}</p>
-										{#if line.note}<p class="text-sm text-muted-foreground">{line.note}</p>{/if}
+										<Su tag="summary" gaya="polos" class="cursor-pointer text-lg">{line.su}</Su>
+										<p><span class="sr-only">Artinya: </span>{line.id}</p>
+										{#if line.note}<Catatan teks={line.note} />{/if}
 									</details>
 								{:else}
 									<div class="rounded-lg bg-muted/50 px-4 py-2">
-										<p lang="su" class="text-lg">{line.su}</p>
-										<p>{line.id}</p>
-										{#if line.note}<p class="text-sm text-muted-foreground">{line.note}</p>{/if}
+										<Su tag="p" gaya="polos" class="text-lg">{line.su}</Su>
+										<p><span class="sr-only">Artinya: </span>{line.id}</p>
+										{#if line.note}<Catatan teks={line.note} />{/if}
 									</div>
 								{/if}
 							</li>
