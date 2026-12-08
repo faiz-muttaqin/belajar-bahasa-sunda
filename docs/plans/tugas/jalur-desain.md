@@ -39,8 +39,20 @@ Boleh diubah: berkas baru `docs/plans/jalur-pelajaran.md`, brief ini (Log). Tida
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+Rinci di bagian 7 `docs/plans/jalur-pelajaran.md`. Ringkas:
+
+- `vocab.ts` tema `angka`: `welas` (pengetahuan umum) berbeda dari Wikivoyage (`belas`, `dua balas`, bentuk `likur`). Perlu sumber kedua.
+- `grammar.ts` `ka-an`: contoh `kasiangan` tidak ada di Wikipédia Sunda (yang ada `kabeurangan`); sumber `kuliah-wiki-rk-ka-an` belum disitir.
+- `grammar.ts` `prefiks-nasal`: daftar huruf nga- dan `b` jadi `m-` berbeda dari Wikipédia Sunda (b lebih sering ngab-) dan Wikipedia Inggris (menyertakan r).
+- `grammar.ts` `jamak-ar`: syarat `-al-` berbeda sedikit antarsumber; ada pengecualian `caruriga`.
+- Lambang IPA `eu` berbeda antarsumber (/ɤ/ dan /ɨ/); catat di `note`.
+- Dialog di `dialogues.ts` belum ditandai "disusun" seperti di `uuDialogues`.
+- Celah materi G1 sampai G11 (kata tanya dan kata ganti, urutan 412 pasangan, sapopoe, latihan pola, ejaan, arah dan transportasi, dialog dasar, latihan angka, nama hari dan bulan, kata depan, teks bacaan) menjadi bahan tugas baru.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sub sesi `jalur-desain` selesai. Dibaca: semua berkas materi (id dan isi), `types.ts`, `index.ts`, `content.spec.ts`, brief tugas lain, Pamekar SD I, II, VI (daftar isi, kata tanya, undak-usuk, rarangkén tengah, rajékan, /di/ dan /ka/), 14 halaman Wikipédia Sunda tentang rarangkén, rajékan dan tatakrama, Wikipedia Inggris dan Indonesia (Sundanese language, Bahasa Sunda), Wikivoyage, Mamikos, HaiBunda, GNFI, wisatajabar. Jurnal PDF tidak diunduh (perlu izin); ditandai "tidak dicek ulang" di dokumen.
+- 2026-12-08: `docs/plans/jalur-pelajaran.md` ditulis: prinsip hafalan dan pola (kriteria, penggolongan, 15 pola bersumber dengan pengecualian dan status cek), urutan (tanpa data frekuensi; hitungan internal dan buku frasa sebagai pemeriksaan silang), 12 pelajaran Dasar rinci plus D13 sampai D22, SD (S01 sampai S10), SMP (M01 sampai M06), SMA (A01 sampai A08), kuliah (K01 sampai K07), peta 68 pasangan, 11 celah, model data TypeScript, rute, progres `localStorage`, kerangka halaman, 10 pertanyaan terbuka.
+- 2026-12-08: id diperiksa dengan skrip sekali pakai (di luar repo): 660 rujukan, 0 galat; 68 pasangan `levels` dan 100 unit kurikulum masing-masing dirujuk tepat satu kali; tanpa em dash. `prettier` diterapkan pada dokumen.
+- 2026-12-08: tersisa: ditinjau user dan sesi utama; `jalur-bangun` menunggu persetujuan dan `ux-teks` di-merge.
