@@ -4,13 +4,13 @@ Diperbarui 8 Desember 2026. Tujuan: paham percakapan sehari-hari bahasa Sunda da
 
 ## Status
 
-| Bagian                                                            | Status                                                   |
-| ----------------------------------------------------------------- | -------------------------------------------------------- |
-| Kerangka situs (UI dari project Arab, SvelteKit 3, statis)        | Selesai                                                  |
-| Materi dasar: partikel, tata basa, undak-usuk, kosakata, dialog   | Selesai, draf (riset internet, belum dicek penutur asli) |
-| Halaman jenjang, babasan, kosakata per tema, undak-usuk diperluas | Selesai (UI)                                             |
-| Draf materi jenjang dan undak-usuk dari agen riset                | Sebagian, belum diverifikasi (lihat bawah)               |
-| Impor kamus Indonesia-Sunda                                       | Dijeda, rencana dan sumber siap                          |
+| Bagian                                                            | Status                                                                                      |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Kerangka situs (UI dari project Arab, SvelteKit 3, statis)        | Selesai                                                                                     |
+| Materi dasar: partikel, tata basa, undak-usuk, kosakata, dialog   | Selesai, draf (riset internet, belum dicek penutur asli)                                    |
+| Halaman jenjang, babasan, kosakata per tema, undak-usuk diperluas | Selesai (UI)                                                                                |
+| Materi jenjang dan undak-usuk                                     | SD, SMP, SMA, undak-usuk, gaul, anteuran terisi; sapopoé belum; sebagian belum diverifikasi |
+| Impor kamus Indonesia-Sunda                                       | Dijeda, rencana dan sumber siap                                                             |
 
 ### Draf dari agen riset
 
@@ -45,9 +45,9 @@ Tiga workflow Claude Code dihentikan karena cakupannya melebar dan agen saling t
 
 | Topik                 | Berkas                | Tulis                                                         | Periksa                    | Perbaiki                                         |
 | --------------------- | --------------------- | ------------------------------------------------------------- | -------------------------- | ------------------------------------------------ |
-| SD                    | `jenjang/sd.ts`       | belum ada berkas                                              | -                          | -                                                |
-| SMP                   | `jenjang/smp.ts`      | belum ada berkas                                              | -                          | -                                                |
-| SMA                   | `jenjang/sma.ts`      | belum ada berkas                                              | -                          | -                                                |
+| SD                    | `jenjang/sd.ts`       | selesai: 45 unit dari KI/KD resmi, 19 istilah                 | -                          | -                                                |
+| SMP                   | `jenjang/smp.ts`      | selesai: 21 unit dari KI/KD resmi, 16 istilah                 | -                          | -                                                |
+| SMA                   | `jenjang/sma.ts`      | selesai: 22 unit dari buku Pamekar, 12 istilah                | -                          | -                                                |
 | Kuliah                | `jenjang/kuliah.ts`   | selesai: 12 unit, 25 tata basa, 5 tema 173 istilah, 61 sumber | terhenti di tengah         | belum                                            |
 | Babasan dan paribasa  | `jenjang/babasan.ts`  | selesai: 83 babasan, 107 paribasa, 29 sumber                  | terhenti di tengah         | belum                                            |
 | Kecap anteuran        | `jenjang/anteuran.ts` | selesai: 9 tema, 178 kata                                     | selesai (24 dan 22 temuan) | selesai                                          |
@@ -82,7 +82,7 @@ Pencarian dari empat sudut selesai (dataset NLP 32, leksikon terbuka 23, kamus r
 
 1. Halaman `/kamus/` dengan pencarian dua arah (Sunda-Indonesia, Indonesia-Sunda) dan kolom tingkat bahasa.
 2. Verifikasi draf undak-usuk terhadap kamus yang diimpor (bukan dengan agen baru): cari kata yang kolomnya bertentangan.
-3. Lanjutkan jenjang SD, SMP, SMA satu per satu dan sempit cakupannya, dengan kamus sebagai rujukan kosakata.
+3. Tambah kosakata tematik SD, SMP, SMA (unit kurikulumnya sudah ada, lihat [catatan](../research/jenjang/sekolah.md)).
 4. Tinjauan penutur asli untuk dialog, latihan dan pasangan lemes yang diperdebatkan (lihat `docs/research/`).
 
 ## Kandidat kamus lain yang sudah dicek (ringkas)
