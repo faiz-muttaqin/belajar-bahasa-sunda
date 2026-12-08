@@ -30,9 +30,10 @@ Catatan lengkap, `bun run lint` lulus, PR dibuka ke `main`.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Modul frasa dan kalimat serta modul aksara dan sajak hanya dibaca daftar isinya; kunci jawaban modul adegan kecap belum dibaca. Lihat "Yang masih lemah" di bahan-lokal-olah.md.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
 - 2026-12-08: dirinci sesi utama setelah `jalur-bangun` dan `sapopoe` di-merge.
+- 2026-12-08: `pamekar-smp-7` dan `-8` ditambahkan ke `siapkan-bahan.py` dan diambil; `bahan-lokal-olah.md` ditulis; inventaris diperbarui.
