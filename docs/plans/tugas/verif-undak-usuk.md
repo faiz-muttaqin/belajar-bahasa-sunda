@@ -20,8 +20,9 @@ Laporan `docs/research/kamus-impor.md` dan `docs/research/kamus-impor-bentrokan.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `levels.ts` dan `kamus-lain.ts` memuat ±45 dari 74 bentuk berbeda impor; tidak diubah karena didukung tabel Wikipédia Sunda (lihat catatan riset). Halaman kamus sebaiknya tidak menampilkan kata netral di kolom lemes sebagai "lemes".
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sub sesi selesai. Metode, angka dan perbaikan di docs/research/undak-usuk/verifikasi-pagawean-aturan-latihan.md. Satu perbaikan (wiat sanggem), tidak ada kutipan palsu. Mengunduh sumber ke folder sementara di luar repo.
