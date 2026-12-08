@@ -8,6 +8,7 @@ export type SectionPath =
 	| 'undak-usuk/'
 	| 'kosakata/'
 	| 'kamus/'
+	| 'video/'
 	| 'percakapan/'
 	| 'latihan/'
 	| 'babasan/'
@@ -23,6 +24,7 @@ export type SectionId =
 	| 'undak-usuk'
 	| 'kosakata'
 	| 'kamus'
+	| 'video'
 	| 'percakapan'
 	| 'latihan'
 	| 'babasan'
@@ -90,6 +92,13 @@ export const sections: readonly Section[] = [
 		path: 'kamus/',
 		summary:
 			'Cari kata Sunda ke Indonesia dan sebaliknya, lengkap dengan tingkat bahasa dan bentuk lain.',
+		inTabBar: false
+	},
+	{
+		id: 'video',
+		label: 'Video',
+		path: 'video/',
+		summary: 'Video YouTube untuk mendengar dan menirukan percakapan, belum ditinjau.',
 		inTabBar: false
 	},
 	{

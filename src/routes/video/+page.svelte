@@ -71,6 +71,7 @@
 <!-- eslint-disable svelte/no-navigation-without-resolve -- every href here is an absolute https URL to an outside site (YouTube, a publisher), never an app route -->
 <PageIntro
 	title="Video"
+	section="video"
 	description="Video YouTube untuk membiasakan telinga dan meniru percakapan bahasa Sunda: tutorial, dialog, podcast, film, dongéng, video ajar dan warta. Semua belum ditinjau."
 >
 	{#snippet lead()}

@@ -23,6 +23,13 @@
 	<section class="space-y-2">
 		<h2 class="text-xl font-semibold">Data</h2>
 		<p>Tidak ada akun. Hanya pilihan mode tampilan yang disimpan di perangkat.</p>
+		<p>
+			Situs ini tidak memuat apa pun dari YouTube saat halaman dibuka. Halaman Video dan bagian
+			Dengar dan tiru hanya berisi teks dan tautan biasa. Pemutar dari youtube-nocookie.com baru
+			dibuat saat kamu menekan Putar di sini; sejak itu YouTube dan Google menerima data
+			perangkatmu. Daftar video belum ditinjau: semua dipilih dari judul, kanal dan durasi, dan
+			belum ada yang ditonton.
+		</p>
 	</section>
 	<section class="space-y-3">
 		<h2 class="text-xl font-semibold">Sumber</h2>
