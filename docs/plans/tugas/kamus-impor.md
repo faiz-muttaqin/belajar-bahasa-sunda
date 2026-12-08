@@ -1,6 +1,6 @@
 # kamus-impor: impor data kamus
 
-Sub sesi: Sonnet, effort medium. Port: 4194 (e2e). Menunggu izin unduh dari user. Aturan bersama: [README.md](./README.md).
+Sub sesi: Sonnet, effort medium. Port: 4194 (e2e). Izin unduh ketiga sumber diberikan user pada 8 Desember 2026. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan
 
@@ -8,7 +8,7 @@ Mengimpor data kamus terbuka menjadi satu berkas data kamus untuk situs, sesuai 
 
 ## Latar
 
-Unduhan butuh izin user per berkas. Kandidat (diperiksa 8 Desember 2026):
+User mengizinkan mengunduh ketiga sumber di bawah (boleh juga meng-clone repo hibersunda) dan tidak mempersoalkan lisensinya untuk pemakaian pribadi; atribusi tetap dicantumkan. Data diperiksa 8 Desember 2026:
 
 | Sumber     | Berkas                                                                                   | Ukuran                  | Lisensi                                                        |
 | ---------- | ---------------------------------------------------------------------------------------- | ----------------------- | -------------------------------------------------------------- |
@@ -22,7 +22,7 @@ Boleh diubah: `data/third-party/<sumber>/` (data mentah + README berisi sumber, 
 
 ## Langkah
 
-1. Pastikan izin unduh dari user sudah ada (lihat tracker); kalau belum, tanya dulu.
+1. Izin sudah ada; catat URL, ukuran dan tanggal setiap unduhan di Log dan README data.
 2. Unduh, simpan mentah dengan README.
 3. Skrip konversi ke satu bentuk entri: Sunda, Indonesia, kelas kata, tingkat (loma, lemes sorangan, lemes batur, kasar, lainnya), contoh bila ada, sumber.
 4. Gabungkan dan tandai bentuk yang bertentangan antar sumber dan dengan `levels.ts` serta `undak-usuk/kamus-*.ts` (laporan di `docs/research/kamus-impor.md`).
