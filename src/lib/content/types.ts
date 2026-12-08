@@ -57,6 +57,13 @@ export type LevelEntry = {
 	sources: string[];
 };
 
+/**
+ * Where a piece of material comes from in the school and study path.
+ * `dasar` is everyday survival material; the others follow the Sundanese
+ * muatan lokal curriculum (SD, SMP, SMA) and university Sundanese linguistics.
+ */
+export type Level = 'dasar' | 'sd' | 'smp' | 'sma' | 'kuliah';
+
 /** A grammar point: sentence patterns, affixes, questions, negation. */
 export type GrammarPoint = {
 	id: string;
@@ -66,8 +73,24 @@ export type GrammarPoint = {
 	/** Optional pattern, e.g. "S + P (+ O) (+ K)". */
 	pattern?: string;
 	examples: Example[];
+	/** Defaults to `dasar` when absent. */
+	level?: Level;
 	sources: string[];
 };
+
+/** Word class, in the Sundanese school terms (kecap barang = noun, etc.). */
+export type WordClass =
+	| 'barang'
+	| 'pagawéan'
+	| 'sipat'
+	| 'bilangan'
+	| 'gaganti'
+	| 'katerangan'
+	| 'panganteur'
+	| 'anteuran'
+	| 'sambung'
+	| 'pangantét'
+	| 'ungkapan';
 
 export type VocabItem = {
 	su: string;
@@ -75,13 +98,54 @@ export type VocabItem = {
 	register: Register;
 	/** The other level form, if the word has one, e.g. lemes for a loma word. */
 	alt?: string;
+	/** Word class, when the source gives it or it is unambiguous. */
+	class?: WordClass;
+	/** One short sentence using the word. */
+	example?: Example;
 	note?: string;
 };
 
 export type VocabTheme = {
 	id: string;
 	title: string;
+	/** Defaults to `dasar` when absent. */
+	level?: Level;
+	/** One sentence on what the theme covers or where it comes from. */
+	description?: string;
 	items: VocabItem[];
+	sources: string[];
+};
+
+/** Fixed expressions: babasan (idiom) and paribasa (proverb). */
+export type Idiom = {
+	id: string;
+	kind: 'babasan' | 'paribasa';
+	su: string;
+	/** Indonesian meaning of the whole expression. */
+	meaning: string;
+	/** Word-by-word reading, so the image behind it is clear. */
+	literal?: string;
+	example?: Example;
+	level?: Level;
+	note?: string;
+	sources: string[];
+};
+
+/** One unit of the school or university path (e.g. "Kelas IV: sisindiran"). */
+export type CurriculumUnit = {
+	id: string;
+	level: Exclude<Level, 'dasar'>;
+	/** Class or semester as the source names it, e.g. "Kelas IV" or "Mata kuliah Morfologi". */
+	grade: string;
+	title: string;
+	/** What the learner can do after it, in plain Indonesian. */
+	summary: string;
+	/** Sub-topics or competencies from the source. */
+	topics: string[];
+	/** Ids of vocab themes, grammar points and idioms on this site that cover it. */
+	vocabThemeIds?: string[];
+	grammarIds?: string[];
+	idiomIds?: string[];
 	sources: string[];
 };
 

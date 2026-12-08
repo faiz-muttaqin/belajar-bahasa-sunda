@@ -6,8 +6,15 @@ const pages = [
 	'/tata-basa/',
 	'/undak-usuk/',
 	'/kosakata/',
+	'/kosakata/sapaan/',
 	'/percakapan/',
 	'/latihan/',
+	'/babasan/',
+	'/jenjang/',
+	'/jenjang/sd/',
+	'/jenjang/smp/',
+	'/jenjang/sma/',
+	'/jenjang/kuliah/',
 	'/tentang/'
 ];
 

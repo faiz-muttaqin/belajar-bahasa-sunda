@@ -4,6 +4,8 @@ Situs statis untuk belajar bahasa Sunda bagi penutur bahasa Indonesia. Fokus: me
 
 UI dan stack mengikuti [belajar-bahasa-arab](../belajar-bahasa-arab): SvelteKit 3, Svelte 5, TypeScript strict, `adapter-static`, Vite 8, Tailwind CSS v4, sebagian komponen shadcn-svelte. Semua halaman di-prerender.
 
+Rencana, progres dan cara melanjutkan: [docs/plans/rencana.md](./docs/plans/rencana.md).
+
 Materi berasal dari riset internet (bukan dari guru). Setiap item mencantumkan sumber; catatan riset ada di [docs/research/](./docs/research/). Penggunaan pribadi.
 
 ## Perintah

@@ -8,6 +8,8 @@ export type SectionPath =
 	| 'kosakata/'
 	| 'percakapan/'
 	| 'latihan/'
+	| 'babasan/'
+	| 'jenjang/'
 	| 'tentang/';
 export const sectionPathsExist: SectionPath extends Path ? true : never = true;
 
@@ -19,6 +21,8 @@ export type SectionId =
 	| 'kosakata'
 	| 'percakapan'
 	| 'latihan'
+	| 'babasan'
+	| 'jenjang'
 	| 'tentang';
 
 export type Section = {
@@ -44,7 +48,7 @@ export const sections: readonly Section[] = [
 		label: 'Partikel',
 		path: 'partikel/',
 		summary: 'Téh, mah, atuh, euy dan kata ekspresi lain yang membuat kalimat terasa Sunda.',
-		inTabBar: true
+		inTabBar: false
 	},
 	{
 		id: 'tata-basa',
@@ -57,8 +61,9 @@ export const sections: readonly Section[] = [
 		id: 'undak-usuk',
 		label: 'Undak-usuk',
 		path: 'undak-usuk/',
-		summary: 'Tingkatan bahasa: loma untuk teman, lemes untuk orang tua dan orang yang dihormati.',
-		inTabBar: false
+		summary:
+			'Tingkatan bahasa: lemes untuk orang tua, mertua dan yang dihormati, loma untuk teman, dan kasar.',
+		inTabBar: true
 	},
 	{
 		id: 'kosakata',
@@ -78,8 +83,22 @@ export const sections: readonly Section[] = [
 		id: 'latihan',
 		label: 'Latihan',
 		path: 'latihan/',
-		summary: 'Pahami kalimat, lalu pilih balasan yang tepat beserta alasannya.',
+		summary: 'Pahami kalimat, pilih balasan dan tingkat bahasa yang tepat beserta alasannya.',
 		inTabBar: true
+	},
+	{
+		id: 'babasan',
+		label: 'Babasan & paribasa',
+		path: 'babasan/',
+		summary: 'Ungkapan dan peribahasa Sunda dengan arti, makna harfiah dan contoh.',
+		inTabBar: false
+	},
+	{
+		id: 'jenjang',
+		label: 'Jenjang',
+		path: 'jenjang/',
+		summary: 'Materi mengikuti jalur sekolah: SD, SMP, SMA, lalu tata bahasa tingkat kuliah.',
+		inTabBar: false
 	},
 	{
 		id: 'tentang',

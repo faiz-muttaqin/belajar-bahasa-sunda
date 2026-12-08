@@ -2,7 +2,12 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
-	import { grammar } from '#lib/content/index.js';
+	import { allGrammar, LEVEL_LABELS, LEVELS, levelOf } from '#lib/content/index.js';
+
+	const groups = LEVELS.map((level) => ({
+		level,
+		items: allGrammar.filter((g) => levelOf(g) === level)
+	})).filter((g) => g.items.length > 0);
 </script>
 
 <PageIntro
@@ -18,26 +23,44 @@
 	{/snippet}
 </PageIntro>
 
-<nav aria-label="Daftar isi" class="mt-8 max-w-3xl">
-	<ol class="list-decimal space-y-1 ps-6">
-		{#each grammar as g (g.id)}
-			<li>
-				<a href="#{g.id}" class="underline underline-offset-4 hover:text-primary">{g.title}</a>
-			</li>
-		{/each}
-	</ol>
+<nav aria-label="Daftar isi" class="mt-8 grid max-w-4xl gap-6 md:grid-cols-2">
+	{#each groups as grp (grp.level)}
+		<div>
+			<p class="font-semibold">
+				<a href="#tingkat-{grp.level}" class="hover:text-primary">{LEVEL_LABELS[grp.level]}</a>
+			</p>
+			<ol class="mt-1 list-decimal space-y-1 ps-6">
+				{#each grp.items as g (g.id)}
+					<li>
+						<a href="#{g.id}" class="underline underline-offset-4 hover:text-primary">{g.title}</a>
+					</li>
+				{/each}
+			</ol>
+		</div>
+	{/each}
 </nav>
 
-<div class="mt-8 space-y-10">
-	{#each grammar as g (g.id)}
-		<article id={g.id} class="max-w-3xl scroll-mt-20 space-y-4 border-t pt-8">
-			<h2 class="text-2xl font-bold">{g.title}</h2>
-			{#if g.pattern}
-				<p class="inline-block rounded-md bg-secondary px-3 py-1 font-mono text-sm">{g.pattern}</p>
-			{/if}
-			<p class="whitespace-pre-line">{g.explanation}</p>
-			<ExampleList examples={g.examples} />
-			<SourceLinks ids={g.sources} />
-		</article>
-	{/each}
-</div>
+{#each groups as grp (grp.level)}
+	<section
+		id="tingkat-{grp.level}"
+		class="mt-12 scroll-mt-20"
+		aria-labelledby="tingkat-{grp.level}-h"
+	>
+		<h2 id="tingkat-{grp.level}-h" class="text-3xl font-bold">{LEVEL_LABELS[grp.level]}</h2>
+		<div class="mt-8 space-y-10">
+			{#each grp.items as g (g.id)}
+				<article id={g.id} class="max-w-3xl scroll-mt-20 space-y-4 border-t pt-8">
+					<h3 class="text-2xl font-bold">{g.title}</h3>
+					{#if g.pattern}
+						<p class="inline-block rounded-md bg-secondary px-3 py-1 font-mono text-sm">
+							{g.pattern}
+						</p>
+					{/if}
+					<p class="whitespace-pre-line">{g.explanation}</p>
+					<ExampleList examples={g.examples} />
+					<SourceLinks ids={g.sources} />
+				</article>
+			{/each}
+		</div>
+	</section>
+{/each}

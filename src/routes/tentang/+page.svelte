@@ -1,6 +1,6 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
-	import { sources } from '#lib/content/index.js';
+	import { allSources as sources } from '#lib/content/index.js';
 </script>
 
 <PageIntro

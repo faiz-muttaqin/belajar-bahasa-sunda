@@ -10,3 +10,6 @@ bun.lockb
 
 # Claude Code agent worktrees
 /.claude/
+
+# Workflow scripts kept verbatim as run (see docs/plans/rencana.md)
+/docs/workflows/
