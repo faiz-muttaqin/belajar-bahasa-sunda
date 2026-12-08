@@ -31,8 +31,10 @@ Boleh diubah: berkas baru `docs/research/video-percakapan.md`, brief ini. Tidak 
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Video siswa (tugas sekolah) mendominasi hasil pencarian dialog; pemasangan sebaiknya hanya memakai yang ditonton user.
+- Celah: tidak ada video lemes untuk mertua atau orang tua yang ditemukan; D05, D09, D10, D11, D16 tanpa video.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama atas permintaan user.
+- 2026-12-08: `docs/research/video-percakapan.md` selesai: 41 video dan 4 kanal tambahan lolos oEmbed (tanggal cek 2026-12-08). Satu kandidat ditolak oEmbed (401). Metadata halaman tonton (subtitle) tidak bisa diambil (dibatasi YouTube). Sumber shadowing: hanya Foote dan McDonough 2017 dan Wikipedia (Input hypothesis) yang dibaca; Hamada dan lainnya ditandai belum terverifikasi. Tersisa: user menonton dan memilih; tugas pemasangan.
