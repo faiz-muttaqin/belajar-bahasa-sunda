@@ -330,6 +330,12 @@ export const gaulSources: Source[] = [
 		title: 'Kamus Sunda-Indonesia (1985), halaman 139 di Wikisumber',
 		url: 'https://id.wikisource.org/wiki/Halaman:Kamus_Sunda-Indonesia_-_1985.pdf/139',
 		note: 'cikikik = kata antar (kecap anteuran) untuk tertawa yang ditahan; cikikik seuri. Transkripsi belum diperiksa ulang.'
+	},
+	{
+		id: 'gaul-idwiktionary-bebel',
+		title: 'bebel (Wikikamus bahasa Indonesia)',
+		url: 'https://id.wiktionary.org/wiki/bebel',
+		note: 'Menandai bebel dan kéhéd sebagai kata cohag.'
 	}
 ];
 
@@ -948,7 +954,7 @@ export const gaulVocab: VocabTheme[] = [
 		items: [
 			{
 				su: 'jangar',
-				id: 'pusing, mumet (karena beban)',
+				id: 'pusing, sakit kepala berkepanjangan; (kiasan) mumet karena beban',
 				register: 'loma',
 				class: 'sipat',
 				example: {
@@ -956,7 +962,7 @@ export const gaulVocab: VocabTheme[] = [
 					id: 'Aku pusing nih, skripsi nggak kelar-kelar.',
 					note: 'Diadaptasi dari Mojok (aing diganti urang).'
 				},
-				note: 'Mirip lieur, tetapi lebih ke stres karena urusan. Nada mengeluh santai.'
+				note: 'su.wiktionary: rieut yang terus-menerus (basa loma). Mojok memakai arti kiasan, stres karena urusan. Nada mengeluh santai.'
 			},
 			{
 				su: 'sanguan',
@@ -966,9 +972,9 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Sok, sanguan wé masalahna! Teu ngaruh ka urang mah.',
 					id: 'Silakan, perbesar saja masalahnya! Nggak ngaruh ke aku.',
-					note: 'Diadaptasi dari contoh Mojok.'
+					note: 'contoh disusun'
 				},
-				note: 'Arti harfiah dari sangu (nasi). Arti sindiran bernada cuek.'
+				note: 'Arti harfiah dari sangu (nasi), contoh Mojok: "Sanguan atuh, améh wareg tuang téh!". Arti sindiran bernada cuek.'
 			},
 			{
 				su: 'culametan',
@@ -1018,29 +1024,28 @@ export const gaulVocab: VocabTheme[] = [
 				note: 'kajongjonan = keenakan santai sampai lupa kewajiban (Mojok).'
 			},
 			{
-				su: 'kamerkaan',
-				id: 'kekenyangan sampai tidak nyaman',
+				su: 'kamerekaan',
+				id: 'kekenyangan sampai tidak enak badan',
 				register: 'loma',
 				class: 'sipat',
 				example: {
-					su: 'Buka puasa loba teuing, nepi ka kamerkaan.',
+					su: 'Buka puasa loba teuing, nepi ka kamerekaan.',
 					id: 'Buka puasa kebanyakan, sampai kekenyangan.',
 					note: 'contoh disusun'
 				},
-				note: 'Sering muncul saat bulan puasa. Nada mengeluh sambil bercanda.'
+				note: 'Sering muncul saat bulan puasa. Nada mengeluh sambil bercanda. Mojok menulis kamerkaan; ejaan kamus kamerekaan (KamusSunda.net).'
 			},
 			{
 				su: 'korét',
 				id: 'pelit sekali',
 				register: 'loma',
-				alt: 'kopét',
 				class: 'sipat',
 				example: {
 					su: 'Korét pisan manéh ka babaturan téh!',
 					id: 'Pelit banget kamu ke teman!',
 					note: 'Diringkas dari contoh Mojok.'
 				},
-				note: 'Ejekan cukup keras. Mojok menulis "korèt / kopèt".'
+				note: 'Ejekan cukup keras. Varian: kopét (KamusSunda.net juga memberi arti kasar: tidak bercebok). Mojok menulis "korèt / kopèt".'
 			},
 			{
 				su: 'rujit',
@@ -1095,7 +1100,7 @@ export const gaulVocab: VocabTheme[] = [
 					id: 'Berisik, ih! Lagi nelepon nih.',
 					note: 'contoh disusun'
 				},
-				note: 'Menegur yang ribut. Lebih kasar lagi: ngajedog (lihat kata kasar).'
+				note: 'Menegur yang ribut.'
 			},
 			{
 				su: 'gorowok',
@@ -1125,14 +1130,13 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'heureuy',
 				id: 'bercanda, main-main',
 				register: 'loma',
-				alt: 'guyon',
 				class: 'pagawéan',
 				example: {
 					su: 'Ulah dianggap serius, ieu mah heureuy.',
 					id: 'Jangan dianggap serius, ini cuma bercanda.',
 					note: 'contoh disusun'
 				},
-				note: 'Liputan6 memberi guyon = bercanda; Orami memakai heureuy (ditulis hereuy).'
+				note: 'Sinonim: guyon (Liputan6). Orami memakai heureuy (ditulis hereuy).'
 			},
 			{
 				su: 'deudeuh',
@@ -1143,14 +1147,15 @@ export const gaulVocab: VocabTheme[] = [
 			{
 				su: 'ceurik',
 				id: 'menangis',
-				register: 'netral',
+				register: 'loma',
+				alt: 'B: nangis',
 				class: 'pagawéan',
 				example: {
 					su: 'Nonton pilem éta mah pasti ceurik.',
 					id: 'Nonton film itu pasti nangis.',
 					note: 'contoh disusun'
 				},
-				note: 'Sering muncul di komentar video sedih.'
+				note: 'Sering muncul di komentar video sedih. su.wiktionary mencatat ceurik sebagai basa loma; untuk orang yang dihormati pakai nangis.'
 			},
 			{
 				su: 'kabogoh',
@@ -1160,9 +1165,9 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Kabogoh si Ujang ayeuna mah si Euis.',
 					id: 'Pacar Ujang sekarang Euis.',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
-				note: 'bobogohan = pacaran (muncul di contoh Mojok). Netral, deskriptif.'
+				note: 'bobogohan = pacaran (muncul di contoh Mojok). Loma tetapi tidak kasar; deskriptif.'
 			},
 			{
 				su: 'balad',
@@ -1172,7 +1177,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Si Ujang mah balad si Kosim, naha atuh garelut?',
 					id: 'Ujang kan temannya Kosim, kenapa berantem?',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Akrab dan main-main, sering dipakai soal sepak bola atau geng.'
 			},
@@ -1186,7 +1191,7 @@ export const gaulVocab: VocabTheme[] = [
 					id: 'Dia sahabatku sejak SD.',
 					note: 'contoh disusun'
 				},
-				note: 'Mojok menyebut sobat asal Sunda dan sudah masuk bahasa Indonesia; klaim asal-usul ini perlu cek.'
+				note: 'Mojok menyebut sobat asal Sunda, tetapi kamus Rigg (1862) dan Coolsma (1913) mencatatnya sebagai serapan dari bahasa Arab (sahabat).'
 			},
 			{
 				su: 'meni',
@@ -1195,7 +1200,7 @@ export const gaulVocab: VocabTheme[] = [
 				class: 'katerangan',
 				example: {
 					su: 'Meni hareudang kieu, nya.',
-					id: 'Panas banget ya.',
+					id: 'Gerah banget begini, ya.',
 					note: 'contoh disusun'
 				},
 				note: 'Penguat di depan kata sifat: meni geulis, meni edun (Mojok). Nada heran atau kagum.'
@@ -1213,24 +1218,25 @@ export const gaulVocab: VocabTheme[] = [
 				note: 'Jebakan: bukan rusuh bahasa Indonesia (kerusuhan).'
 			},
 			{
-				su: 'dewék',
+				su: 'déwék',
 				id: 'aku (pengganti aing)',
 				register: 'loma',
+				alt: 'abdi (lemes)',
 				class: 'gaganti',
-				example: { su: 'Dewék mah moal milu.', id: 'Aku sih nggak ikut.', note: 'contoh disusun' },
-				note: 'Liputan6 menyarankannya sebagai pengganti aing ("dewek maung") tanpa menjelaskan arti; arti dan register dari pengetahuan umum, perlu cek.'
+				example: { su: 'Déwék mah moal milu.', id: 'Aku sih nggak ikut.', note: 'contoh disusun' },
+				note: 'Liputan6 menyarankannya sebagai pengganti aing ("dewek maung") tanpa menjelaskan arti. KamusSunda.net: saya, aku; biasa dipakai antarlelaki yang sudah akrab. Ejaan é di kedua suku perlu cek.'
 			},
 			{
 				su: 'uing',
 				id: 'aku (varian aing, dalam lelucon)',
-				register: 'loma',
+				register: 'kasar',
 				class: 'gaganti',
 				example: {
 					su: 'Hampura, pulsa manéh teu mahi keur ningali foto uing.',
 					id: 'Maaf, pulsamu nggak cukup buat lihat fotoku.',
 					note: 'Lelucon di VIVA, dinormalkan.'
 				},
-				note: 'Hanya ditemukan dalam lelucon VIVA tanpa penjelasan. Register perlu cek penutur asli.'
+				note: 'Arti disimpulkan dari konteks lelucon VIVA, tidak ditemukan di kamus. Disamakan dengan aing sehingga ditandai kasar; perlu cek penutur asli.'
 			},
 			{
 				su: 'tisoledat',
@@ -1246,15 +1252,15 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'buricak burinong',
-				id: 'warna-warni mencolok, norak',
+				id: 'warna-warni mencolok, ngejreng',
 				register: 'loma',
 				class: 'sipat',
 				example: {
 					su: 'Dangdanan manéh meni buricak burinong kitu.',
-					id: 'Dandananmu kok warna-warni norak begitu.',
+					id: 'Dandananmu kok warna-warni ngejreng begitu.',
 					note: 'Dari contoh Mojok; sumber menulis "dandanan".'
 				},
-				note: 'Meledek atau mengkritik ringan.'
+				note: 'Meledek atau mengkritik ringan. Kesan "norak" adalah tafsiran, bukan dari sumber.'
 			},
 			{
 				su: 'godin / nyémén',
@@ -1295,7 +1301,12 @@ export const gaulVocab: VocabTheme[] = [
 			'gaul-orami-kosakata',
 			'gaul-viva-lucu',
 			'gaul-ginanjar-2026',
-			'gaul-detik-kasar-20'
+			'gaul-detik-kasar-20',
+			'gaul-suwiktionary-ceurik',
+			'gaul-suwiktionary-jangar',
+			'gaul-kamussunda',
+			'gaul-coolsma-1913',
+			'gaul-rigg-1862'
 		]
 	},
 	{
@@ -1313,7 +1324,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Edun! Nyanyina alus pisan!',
 					id: 'Wah! Nyanyinya bagus banget!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Kagum dan antusias. Penguat: edun pisan, meni edun.'
 			},
@@ -1325,7 +1336,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Adeuh, tulisan urang ditolak.',
 					id: 'Aduh, tulisanku ditolak.',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Kecewa ringan. Untuk kecewa berat Mojok memberi "Aing mah!".'
 			},
@@ -1342,9 +1353,9 @@ export const gaulVocab: VocabTheme[] = [
 				register: 'loma',
 				class: 'ungkapan',
 				example: {
-					su: 'Euleuh-euleuh, lain ngabantuan kalah ulin HP!',
+					su: 'Euleuh-euleuh, lain ngabantuan kalah ulin hapé!',
 					id: 'Ya ampun, bukannya bantu malah main HP!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Satu kali (euleuh) lebih ke heran: "Euleuh, naha bisa kitu?" Diulang lebih ke kesal ringan.'
 			},
@@ -1354,9 +1365,9 @@ export const gaulVocab: VocabTheme[] = [
 				register: 'loma',
 				class: 'ungkapan',
 				example: {
-					su: 'Ai manéh! Naha cicing waé? Gawé atuh!',
+					su: 'Ai manéh! Naha cicing waé? Digawé atuh!',
 					id: 'Kamu ini! Kenapa diam saja? Kerja dong!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Lebih langsung dari euleuh-euleuh; hanya ke orang yang sudah akrab.'
 			},
@@ -1367,21 +1378,21 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Persib meunang deui, yeuh!',
 					id: 'Persib menang lagi, nih!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Dari ieu (ini). Nada gembira.'
 			},
 			{
 				su: 'Hag siah!',
 				id: 'nah lho!, hayo lho!',
-				register: 'loma',
+				register: 'kasar',
 				class: 'ungkapan',
 				example: {
 					su: 'Hag siah, bukuna soék!',
 					id: 'Nah lho, bukunya sobek!',
 					note: 'Dari contoh Mojok.'
 				},
-				note: 'Membuat orang merasa bersalah sambil bercanda. siah sendiri kasar, tetapi di sini nadanya main-main.'
+				note: 'Membuat orang merasa bersalah sambil bercanda. Nadanya main-main, tetapi memakai siah yang kasar, jadi hanya untuk teman akrab.'
 			},
 			{
 				su: 'uyuhan',
@@ -1444,14 +1455,15 @@ export const gaulVocab: VocabTheme[] = [
 			{
 				su: 'seuri',
 				id: 'tertawa',
-				register: 'netral',
+				register: 'loma',
+				alt: 'B: gumujeng',
 				class: 'pagawéan',
 				example: {
 					su: 'Ulah seuri waé, bantuan atuh!',
 					id: 'Jangan ketawa terus, bantu dong!',
 					note: 'contoh disusun'
 				},
-				note: 'Kata umum untuk semua jenis tawa (Mojok).'
+				note: 'Kata umum untuk semua jenis tawa (Mojok). su.wiktionary: loma, bentuk lemesnya gumujeng.'
 			},
 			{
 				su: 'nyakakak',
@@ -1466,16 +1478,16 @@ export const gaulVocab: VocabTheme[] = [
 				note: 'Padanan "ngakak" di komentar video lucu.'
 			},
 			{
-				su: 'cikikik',
+				su: 'nyikikik',
 				id: 'cekikikan, menahan tawa',
 				register: 'netral',
 				class: 'pagawéan',
 				example: {
-					su: 'Barudak cikikik di tukang, sieun kanyahoan dosén.',
+					su: 'Barudak nyikikik di tukang, sieun kanyahoan dosén.',
 					id: 'Anak-anak cekikikan di belakang, takut ketahuan dosen.',
 					note: 'contoh disusun dari situasi di Mojok'
 				},
-				note: 'Tawa tanpa suara, mulut ditutup.'
+				note: 'Tawa tanpa suara, mulut ditutup. Kata anteurannya cikikik (cikikik seuri).'
 			},
 			{
 				su: 'nyengir',
@@ -1485,11 +1497,11 @@ export const gaulVocab: VocabTheme[] = [
 				note: 'Mojok: bukan senyum, biasanya setelah kejadian memalukan kecil.'
 			},
 			{
-				su: 'barakatak',
+				su: 'ngabarakatak',
 				id: 'tertawa keras tapi singkat (mengagetkan)',
 				register: 'loma',
 				class: 'pagawéan',
-				note: 'Bisa membuat orang di sekitar kaget. Mojok juga mencatat ceuleukeutek (pelan dan singkat) dan nyalakatak (pelan tapi lama).'
+				note: 'Bisa membuat orang di sekitar kaget. Kata anteurannya barakatak (barakatak seuri). Mojok juga mencatat ceuleukeutek (pelan dan singkat) dan nyalakatak (pelan tapi lama).'
 			}
 		],
 		sources: [
@@ -1500,7 +1512,8 @@ export const gaulVocab: VocabTheme[] = [
 			'gaul-liputan6-aing-maung',
 			'gaul-liputan6-hareudang',
 			'gaul-cnn-aing-maneh',
-			'gaul-ginanjar-2026'
+			'gaul-ginanjar-2026',
+			'gaul-suwiktionary-seuri'
 		]
 	},
 	{
@@ -1512,7 +1525,7 @@ export const gaulVocab: VocabTheme[] = [
 		items: [
 			{
 				su: 'aing',
-				id: 'aku, gue',
+				id: 'aku, gue (penanda akrab antarteman, juga rasa bangga)',
 				register: 'kasar',
 				alt: 'urang, kuring (loma); abdi (lemes)',
 				class: 'gaganti',
@@ -1525,7 +1538,7 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'sia',
-				id: 'kamu, lu (kasar)',
+				id: 'kamu, lu (sangat kasar; saat marah atau antarteman dekat)',
 				register: 'kasar',
 				alt: 'manéh (loma); anjeun (lemes)',
 				class: 'gaganti',
@@ -1554,7 +1567,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Anjing, urang ditilang pulisi!',
 					id: 'Sial, aku ditilang polisi!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Makian paling umum, untuk marah atau kaget. Di sebagian kalangan anak muda dipakai seperti koma, tetapi ke orang yang tidak akrab memicu ribut. Jangan dipakai.'
 			},
@@ -1586,7 +1599,7 @@ export const gaulVocab: VocabTheme[] = [
 				register: 'kasar',
 				example: {
 					su: 'Duh, éra, ajig!',
-					id: 'Duh, malu banget!',
+					id: 'Duh, malu, ajig!',
 					note: 'Diringkas dari contoh Mojok.'
 				},
 				note: 'Tingkat paling rendah di skala Mojok, biasanya mengundang tawa. Tetap bentuk plesetan makian.'
@@ -1595,28 +1608,30 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'goblog',
 				id: 'bodoh, tolol',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Goblog, urang dicopét tadi!',
 					id: 'Sial, aku kecopetan tadi!',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Sangat kasar. Mojok: hanya untuk emosi negatif, tidak cocok untuk kabar gembira.'
 			},
 			{
-				su: 'kehed',
-				id: 'sialan (makian)',
+				su: 'kéhéd',
+				id: 'makian sangat kasar (harfiah: kemaluan laki-laki)',
 				register: 'kasar',
 				example: {
-					su: 'Kehed, ari aya butuhna wé ka urang.',
-					id: 'Sialan, cuma datang kalau ada perlunya.',
+					su: 'Kéhéd, ari aya butuhna wé ka urang.',
+					id: 'Sialan, cuma kalau ada perlunya saja ke aku.',
 					note: 'Dari contoh detikJabar.'
 				},
-				note: 'Kasar. Muncul di komentar marah yang dianalisis Ginanjar dkk.'
+				note: 'Sering ditulis kehed. Di komentar dipakai setara "sialan" (Ginanjar dkk.), tetapi arti harfiahnya vulgar (Coolsma 1913; id.wiktionary). Cukup dikenali.'
 			},
 			{
 				su: 'belegug',
 				id: 'bodoh, dungu',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Dasar belegug manéh mah.',
 					id: 'Dasar bodoh kamu.',
@@ -1626,14 +1641,15 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'ontohod',
-				id: 'tolol',
+				id: 'tolol; (arti lama) makhluk aneh',
 				register: 'kasar',
-				note: 'Terkenal dari cerita Si Kabayan, makian mertua ke menantu (detikJabar). Kasar.'
+				note: 'Terkenal dari cerita Si Kabayan (detikJabar). Coolsma (1913): harfiahnya kanguru, dalam pemakaian sehari-hari berarti monster atau makhluk aneh. Kasar.'
 			},
 			{
 				su: 'koplok',
 				id: 'tolol (setara goblok)',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Koplok, teu baleg pisan jadi jelema téh.',
 					id: 'Tolol, jadi orang kok nggak bener.',
@@ -1645,6 +1661,7 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'dodol',
 				id: 'konyol, bego (ringan)',
 				register: 'loma',
+				class: 'sipat',
 				example: {
 					su: 'Dodol pisan manéh mah.',
 					id: 'Konyol banget kamu.',
@@ -1656,6 +1673,7 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'belekok',
 				id: 'bodoh',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Manéh mah da belekok.',
 					id: 'Kamu itu bodoh.',
@@ -1667,6 +1685,7 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'boloho',
 				id: 'bodoh',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Dasar budak boloho.',
 					id: 'Dasar anak bodoh.',
@@ -1676,9 +1695,9 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'bebel',
-				id: 'makian (setara kehed)',
+				id: 'makian sangat kasar (harfiah: kemaluan laki-laki), setara kéhéd',
 				register: 'kasar',
-				note: 'Kasar, sebaiknya dihindari (detikJabar).'
+				note: 'id.wiktionary menandainya cohag (vulgar). detikJabar menyarankan dihindari. Cukup dikenali.'
 			},
 			{
 				su: 'bagong',
@@ -1690,17 +1709,20 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'cileupeung',
 				id: 'bodoh dan keras kepala',
 				register: 'kasar',
+				class: 'sipat',
 				example: {
 					su: 'Dibéjaan ulah balik kalah balik, dasar cileupeung!',
 					id: 'Dibilang jangan pulang malah pulang, dasar bebal!',
 					note: 'Dari contoh Mojok.'
 				},
-				note: 'Makian, tetapi menurut Mojok lebih ringan dari kehed atau belegug.'
+				note: 'Makian, tetapi menurut Mojok lebih ringan dari kéhéd atau belegug.'
 			},
 			{
 				su: 'modar',
 				id: 'mampus, mati (kasar)',
 				register: 'kasar',
+				alt: 'maot (loma); paéh (kasar)',
+				class: 'pagawéan',
 				example: {
 					su: 'Modar tah, barudak kapanggih garelut ku pulisi.',
 					id: 'Mampus, anak-anak ketahuan berkelahi oleh polisi.',
@@ -1712,6 +1734,8 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'hakan / lebok',
 				id: 'rasain!, makan tuh! (harfiah: makan, kasar)',
 				register: 'kasar',
+				alt: 'dahar (loma); S: neda; B: tuang',
+				class: 'pagawéan',
 				example: {
 					su: 'Hakan siah, bongan teu ngadéngékeun.',
 					id: 'Rasain, salah sendiri nggak dengar.',
@@ -1723,6 +1747,7 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'halik',
 				id: 'minggir! (mengusir)',
 				register: 'kasar',
+				class: 'pagawéan',
 				example: {
 					su: 'Halik, motor rék liwat!',
 					id: 'Minggir, motor mau lewat!',
@@ -1732,19 +1757,19 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'ngajedog',
-				id: 'diam! (menyuruh diam dengan kesal)',
+				id: 'diam di tempat, ngendon (kasar untuk cicing)',
 				register: 'kasar',
-				alt: 'cicing (lebih halus)',
+				alt: 'cicing (loma)',
 				class: 'pagawéan',
 				example: {
 					su: 'Ngajedog atuh manéh téh!',
-					id: 'Diam dong kamu!',
+					id: 'Diam di situ dong kamu!',
 					note: 'Dari contoh Mojok.'
 				},
 				note: 'Mojok memasukkannya ke kata yang sebenarnya kasar; detikJabar tidak menyebutnya umpatan. Nada kesal.'
 			},
 			{
-				su: 'beungeut sia!',
+				su: 'Beungeut sia!',
 				id: 'muka lu! (menghina)',
 				register: 'kasar',
 				class: 'ungkapan',
@@ -1754,8 +1779,9 @@ export const gaulVocab: VocabTheme[] = [
 				su: 'babangus',
 				id: 'mulut, moncong (kasar)',
 				register: 'kasar',
+				alt: 'sungut (loma); baham (lemes)',
 				class: 'barang',
-				note: 'detikJabar menyandingkannya dengan sungut sebagai kata kasar untuk mulut saat menghina.'
+				note: 'detikJabar menyandingkannya dengan sungut; sungut sendiri loma (lihat tema tubuh) dan baru kasar bila dipakai menghina.'
 			},
 			{
 				su: 'Waduk sia!',
@@ -1779,7 +1805,11 @@ export const gaulVocab: VocabTheme[] = [
 			'gaul-mojok-susah-diartikan',
 			'gaul-mojok-20-kata',
 			'gaul-detik-kasar-20',
-			'gaul-ginanjar-2026'
+			'gaul-ginanjar-2026',
+			'gaul-idwiktionary-bebel',
+			'gaul-coolsma-1913',
+			'gaul-rigg-1862',
+			'gaul-kamussunda'
 		]
 	},
 	{
@@ -1791,7 +1821,7 @@ export const gaulVocab: VocabTheme[] = [
 		items: [
 			{
 				su: 'Kang',
-				id: 'mas, bang (pria lebih tua; bentuk pendek akang)',
+				id: 'sapaan ke pria di komentar, YouTuber, atau penjual (bentuk pendek akang)',
 				register: 'netral',
 				example: {
 					su: 'Nuhun, Kang, videona mangpaat pisan.',
@@ -1802,12 +1832,12 @@ export const gaulVocab: VocabTheme[] = [
 			},
 			{
 				su: 'A',
-				id: 'kak, mas (pria lebih tua; dari aa)',
+				id: 'sapaan santai di chat ke pria yang sedikit lebih tua (dari aa)',
 				register: 'netral',
 				example: {
 					su: 'A Irwan, kumaha damang?',
 					id: 'Kak Irwan, apa kabar?',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Lebih santai dari Kang. Dipakai yang lebih muda ke pria yang sedikit lebih tua.'
 			},
@@ -1829,7 +1859,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Yi, sapoé biasana meunang sabaraha orderan?',
 					id: 'Dik, sehari biasanya dapat berapa order?',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Mojok: lebih ramah dan sopan dari jang.'
 			},
@@ -1838,23 +1868,17 @@ export const gaulVocab: VocabTheme[] = [
 				id: 'paman; bang (ke pedagang atau sopir)',
 				register: 'netral',
 				example: {
-					su: 'Kénca, Mang!',
+					su: 'Kiri, Mang!',
 					id: 'Kiri, Bang! (minta turun dari angkot)',
 					note: 'contoh disusun dari contoh Mojok "Kiri tukang, Mang!"'
 				},
-				note: 'Awaliyah dkk. mencatat mang dari mamang (paman). Pemakaian ke pedagang dan sopir dari contoh Mojok dan pengetahuan umum.'
+				note: 'Awaliyah dkk. mencatat mang dari mamang (paman). Di angkot, "kiri" dipakai apa adanya sebagai tanda minta turun. Pemakaian ke pedagang dan sopir dari contoh Mojok dan pengetahuan umum.'
 			},
 			{
 				su: 'Wa / Uwa',
 				id: 'uwak (kakak dari orang tua)',
 				register: 'netral',
 				note: 'Bentuk pendek wa dari uwa (Awaliyah dkk.). Dipakai juga untuk menyapa orang yang jauh lebih tua (pengetahuan umum, perlu cek).'
-			},
-			{
-				su: 'Bi',
-				id: 'bi (perempuan dewasa; dari bibi)',
-				register: 'netral',
-				note: 'Tidak ada di daftar Awaliyah dkk., tetapi mengikuti pola potong yang sama (kang, teh, wa, mang). Pemakaian ke penjual perempuan dari pengetahuan umum, perlu cek.'
 			},
 			{
 				su: 'Engkang',
@@ -1869,7 +1893,7 @@ export const gaulVocab: VocabTheme[] = [
 				note: 'Hati-hati: pada masa kolonial berkonotasi gundik (Mojok). Sekarang jarang, kadang dipakai mertua ke menantu atau suami ke istri.'
 			},
 			{
-				su: 'Aa / Néng (ke pacar)',
+				su: 'Aa / Néng',
 				id: 'sayang (panggilan pasangan)',
 				register: 'loma',
 				example: {
@@ -1886,7 +1910,7 @@ export const gaulVocab: VocabTheme[] = [
 				example: {
 					su: 'Geus dahar, lur?',
 					id: 'Sudah makan, bro?',
-					note: 'Disundakan dari contoh Mojok.'
+					note: 'contoh disusun (disundakan dari contoh Mojok berbahasa Indonesia)'
 				},
 				note: 'Akrab dan hangat, sering di grup dan ucapan ("Wilujeng tepang taun, lur").'
 			},

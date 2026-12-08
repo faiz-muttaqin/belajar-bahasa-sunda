@@ -117,3 +117,12 @@ Sapaan:
 - **KKN** (kuriling-kuriling nyatu): glos di Awaliyah dkk. ("spinning in unison") tidak jelas; tidak diambil.
 - **Téh, Jang, Néng** sebagai sapaan: sudah ada di tema keluarga `vocab.ts` dengan arti yang sama. Tema panggero hanya mengambil sapaan yang belum ada atau yang artinya berbeda (Aa/Néng ke pacar, lur, barudak sebagai "guys").
 - Komentar warganet asli tidak disalin; contoh diparafrasekan atau disusun.
+
+## Penerapan temuan pemeriksa (8 Desember 2026)
+
+38 temuan dari dua pemeriksa (yang ke-39 hanya laporan pemeriksaan tanpa tindakan) sudah diterapkan ke `gaul.ts`. Sebagian sudah dikerjakan agen perbaikan sebelum dihentikan; sisanya diterapkan langsung.
+
+- Dicek langsung: `ceurik`, `seuri`, `jangar` (su.wiktionary) dan `bebel`/`kéhéd` (id.wiktionary, ditandai cohag).
+- Klaim dari Coolsma 1913 dan Rigg 1862 (sobat, kehed, ontohod) diambil dari kutipan pemeriksa, tidak dibuka ulang.
+- Entri `Bi` dihapus karena tidak ada sumber. Kandidat bila nanti ditemukan sumbernya.
+- Masih perlu cek penutur asli: `déwék`, `uing` (ditandai kasar karena disamakan dengan `aing`), dan ejaan `kéhéd`.
