@@ -168,5 +168,19 @@ export const sources: Source[] = [
 		title: 'Citakan Tatakrama méré nyokot (Wikipédia basa Sunda)',
 		url: 'https://su.wikipedia.org/wiki/Citakan:Tatakrama_m%C3%A9r%C3%A9_nyokot',
 		note: 'Tabel tingkat untuk memberi, menyerahkan, mengganti dan menerima.'
+	},
+	{
+		id: 'celah-wikikamus-id',
+		title: 'Wikikamus bahasa Indonesia, lema bahasa Sunda',
+		url: 'https://id.wiktionary.org/wiki/Kategori:su:Lema',
+		author: 'Kontributor Wikikamus (CC BY-SA 4.0)',
+		note: 'Arti Indonesia untuk kata tanya, penunjuk, kata depan, sambung dan nama hari; dibaca lewat salinan di static/data/kamus.json.'
+	},
+	{
+		id: 'celah-hibersunda',
+		title: 'hibersunda, undakUsukBasa.json (pasangan loma dan lemes)',
+		url: 'https://github.com/hiberin/hibersunda',
+		author: 'Rumah Inovasi Hiberin Digital (MIT)',
+		note: 'Pasangan loma dan lemes: lamun dan upami, sabab dan margi, sanggeus dan saparantos, jeung dan sareng; dibaca lewat static/data/kamus.json.'
 	}
 ];

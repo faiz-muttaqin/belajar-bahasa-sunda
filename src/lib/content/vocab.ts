@@ -94,16 +94,17 @@ export const vocab: VocabTheme[] = [
 			{ su: 'salapan', id: 'sembilan', register: 'netral' },
 			{ su: 'sapuluh', id: 'sepuluh', register: 'netral' },
 			{
-				su: 'sabelas',
+				su: 'sawelas',
 				id: 'sebelas',
 				register: 'netral',
-				note: 'Coolsma 1913 (bab Telwoord) menulis sawelas; sabelas dari Wikivoyage. Belasan dibentuk dengan welas (11 sampai 19), tilu welas = 13.'
+				alt: 'sabelas',
+				note: 'Coolsma 1913 (bab Telwoord dan lema WELAS) menulis sawelas; sabelas adalah varian yang ditulis Wikivoyage. Belasan dibentuk dengan welas (11 sampai 19), tilu welas = 13.'
 			},
 			{
-				su: 'dua belas',
+				su: 'dua welas',
 				id: 'dua belas',
 				register: 'netral',
-				alt: 'dua welas',
+				alt: 'dua belas',
 				note: 'Coolsma 1913 (lema WELAS) menulis doewa welas untuk 12; belas adalah varian yang kurang lazim di kamus itu. Wikivoyage menulis dua balas.'
 			},
 			{
@@ -461,5 +462,247 @@ export const vocab: VocabTheme[] = [
 			{ su: 'hanjakal', id: 'sayang, menyesal (sayangnya)', register: 'netral' }
 		],
 		sources: ['haibunda-110', 'arifin-2016-undak-usuk', 'mamikos-kalimat', 'wahya-2019-euy']
+	},
+	{
+		id: 'kata-tanya',
+		title: 'Kata tanya',
+		description:
+			'Sepuluh kata tanya untuk memahami dan menjawab pertanyaan sehari-hari; bentuk lemes dicatat bila sumber memberinya.',
+		items: [
+			{ su: 'naon', id: 'apa', register: 'netral', note: 'Sama di loma dan lemes.' },
+			{ su: 'saha', id: 'siapa', register: 'netral', note: 'Sama di loma dan lemes.' },
+			{
+				su: 'iraha',
+				id: 'kapan',
+				register: 'netral',
+				note: 'Sama di loma dan lemes. ti iraha = sejak kapan.'
+			},
+			{
+				su: 'di mana',
+				id: 'di mana',
+				register: 'loma',
+				alt: 'di manten',
+				note: 'Wikipedia Inggris memberi (di) manten sebagai bentuk lemes; Wikikamus mengartikan manten "mana".'
+			},
+			{
+				su: 'ka mana',
+				id: 'ke mana',
+				register: 'netral',
+				note: 'Pamekar Kelas II: "Ka mana ibuna Randi meuli karcis?"'
+			},
+			{
+				su: 'ti mana',
+				id: 'dari mana',
+				register: 'netral',
+				note: 'Pamekar Kelas II: "Ari cai hujan ti mana asalna?"'
+			},
+			{ su: 'kumaha', id: 'bagaimana', register: 'netral' },
+			{ su: 'sabaraha', id: 'berapa', register: 'netral' },
+			{
+				su: 'naha / kunaon',
+				id: 'kenapa',
+				register: 'netral',
+				note: 'Wikipedia Inggris menulis naha, kunaon; Wikikamus dan Wiktionary mengartikan keduanya "mengapa". Pamekar Kelas II: "Ran, kunaon kamari teu sakola?"'
+			},
+			{
+				su: 'mana',
+				id: 'yang mana',
+				register: 'netral',
+				note: 'Mana tampak dalam di mana, ka mana dan ti mana di sumber. Arti "yang mana" berdiri sendiri belum ditemukan di sumber yang dibaca; berasal dari glos lama g:kalimat-tanya, perlu cek.'
+			}
+		],
+		sources: [
+			'wikipedia-sundanese',
+			'sd-pamekar-2',
+			'haibunda-110',
+			'mamikos-kalimat',
+			'celah-wikikamus-id',
+			'alam-wikt-kaikki'
+		]
+	},
+	{
+		id: 'penunjuk',
+		title: 'Kata penunjuk: ini, itu, sini, situ, sana',
+		description: 'Penunjuk benda (ieu, éta), tempat (dieu, dinya, ditu) dan cara (kieu, kitu).',
+		items: [
+			{
+				su: 'ieu',
+				id: 'ini',
+				register: 'netral',
+				note: 'Wikikamus mencatat dua entri ieu, satu diartikan "ini" dan satu "itu"; yang "itu" tampak keliru karena Wiktionary Inggris dan Wikipedia Inggris ("nu ieu") sepakat "this".'
+			},
+			{
+				su: 'éta',
+				id: 'itu',
+				register: 'netral',
+				note: 'Wikikamus dan Wiktionary Inggris: "that". Wikikamus juga mencatat ejaan eta.'
+			},
+			{ su: 'dieu', id: 'sini', register: 'netral', note: 'di dieu = di sini, ka dieu = ke sini.' },
+			{
+				su: 'dinya',
+				id: 'situ (dekat lawan bicara)',
+				register: 'netral',
+				note: 'Wiktionary Inggris: "there (at some distance from the speaker)"; juga dipakai sebagai kata ganti "kamu" (dinya). Wikikamus: di dinya = di situ.'
+			},
+			{
+				su: 'ditu',
+				id: 'sana (jauh dari pembicara dan lawan bicara)',
+				register: 'netral',
+				note: 'Wiktionary Inggris: "there (far away from the speaker and the addressee)".'
+			},
+			{
+				su: 'kieu',
+				id: 'begini',
+				register: 'netral',
+				note: 'Pamekar Kelas II: "Kieu carana mah."'
+			},
+			{
+				su: 'kitu',
+				id: 'begitu',
+				register: 'netral',
+				note: 'Wiktionary Inggris: "thus; in that way, like that". Pamekar Kelas I: "Da apan kitu dina hirup mah".'
+			}
+		],
+		sources: [
+			'wikipedia-sundanese',
+			'sd-pamekar-2',
+			'sd-pamekar-1',
+			'celah-wikikamus-id',
+			'alam-wikt-kaikki'
+		]
+	},
+	{
+		id: 'kata-depan-sambung',
+		title: 'Kata depan dan kata sambung',
+		description:
+			'Kata depan tempat dan waktu, penghubung, dan pasangan lemesnya bila sumber memberinya.',
+		items: [
+			{
+				su: 'di',
+				id: 'di',
+				register: 'netral',
+				note: 'Penanda tempat (di imah = di rumah). Wikipedia Inggris: di untuk posisi.'
+			},
+			{
+				su: 'ka',
+				id: 'ke',
+				register: 'netral',
+				note: 'Arah menuju tempat atau orang (ka pasar). Wikipedia Inggris dan Wikikamus.'
+			},
+			{ su: 'ti', id: 'dari', register: 'netral', note: 'Asal (ti Bandung). Wikipedia Inggris.' },
+			{
+				su: 'dina',
+				id: 'pada, di (tempat atau waktu khusus)',
+				register: 'netral',
+				note: 'Wikipedia Inggris: dina atau na untuk posisi khusus, dibedakan dari di. Pasangannya kana (ke, pada benda) dan tina (dari, terbuat dari).'
+			},
+			{
+				su: 'ku',
+				id: 'oleh; dengan, karena',
+				register: 'netral',
+				note: 'Penanda pelaku pada pasif (dibantun ku abdi = dibawa oleh saya). Wikikamus: "oleh, karena".'
+			},
+			{
+				su: 'jeung',
+				id: 'dan, dengan',
+				register: 'loma',
+				alt: 'sareng',
+				note: 'Pasangan lemes menurut Arifin 2016 dan hibersunda (sareng).'
+			},
+			{
+				su: 'tur',
+				id: 'dan juga, serta',
+				register: 'netral',
+				alt: 'sarta',
+				note: 'Wiktionary Inggris: tur "and also, as well as"; sarta "and; as well as". Hubungan loma dan lemes keduanya tidak tercatat di sumber.'
+			},
+			{ su: 'atawa', id: 'atau', register: 'netral' },
+			{
+				su: 'tapi',
+				id: 'tetapi',
+				register: 'loma',
+				alt: 'nanging',
+				note: 'Wikikamus: nanging = tetapi; hibersunda memuat tapi.'
+			},
+			{
+				su: 'sabab',
+				id: 'sebab, karena',
+				register: 'loma',
+				alt: 'margi',
+				note: 'hibersunda: sabab loma, margi lemes (untuk orang lain).'
+			},
+			{
+				su: 'lamun',
+				id: 'kalau, jika',
+				register: 'loma',
+				alt: 'upami',
+				note: 'hibersunda dan Wikikamus: lamun loma, upami lemes.'
+			},
+			{
+				su: 'saméméh',
+				id: 'sebelum',
+				register: 'loma',
+				alt: 'sateuacan',
+				note: 'Wikipedia Inggris, tabel kata depan waktu.'
+			},
+			{
+				su: 'sanggeus',
+				id: 'sesudah',
+				register: 'loma',
+				alt: 'saparantos',
+				note: 'Wikipedia Inggris dan hibersunda.'
+			}
+		],
+		sources: [
+			'wikipedia-sundanese',
+			'arifin-2016-undak-usuk',
+			'celah-hibersunda',
+			'celah-wikikamus-id',
+			'alam-wikt-kaikki'
+		]
+	},
+	{
+		id: 'hari-bulan',
+		title: 'Nama hari dan bulan',
+		description:
+			'Tujuh nama hari dan dua belas bulan masehi. Nama bulan Sunda (Mulud, Rajab dan seterusnya) belum dimuat karena belum ada sumber yang dibaca.',
+		items: [
+			{
+				su: 'Senén',
+				id: 'Senin',
+				register: 'netral',
+				note: 'Pamekar Kelas II: "Poé Senén tugas pikétna Yudi".'
+			},
+			{ su: 'Salasa', id: 'Selasa', register: 'netral' },
+			{ su: 'Rebo', id: 'Rabu', register: 'netral' },
+			{ su: 'Kemis', id: 'Kamis', register: 'netral' },
+			{
+				su: "Juma'ah",
+				id: 'Jumat',
+				register: 'netral',
+				note: "Wikivoyage menulis Juma'ah; Pamekar Kelas II menulis Jumaah."
+			},
+			{ su: 'Saptu', id: 'Sabtu', register: 'netral' },
+			{
+				su: 'Ahad',
+				id: 'Minggu',
+				register: 'netral',
+				alt: 'Minggu',
+				note: 'Wikivoyage: Ahad / Minggu.'
+			},
+			{ su: 'Januari', id: 'Januari', register: 'netral' },
+			{ su: 'Pébruari', id: 'Februari', register: 'netral' },
+			{ su: 'Maret', id: 'Maret', register: 'netral' },
+			{ su: 'April', id: 'April', register: 'netral' },
+			{ su: 'Méi', id: 'Mei', register: 'netral' },
+			{ su: 'Juni', id: 'Juni', register: 'netral' },
+			{ su: 'Juli', id: 'Juli', register: 'netral' },
+			{ su: 'Agustus', id: 'Agustus', register: 'netral' },
+			{ su: 'Séptémber', id: 'September', register: 'netral' },
+			{ su: 'Oktober', id: 'Oktober', register: 'netral' },
+			{ su: 'Nopémber', id: 'November', register: 'netral' },
+			{ su: 'Désémber', id: 'Desember', register: 'netral' }
+		],
+		sources: ['wikivoyage-sunda', 'sd-pamekar-2', 'celah-wikikamus-id']
 	}
 ];
