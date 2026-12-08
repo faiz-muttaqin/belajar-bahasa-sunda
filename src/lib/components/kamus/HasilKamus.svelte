@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import Su from '#lib/components/learning/Su.svelte';
 	import type { KamusSumber, KamusTingkat } from '#lib/content/kamus/types.js';
 	import {
@@ -9,6 +10,7 @@
 		TINGKAT_URUTAN,
 		type KamusHasil
 	} from '#lib/kamus.js';
+	import { situsUntukEntri, sumberBedaDariSitus } from '#lib/kamus-situs.js';
 	import TingkatKamus from './TingkatKamus.svelte';
 
 	/**
@@ -27,7 +29,9 @@
 	} = $props();
 
 	const uid = $props.id();
-	let bentrok = $derived(bentrokTingkat(hasil.entri));
+	// Words in the site table get the table level, so the sources' disagreement is only reported for
+	// entries without one.
+	let bentrok = $derived(bentrokTingkat(hasil.entri.filter((e) => !situsUntukEntri(e))));
 
 	const rumpunLabel = { loma: 'Loma', lemes: 'Lemes', kasar: 'Kasar' } as const;
 	const sumberLabel = (daftar: readonly KamusSumber[]) =>
@@ -63,11 +67,36 @@
 	<ol class="mt-3 divide-y">
 		{#each hasil.entri as e, n (n)}
 			{@const ket = keteranganLabel(e)}
+			{@const situs = situsUntukEntri(e)}
+			{@const beda = situs ? sumberBedaDariSitus(e, situs) : undefined}
 			<li class="space-y-2 py-3 first:pt-0 last:pb-0">
 				<div class="flex flex-wrap items-center gap-x-2 gap-y-1">
-					{#if e.tingkat}<TingkatKamus tingkat={e.tingkat} labelAsli={e.tingkatAsli} />{/if}
+					{#if situs}
+						{#each situs.kind as k (k)}<TingkatKamus tingkat={k} />{/each}
+					{:else if e.tingkat}
+						<TingkatKamus tingkat={e.tingkat} labelAsli={e.tingkatAsli} />
+					{/if}
 					{#if e.kelas}<span class="text-sm text-muted-foreground">{e.kelas}</span>{/if}
 				</div>
+				{#if situs}
+					<p class="text-xs text-muted-foreground">
+						Tingkat menurut tabel <a
+							href="{resolve('undak-usuk/')}#tabel"
+							class="underline underline-offset-4 hover:text-primary">Undak-usuk</a
+						>
+						situs ini (arti: {situs.arti.slice(0, 3).join(', ')}).
+					</p>
+				{/if}
+				{#if beda && e.tingkat}
+					<p class="text-sm text-muted-foreground">
+						Label di {sumberLabel(e.sumber)}:
+						<span class="font-semibold text-foreground"
+							>{e.tingkatAsli ?? TINGKAT_LABELS[e.tingkat]}</span
+						>{beda === 'beda'
+							? ', berbeda dari tabel situs.'
+							: ', lebih rinci dari tabel situs, yang hanya membedakan loma, lemes dan kasar.'}
+					</p>
+				{/if}
 
 				{#if e.indonesia.length > 0}
 					<p class="text-pretty">{e.indonesia.join('; ')}</p>
@@ -84,8 +113,8 @@
 				{#if ket}
 					<details class="text-sm">
 						<summary class="cursor-pointer py-1 text-muted-foreground">
-							Label di sumber: <span class="font-semibold text-foreground">{ket.label}</span>. Apa
-							artinya?
+							{#if beda}Apa artinya "{ket.label}"?{:else}Label di sumber:
+								<span class="font-semibold text-foreground">{ket.label}</span>. Apa artinya?{/if}
 						</summary>
 						<p class="mt-1 text-pretty">
 							{ket.teks}

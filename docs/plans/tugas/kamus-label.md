@@ -20,8 +20,12 @@ Uji: `dahar`, `neda`, `tuang`, `imah`, `bumi`, `sim kuring` tampil dengan tingka
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- 27 entri berlabel sumber yang berbeda keluarga dari tabel situs (sekarang tampil sebagai catatan "berbeda dari tabel situs"), mis. `bantal`, `cageur`, `heueuh`, `jalma`, `ical`, `kakara`, `karék`, `kuring` (kaikki lemes), `mastaka`, `modol`. Beberapa sudah dicatat di `docs/research/kamus-impor.md` ("perlu cek ke sumber tabel": `buka`, `nurut`, `kanyeri`, `perlu`, `kakara`, `karék`). Tabel tidak diubah; kalau sesi verifikasi tabel ingin memeriksa ulang, daftarnya mudah diambil dengan `sumberBedaDariSitus` di `src/lib/kamus-situs.ts`.
+- Entri kaikki berglosa Inggris untuk kata di tabel (mis. `neda: to eat`, `imah: house`) tetap tanpa label tingkat, karena tidak ada cara aman mencocokkan artinya dengan baris tabel (`bumi` juga berarti "earth"). Label tabel hanya dipakai untuk entri yang sumbernya memberi tingkat atau yang arti Indonesianya sama dengan arti baris tabel.
+- 1.067 entri berlabel sumber ada di luar tabel situs dan tidak berubah.
+- Bentuk lain (`padanan`) masih dari sumber kamus, bukan dari tabel situs; untuk kata yang ada di tabel keduanya umumnya sama.
 
 ## Log
 
 - 2026-12-09: brief dirinci sesi utama setelah jeda.
+- 2026-12-09: selesai di cabang `fix/kamus-label`. Dibuat `src/lib/kamus-situs.ts` (tingkat menurut tabel `levels.ts` + `undak-usuk/kamus-*.ts`, dihitung saat dijalankan dari berkas tabel sehingga tidak bisa basi ketika tabel berubah; `kamus.json` tidak diubah). `HasilKamus` menampilkan tingkat tabel sebagai label utama dengan tautan ke `/undak-usuk/#tabel`; label sumber menjadi catatan "Label di <sumber>: ..." ("berbeda dari tabel situs" atau "lebih rinci dari tabel situs" untuk sedeng, panengah, lemes pisan, lemes dusun, cohag) dengan penjelasan bersumber di bawahnya. Catatan "sumber berbeda soal tingkat" hanya untuk kata di luar tabel. Kata di tabel yang ditampilkan: bentuk `sama` (kata yang sama di loma dan lemes, mis. `taun`) berlabel "Loma dan lemes (bentuk sama)". Uji: `src/lib/kamus-situs.spec.ts` (dahar, neda, tuang, imah, bumi, sim kuring, kata di luar tabel) dan e2e. Pemeriksaan: check, lint, test:unit (181 lulus), test:e2e port 4195 (66 lulus), cek:tampilan 92 halaman, 0 masalah. Tangkapan layar `/kamus/?q=dahar` dan `?q=sim kuring` di ponsel, terang dan gelap, dilihat langsung.
