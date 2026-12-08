@@ -458,7 +458,7 @@ export const idioms: Idiom[] = [
 		id: 'bp-hampang-birit',
 		kind: 'babasan',
 		su: 'hampang birit',
-		meaning: 'rajin, mudah disuruh, tidak malas',
+		meaning: 'mudah disuruh, tidak malas (juga dipahami: rajin)',
 		literal: 'ringan pantat',
 		level: 'sd',
 		example: {
@@ -466,7 +466,7 @@ export const idioms: Idiom[] = [
 			id: 'Orang yang rajin mudah rezekinya, sebab banyak yang menyayangi.',
 			note: SB_CONTO
 		},
-		note: 'Lawannya beurat birit.',
+		note: 'Lawannya beurat birit. Arti inti di semua sumber: babari dititah (mudah disuruh), heunteu kedul (tidak malas). Kata rajin hanya ada di Jatisunda dan Sukabumi Update; Kamus Élmuning hanya memberi babari dititah.',
 		sources: [
 			'bp-src-rani-6sd',
 			'bp-src-suwiki-babasan',
