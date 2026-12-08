@@ -5,12 +5,13 @@ import type { Dialogue } from './types.js';
  * particle functions in the cited sources. They are not quoted from a corpus and
  * must be checked by a native speaker before being treated as natural speech.
  */
+const COMPOSED = 'Disusun untuk latihan, bukan kutipan percakapan nyata.';
+
 export const dialogues: Dialogue[] = [
 	{
 		id: 'tetangga',
 		title: 'Menyapa tetangga di pagi hari',
-		situation:
-			'Rina (muda) bertemu Bu Euis, tetangga yang lebih tua, di depan rumah. Rina memakai lemes; Bu Euis membalas lebih santai.',
+		situation: `Rina (muda) bertemu Bu Euis, tetangga yang lebih tua, di depan rumah. Rina memakai lemes; Bu Euis membalas lebih santai. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{
@@ -66,7 +67,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'kenalan',
 		title: 'Kenalan dengan teman baru',
-		situation: 'Dua mahasiswa seumuran berkenalan di kampus di Bandung. Loma, akrab.',
+		situation: `Dua mahasiswa seumuran berkenalan di kampus di Bandung. Loma, akrab. ${COMPOSED}`,
 		register: 'loma',
 		lines: [
 			{
@@ -115,8 +116,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'pasar',
 		title: 'Tawar-menawar di pasar',
-		situation:
-			'Pembeli muda menawar jeruk ke pedagang ibu-ibu. Pembeli memakai lemes campur sedeng, umum di pasar.',
+		situation: `Pembeli muda menawar jeruk ke pedagang ibu-ibu. Pembeli memakai lemes campur sedeng, umum di pasar. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{
@@ -166,8 +166,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'tanya-jalan',
 		title: 'Bertanya jalan',
-		situation:
-			'Pendatang bertanya arah stasiun ke laki-laki yang tidak dikenal. Lemes karena orang asing.',
+		situation: `Pendatang bertanya arah stasiun ke laki-laki yang tidak dikenal. Lemes karena orang asing. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{
@@ -205,7 +204,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'telepon',
 		title: 'Menelepon ke rumah teman',
-		situation: 'Dani menelepon rumah temannya Asep; yang mengangkat ibunya Asep. Lemes.',
+		situation: `Dani menelepon rumah temannya Asep; yang mengangkat ibunya Asep. Lemes. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{
@@ -252,7 +251,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'bertamu',
 		title: 'Bertamu ke rumah orang tua teman',
-		situation: 'Rina datang ke rumah Pak Haji, disambut istrinya. Sangat lemes.',
+		situation: `Rina datang ke rumah Pak Haji, disambut istrinya. Sangat lemes. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{ speaker: 'Rina', su: 'Sampurasun!', id: 'Permisi! (salam bertamu)' },
@@ -291,7 +290,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'ojek',
 		title: 'Naik ojek',
-		situation: 'Penumpang muda dan tukang ojek. Campuran sopan santai: Akang/Néng, loma ringan.',
+		situation: `Penumpang muda dan tukang ojek. Campuran sopan santai: Akang/Néng, loma ringan. ${COMPOSED}`,
 		register: 'loma',
 		lines: [
 			{ speaker: 'Penumpang', su: 'Kang, ka alun-alun sabaraha?', id: 'Mas, ke alun-alun berapa?' },
@@ -326,7 +325,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'makan-teman',
 		title: 'Makan bareng teman',
-		situation: 'Dua sahabat sekantor mau makan siang. Loma penuh partikel.',
+		situation: `Dua sahabat sekantor mau makan siang. Loma penuh partikel. ${COMPOSED}`,
 		register: 'loma',
 		lines: [
 			{
@@ -366,7 +365,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'izin-maaf',
 		title: 'Minta maaf dan izin ke atasan',
-		situation: 'Karyawan muda datang terlambat lalu minta izin ke atasan yang lebih tua. Lemes.',
+		situation: `Karyawan muda datang terlambat lalu minta izin ke atasan yang lebih tua. Lemes. ${COMPOSED}`,
 		register: 'lemes',
 		lines: [
 			{
@@ -408,7 +407,7 @@ export const dialogues: Dialogue[] = [
 	{
 		id: 'whatsapp',
 		title: 'Chat WhatsApp santai',
-		situation: 'Dua teman dekat merencanakan jalan-jalan ke Lembang lewat chat. Sangat loma.',
+		situation: `Dua teman dekat merencanakan jalan-jalan ke Lembang lewat chat. Sangat loma. ${COMPOSED}`,
 		register: 'loma',
 		lines: [
 			{

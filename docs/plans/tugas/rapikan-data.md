@@ -23,8 +23,18 @@ Setiap perubahan bersumber, pemeriksaan README lulus (`cek:tampilan` tidak wajib
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `docs/research/2026-12-08-riset-materi.md` baris 36 masih menyebut `kasiangan` sebagai contoh pengetahuan umum (catatan riset, tidak diubah karena memang catatan sejarah).
+- `kuliah.ts` memuat `kuliah-wiki-rk-ka-an` dan `kuliah-wiki-rk-n`; dipakai dari `grammar.ts` lewat id (sumber digabung di `allSources`).
+- `bun run audit:undak-usuk` melaporkan 6 kalimat untuk dilihat, semuanya di `undak-usuk/*.ts` (`uu-r-kecap-sulur`, `uu-k-sapaan`), berkas yang diurus `verif-undak-usuk`; tidak berubah oleh tugas ini.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: selesai. Teks sumber dibaca ulang sendiri: Coolsma 1913 (`_djvu.txt` archive.org; lema WELAS, BÊLAS, LIKOER dan bab Telwoord), Wikipédia Sunda "Rarangkén ka--an", "N-" dan "-ar-" (wikitext via API), Wikipedia Inggris (Plural form), Wikivoyage (angka), serta empat sumber `bp-hampang-birit` (Rani, Wikipédia Sunda Babasan, Jatisunda, Sukabumi Update). Unduhan hanya ke folder sementara, tidak di repo.
+  - Angka: `welas` sumbernya Coolsma ("sawëlas, doewa wélas"; BÊLAS = "'t meer gebr. wêlas", jadi belas varian). `sabelas` dan `dua belas` tetap sebagai varian (kunci `su` dipakai lesson d06). Tambah `salikur` dan `salawé` (Coolsma LIKOER; 25 = salawe atau lima likur).
+  - `g:ka-an`: `kasiangan` diganti `kabeurangan` (ada di tabel Wikipédia Sunda), tiga makna dijelaskan, sumber `kuliah-wiki-rk-ka-an` ditambah.
+  - `g:prefiks-nasal`: perbedaan b, m, n, y, r dan w dicatat; sumber `kuliah-wiki-rk-n` ditambah.
+  - `g:jamak-ar`: syarat `-al-` (awal l, akhir r, gugus dengan r) dan pengecualian curiga/caruriga (Wikipedia Inggris, mengutip Bennett 2015); sumber `kuliah-wiki-rk-ar`.
+  - `bp-hampang-birit`: "rajin" ada di Jatisunda dan Sukabumi Update, bukan di Rani dan Wikipédia Sunda (hanya babari dititah, heunteu kedul); arti dipersempit dan dicatat.
+  - `dialogues.ts`: 10 dialog diberi "Disusun untuk latihan, bukan kutipan percakapan nyata." di `situation`.
+  - Pemeriksaan: check, lint, test:unit (123 lulus), e2e port 4189 (32 lulus) lulus; PR dibuka.
