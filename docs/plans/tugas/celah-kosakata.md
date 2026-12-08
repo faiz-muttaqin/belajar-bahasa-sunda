@@ -24,8 +24,10 @@ Tema terverifikasi, pemeriksaan README lulus, PR dibuka.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Varian `{ type: 'grammar' }` di `pelajaran/types.ts` dan `pelajaran/index.ts` tak lagi dipakai oleh D03, tetapi tidak dihapus (di luar lingkup berkas yang diizinkan); bisa dihapus di tugas berikutnya.
+- Kata `itu` pada daftar brief tidak ada di sumber Sunda; tidak dimasukkan (Sunda: éta).
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: selesai. Empat tema baru di `vocab.ts`: `kata-tanya`, `penunjuk`, `kata-depan-sambung`, `hari-bulan`; dua sumber baru di `sources.ts` (`celah-wikikamus-id`, `celah-hibersunda`). D03 kini memakai `v:kata-tanya`; angka 11 dan 12 jadi `sawelas` dan `dua welas` (varian di `alt`), rujukan D06 diganti. Catatan riset: `docs/research/jenjang/celah-kosakata.md`. check, lint, test:unit, e2e (4186) lulus; audit:undak-usuk tetap 6 temuan lama.

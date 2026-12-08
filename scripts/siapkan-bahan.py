@@ -38,6 +38,8 @@ BOOKS = {
     'pamekar-sd-4': 'https://ebin.pub/pamekar-diajar-basa-sunda-pikeun-murid-sd-mi-kelas-iv-9786021300008-9786021300046.html',
     'pamekar-sd-5': PAMEKAR + 'sd-mi-kelas-v-9786021300008-9786021300053.html',
     'pamekar-sd-6': PAMEKAR + 'sd-mi-kelas-vi-9786021300008-9786021300060.html',
+    'pamekar-smp-7': PAMEKAR + 'smp-mts-kelas-vii-9786021300077-9786021300084.html',
+    'pamekar-smp-8': PAMEKAR + 'smp-mts-kelas-viii-9786021300077-9786021300091.html',
     'pamekar-sma-10': 'https://fliphtml5.com/hpxnq/zrgp/Basa_Sunda_10/',
     'pamekar-sma-11': PAMEKAR + 'sma-smk-ma-mak-kelas-xi-9786021300114-9786021300138.html',
     'pamekar-sma-12': PAMEKAR + 'sma-smk-ma-mak-kelas-xii-9786021300114-9786021300145.html',

@@ -6,7 +6,7 @@
 	/**
 	 * Per-row actions of a memorise table: "Sudah hafal" (sends the item to Leitner box 1) and a
 	 * dictionary link. Both appear only when they can work: the button after the page has read
-	 * storage, the link once the dictionary page exists (`KAMUS_AKTIF`).
+	 * storage, the link to the dictionary page (`KAMUS_AKTIF`).
 	 */
 	let { kunci, kata }: { kunci: string; kata: string } = $props();
 
@@ -27,7 +27,7 @@
 		</button>
 	{/if}
 	{#if KAMUS_AKTIF}
-		<!-- eslint-disable svelte/no-navigation-without-resolve -- /kamus/ is not a route yet (task kamus-halaman); kamusHref builds the URL and KAMUS_AKTIF keeps it hidden -->
+		<!-- eslint-disable svelte/no-navigation-without-resolve -- kamusHref builds the /kamus/?q= URL; the query string is not part of a route id -->
 		<a
 			href={kamusHref(kata)}
 			class="inline-flex min-h-11 items-center text-sm underline underline-offset-4 hover:text-primary"

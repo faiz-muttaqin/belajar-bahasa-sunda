@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { REGISTER_LABELS, type Register } from '#lib/content/index.js';
 
-	let { register }: { register: Register } = $props();
+	/** `label` replaces the default text, e.g. "Lemes untuk diri sendiri" in the dictionary. */
+	let { register, label }: { register: Register; label?: string } = $props();
 
 	const tone: Record<Register, string> = {
 		loma: 'bg-accent text-accent-foreground',
@@ -16,5 +17,5 @@
 		register
 	]}"
 >
-	{REGISTER_LABELS[register]}
+	{label ?? REGISTER_LABELS[register]}
 </span>

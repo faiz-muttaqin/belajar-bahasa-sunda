@@ -31,8 +31,14 @@ Pemeriksaan README lulus termasuk `cek:tampilan`, tes e2e untuk pencarian dua ar
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `/undak-usuk/` di ponsel tingginya sekitar 78.000 px. Tabel kata (sekarang 30 baris, bukan 480) hanya sekitar 7.000 px; sisanya bagian "Aturan" (sekitar 49.500 px) dan "Sebutan keluarga" (sekitar 19.900 px). Bagian itu di luar lingkup tugas ini; layak dipertimbangkan lipatan (`<details>`) atau halaman terpisah.
+- Tabel Undak-usuk punya 480 baris (bukan 585 seperti di brief).
+- Tab bar ponsel tetap lima tujuan; Kamus masuk menu dan sidebar saja (`inTabBar: false`). Mengganti salah satu tab dengan Kamus adalah keputusan sesi utama.
+- Hasil impor yang terlihat di halaman: `kuring` dan `sim kuring` memunculkan catatan "sumber berbeda soal tingkat" (hibersunda loma, Wikikamus lemes, kaikki lemes). Itu bentrokan nyata di data (lihat `docs/research/kamus-impor.md`), bukan galat halaman.
+- Contoh dari kaikki kadang menaruh teks campur Sunda dan Inggris di kolom `sunda` (mis. imbuhan `-ar-`); tampil apa adanya.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sub sesi `kamus-halaman` selesai. `/kamus/` dengan pencarian dua arah (logika di `src/lib/kamus.ts`, komponen di `src/lib/components/kamus/`), `?q=` dan `&arah=id`, label tingkat dengan `RegisterBadge` (prop `label` baru), label Wikikamus (sedeng, panengah, lemes pisan, lemes dusun, cohag) dengan penjelasan dari sumber yang sudah dikutip situs, catatan bila sumber berbeda soal tingkat, atribusi di halaman kamus dan `/tentang/`, `KAMUS_AKTIF = true`, menu dan sidebar, Undak-usuk dipaginasi 30 baris (HTML prerender tetap memuat semua baris) dengan tautan ke kamus. Pemeriksaan: check, lint, test:unit (140 lulus), test:e2e port 4195 (48 lulus), cek:tampilan 78 halaman, 0 masalah. Tangkapan layar ponsel dan desktop, terang dan gelap, dilihat langsung.
+- 2026-12-08: atas permintaan sesi utama, cabang digabung dengan `origin/main` (rute `/video/`), lalu menambah menu Video di `navigation.ts` (ikon `headphones`, bukan di tab bar), `section="video"` di `src/routes/video/+page.svelte`, dan paragraf YouTube di bagian Data `/tentang/`. Ulang: check, lint, test:unit (149 lulus), test:e2e port 4195 (52 lulus), cek:tampilan 79 halaman, 0 masalah.
