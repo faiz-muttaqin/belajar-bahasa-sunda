@@ -66,7 +66,11 @@ test.describe('videos with JavaScript', () => {
 		await expect(page.locator('iframe')).toHaveCount(0);
 
 		const kartu = page.locator('#dengar-tiru article').first();
-		await expect(kartu.getByText(/YouTube dan Google menerima data/)).toBeVisible();
+		// The privacy note appears once in the section, not on every card.
+		await expect(
+			page.locator('#dengar-tiru').getByText(/YouTube dan Google menerima data/)
+		).toHaveCount(1);
+		await expect(kartu.getByText(/youtube-nocookie\.com/)).toHaveCount(0);
 		await kartu.getByRole('button', { name: /Putar di sini/ }).click();
 
 		const frame = kartu.locator('iframe');
