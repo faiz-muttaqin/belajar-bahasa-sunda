@@ -22,6 +22,7 @@
 		"format": "prettier --write .",
 		"test:unit": "vitest",
 		"audit:undak-usuk": "bun scripts/cek-arah.ts",
+		"cek:tampilan": "node scripts/cek-tampilan.mjs",
 		"test:e2e": "bun run build && playwright test",
 		"test": "vitest --run && bun run test:e2e",
 		"browsers:install": "playwright install --only-shell chromium",

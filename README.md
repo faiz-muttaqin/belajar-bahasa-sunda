@@ -18,15 +18,16 @@ bun install
 bun run dev
 ```
 
-| Perintah            | Fungsi                                          |
-| ------------------- | ----------------------------------------------- |
-| `bun run dev`       | Server pengembangan                             |
-| `bun run build`     | Prerender ke `build/`                           |
-| `bun run check`     | `svelte-check`                                  |
-| `bun run lint`      | Prettier dan ESLint                             |
-| `bun run test:unit` | Vitest (cek integritas materi dan tema)         |
-| `bun run test:e2e`  | Build lalu Playwright (`browsers:install` dulu) |
-| `bun run verify`    | Semua di atas                                   |
+| Perintah               | Fungsi                                                                |
+| ---------------------- | --------------------------------------------------------------------- |
+| `bun run dev`          | Server pengembangan                                                   |
+| `bun run build`        | Prerender ke `build/`                                                 |
+| `bun run check`        | `svelte-check`                                                        |
+| `bun run lint`         | Prettier dan ESLint                                                   |
+| `bun run test:unit`    | Vitest (cek integritas materi dan tema)                               |
+| `bun run test:e2e`     | Build lalu Playwright (`browsers:install` dulu)                       |
+| `bun run cek:tampilan` | Semua halaman di ponsel dan desktop, terang dan gelap (sesudah build) |
+| `bun run verify`       | Semua di atas                                                         |
 
 ## Struktur
 

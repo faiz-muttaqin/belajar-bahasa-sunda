@@ -36,3 +36,6 @@ __screenshots__
 # Local-only study material (books, curriculum PDFs, extracted text). Never commit: public repo.
 # Inventory: docs/research/bahan-lokal.md
 /data-local/
+
+# Screenshots from scripts/cek-tampilan.mjs
+/build-shots/

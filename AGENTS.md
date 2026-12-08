@@ -16,7 +16,7 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 
 ## Content
 
-- Current plan, progress of paused research workflows and how to continue: `docs/plans/rencana.md`. Dictionary sources and how to import them: `docs/research/kamus-sumber.md`.
+- Current plan and task tracker: `docs/plans/rencana.md`. Remaining work runs as narrow tasks in sub sessions with briefs in `docs/plans/tugas/` (no multi-agent workflows). Dictionary sources and how to import them: `docs/research/kamus-sumber.md`.
 
 - Local study material (curriculum PDFs, textbook text) lives in the gitignored `data-local/`; build it with `python3 scripts/siapkan-bahan.py`. Inventory and unprocessed items: `docs/research/bahan-lokal.md`. Never commit it: the repo is public.
 - Content lives in `src/lib/content/*.ts` and follows `types.ts`. Every item cites ids from `sources.ts`; `content.spec.ts` enforces this.
@@ -26,4 +26,4 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 
 ## Checks
 
-`bun run check`, `bun run lint`, `bun run test:unit`, `bun run build`, `bun run test:e2e` (needs `bun run browsers:install`). `bun run verify` runs all.
+`bun run check`, `bun run lint`, `bun run test:unit`, `bun run build`, `bun run test:e2e` (needs `bun run browsers:install`). `bun run verify` runs all. After UI changes also run `bun run build && bun run cek:tampilan` (every page on phone and desktop, light and dark; must report 0 problems).

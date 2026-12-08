@@ -1,16 +1,18 @@
 # Rencana kerja
 
-Diperbarui 8 Desember 2026. Tujuan: paham percakapan sehari-hari bahasa Sunda dan bisa membalas, lalu memperdalam lewat jalur sekolah (SD, SMP, SMA, kuliah). Undak-usuk (lemes, loma, kasar) adalah prioritas karena dipakai saat berbicara dengan keluarga dan orang yang dihormati.
+Diperbarui 8 Desember 2026 (antrean sub sesi). Tujuan: paham percakapan sehari-hari bahasa Sunda dan bisa membalas, lalu memperdalam lewat jalur sekolah (SD, SMP, SMA, kuliah). Undak-usuk (lemes, loma, kasar) adalah prioritas karena dipakai saat berbicara dengan keluarga dan orang yang dihormati.
 
 ## Status
 
-| Bagian                                                            | Status                                                                                      |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Kerangka situs (UI dari project Arab, SvelteKit 3, statis)        | Selesai                                                                                     |
-| Materi dasar: partikel, tata basa, undak-usuk, kosakata, dialog   | Selesai, draf (riset internet, belum dicek penutur asli)                                    |
-| Halaman jenjang, babasan, kosakata per tema, undak-usuk diperluas | Selesai (UI)                                                                                |
-| Materi jenjang dan undak-usuk                                     | SD, SMP, SMA, undak-usuk, gaul, anteuran terisi; sapopoé belum; sebagian belum diverifikasi |
-| Impor kamus Indonesia-Sunda                                       | Dijeda, rencana dan sumber siap                                                             |
+| Bagian                                                            | Status                                                                                                                           |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Kerangka situs (UI dari project Arab, SvelteKit 3, statis)        | Selesai                                                                                                                          |
+| Materi dasar: partikel, tata basa, undak-usuk, kosakata, dialog   | Selesai, draf (riset internet, belum dicek penutur asli)                                                                         |
+| Halaman jenjang, babasan, kosakata per tema, undak-usuk diperluas | Selesai (UI)                                                                                                                     |
+| Materi jenjang dan undak-usuk                                     | SD, SMP, SMA, undak-usuk, gaul, anteuran, alam, babasan terisi; sapopoé belum; kuliah dan sebagian undak-usuk belum diverifikasi |
+| Impor kamus Indonesia-Sunda                                       | Dilanjutkan sebagai tugas `kamus-impor`, menunggu izin unduh                                                                     |
+| Pelajaran berjenjang (hafalan dan pola)                           | Baru: tugas `jalur-desain` lalu `jalur-bangun`                                                                                   |
+| Tampilan teks Sunda dan Indonesia                                 | Baru: tugas `ux-teks`                                                                                                            |
 
 ### Draf dari agen riset
 
@@ -18,9 +20,28 @@ Lihat bagian "Progres workflow riset" di bawah.
 
 `src/lib/content/index.ts` memuat kedua folder itu lewat `import.meta.glob`, jadi file yang belum ada tidak merusak situs. Setelah semua file lengkap, kembalikan ke import statis supaya tipe diperiksa penuh.
 
-## Impor kamus (dijeda)
+## Antrean tugas (sub sesi)
 
-Dijeda pada 8 Desember atas permintaan. Belum ada berkas kamus yang diunduh; baru ukuran dan contoh isi yang dibaca. Tautan lengkap, endpoint API, bentuk data dan cara impor per sumber ada di [docs/research/kamus-sumber.md](../research/kamus-sumber.md).
+Sejak 8 Desember sisa pekerjaan dikerjakan per tugas sempit di sub sesi Claude Code (Sonnet, effort per tugas), bukan dengan workflow. Brief tiap tugas dan aturan bersamanya ada di [docs/plans/tugas/](./tugas/README.md). Sesi utama meninjau PR, menjalankan pemeriksaan (termasuk `bun run cek:tampilan`), me-merge, lalu memperbarui tabel ini. Paling banyak dua sub sesi berjalan bersamaan, dengan berkas yang tidak bertumpuk.
+
+| No  | Tugas                                                                             | Brief                                           | Effort | Bergantung pada      | Status        | PR  |
+| --- | --------------------------------------------------------------------------------- | ----------------------------------------------- | ------ | -------------------- | ------------- | --- |
+| 1   | Pembeda teks Sunda dan Indonesia, penjelasan dan contoh; tabel kosakata di ponsel | [ux-teks](./tugas/ux-teks.md)                   | high   | -                    | berjalan      | -   |
+| 2   | Rancangan pelajaran berjenjang, hafalan dan pola                                  | [jalur-desain](./tugas/jalur-desain.md)         | high   | -                    | berjalan      | -   |
+| 3   | Verifikasi materi kuliah                                                          | [verif-kuliah](./tugas/verif-kuliah.md)         | medium | -                    | antre         | -   |
+| 4   | Impor data kamus                                                                  | [kamus-impor](./tugas/kamus-impor.md)           | medium | izin unduh dari user | menunggu izin | -   |
+| 5   | Halaman pelajaran berjenjang                                                      | [jalur-bangun](./tugas/jalur-bangun.md)         | high   | 1, 2 disetujui       | antre         | -   |
+| 6   | Halaman kamus dua arah                                                            | [kamus-halaman](./tugas/kamus-halaman.md)       | medium | 1, 4                 | antre         | -   |
+| 7   | Kosakata kehidupan sehari-hari                                                    | [sapopoe](./tugas/sapopoe.md)                   | medium | 2 (daftar celah)     | antre         | -   |
+| 8   | Verifikasi kamus dan latihan undak-usuk                                           | [verif-undak-usuk](./tugas/verif-undak-usuk.md) | medium | 4 (pembanding)       | antre         | -   |
+| 9   | Olah bahan lokal yang belum dipakai                                               | [bahan-lokal](./tugas/bahan-lokal.md)           | medium | 2                    | antre         | -   |
+| 10  | Pemeriksa kelengkapan                                                             | [kritikus](./tugas/kritikus.md)                 | high   | semua                | antre         | -   |
+
+Butuh dari user: izin unduh data kamus (tugas 4); KI/KD resmi Bahasa Sunda SMA/SMK bila ada (opsional, taruh di `~/Downloads`); tinjauan penutur asli di akhir.
+
+## Impor kamus
+
+Sempat dijeda pada 8 Desember; dilanjutkan sebagai tugas `kamus-impor` (antrean no. 4). Belum ada berkas kamus yang diunduh; baru ukuran dan contoh isi yang dibaca. Tautan lengkap, endpoint API, bentuk data dan cara impor per sumber ada di [docs/research/kamus-sumber.md](../research/kamus-sumber.md).
 
 Saat dilanjutkan: kerjakan langsung (tanpa workflow), satu sumber per langkah. Sebelum mengunduh berkas, sebutkan nama, sumber dan ukurannya, lalu minta persetujuan.
 
@@ -37,7 +58,7 @@ Aturan data:
 - Skrip konversi di `scripts/`, keluarannya JSON di `static/data/` atau modul TypeScript, dimuat halaman kamus dengan pencarian.
 - Setiap entri tetap menyebut sumbernya.
 
-## Progres workflow riset (dijeda 8 Desember)
+## Riwayat: progres workflow riset (dihentikan 8 Desember)
 
 Tiga workflow Claude Code dihentikan karena cakupannya melebar dan agen saling tumpang tindih. Skripnya disalin apa adanya ke [docs/workflows/](../workflows/). Polanya: per topik satu agen penulis, lalu dua agen pemeriksa (arti dan sumber; ejaan dan konsistensi), lalu satu agen perbaikan, dan di akhir satu kritikus kelengkapan.
 
@@ -123,8 +144,8 @@ Port 5173 biasanya dipakai project Arab. Sebelum commit: `bun run check`, `bun r
 - Contoh kalimat yang disusun sendiri diberi catatan "contoh disusun".
 - Teks berhak cipta tanpa lisensi terbuka tidak di-commit (repo ini publik).
 
-### Bekerja dengan agen
+### Bekerja dengan sub sesi
 
-- Satu topik sempit, satu berkas, satu agen penulis. Periksa hasilnya sebelum menambah topik lain.
-- Pemeriksaan cukup dua sudut (arti dan sumber; ejaan dan konsistensi). Agen pemeriksa tidak mengedit; perbaikan dilakukan satu agen atau langsung.
-- Hindari menjalankan banyak topik sekaligus: kosakata antartopik mudah tumpang tindih dan biaya membengkak.
+- Jangan memakai workflow multi-agen. Satu tugas sempit, satu brief, satu sub sesi (lihat [tugas/README.md](./tugas/README.md)).
+- Sub sesi bekerja di worktree sendiri dan berakhir dengan PR; sesi utama meninjau dan me-merge. Push ke `main` menerbitkan situs.
+- Progres ditulis di Log brief masing-masing dan di tabel "Antrean tugas", supaya bisa dilanjutkan dari sesi mana pun.
