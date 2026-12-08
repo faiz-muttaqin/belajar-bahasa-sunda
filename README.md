@@ -8,6 +8,8 @@ Rencana, progres dan cara melanjutkan: [docs/plans/rencana.md](./docs/plans/renc
 
 Materi berasal dari riset internet (bukan dari guru). Setiap item mencantumkan sumber; catatan riset ada di [docs/research/](./docs/research/). Penggunaan pribadi.
 
+Konfigurasi deploy otomatis dan Nginx ada di [deploy/](./deploy/README.md).
+
 ## Perintah
 
 ```bash
