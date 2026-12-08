@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
@@ -20,6 +21,21 @@
 			)
 		);
 	});
+	/**
+	 * The table has 585 rows, far too long to scroll on a phone. The prerendered HTML keeps every row
+	 * (readable without JavaScript); once the page is live only the first rows are shown, with a
+	 * button for more. Searching a word beyond the table goes to the dictionary (`/kamus/`).
+	 */
+	const HALAMAN = 30;
+	let batas = $state(HALAMAN);
+	let hidup = $state(false);
+	onMount(() => (hidup = true));
+	$effect(() => {
+		void q;
+		batas = HALAMAN;
+	});
+	let terlihat = $derived(hidup ? shown.slice(0, batas) : shown);
+	let kueriKamus = $derived(encodeURIComponent(q.trim()));
 	/** Kasar form of "makan" from the data, so the summary never states an unsourced word. */
 	const makanKasar = allLevels.find((l) => l.meaning === 'makan' && l.kasar)?.kasar;
 	const tableSources = [...new Set(allLevels.flatMap((l) => l.sources))];
@@ -157,7 +173,26 @@
 	<h2 id="tabel-h" class="text-2xl font-bold">Tabel kata</h2>
 	<FilterInput bind:value={q} label="Cari kata" placeholder="mis. makan, imah, sirah" />
 	<p class="text-sm text-muted-foreground" aria-live="polite">
-		{shown.length} kata.
+		{#if terlihat.length < shown.length}Menampilkan {terlihat.length} dari {shown.length} kata.{:else}{shown.length}
+			kata.{/if}
+	</p>
+	<p class="text-sm">
+		{#if q.trim()}
+			Cari "{q.trim()}" di kamus:
+			<a
+				href="{resolve('kamus/')}?q={kueriKamus}"
+				class="font-semibold text-primary underline underline-offset-4">Sunda ke Indonesia</a
+			>,
+			<a
+				href="{resolve('kamus/')}?q={kueriKamus}&arah=id"
+				class="font-semibold text-primary underline underline-offset-4">Indonesia ke Sunda</a
+			>.
+		{:else}
+			Kata yang tidak ada di tabel ini bisa dicari di
+			<a href={resolve('kamus/')} class="font-semibold text-primary underline underline-offset-4"
+				>kamus</a
+			>, yang punya ribuan kata dengan tingkat bahasanya.
+		{/if}
 	</p>
 	<div class="tabel-bertumpuk rounded-xl border">
 		<table class="tabel-tingkat w-full text-left">
@@ -172,7 +207,7 @@
 				</tr>
 			</thead>
 			<tbody>
-				{#each shown as l (l.id)}
+				{#each terlihat as l (l.id)}
 					<tr class="border-t align-top">
 						<th scope="row" class="px-4 py-3 text-left font-medium">
 							{l.meaning}
@@ -187,6 +222,24 @@
 			</tbody>
 		</table>
 	</div>
+	{#if terlihat.length < shown.length}
+		<div class="flex flex-wrap gap-3">
+			<button
+				type="button"
+				onclick={() => (batas += HALAMAN)}
+				class="inline-flex min-h-11 items-center rounded-lg border px-5 font-semibold hover:border-primary"
+			>
+				Tampilkan {Math.min(HALAMAN, shown.length - terlihat.length)} kata lagi
+			</button>
+			<button
+				type="button"
+				onclick={() => (batas = shown.length)}
+				class="inline-flex min-h-11 items-center rounded-lg px-3 underline underline-offset-4 hover:text-primary"
+			>
+				Tampilkan semua ({shown.length})
+			</button>
+		</div>
+	{/if}
 	<SourceLinks ids={tableSources} />
 </section>
 

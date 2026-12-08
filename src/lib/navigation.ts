@@ -7,6 +7,7 @@ export type SectionPath =
 	| 'tata-basa/'
 	| 'undak-usuk/'
 	| 'kosakata/'
+	| 'kamus/'
 	| 'percakapan/'
 	| 'latihan/'
 	| 'babasan/'
@@ -21,6 +22,7 @@ export type SectionId =
 	| 'tata-basa'
 	| 'undak-usuk'
 	| 'kosakata'
+	| 'kamus'
 	| 'percakapan'
 	| 'latihan'
 	| 'babasan'
@@ -81,6 +83,14 @@ export const sections: readonly Section[] = [
 		path: 'kosakata/',
 		summary: 'Kata sehari-hari per tema, lengkap dengan bentuk loma dan lemes.',
 		inTabBar: true
+	},
+	{
+		id: 'kamus',
+		label: 'Kamus',
+		path: 'kamus/',
+		summary:
+			'Cari kata Sunda ke Indonesia dan sebaliknya, lengkap dengan tingkat bahasa dan bentuk lain.',
+		inTabBar: false
 	},
 	{
 		id: 'percakapan',

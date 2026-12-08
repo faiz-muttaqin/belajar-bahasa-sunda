@@ -1,6 +1,8 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import { uniqueSources as sources } from '#lib/content/index.js';
+	import { SUMBER_KAMUS } from '#lib/kamus.js';
 </script>
 
 <PageIntro
@@ -33,6 +35,34 @@
 						class="underline underline-offset-4 hover:text-primary">{s.title}</a
 					>{#if s.author}, {s.author}{/if}
 					{#if s.note}<span class="block text-sm text-muted-foreground">{s.note}</span>{/if}
+				</li>
+			{/each}
+		</ul>
+	</section>
+	<section class="space-y-3">
+		<h2 class="text-xl font-semibold">Sumber kamus</h2>
+		<p>
+			<a href={resolve('kamus/')} class="underline underline-offset-4 hover:text-primary">Kamus</a>
+			memakai data dari tiga sumber terbuka. Rincian perubahan ada di
+			<a
+				href="{resolve('kamus/')}#sumber-data"
+				class="underline underline-offset-4 hover:text-primary">bagian sumber halaman kamus</a
+			>.
+		</p>
+		<ul class="list-disc space-y-2 ps-5">
+			{#each SUMBER_KAMUS as s (s.id)}
+				<li>
+					<a
+						href={s.url}
+						rel="noopener noreferrer"
+						class="underline underline-offset-4 hover:text-primary">{s.nama}</a
+					>. Lisensi:
+					<a
+						href={s.lisensiUrl}
+						rel="noopener noreferrer"
+						class="underline underline-offset-4 hover:text-primary">{s.lisensi}</a
+					>.
+					<span class="block text-sm text-muted-foreground">{s.catatan}</span>
 				</li>
 			{/each}
 		</ul>

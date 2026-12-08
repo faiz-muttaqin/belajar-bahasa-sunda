@@ -11,6 +11,7 @@ const pages = [
 	'/undak-usuk/',
 	'/kosakata/',
 	'/kosakata/sapaan/',
+	'/kamus/',
 	'/percakapan/',
 	'/latihan/',
 	'/babasan/',

@@ -1,5 +1,6 @@
 import type { Component } from 'svelte';
 import BookA from '@lucide/svelte/icons/book-a';
+import BookOpenText from '@lucide/svelte/icons/book-open-text';
 import House from '@lucide/svelte/icons/house';
 import Info from '@lucide/svelte/icons/info';
 import ListChecks from '@lucide/svelte/icons/list-checks';
@@ -20,6 +21,7 @@ export const sectionIcons: Record<SectionId, Component> = {
 	'tata-basa': Waypoints,
 	'undak-usuk': Layers,
 	kosakata: BookA,
+	kamus: BookOpenText,
 	percakapan: MessagesSquare,
 	latihan: ListChecks,
 	babasan: Quote,
