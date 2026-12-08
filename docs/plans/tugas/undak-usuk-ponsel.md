@@ -20,8 +20,10 @@ Tinggi halaman di ponsel turun jauh dengan semua isi tetap ada; tautan `#id` atu
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Tanpa JavaScript halaman masih 107.392 px di ponsel karena ke-585 baris tabel kata dikirim penuh (keputusan `kamus-halaman`). Bila itu ingin dikurangi, tabel kata bisa ikut dibungkus `Lipat`.
+- `Lipat.svelte` siap dipakai halaman panjang lain (Tata basa punya pola serupa: ratusan baris contoh per bagian).
 
 ## Log
 
 - 2026-12-09: brief dirinci sesi utama setelah jeda.
+- 2026-12-09: sub sesi `ux-teks`: kajian di `docs/research/ux/undak-usuk-ponsel.md`; `Lipat.svelte` dan `buka-sasaran.ts` dibuat; aturan dan sebutan keluarga dilipat; tinggi ponsel 78.393 px menjadi 11.383 px (desktop 47.127 menjadi 6.063); 6 tes e2e baru. Pemeriksaan dan PR: lihat badan PR.

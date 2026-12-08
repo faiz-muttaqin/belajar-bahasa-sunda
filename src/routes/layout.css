@@ -289,3 +289,18 @@
 		white-space: nowrap;
 	}
 }
+
+/*
+ * Collapsible reference sections (Lipat.svelte). The content wrapper carries the #id target, so it
+ * must keep scroll room for the sticky header and the summary line above it.
+ */
+details.lipat > summary {
+	list-style: none;
+}
+details.lipat > summary:hover {
+	background-color: color-mix(in oklab, var(--accent) 35%, transparent);
+}
+details.lipat[open] > summary {
+	border-start-start-radius: inherit;
+	border-start-end-radius: inherit;
+}
