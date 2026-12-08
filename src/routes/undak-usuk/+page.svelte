@@ -1,10 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { afterNavigate } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import Catatan from '#lib/components/learning/Catatan.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
+	import Lipat from '#lib/components/learning/Lipat.svelte';
+	import { bukaSasaran } from '#lib/components/learning/buka-sasaran.js';
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
@@ -30,6 +33,26 @@
 	let batas = $state(HALAMAN);
 	let hidup = $state(false);
 	onMount(() => (hidup = true));
+
+	/** Rules and family terms sit in collapsible sections; open the one a `#id` link points to. */
+	afterNavigate(bukaSasaran);
+	let wadahAturan = $state<HTMLElement>();
+	let semuaAturanTerbuka = $state(false);
+	function ubahSemuaAturan() {
+		const buka = !semuaAturanTerbuka;
+		for (const d of wadahAturan?.querySelectorAll('details') ?? []) d.open = buka;
+	}
+	function sinkronkanAturan() {
+		const semua = [...(wadahAturan?.querySelectorAll('details') ?? [])];
+		semuaAturanTerbuka = semua.length > 0 && semua.every((d) => d.open);
+	}
+	/** `toggle` does not bubble, so listen in the capture phase on the wrapper. */
+	$effect(() => {
+		const wadah = wadahAturan;
+		wadah?.addEventListener('toggle', sinkronkanAturan, true);
+		return () => wadah?.removeEventListener('toggle', sinkronkanAturan, true);
+	});
+	const jumlahSebutan = familyTerms.reduce((n, t) => n + t.items.length, 0);
 	$effect(() => {
 		void q;
 		batas = HALAMAN;
@@ -120,53 +143,71 @@
 	</p>
 </section>
 
+<svelte:window onhashchange={bukaSasaran} />
+
 <nav aria-label="Isi halaman" class="mt-10 max-w-3xl rounded-xl bg-secondary/70 p-5">
 	<p class="font-semibold">Di halaman ini</p>
 	<ol class="mt-2 list-decimal space-y-1 ps-6">
 		<li><a href="#aturan" class="underline underline-offset-4">Aturan ({uuRules.length})</a></li>
-		<li><a href="#keluarga" class="underline underline-offset-4">Sebutan keluarga</a></li>
+		<li>
+			<a href="#keluarga" class="underline underline-offset-4">Sebutan keluarga ({jumlahSebutan})</a
+			>
+		</li>
 		<li>
 			<a href="#tabel" class="underline underline-offset-4">Tabel kata ({allLevels.length})</a>
 		</li>
 	</ol>
 </nav>
 
-<section id="aturan" class="mt-12 scroll-mt-20 space-y-8" aria-labelledby="aturan-h">
+<section id="aturan" class="mt-12 scroll-mt-20 space-y-4" aria-labelledby="aturan-h">
 	<h2 id="aturan-h" class="text-2xl font-bold">Aturan</h2>
-	<ol class="max-w-3xl list-decimal space-y-1 ps-6">
-		{#each uuRules as r (r.id)}
-			<li>
-				<a href="#{r.id}" class="underline underline-offset-4 hover:text-primary">{r.title}</a>
-			</li>
+	<p class="max-w-3xl text-muted-foreground">
+		{uuRules.length} aturan. Ketuk judul untuk membuka penjelasan, contoh dan sumbernya.
+	</p>
+	{#if hidup}
+		<button
+			type="button"
+			aria-expanded={semuaAturanTerbuka}
+			onclick={ubahSemuaAturan}
+			class="inline-flex min-h-11 items-center rounded-lg border px-4 font-semibold hover:border-primary"
+		>
+			{semuaAturanTerbuka ? 'Tutup semua aturan' : 'Buka semua aturan'}
+		</button>
+	{/if}
+	<div bind:this={wadahAturan} class="max-w-3xl space-y-2">
+		{#each uuRules as r, n (r.id)}
+			<Lipat id={r.id}>
+				{#snippet judul()}{n + 1}. {r.title}{/snippet}
+				{#if r.pattern}
+					<p class="inline-block rounded-md bg-secondary px-3 py-1 font-mono text-sm">
+						{r.pattern}
+					</p>
+				{/if}
+				<Penjelasan teks={r.explanation} />
+				<ExampleList examples={r.examples} />
+				<SourceLinks ids={r.sources} />
+			</Lipat>
 		{/each}
-	</ol>
-	{#each uuRules as r (r.id)}
-		<article id={r.id} class="max-w-3xl scroll-mt-20 space-y-4 border-t pt-8">
-			<h3 class="text-xl font-bold">{r.title}</h3>
-			{#if r.pattern}
-				<p class="inline-block rounded-md bg-secondary px-3 py-1 font-mono text-sm">{r.pattern}</p>
-			{/if}
-			<Penjelasan teks={r.explanation} />
-			<ExampleList examples={r.examples} />
-			<SourceLinks ids={r.sources} />
-		</article>
-	{/each}
+	</div>
 </section>
 
-<section id="keluarga" class="mt-12 scroll-mt-20 space-y-8" aria-labelledby="keluarga-h">
+<section id="keluarga" class="mt-12 scroll-mt-20 space-y-4" aria-labelledby="keluarga-h">
 	<h2 id="keluarga-h" class="text-2xl font-bold">Sebutan keluarga</h2>
 	<p class="max-w-3xl">
 		Kepada orang yang dihormati, orang Sunda jarang memakai kata "kamu". Yang dipakai adalah sebutan
 		kekerabatan: <Su>Bapa badé angkat ka mana?</Su> (Bapak mau pergi ke mana?).
 	</p>
-	{#each familyTerms as t (t.id)}
-		<div class="space-y-3">
-			<h3 class="text-xl font-semibold">{t.title}</h3>
-			{#if t.description}<p class="max-w-3xl text-muted-foreground">{t.description}</p>{/if}
-			<VocabTable items={t.items} caption={t.title} />
-			<SourceLinks ids={t.sources} />
-		</div>
-	{/each}
+	<div class="space-y-2">
+		{#each familyTerms as t (t.id)}
+			<Lipat id={t.id}>
+				{#snippet judul()}{t.title}{/snippet}
+				{#snippet ringkas()}{t.items.length} sebutan{/snippet}
+				{#if t.description}<p class="max-w-3xl text-muted-foreground">{t.description}</p>{/if}
+				<VocabTable items={t.items} caption={t.title} />
+				<SourceLinks ids={t.sources} />
+			</Lipat>
+		{/each}
+	</div>
 </section>
 
 <section id="tabel" class="mt-12 scroll-mt-20 space-y-4" aria-labelledby="tabel-h">
