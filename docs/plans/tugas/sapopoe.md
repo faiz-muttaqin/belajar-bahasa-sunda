@@ -15,6 +15,7 @@ Boleh diubah: `src/lib/content/jenjang/sapopoe.ts`, `src/lib/content/index.ts` (
 1. Cek tumpang tindih dengan `vocab.ts`, `alam.ts`, `gaul.ts` dan `undak-usuk/` supaya tidak dobel.
 2. Tulis dari sumber yang dibaca langsung (buku Pamekar di `data-local/buku/`, Wikikamus, dan sumber web), lalu verifikasi dengan metode README sebelum PR.
 3. Jalankan `bun run audit:undak-usuk` untuk contoh kalimat.
+4. Isi celah G3 dan G6 di bagian 4 `docs/plans/jalur-pelajaran.md` (kegiatan harian: bangun, mandi, sarapan, berangkat, kerja, belanja, memasak, mencuci, bersih-bersih, ibadah, tidur; barang di rumah, pakaian, transportasi, uang; arah: lempeng, mengkol, parapatan, stasion, alun-alun, macét). Laporkan di PR nama tema dan kata dalam notasi `v:tema/kata` untuk dipakai `jalur-lanjut`.
 
 ## Selesai jika
 

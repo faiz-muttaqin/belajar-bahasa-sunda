@@ -15,6 +15,7 @@ Boleh diubah: `src/lib/content/vocab.ts` (tema baru) atau berkas tema baru di `s
 1. Cek tumpang tindih dengan tema yang ada (`sapaan`, `waktu`, `angka`, `alam-wanci`) dan dengan `levels.ts`.
 2. Tulis dari sumber yang dibaca langsung, tandai tingkat bahasa dan pasangan loma atau lemes, lalu verifikasi dengan metode README.
 3. Laporkan di PR nama tema dan kata yang bisa dirujuk jalur (notasi `v:tema/kata`), supaya `jalur-lanjut` bisa memakainya.
+4. Temuan `jalur-bangun`: kata tanya di D03 sementara dirujuk lewat varian `{ type: 'grammar' }` di `src/lib/content/pelajaran/dasar.ts`. Setelah tema kata tanya ada, ganti rujukan D03 ke tema baru dan hapus varian itu bila tak terpakai (berkas pelajaran masuk lingkup untuk perubahan ini saja).
 
 ## Selesai jika
 
