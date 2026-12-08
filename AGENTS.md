@@ -10,6 +10,10 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 - No server, database or auth. Settings in `localStorage` only.
 - UI shell (layout, theme, ui components) is copied from the Arabic project. Keep it in sync by hand when useful; do not import across repos.
 
+## Deployment
+
+- Pushing to `main` publishes: a timer on the VPS builds the new commit within five minutes and serves it at https://belajar-bahasa-sunda.faizmuttaqin.com (details in `deploy/README.md`). Run the checks below before pushing. Changes under `deploy/` take effect only after reinstalling them on the server.
+
 ## Content
 
 - Current plan, progress of paused research workflows and how to continue: `docs/plans/rencana.md`. Dictionary sources and how to import them: `docs/research/kamus-sumber.md`.
