@@ -92,22 +92,25 @@ test.describe('kamus', () => {
 		await expect(kartu(page, 'tuang')).toBeVisible();
 	});
 
-	test('finer Wikikamus labels are shown as they are, with a sourced explanation', async ({
+	test('a word outside the site table keeps its Wikikamus label, with a sourced explanation', async ({
 		page
 	}) => {
-		await page.goto('/kamus/?q=neda');
-		const neda = kartu(page, 'neda');
-		await expect(neda).toContainText('Sedeng');
-		await neda.getByText('Apa artinya?').first().click();
-		await expect(neda.getByRole('link', { name: /Kata sedeng/ })).toBeVisible();
+		await page.goto('/kamus/?q=ambu');
+		const ambu = kartu(page, 'ambu');
+		await expect(ambu).toContainText('Panengah');
+		await expect(ambu).not.toContainText('menurut tabel');
+		await ambu.getByText('Apa artinya?').first().click();
+		await expect(ambu.getByRole('link', { name: /Loma \(Wikipedia/ })).toBeVisible();
 	});
 
-	test('sources that disagree about a level are both named', async ({ page }) => {
-		await page.goto('/kamus/?q=nembé');
-		const nembe = kartu(page, 'nembé');
-		await expect(nembe).toContainText('Sumber berbeda soal tingkat');
-		await expect(nembe).toContainText('hibersunda');
-		await expect(nembe).toContainText('Wikikamus');
+	test('sources that disagree about a level (word outside the table) are both named', async ({
+		page
+	}) => {
+		await page.goto('/kamus/?q=kajang');
+		const kajang = kartu(page, 'kajang');
+		await expect(kajang).toContainText('Sumber berbeda soal tingkat');
+		await expect(kajang).toContainText('hibersunda');
+		await expect(kajang).toContainText('Wikikamus');
 	});
 
 	test('a form under "Bentuk lain" can be searched', async ({ page }) => {
@@ -166,5 +169,67 @@ test.describe('undak-usuk table', () => {
 			await page.goto('/undak-usuk/');
 			expect(await page.locator('.tabel-tingkat tbody tr').count()).toBeGreaterThan(400);
 		});
+	});
+});
+
+test.describe('level from the site table comes first', () => {
+	const entri = (page: Page, kata: string) => kartu(page, kata).locator('ol > li');
+
+	test('dahar: Loma is the main label, Wikikamus "panengah" is a note below it', async ({
+		page
+	}) => {
+		await page.goto('/kamus/?q=dahar');
+		const pertama = entri(page, 'dahar').first();
+		await expect(pertama).toContainText('Loma');
+		await expect(pertama).toContainText('Tingkat menurut tabel Undak-usuk');
+		await expect(pertama.getByRole('link', { name: 'Undak-usuk' })).toHaveAttribute(
+			'href',
+			/undak-usuk\/#tabel$/
+		);
+		await expect(pertama).toContainText('Label di Wikikamus: panengah');
+		// "Panengah" is no longer a badge: the first badge is the table level.
+		await expect(pertama.locator('span.rounded-full').first()).toHaveText('Loma');
+	});
+
+	const kasus: [string, string, string][] = [
+		['neda', 'makan', 'Lemes untuk diri sendiri'],
+		['tuang', 'makan', 'Lemes untuk orang lain'],
+		['imah', 'rumah', 'Loma'],
+		['bumi', 'rumah', 'Lemes untuk orang lain'],
+		['sim kuring', 'saya', 'Lemes untuk diri sendiri']
+	];
+	for (const [kata, arti, tingkat] of kasus) {
+		test(`${kata}: ${tingkat} according to the table`, async ({ page }) => {
+			await page.goto('/kamus/?q=' + encodeURIComponent(kata));
+			const kartuKata = kartu(page, kata);
+			await expect(kartuKata).toBeVisible();
+			const sesuai = kartuKata.locator('ol > li').filter({ hasText: arti });
+			const jumlah = await sesuai.count();
+			expect(jumlah).toBeGreaterThan(0);
+			for (let i = 0; i < jumlah; i++) {
+				const entriIni = sesuai.nth(i);
+				await expect(entriIni.locator('span.rounded-full').first()).toHaveText(tingkat);
+				await expect(entriIni).toContainText('Tingkat menurut tabel Undak-usuk');
+			}
+		});
+	}
+
+	test('sim kuring: the hibersunda "loma" is shown as a different source label', async ({
+		page
+	}) => {
+		await page.goto('/kamus/?q=sim%20kuring');
+		const kartuKata = kartu(page, 'sim kuring');
+		await expect(kartuKata).toContainText('Label di hibersunda: Loma, berbeda dari tabel situs');
+	});
+
+	test('on a phone the table level is the first thing in the entry', async ({ page }) => {
+		await page.setViewportSize({ width: 375, height: 760 });
+		await page.goto('/kamus/?q=dahar');
+		const pertama = entri(page, 'dahar').first();
+		await expect(pertama.locator('span.rounded-full').first()).toHaveText('Loma');
+		const meluber = await page.evaluate(
+			() => document.documentElement.scrollWidth - document.documentElement.clientWidth
+		);
+		expect(meluber).toBeLessThanOrEqual(1);
 	});
 });
