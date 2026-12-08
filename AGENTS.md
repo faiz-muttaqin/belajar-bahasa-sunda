@@ -14,6 +14,7 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 
 - Current plan, progress of paused research workflows and how to continue: `docs/plans/rencana.md`. Dictionary sources and how to import them: `docs/research/kamus-sumber.md`.
 
+- Local study material (curriculum PDFs, textbook text) lives in the gitignored `data-local/`; build it with `python3 scripts/siapkan-bahan.py`. Inventory and unprocessed items: `docs/research/bahan-lokal.md`. Never commit it: the repo is public.
 - Content lives in `src/lib/content/*.ts` and follows `types.ts`. Every item cites ids from `sources.ts`; `content.spec.ts` enforces this.
 - Material comes from internet research, not a teacher. Never invent a word or meaning without a source; where sources disagree or a gloss is from general knowledge, say so in `note`. Record research in `docs/research/`.
 - Spelling: use é (e taling) and eu as in standard Sundanese orthography. Mark speech level (loma, lemes, kasar) on vocabulary and dialogues.

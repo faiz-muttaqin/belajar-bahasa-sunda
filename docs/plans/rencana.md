@@ -92,6 +92,10 @@ Pencarian dari empat sudut selesai (dataset NLP 32, leksikon terbuka 23, kamus r
 - Kecil atau tanpa lisensi: ilman01/Indonesian-Sunda-Translator (6.000 sampai 15.000 pasangan, tanpa lisensi, mutu belum dicek), dataset Hugging Face kecil (100 sampai 800 baris).
 - Korpus kalimat (untuk contoh, bukan kamus): Tatoeba (492 kalimat Sunda dengan terjemahan Indonesia), NusaX-MT, korpus paralel Telkom University (3.616 pasangan, CC0).
 
+## Bahan lokal
+
+Bahan yang belum diolah disimpan di `data-local/` (tidak di-commit). Daftar isinya, sumbernya dan apa yang bisa dikerjakan darinya: [docs/research/bahan-lokal.md](../research/bahan-lokal.md).
+
 ## Cara mengembangkan
 
 ### Menjalankan
