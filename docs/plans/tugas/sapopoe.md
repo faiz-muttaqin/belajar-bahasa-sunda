@@ -23,8 +23,11 @@ Berkas terverifikasi, catatan riset ada, pemeriksaan README lulus, PR dibuka.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `jalur-pelajaran.md` bagian 4 menyebut `lempeng`, `mengkol`, `parapatan` di dialog: dialog menulis `mengkol`, tema ini `méngkol` (Wikikamus dan Balai). Perlu disamakan oleh tugas yang menyentuh `dialogues.ts`.
+- Dialog menulis `stasion`; Balai dan Pamekar IV menulis `setatsion`. Tema memuat `setatsion` dengan `alt: stasion`.
+- `audit:undak-usuk` tidak mencakup tema kosakata; kata lemes baru (lisah, abdas, pajeng, kacapanon) hanya di `alt`.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sesi sub mengerjakan. Ditulis `sapopoe.ts` (9 tema, 135 kata), diverifikasi terhadap Balai (PDF diunduh ke `data-local/kamus/balai-id-su.pdf`, 2,8 MB, dari balaibahasajabar.kemendikdasmen.go.id), Pamekar I sampai VI dan XI dan Wikipédia Sunda. Catatan riset ditulis. Sisa: e2e, PR.
