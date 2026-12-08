@@ -162,6 +162,13 @@ export const uuVerbSources: Source[] = [
 		note: 'Daftar populer halus/sedang/kasar. Dipakai hanya untuk bentuk kasar dan dengan hati-hati: beberapa contoh kalimatnya salah tingkat.'
 	},
 	{
+		id: 'uu-vs-hibersunda',
+		title: 'hibersunda: undakUsukBasa.json (data dikutip dari Sundapedia, kamus undak usuk basa)',
+		url: 'https://github.com/hiberin/hibersunda/blob/main/undakUsukBasa.json',
+		author: 'Rumah Inovasi Hiberin Digital (data dari Sundapedia)',
+		note: '412 baris tabel loma / lemes untuk diri sendiri / lemes untuk orang lain dengan arti Indonesia. Salinan ada di data/third-party/hibersunda/. Dipakai sebagai pembanding tabel Arifin; kolomnya kadang berbeda dari Arifin (mis. wiat sanggem).'
+	},
+	{
 		id: 'uu-vs-husnul-latihan',
 		title: 'Pangajaran Kasundaan: undak usuk basa Sunda / tatakrama basa',
 		url: 'https://husnuliistri.blogspot.com/2012/02/undak-usuk-basa-sunda-tatakrama-basa.html',
@@ -859,8 +866,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nepi',
 		lemesSorangan: 'cunduk',
 		lemesBatur: 'dugi',
-		note: 'Wikikamus: tepi (loma), cunduk (diri sendiri, ditandai panengah), dugi (orang lain). Coolsma memberi dongkap sebagai lemes untuk tepi. Di levels.ts cunduk tercatat sebagai loma untuk datang. Sumber berbeda, perlu cek.',
-		sources: [WK, CG]
+		note: 'Wikikamus: tepi (loma), cunduk (diri sendiri, ditandai panengah), dugi (orang lain). hibersunda memberi dugi di kedua kolom lemes. Coolsma memberi dongkap sebagai lemes untuk tepi. Di levels.ts cunduk tercatat sebagai loma untuk datang. Sumber berbeda, perlu cek.',
+		sources: [WK, CG, 'uu-vs-hibersunda']
 	},
 	{
 		id: 'uu-v-tinggal',
@@ -1385,10 +1392,10 @@ export const uuVerbLevels: LevelEntry[] = [
 		id: 'uu-v-titip-pesan',
 		meaning: 'titip pesan (lisan)',
 		loma: 'talatah',
-		lemesSorangan: 'wiat saur',
+		lemesSorangan: 'wiat sanggem',
 		lemesBatur: 'wiat saur, sangsang piunjuk',
-		note: 'wiat saur dari Arifin dan Rupa Sundapura; sangsang piunjuk dari Coolsma (lemes untuk talatah, pesan lisan). Untuk titip salam lihat entri memberi salam.',
-		sources: [AR, RS, CG]
+		note: 'Diperiksa ulang 8 Desember 2026. Tabel Arifin 2016 menulis wiat saur di kedua kolom lemes, tetapi hibersunda (dari Sundapedia) memberi wiat sanggem untuk diri sendiri dan wiat saur untuk orang lain. Pasangan sanggem (diri sendiri) dan saur (orang lain) juga ada di tabel Suherman 2022 untuk kata (ceuk), jadi wiat saur untuk diri sendiri kemungkinan salah tempat di Arifin. Diambil wiat sanggem; perlu cek penutur asli. sangsang piunjuk dari Coolsma (lemes untuk talatah, pesan lisan). Untuk titip salam lihat entri memberi salam.',
+		sources: [AR, RS, CG, SH, 'uu-vs-hibersunda']
 	},
 	{
 		id: 'uu-v-menyebut',
