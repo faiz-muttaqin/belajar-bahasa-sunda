@@ -2,6 +2,7 @@ import {
 	PROGRES_KEY,
 	bacaProgres,
 	batalHafal,
+	jawabButir,
 	batalSelesai,
 	bukaPelajaran,
 	catatLatihan,
@@ -85,6 +86,18 @@ class ProgresStore {
 	}
 	latihan(id: string, benar: boolean) {
 		this.simpan(catatLatihan(this.data, id, benar));
+	}
+	/** Review answer: right moves the item up one box, wrong sends it back to box 1. */
+	jawabButir(key: string, benar: boolean) {
+		this.simpan(jawabButir(this.data, key, benar, new Date()));
+	}
+	/**
+	 * Replace all progress, for restoring a backup. Also replaces data that could not be read; the
+	 * caller must have asked the learner first.
+	 */
+	ganti(next: Progres) {
+		this.asing = false;
+		this.simpan(next);
 	}
 }
 

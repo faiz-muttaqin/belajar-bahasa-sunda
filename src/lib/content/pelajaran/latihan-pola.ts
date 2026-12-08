@@ -44,6 +44,10 @@ const NASAL = ['wikipedia-sundanese', 'denafri-2019-afiks', 'mamikos-kalimat', '
 const DI_KA = ['wikipedia-sundanese', 'denafri-2019-afiks', 'mamikos-kalimat'];
 const PERINTAH = ['mamikos-kalimat', 'detik-lemes-30'];
 const KEUN = ['denafri-2019-afiks', 'mamikos-kalimat', 'kuliah-wiki-rk-keun'];
+const BANDING = ['mamikos-kalimat', 'wisatajabar-mah-teh-tea', 'denafri-2019-afiks'];
+const KA_AN = ['kuliah-wiki-rk-ka-an', 'denafri-2019-afiks'];
+const TOPIK = ['wisatajabar-mah-teh-tea', 'haibunda-110', 'wikipedia-sundanese'];
+const HUBUNG = ['arifin-2016-undak-usuk', 'wikipedia-sundanese', 'mamikos-kalimat'];
 const AR = ['wikipedia-sundanese', 'denafri-2019-afiks', 'wahya-2021-fatis', 'kuliah-wiki-rk-ar'];
 const RAJEKAN = [
 	'kuliah-sudaryat-2005',
@@ -521,6 +525,208 @@ export const patternDrills: PatternDrill[] = [
 		jawaban: ['pangmeserkeun', 'pang meserkeun'],
 		why: '*pang-* + kata kerja + *-keun* berarti "tolong lakukan untuk saya": *pangmeserkeun* (biasanya ditulis sambung).',
 		sources: KEUN
+	}),
+
+	// ---------------------------------------------------------------- D13 dan D16: paling, lebih, sama
+	pilih({
+		id: 'banding-panggedena',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d13'],
+		kind: 'pilih-bentuk',
+		prompt:
+			'Pilih bentuk "paling besar": *Di mana toko buku anu ___?* (Di mana toko buku yang paling besar?)',
+		benar: 'panggedéna',
+		salah: ['gedéna', 'leuwih gedé'],
+		why: '*pang-* + kata sifat + *-na* berarti "paling": *gedé* menjadi *panggedéna*.',
+		sources: BANDING
+	}),
+	ketik({
+		id: 'banding-pangjagona',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d13'],
+		kind: 'ubah-bentuk',
+		prompt: 'Bentuk "paling jago" dari *jago* dengan *pang-* dan *-na* (ketik jawabannya).',
+		jawaban: ['pangjagona'],
+		why: '*pang-* + kata sifat + *-na* berarti "paling": *jago* menjadi *pangjagona*.',
+		sources: BANDING
+	}),
+	pilih({
+		id: 'banding-sapoe',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d13'],
+		kind: 'pilih-bentuk',
+		prompt: 'Apa arti *sapoé*?',
+		choiceLang: 'id',
+		benar: 'sehari',
+		salah: ['seminggu', 'sebulan'],
+		why: '*sa-* berarti "satu" atau "se-": *sapoé* = sehari, *saimah* = serumah, *sarawu* = segenggam.',
+		sources: BANDING
+	}),
+	pilih({
+		id: 'banding-leuwih',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d16'],
+		kind: 'pilih-bentuk',
+		prompt:
+			'Pilih kata: *Bandung ___ tiis ti batan Jakarta.* (Bandung lebih sejuk daripada Jakarta.)',
+		benar: 'leuwih',
+		salah: ['sarua', 'pang'],
+		why: '*leuwih* + kata sifat + *ti* + pembanding berarti "lebih ... dari ..."; lemesnya *langkung*.',
+		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
+	}),
+	pilih({
+		id: 'banding-langkung',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d16'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih bentuk lemes dari *leuwih* (lebih).',
+		benar: 'langkung',
+		salah: ['sakedik', 'kedah'],
+		why: 'Pasangan lemes dihafal: *leuwih* menjadi *langkung*.',
+		sources: ['arifin-2016-undak-usuk']
+	}),
+	pilih({
+		id: 'banding-sarua',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d16'],
+		kind: 'pilih-bentuk',
+		prompt: 'Kata mana yang berarti "sama"?',
+		benar: 'sarua',
+		salah: ['leuwih', 'panggedéna'],
+		why: '*sarua* berarti "sama"; *leuwih* berarti "lebih", dan *pang-...-na* berarti "paling".',
+		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
+	}),
+	pilih({
+		id: 'banding-ti',
+		grammarId: 'sa-pang-banding',
+		lessons: ['d16'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih kata pembanding: *Bandung leuwih tiis ___ batan Jakarta.*',
+		benar: 'ti',
+		salah: ['ka', 'di'],
+		why: 'Pola *leuwih* + sifat + *ti* + pembanding; *ti* berarti "dari".',
+		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
+	}),
+
+	// ---------------------------------------------------------------- D14: ka-...-an
+	pilih({
+		id: 'kaan-kahujanan',
+		grammarId: 'ka-an',
+		lessons: ['d14'],
+		kind: 'ubah-bentuk',
+		prompt: 'Pilih bentuk "terkena hujan" dari *hujan*.',
+		benar: 'kahujanan',
+		salah: ['hujanan', 'ngahujan'],
+		why: '*ka-...-an* sering berarti "terkena tanpa sengaja": *hujan* menjadi *kahujanan* (kehujanan).',
+		sources: KA_AN
+	}),
+	pilih({
+		id: 'kaan-kabeurangan',
+		grammarId: 'ka-an',
+		lessons: ['d14'],
+		kind: 'tebak-dasar',
+		prompt: 'Apa arti *kabeurangan* (dari *beurang*, siang)?',
+		choiceLang: 'id',
+		benar: 'kesiangan',
+		salah: ['kemalaman', 'kehujanan'],
+		why: '*ka-...-an* berarti "kelewat" atau "terkena": *beurang* menjadi *kabeurangan* (kesiangan).',
+		sources: KA_AN
+	}),
+	pilih({
+		id: 'kaan-katiisan',
+		grammarId: 'ka-an',
+		lessons: ['d14'],
+		kind: 'tebak-dasar',
+		prompt: 'Apa arti *katiisan*?',
+		choiceLang: 'id',
+		benar: 'kedinginan',
+		salah: ['kesiangan', 'kehujanan'],
+		why: '*katiisan* (dari *tiis*, dingin) berarti kedinginan; bentuk lazim ka-...-an dihafal.',
+		sources: KA_AN
+	}),
+
+	// ---------------------------------------------------------------- D17: topik, ari, téa
+	pilih({
+		id: 'topik-tea',
+		grammarId: 'topik-komentar',
+		lessons: ['d17'],
+		kind: 'pilih-bentuk',
+		prompt:
+			'Pilih partikel: *Éta ___ geuning, nu kamari diobrolkeun.* (Itu tuh, yang kemarin diobrolin.)',
+		benar: 'téa',
+		salah: ['mah', 'atuh'],
+		why: '*téa* memanggil kembali hal yang sudah pernah dibicarakan atau dianggap pengetahuan bersama.',
+		sources: TOPIK
+	}),
+	pilih({
+		id: 'topik-ari',
+		grammarId: 'topik-komentar',
+		lessons: ['d17'],
+		kind: 'pilih-bentuk',
+		prompt: 'Apa arti *Ari éta téh naon?*',
+		choiceLang: 'id',
+		benar: 'Kalau itu apaan?',
+		salah: ['Siapa itu?', 'Kapan itu?'],
+		why: '*ari* membuka topik atau pertanyaan ("kalau ..."); *éta téh* menandai topik "itu".',
+		sources: TOPIK
+	}),
+	pilih({
+		id: 'topik-dinya',
+		grammarId: 'topik-komentar',
+		lessons: ['d17'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih kata untuk "situ" (dekat lawan bicara).',
+		benar: 'dinya',
+		salah: ['dieu', 'ditu'],
+		why: '*dieu* = sini, *dinya* = situ (dekat lawan bicara), *ditu* = sana (jauh dari keduanya).',
+		sources: ['wikipedia-sundanese']
+	}),
+
+	// ---------------------------------------------------------------- D18: kata hubung
+	pilih({
+		id: 'hubung-bisi',
+		grammarId: 'penghubung',
+		lessons: ['d18'],
+		kind: 'pilih-bentuk',
+		prompt:
+			'Pilih kata hubung: *Ulah poho mawa payung, ___ hujan.* (Jangan lupa bawa payung, takut hujan.)',
+		benar: 'bisi',
+		salah: ['atawa', 'tapi'],
+		why: '*bisi* (lemes *bilih*) berarti "kalau-kalau" atau "takut"; *atawa* = atau, *tapi* = tetapi.',
+		sources: HUBUNG
+	}),
+	pilih({
+		id: 'hubung-upami',
+		grammarId: 'penghubung',
+		lessons: ['d18'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih bentuk lemes dari *lamun* (kalau).',
+		benar: 'upami',
+		salah: ['nanging', 'sateuacan'],
+		why: 'Pasangan lemes dihafal: *lamun* menjadi *upami*, *tapi* menjadi *nanging*, *saméméh* menjadi *sateuacan*.',
+		sources: HUBUNG
+	}),
+	pilih({
+		id: 'hubung-nanging',
+		grammarId: 'penghubung',
+		lessons: ['d18'],
+		kind: 'pilih-bentuk',
+		prompt: 'Pilih bentuk lemes dari *tapi* (tetapi).',
+		benar: 'nanging',
+		salah: ['sareng', 'upami'],
+		why: 'Pasangan lemes dihafal: *tapi* menjadi *nanging*, *jeung* menjadi *sareng*.',
+		sources: HUBUNG
+	}),
+	pilih({
+		id: 'hubung-mah',
+		grammarId: 'penghubung',
+		lessons: ['d18'],
+		kind: 'pilih-bentuk',
+		prompt: 'Klausa syarat sering ditutup partikel apa? *Lamun hujan ___, urang henteu indit.*',
+		benar: 'mah',
+		salah: ['atuh', 'heula'],
+		why: 'Klausa syarat dengan *lamun* sering ditutup *mah* ("*Lamun hujan mah, ...*").',
+		sources: HUBUNG
 	}),
 
 	// ---------------------------------------------------------------- D14 dan S10: -ar-

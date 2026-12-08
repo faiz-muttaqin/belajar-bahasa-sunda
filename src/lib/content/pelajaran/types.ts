@@ -30,12 +30,7 @@ export type ItemRef =
 	/** `Particle.id`. */
 	| { type: 'particle'; id: string }
 	/** `Idiom.id`. */
-	| { type: 'idiom'; id: string }
-	/**
-	 * Words that exist only inside the explanation of a grammar point (no vocabulary theme yet,
-	 * gap G1). Each pair must appear as "su = id" in that point's explanation; a unit test checks it.
-	 */
-	| { type: 'grammar'; id: string; words: { su: string; id: string }[] };
+	| { type: 'idiom'; id: string };
 
 /** A part that is memorised or only recognised. */
 export type HafalBlock = {

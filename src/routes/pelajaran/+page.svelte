@@ -6,7 +6,7 @@
 	import LessonCard from '#lib/components/learning/LessonCard.svelte';
 	import { LEVEL_LABELS, LEVEL_SUMMARIES, LEVELS } from '#lib/content/index.js';
 	import { lessonById, lessons, lessonsByStage } from '#lib/content/pelajaran/index.js';
-	import { lanjutan } from '#lib/pelajaran/progres.js';
+	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 
 	onMount(() => progres.start());
@@ -14,6 +14,7 @@
 	const stages = LEVELS.map((stage) => ({ stage, items: lessonsByStage(stage) }));
 	const urutan = lessons.map((l) => l.id);
 	let next = $derived(lanjutan(progres.data, urutan));
+	let jatuhTempo = $derived(progres.siap ? jumlahJatuhTempo(progres.data, new Date()) : 0);
 	let nextLesson = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
 </script>
 
@@ -24,8 +25,9 @@
 >
 	{#snippet lead()}
 		<p>
-			Dua belas pelajaran pertama membawamu dari sapaan sampai bisa mengikuti satu percakapan utuh.
-			Tiap pelajaran memisahkan apa yang harus dihafal dari apa yang cukup dipahami sebagai pola.
+			Dua puluh dua pelajaran Dasar membawamu dari sapaan sampai bisa mengikuti percakapan keluarga
+			besar. Tiap pelajaran memisahkan apa yang harus dihafal dari apa yang cukup dipahami sebagai
+			pola.
 		</p>
 	{/snippet}
 </PageIntro>
@@ -41,6 +43,14 @@
 		</a>
 	</p>
 {/if}
+
+<p class="mt-4">
+	<a
+		href={resolve('pelajaran/ulasan/')}
+		class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
+		>Ulasan hafalan{#if jatuhTempo > 0}: {jatuhTempo} butir jatuh tempo{/if}</a
+	>
+</p>
 
 {#if progres.asing}
 	<p
@@ -80,7 +90,7 @@
 		{#if s.stage === 'dasar'}
 			<h2 id="tahap-{s.stage}-h" class="text-3xl font-bold">Dasar</h2>
 			<p class="mt-2 max-w-3xl text-muted-foreground">
-				{LEVEL_SUMMARIES.dasar} Pelajaran D01 sampai D12 sudah tersedia; D13 sampai D22 menyusul.
+				{LEVEL_SUMMARIES.dasar} Dua puluh dua pelajaran, D01 sampai D22.
 			</p>
 			<ol class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
 				{#each s.items as lesson (lesson.id)}

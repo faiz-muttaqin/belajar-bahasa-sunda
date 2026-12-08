@@ -118,11 +118,6 @@ export function resolveRef(ref: ItemRef): ResolvedItem[] {
 			};
 			return [{ key: `b:${i.id}`, item }];
 		}
-		case 'grammar':
-			return ref.words.map((w) => ({
-				key: `g:${ref.id}/${w.su}`,
-				item: { su: w.su, id: w.id, register: 'netral' as const }
-			}));
 	}
 }
 
@@ -141,10 +136,7 @@ export function countHafal(lesson: Lesson): number {
 }
 
 export function refCount(refs: readonly ItemRef[]): number {
-	return refs.reduce(
-		(n, r) => n + (r.type === 'vocab' || r.type === 'grammar' ? r.words.length : 1),
-		0
-	);
+	return refs.reduce((n, r) => n + (r.type === 'vocab' ? r.words.length : 1), 0);
 }
 
 /** Where a rule id is explained in full: `/undak-usuk/#id` for speech-level rules, else `/tata-basa/#id`. */
@@ -223,3 +215,27 @@ export {
 	normaliseAnswer,
 	patternDrills
 } from './latihan-pola.js';
+
+/**
+ * Resolve a progress key back to an item: `v:theme/su`, `l:id`, `p:id` or `b:id`. Keys of items
+ * that no longer exist resolve to nothing, so the review skips them instead of failing.
+ */
+export function resolveKey(key: string): ResolvedItem | undefined {
+	const colon = key.indexOf(':');
+	if (colon < 0) return undefined;
+	const type = key.slice(0, colon);
+	const rest = key.slice(colon + 1);
+	if (type === 'l') return resolveRef({ type: 'level', id: rest })[0];
+	if (type === 'p') return resolveRef({ type: 'particle', id: rest })[0];
+	if (type === 'b') return resolveRef({ type: 'idiom', id: rest })[0];
+	if (type === 'v') {
+		const slash = rest.indexOf('/');
+		if (slash < 0) return undefined;
+		return resolveRef({
+			type: 'vocab',
+			theme: rest.slice(0, slash),
+			words: [rest.slice(slash + 1)]
+		})[0];
+	}
+	return undefined;
+}
