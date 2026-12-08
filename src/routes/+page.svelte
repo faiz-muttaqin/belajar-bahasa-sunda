@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
 	import { sectionIcons } from '#lib/components/layout/section-icons.js';
 	import { sections } from '#lib/navigation.js';
 	import { SITE_NAME } from '#lib/site.js';
@@ -22,12 +23,12 @@
 </PageIntro>
 
 <section class="mt-10 max-w-[60ch] rounded-2xl bg-secondary/70 p-6">
-	<h2 class="text-xl font-semibold">Contoh: <span lang="su">téh</span> bukan teh</h2>
+	<h2 class="text-xl font-semibold">Contoh: <Su gaya="polos">téh</Su> bukan teh</h2>
 	<p class="mt-3">
-		<span lang="su">Ieu téh kopi.</span> artinya <em>Ini tuh kopi.</em> Kata
-		<span lang="su">téh</span> menandai pokok kalimat, mirip <em>tuh</em> atau <em>itu</em> dalam
-		bahasa Indonesia lisan. Jadi <span lang="su">Ieu téh susu.</span> berarti
-		<em>Ini tuh susu</em>, bukan teh susu.
+		<Su>Ieu téh kopi.</Su> artinya “Ini tuh kopi.” Kata
+		<Su>téh</Su> menandai pokok kalimat, mirip “tuh” atau “itu” dalam bahasa Indonesia lisan. Jadi <Su
+			>Ieu téh susu.</Su
+		> berarti “Ini tuh susu”, bukan teh susu.
 	</p>
 	<a
 		href={resolve('partikel/')}

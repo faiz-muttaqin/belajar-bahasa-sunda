@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
 	import {
 		allGrammar,
 		allVocab,
@@ -80,7 +81,7 @@
 								<a
 									href={resolve(`babasan/#${id}`)}
 									class="inline-flex min-h-9 items-center rounded-full bg-secondary px-3 hover:text-primary"
-									>Babasan: {idiomText.get(id) ?? id}</a
+									>Babasan: <Su gaya="polos">{idiomText.get(id) ?? id}</Su></a
 								>
 							{/each}
 						</div>

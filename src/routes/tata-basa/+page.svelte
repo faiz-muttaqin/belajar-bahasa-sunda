@@ -1,6 +1,7 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
+	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import { allGrammar, LEVEL_LABELS, LEVELS, levelOf } from '#lib/content/index.js';
 
@@ -56,7 +57,7 @@
 							{g.pattern}
 						</p>
 					{/if}
-					<p class="whitespace-pre-line">{g.explanation}</p>
+					<Penjelasan teks={g.explanation} />
 					<ExampleList examples={g.examples} />
 					<SourceLinks ids={g.sources} />
 				</article>

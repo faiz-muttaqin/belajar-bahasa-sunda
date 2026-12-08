@@ -2,8 +2,11 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
+	import Catatan from '#lib/components/learning/Catatan.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
+	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
 	import VocabTable from '#lib/components/learning/VocabTable.svelte';
 	import { allLevels, familyTerms, uuRules } from '#lib/content/index.js';
 
@@ -18,8 +21,7 @@
 		);
 	});
 	/** Kasar form of "makan" from the data, so the summary never states an unsourced word. */
-	const makanKasar =
-		allLevels.find((l) => l.meaning === 'makan' && l.kasar)?.kasar ?? '(lihat tabel kata)';
+	const makanKasar = allLevels.find((l) => l.meaning === 'makan' && l.kasar)?.kasar;
 	const tableSources = [...new Set(allLevels.flatMap((l) => l.sources))];
 </script>
 
@@ -39,8 +41,8 @@
 
 <section class="mt-10 max-w-3xl space-y-4" aria-labelledby="ringkas">
 	<h2 id="ringkas" class="text-2xl font-bold">Ringkasnya</h2>
-	<div class="overflow-x-auto rounded-xl border">
-		<table class="w-full min-w-[34rem] text-left">
+	<div class="tabel-bertumpuk rounded-xl border">
+		<table class="w-full text-left">
 			<caption class="sr-only">Tingkatan bahasa Sunda dan pemakaiannya</caption>
 			<thead class="bg-muted text-sm">
 				<tr>
@@ -51,33 +53,46 @@
 			</thead>
 			<tbody>
 				<tr class="border-t align-top">
-					<th scope="row" class="px-4 py-2">Lemes keur ka batur</th>
-					<td class="px-4 py-2">Perbuatan orang yang dihormati (orang tua, mertua, tamu)</td>
-					<td lang="su" class="px-4 py-2">Mangga, Bapa, tuang heula.</td>
+					<th scope="row" class="px-4 py-2 text-left">Lemes keur ka batur</th>
+					<td class="px-4 py-2" data-label="Untuk siapa"
+						>Perbuatan orang yang dihormati (orang tua, mertua, tamu)</td
+					>
+					<td class="px-4 py-2" data-label="Contoh &quot;makan&quot;"
+						><Su gaya="polos">Mangga, Bapa, tuang heula.</Su></td
+					>
 				</tr>
 				<tr class="border-t align-top">
-					<th scope="row" class="px-4 py-2">Lemes keur ka sorangan</th>
-					<td class="px-4 py-2">Perbuatan diri sendiri saat bicara dengan yang dihormati</td>
-					<td lang="su" class="px-4 py-2">Abdi nembé neda.</td>
+					<th scope="row" class="px-4 py-2 text-left">Lemes keur ka sorangan</th>
+					<td class="px-4 py-2" data-label="Untuk siapa"
+						>Perbuatan diri sendiri saat bicara dengan yang dihormati</td
+					>
+					<td class="px-4 py-2" data-label="Contoh &quot;makan&quot;"
+						><Su gaya="polos">Abdi nembé neda.</Su></td
+					>
 				</tr>
 				<tr class="border-t align-top">
-					<th scope="row" class="px-4 py-2">Loma</th>
-					<td class="px-4 py-2">Teman sebaya, adik, anak, suasana akrab</td>
-					<td lang="su" class="px-4 py-2">Hayu urang dahar.</td>
+					<th scope="row" class="px-4 py-2 text-left">Loma</th>
+					<td class="px-4 py-2" data-label="Untuk siapa">Teman sebaya, adik, anak, suasana akrab</td
+					>
+					<td class="px-4 py-2" data-label="Contoh &quot;makan&quot;"
+						><Su gaya="polos">Hayu urang dahar.</Su></td
+					>
 				</tr>
 				<tr class="border-t align-top">
-					<th scope="row" class="px-4 py-2">Kasar</th>
-					<td class="px-4 py-2"
+					<th scope="row" class="px-4 py-2 text-left">Kasar</th>
+					<td class="px-4 py-2" data-label="Untuk siapa"
 						>Marah, sangat akrab, atau untuk hewan. Jangan dipakai ke orang tua</td
 					>
-					<td lang="su" class="px-4 py-2 text-muted-foreground">{makanKasar}</td>
+					<td class="px-4 py-2" data-label="Contoh &quot;makan&quot;"
+						>{#if makanKasar}<Su gaya="polos">{makanKasar}</Su>{:else}(lihat tabel kata){/if}</td
+					>
 				</tr>
 			</tbody>
 		</table>
 	</div>
 	<p class="text-sm text-muted-foreground">
-		Kesalahan paling umum: memakai lemes untuk orang lain bagi diri sendiri, misalnya "abdi badé
-		tuang". Untuk diri sendiri pakai <span lang="su">neda</span>.
+		<span class="font-semibold">Catatan:</span> Kesalahan paling umum: memakai lemes untuk orang
+		lain bagi diri sendiri, misalnya "abdi badé tuang". Untuk diri sendiri pakai <Su>neda</Su>.
 	</p>
 	<p class="flex flex-wrap gap-x-6 gap-y-2">
 		<a href={resolve('percakapan/')} class="font-semibold text-primary underline underline-offset-4"
@@ -115,7 +130,7 @@
 			{#if r.pattern}
 				<p class="inline-block rounded-md bg-secondary px-3 py-1 font-mono text-sm">{r.pattern}</p>
 			{/if}
-			<p class="whitespace-pre-line">{r.explanation}</p>
+			<Penjelasan teks={r.explanation} />
 			<ExampleList examples={r.examples} />
 			<SourceLinks ids={r.sources} />
 		</article>
@@ -126,7 +141,7 @@
 	<h2 id="keluarga-h" class="text-2xl font-bold">Sebutan keluarga</h2>
 	<p class="max-w-3xl">
 		Kepada orang yang dihormati, orang Sunda jarang memakai kata "kamu". Yang dipakai adalah sebutan
-		kekerabatan: <span lang="su">Bapa badé angkat ka mana?</span> (Bapak mau pergi ke mana?).
+		kekerabatan: <Su>Bapa badé angkat ka mana?</Su> (Bapak mau pergi ke mana?).
 	</p>
 	{#each familyTerms as t (t.id)}
 		<div class="space-y-3">
@@ -144,8 +159,8 @@
 	<p class="text-sm text-muted-foreground" aria-live="polite">
 		{shown.length} kata.
 	</p>
-	<div class="overflow-x-auto rounded-xl border">
-		<table class="w-full min-w-[40rem] text-left">
+	<div class="tabel-bertumpuk rounded-xl border">
+		<table class="tabel-tingkat w-full text-left">
 			<caption class="sr-only">Kata dalam tingkatan loma, lemes dan kasar</caption>
 			<thead class="bg-muted text-sm">
 				<tr>
@@ -159,16 +174,14 @@
 			<tbody>
 				{#each shown as l (l.id)}
 					<tr class="border-t align-top">
-						<th scope="row" class="px-4 py-3 font-medium">
+						<th scope="row" class="px-4 py-3 text-left font-medium">
 							{l.meaning}
-							{#if l.note}<span class="block text-sm font-normal text-muted-foreground"
-									>{l.note}</span
-								>{/if}
+							{#if l.note}<Catatan teks={l.note} class="font-normal" />{/if}
 						</th>
-						<td lang="su" class="px-4 py-3">{l.loma}</td>
-						<td lang="su" class="px-4 py-3">{l.lemesSorangan ?? '-'}</td>
-						<td lang="su" class="px-4 py-3">{l.lemesBatur ?? '-'}</td>
-						<td lang="su" class="px-4 py-3 text-muted-foreground">{l.kasar ?? '-'}</td>
+						<td class="px-4 py-3" data-label="Loma"><Su gaya="polos">{l.loma}</Su></td>
+						{@render bentuk('Lemes (diri sendiri)', l.lemesSorangan)}
+						{@render bentuk('Lemes (orang lain)', l.lemesBatur)}
+						{@render bentuk('Kasar', l.kasar)}
 					</tr>
 				{/each}
 			</tbody>
@@ -176,3 +189,9 @@
 	</div>
 	<SourceLinks ids={tableSources} />
 </section>
+
+{#snippet bentuk(label: string, nilai: string | undefined)}
+	<td class={['px-4 py-3', !nilai && 'kosong']} data-label={label}>
+		{#if nilai}<Su gaya="polos">{nilai}</Su>{:else}-{/if}
+	</td>
+{/snippet}

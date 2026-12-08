@@ -154,7 +154,11 @@
 		outline-offset: 2px;
 	}
 
-	/* Sundanese text: slightly heavier so it stands apart from the Indonesian gloss. */
+	/*
+	 * Sundanese text: semibold, never italic (diacritics such as é stay legible and italics tire
+	 * the eye on longer passages). Every Sundanese span carries lang="su" through Su.svelte.
+	 * Decision and sources: docs/research/ux/pembeda-teks.md.
+	 */
 	:lang(su) {
 		font-weight: 600;
 	}
@@ -168,5 +172,120 @@
 			transition-duration: 0.01ms !important;
 			scroll-behavior: auto !important;
 		}
+	}
+}
+
+/*
+ * Inline Sundanese word inside Indonesian prose: a faint tint (second cue next to the weight, so
+ * it differs from <strong> emphasis). Contrast of foreground on the tint stays above 12:1.
+ */
+.teks-su {
+	background-color: color-mix(in oklab, var(--accent) 60%, transparent);
+	border-radius: 0.25rem;
+	padding-inline: 0.2em;
+	box-decoration-break: clone;
+	-webkit-box-decoration-break: clone;
+}
+
+/*
+ * Tables that turn into stacked cards when their own container is narrow (a phone, not a
+ * viewport query). Cells carry data-label; the label is injected as text so it is read aloud
+ * once the header row is hidden. A table gets one of two card layouts through its own class:
+ * `.tabel-kata` (VocabTable) or `.tabel-tingkat` (speech-level word table); a plain
+ * `.tabel-bertumpuk` stacks cell by cell with the label in front.
+ */
+.tabel-bertumpuk {
+	container: tabel / inline-size;
+	overflow: hidden;
+}
+
+@container tabel (width < 36rem) {
+	.tabel-bertumpuk table,
+	.tabel-bertumpuk tbody,
+	.tabel-bertumpuk tr,
+	.tabel-bertumpuk th,
+	.tabel-bertumpuk td {
+		display: block;
+	}
+	.tabel-bertumpuk thead {
+		display: none;
+	}
+	.tabel-bertumpuk tbody > tr:first-child {
+		border-top-width: 0;
+	}
+	.tabel-bertumpuk tbody > tr {
+		padding: 0.75rem 1rem;
+	}
+	.tabel-bertumpuk tbody > tr > * {
+		padding: 0;
+	}
+	.tabel-bertumpuk td + td {
+		margin-top: 0.25rem;
+	}
+	.tabel-bertumpuk td[data-label]:not(:empty)::before {
+		content: attr(data-label) ': ';
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: var(--muted-foreground);
+	}
+
+	/* Speech-level card: the meaning on top, then the forms in two compact columns. */
+	.tabel-tingkat tbody > tr {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.5rem 0.75rem;
+	}
+	.tabel-tingkat tbody > tr > * {
+		margin-top: 0;
+	}
+	.tabel-tingkat tbody > tr > th {
+		grid-column: 1 / -1;
+	}
+	.tabel-tingkat td[data-label]::before {
+		display: block;
+		line-height: 1.3;
+	}
+	.tabel-tingkat td.kosong {
+		display: none;
+	}
+
+	/* Vocabulary card: word and speech level on one line, then meaning, then other form. */
+	.tabel-kata tbody > tr {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		column-gap: 0.75rem;
+		row-gap: 0.125rem;
+	}
+	.tabel-kata tbody > tr > * {
+		margin-top: 0;
+	}
+	.tabel-kata .k-kata {
+		grid-column: 1;
+		grid-row: 1;
+	}
+	.tabel-kata .k-tingkat {
+		grid-column: 2;
+		grid-row: 1;
+		align-self: start;
+	}
+	.tabel-kata .k-arti {
+		grid-column: 1 / -1;
+		grid-row: 2;
+	}
+	.tabel-kata .k-lain {
+		grid-column: 1 / -1;
+		grid-row: 3;
+	}
+	.tabel-kata .k-lain:empty {
+		display: none;
+	}
+	/* The badge says "Lemes" or "Loma" by itself; the label is only for screen readers. */
+	.tabel-kata .k-tingkat::before {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
 	}
 }

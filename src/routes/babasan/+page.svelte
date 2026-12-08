@@ -1,7 +1,11 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
+	import Catatan from '#lib/components/learning/Catatan.svelte';
+	import Contoh from '#lib/components/learning/Contoh.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
+	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
+	import Su from '#lib/components/learning/Su.svelte';
 	import { idioms, LEVEL_LABELS } from '#lib/content/index.js';
 
 	type Kind = 'semua' | 'babasan' | 'paribasa';
@@ -68,21 +72,20 @@
 				{#if i.level}<span class="rounded-full bg-muted px-2.5 py-0.5">{LEVEL_LABELS[i.level]}</span
 					>{/if}
 			</div>
-			<p lang="su" class="text-lg">{i.su}</p>
+			<Su tag="p" gaya="polos" class="text-lg">{i.su}</Su>
 			{#if i.literal}
 				<p class="text-sm text-muted-foreground">
-					<span class="font-medium">Harfiah:</span>
+					<span class="font-semibold">Harfiah:</span>
 					{i.literal}
 				</p>
 			{/if}
-			<p>{i.meaning}</p>
+			<Penjelasan teks={i.meaning} />
 			{#if i.example}
-				<p class="rounded-lg bg-muted/50 px-3 py-2 text-sm">
-					<span lang="su" class="block italic">{i.example.su}</span>
-					<span class="block">{i.example.id}</span>
-				</p>
+				<div class="rounded-lg border-l-4 border-primary/50 bg-muted/60 px-3 py-2 text-sm">
+					<Contoh contoh={i.example} ukuran="biasa" />
+				</div>
 			{/if}
-			{#if i.note}<p class="text-sm text-muted-foreground">{i.note}</p>{/if}
+			{#if i.note}<Catatan teks={i.note} />{/if}
 			<SourceLinks ids={i.sources} />
 		</li>
 	{:else}

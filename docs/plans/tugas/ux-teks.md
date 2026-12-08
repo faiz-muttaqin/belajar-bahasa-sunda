@@ -43,8 +43,11 @@ Jangan diubah: `src/lib/content/**` (isi materi dan `types.ts`), `docs/plans/ren
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Kata Sunda di dalam `explanation`, `note`, `pitfalls`, `why` dan `function` di `src/lib/content/**` masih teks biasa (data tidak memuat penanda). Komponen sudah mendukung penanda `*kata*` (lihat `penanda-sunda.ts`); butuh tugas konten untuk menandai ratusan kalimat. Halaman akan ikut otomatis.
+- Tabel kata Undak-usuk 585 baris menjadi sangat panjang di ponsel setelah bertumpuk. Pertimbangkan paginasi atau pencarian wajib (tugas `kamus-halaman`).
+- Belum ada bukti suara Sunda di pembaca layar; `lang="su"` tidak dijanjikan memperbaiki pengucapan.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sub sesi `ux-teks`: kajian ditulis di `docs/research/ux/pembeda-teks.md`; primitif `Su`, `TeksCampur`, `Penjelasan`, `Catatan`, `Contoh` dibuat; semua halaman memakainya; `VocabTable` dan tabel Undak-usuk bertumpuk di ponsel (`.tabel-bertumpuk` di `layout.css`); tes e2e ditambah. Pemeriksaan dan PR: lihat badan PR.
