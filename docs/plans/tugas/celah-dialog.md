@@ -23,8 +23,9 @@ Dialog terverifikasi, audit undak-usuk tanpa temuan baru, pemeriksaan README lul
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `jenjang/sapopoe.ts`: kata `kintun`, `tambih`, `bayeungyang` dipakai di dialog baru; sapopoe tidak punya `surélék` (Balai tidak memuatnya).
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sembilan dialog baru (warung-nasi, angkot, janji-pangggih, cuaca, ka-dokter, meuli-papakean, di-sakola, di-kantor, wanohkeun-diri), tanya-jalan disamakan ejaannya. Catatan: docs/research/dialog-tambahan.md. Audit tanpa temuan baru.

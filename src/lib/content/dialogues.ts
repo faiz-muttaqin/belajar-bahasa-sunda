@@ -171,13 +171,13 @@ export const dialogues: Dialogue[] = [
 		lines: [
 			{
 				speaker: 'Pendatang',
-				su: 'Punten, Kang, badé naros. Upami ka stasion ka palih mana?',
+				su: 'Punten, Kang, badé naros. Upami ka setatsion ka palih mana?',
 				id: 'Permisi, Mas, mau tanya. Kalau ke stasiun ke sebelah mana?',
 				note: 'naros = bertanya (lemes untuk diri sendiri).'
 			},
 			{
 				speaker: 'Akang',
-				su: 'Mangga. Ti dieu lempeng waé, teras mengkol ka kénca di parapatan.',
+				su: 'Mangga. Ti dieu lempeng waé, teras méngkol ka kénca di parapatan.',
 				id: 'Silakan. Dari sini lurus saja, terus belok ke kiri di perempatan.'
 			},
 			{
@@ -449,5 +449,512 @@ export const dialogues: Dialogue[] = [
 			}
 		],
 		sources: ['wahya-2019-euy', 'haibunda-110', 'mamikos-kalimat']
+	},
+	{
+		id: 'warung-nasi',
+		title: 'Memesan makanan di warung nasi',
+		situation: `Pembeli muda memesan di warung nasi milik seorang ibu. Pembeli memakai lemes untuk dirinya (abdi, badé, mésér, artos); ibu warung membalas loma yang ramah. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Pembeli',
+				su: 'Punten, Bu. Abdi badé mésér sangu sareng lauk.',
+				id: 'Permisi, Bu. Saya mau beli nasi dan lauk.',
+				note: 'badé dan mésér untuk diri sendiri. punten = permisi.'
+			},
+			{
+				speaker: 'Ibu warung',
+				su: 'Mangga, Néng. Aya hayam goréng, tahu, tempe jeung lauk mas.',
+				id: 'Silakan, Neng. Ada ayam goreng, tahu, tempe dan ikan mas.',
+				note: 'jeung (loma) = dan. Ibu warung berbicara loma kepada pembeli yang lebih muda; ini wajar.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Abdi hayam goréng sareng tahu, Bu. Sambelna ulah seueur teuing.',
+				id: 'Saya ayam goreng dan tahu, Bu. Sambalnya jangan terlalu banyak.',
+				note: 'seueur = banyak (lemes, sama untuk dua arah). ulah ... teuing = jangan terlalu.'
+			},
+			{
+				speaker: 'Ibu warung',
+				su: 'Muhun. Nginum naon, Néng?',
+				id: 'Baik. Minum apa, Neng?',
+				note: 'nginum loma, karena Ibu bertanya kepada yang lebih muda.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Cikopi amis hiji, Bu.',
+				id: 'Kopi manis satu, Bu.',
+				note: 'cikopi = kopi minuman. amis = manis.'
+			},
+			{
+				speaker: 'Ibu warung',
+				su: 'Kabéh genep welas rébu, nya.',
+				id: 'Semuanya enam belas ribu ya.',
+				note: 'kabéh (loma) = semua. genep welas rébu = 16.000.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Ieu artosna, Bu. Sangu na tambihan saeutik, tiasa?',
+				id: 'Ini uangnya, Bu. Nasinya ditambah sedikit, bisa?',
+				note: 'artos = uang (lemes), tiasa = bisa. tambihan = ditambah (perlu cek penutur asli; kata dasar tambih lemes untuk tambah).'
+			},
+			{
+				speaker: 'Ibu warung',
+				su: 'Tiasa. Tuh, geus ditambahan. Sing ngeunah, Néng.',
+				id: 'Bisa. Nih, sudah ditambah. Selamat makan, Neng.',
+				note: 'sing ngeunah = semoga enak (ngeunah loma, karena Ibu berbicara kepada yang lebih muda).'
+			}
+		],
+		sources: [
+			'sapopoe-balai-kamus',
+			'sapopoe-pamekar-1',
+			'mamikos-kalimat',
+			'arifin-2016-undak-usuk'
+		]
+	},
+	{
+		id: 'angkot',
+		title: 'Naik angkot',
+		situation: `Penumpang muda naik angkot dan bertanya kepada sopir. Penumpang memakai lemes sederhana dan memanggil sopir Kang; sopir menjawab sopan. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Penumpang',
+				su: 'Punten, Kang. Angkot ieu ka setatsion?',
+				id: 'Permisi, Mas. Angkot ini ke stasiun?',
+				note: 'setatsion = stasiun (ejaan Balai dan Pamekar).'
+			},
+			{
+				speaker: 'Sopir',
+				su: 'Muhun, Néng. Mangga lebet.',
+				id: 'Iya, Neng. Silakan masuk.',
+				note: 'lebet = masuk (lemes), dipakai sopir untuk mempersilakan penumpang.'
+			},
+			{
+				speaker: 'Penumpang',
+				su: 'Ongkosna sabaraha, Kang?',
+				id: 'Ongkosnya berapa, Mas?'
+			},
+			{
+				speaker: 'Sopir',
+				su: 'Lima rébu waé, Néng.',
+				id: 'Lima ribu saja, Neng.'
+			},
+			{
+				speaker: 'Penumpang',
+				su: 'Macét nya, Kang?',
+				id: 'Macet ya, Mas?',
+				note: 'macét = macet (ejaan Balai).'
+			},
+			{
+				speaker: 'Sopir',
+				su: 'Muhun, geuning loba mobil. Engké ogé lempeng deui.',
+				id: 'Iya, ternyata banyak mobil. Nanti juga lancar lagi.',
+				note: 'geuning = ternyata. lempeng = lurus (di sini: lancar, perlu cek).'
+			},
+			{
+				speaker: 'Penumpang',
+				su: 'Kang, abdi eureun di parapatan payun, nya.',
+				id: 'Mas, saya berhenti di perempatan depan ya.',
+				note: 'eureun loma-netral; abdi untuk diri sendiri.'
+			},
+			{
+				speaker: 'Sopir',
+				su: 'Heug. Ati-ati, Néng.',
+				id: 'Siap. Hati-hati, Neng.',
+				note: 'Ongkos dibayar saat turun: Ieu artosna, Kang.'
+			}
+		],
+		sources: ['sapopoe-balai-kamus', 'sapopoe-pamekar-3', 'sapopoe-suwiki-angkot', 'haibunda-110']
+	},
+	{
+		id: 'janji-pangggih',
+		title: 'Membuat janji bertemu',
+		situation: `Ani (muda) mengajak Téh Ratna, kakak sepupunya, bertemu akhir pekan lewat telepon. Ani memakai lemes untuk dirinya; Téh Ratna membalas loma yang akrab. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Ani',
+				su: 'Téh, dinten Saptu abdi badé tepang sareng Téteh. Tiasa?',
+				id: 'Teh, hari Sabtu saya mau bertemu Teteh. Bisa?',
+				note: 'tepang = bertemu (lemes, untuk dua arah). badé untuk diri sendiri.'
+			},
+			{
+				speaker: 'Téh Ratna',
+				su: 'Saptu isuk mah Téteh can bisa, Ni. Soré wé, kumaha?',
+				id: 'Kalau Sabtu pagi Teteh belum bisa, Ni. Sore saja, bagaimana?',
+				note: 'Téh Ratna menyebut dirinya Téteh (sebutan, bukan abdi) dan memakai loma kepada adik. mah = kalau (topik).'
+			},
+			{
+				speaker: 'Ani',
+				su: 'Muhun, soré mah abdi tiasa. Jam sabaraha, Téh?',
+				id: 'Iya, kalau sore saya bisa. Jam berapa, Teh?'
+			},
+			{
+				speaker: 'Téh Ratna',
+				su: 'Jam opat. Di alun-alun wé, nya, deukeut.',
+				id: 'Jam empat. Di alun-alun saja ya, dekat.',
+				note: 'wé = saja (loma).'
+			},
+			{
+				speaker: 'Ani',
+				su: 'Mangga, Téh. Abdi tos aya di dinya sateuacan jam opat.',
+				id: 'Baik, Teh. Saya sudah ada di sana sebelum jam empat.',
+				note: 'sateuacan = sebelum (lemes). tos = sudah.'
+			},
+			{
+				speaker: 'Téh Ratna',
+				su: 'Heug. Mun aya nanaon, chat wé engké.',
+				id: 'Oke. Kalau ada apa-apa, chat saja nanti.',
+				note: 'Heug = siap/baik (loma).'
+			},
+			{
+				speaker: 'Ani',
+				su: 'Muhun, Téh. Hatur nuhun.',
+				id: 'Iya, Teh. Terima kasih.'
+			}
+		],
+		sources: [
+			'sapopoe-balai-kamus',
+			'sapopoe-pamekar-6',
+			'arifin-2016-undak-usuk',
+			'mamikos-kalimat'
+		]
+	},
+	{
+		id: 'cuaca',
+		title: 'Membicarakan cuaca dengan tetangga',
+		situation: `Rina bertemu Bu Euis, tetangga yang lebih tua, saat langit mendung. Rina memakai lemes; Bu Euis loma yang ramah. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Rina',
+				su: 'Bu, ceudeum pisan dinten ieu, nya?',
+				id: 'Bu, mendung sekali hari ini ya?',
+				note: 'ceudeum = mendung. dinten = hari (lemes), poé untuk loma.'
+			},
+			{
+				speaker: 'Bu Euis',
+				su: 'Enya, Néng. Hawana bayeungyang, meureun rék hujan.',
+				id: 'Iya, Neng. Udaranya gerah, mungkin mau hujan.',
+				note: 'bayeungyang = gerah sebelum hujan. meureun = mungkin.'
+			},
+			{
+				speaker: 'Rina',
+				su: 'Kamari ogé hujan angin, Bu. Abdi kahujanan di jalan.',
+				id: 'Kemarin juga hujan angin, Bu. Saya kehujanan di jalan.',
+				note: 'kahujanan = kehujanan (kata Pamekar kelas II).'
+			},
+			{
+				speaker: 'Bu Euis',
+				su: 'Duh, tiris atuh. Ayeuna mah usum hujan, sok caah.',
+				id: 'Aduh, kedinginan dong. Sekarang musim hujan, sering banjir.',
+				note: 'usum hujan = musim hujan, caah = banjir.'
+			},
+			{
+				speaker: 'Rina',
+				su: 'Muhun, Bu. Abdi mah kedah mawa payung unggal dinten.',
+				id: 'Iya, Bu. Saya sih harus bawa payung setiap hari.',
+				note: 'kedah = harus (lemes). mawa = membawa, netral di sini (untuk diri sendiri lemes: ngabantun).'
+			},
+			{
+				speaker: 'Bu Euis',
+				su: 'Sing sagala bawa, Néng. Tuh, geus mimiti girimis.',
+				id: 'Bawa saja semuanya, Neng. Tuh, sudah mulai gerimis.',
+				note: 'girimis = gerimis.'
+			},
+			{
+				speaker: 'Rina',
+				su: 'Mangga, Bu. Abdi tipayun.',
+				id: 'Mari, Bu. Saya duluan.'
+			}
+		],
+		sources: [
+			'sapopoe-balai-kamus',
+			'sapopoe-pamekar-2',
+			'arifin-2016-undak-usuk',
+			'mamikos-kalimat'
+		]
+	},
+	{
+		id: 'ka-dokter',
+		title: 'Memeriksakan anak ke dokter',
+		situation: `Ibu membawa anaknya, Randi, ke dokter. Dokter dan ibu saling hormat; dokter memakai tuang untuk anak sang ibu karena Randi anak pasien yang dihormati. Rangkaian ini mengikuti dialog di buku Pamekar kelas II (dipendekkan); kalimat selain yang dikutip disusun sendiri. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Dokter',
+				su: 'Saha nu teu damang téh, Bu?',
+				id: 'Siapa yang sakit, Bu?',
+				note: 'Dikutip dari Pamekar kelas II. teu damang = sakit (lemes untuk orang lain).'
+			},
+			{
+				speaker: 'Ibu',
+				su: 'Ieu pun anak, Randi, rupina mah demam.',
+				id: 'Ini anak saya, Randi, sepertinya sih demam.',
+				note: 'Dikutip dari Pamekar. pun anak = anak saya (pun merendahkan).'
+			},
+			{
+				speaker: 'Dokter',
+				su: 'Sok Randina ngagolér dina kasur.',
+				id: 'Silakan Randi berbaring di kasur.',
+				note: 'Dikutip dari Pamekar. Dokter berbicara loma kepada anak kecil.'
+			},
+			{
+				speaker: 'Randi',
+				su: 'Muhun, Dokter.',
+				id: 'Baik, Dokter.'
+			},
+			{
+				speaker: 'Dokter',
+				su: 'Leres, Bu. Tuang putra téh demam.',
+				id: 'Benar, Bu. Putra Ibu demam.',
+				note: 'Dikutip dari Pamekar. tuang putra = anak Ibu (hormat, kata untuk anak orang lain).'
+			},
+			{
+				speaker: 'Ibu',
+				su: 'Muhun, Dok. Kamari téh papanasan teras kahujanan.',
+				id: 'Iya, Dok. Kemarin kepanasan lalu kehujanan.',
+				note: 'Dikutip dari Pamekar (dengan "Muhun Pa Dokter" disingkat). papanasan = kepanasan.'
+			},
+			{
+				speaker: 'Dokter',
+				su: 'Mangga, Bu. Ieu dipaparin obat. Leueut sadinten dua kali.',
+				id: 'Silakan, Bu. Ini diberi obat. Diminum sehari dua kali.',
+				note: 'Dikutip dari Pamekar. leueut = minum (lemes), sadinten = sehari.'
+			},
+			{
+				speaker: 'Ibu',
+				su: 'Mangga, Dok. Hatur nuhun.',
+				id: 'Baik, Dok. Terima kasih.'
+			}
+		],
+		sources: ['sapopoe-pamekar-2', 'sapopoe-balai-kamus', 'arifin-2016-undak-usuk']
+	},
+	{
+		id: 'meuli-papakean',
+		title: 'Membeli baju di toko',
+		situation: `Pembeli muda memilih kemeja di toko; penjual sopan. Pembeli memakai lemes untuk dirinya, penjual memakai lemes ringan kepada pembeli. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Pembeli',
+				su: 'Punten, Kang. Kaméja ieu aya nu warna bodas?',
+				id: 'Permisi, Mas. Kemeja ini ada yang warna putih?',
+				note: 'kaméja = kemeja (ejaan Balai). warna bodas = putih.'
+			},
+			{
+				speaker: 'Penjual',
+				su: 'Aya, Néng. Rék nu ukuran naon?',
+				id: 'Ada, Neng. Mau ukuran apa?',
+				note: 'ukuran = ukuran (kata umum).'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Ukuran M wé. Abdi tiasa nyobi heula?',
+				id: 'Ukuran M saja. Boleh saya coba dulu?',
+				note: 'nyobi = mencoba (lemes untuk diri sendiri).'
+			},
+			{
+				speaker: 'Penjual',
+				su: 'Mangga, tempatna di tukang.',
+				id: 'Silakan, tempatnya di belakang.',
+				note: 'tukang = belakang.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Cocog, Kang. Sabaraha hargana?',
+				id: 'Cocok, Mas. Berapa harganya?',
+				note: 'cocog = cocok.'
+			},
+			{
+				speaker: 'Penjual',
+				su: 'Saratus lima puluh rébu, Néng.',
+				id: 'Seratus lima puluh ribu, Neng.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Mahal teuing. Saratus rébu tiasa?',
+				id: 'Kemahalan. Seratus ribu bisa?'
+			},
+			{
+				speaker: 'Penjual',
+				su: 'Saratus dua puluh lima wé, nya. Éta geus murah.',
+				id: 'Seratus dua puluh lima ribu saja, ya. Itu sudah murah.',
+				note: 'salawé = 25, tetapi "saratus dua puluh lima" juga dipakai untuk 125.'
+			},
+			{
+				speaker: 'Pembeli',
+				su: 'Muhun, abdi mésér. Ieu artosna.',
+				id: 'Baik, saya beli. Ini uangnya.',
+				note: 'mésér dan artos untuk diri sendiri.'
+			}
+		],
+		sources: ['sapopoe-balai-kamus', 'sapopoe-pamekar-3', 'haibunda-110', 'arifin-2016-undak-usuk']
+	},
+	{
+		id: 'di-sakola',
+		title: 'Murid dan guru di kelas',
+		situation: `Murid terlambat masuk kelas dan berbicara dengan gurunya. Murid memakai lemes (abdi, hapunten, naros); guru memakai loma kepada murid. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Murid',
+				su: 'Wilujeng énjing, Bu. Hapunten, abdi telat.',
+				id: 'Selamat pagi, Bu. Maaf, saya terlambat.'
+			},
+			{
+				speaker: 'Guru',
+				su: 'Naha telat, Jang?',
+				id: 'Kenapa terlambat, Nak?',
+				note: 'Guru kepada murid memakai loma (naha), ini wajar. Jang = sapaan untuk murid laki-laki.'
+			},
+			{
+				speaker: 'Murid',
+				su: 'Angkotna macét, Bu. Abdi nungguan lami.',
+				id: 'Angkotnya macet, Bu. Saya tadi menunggu lama.',
+				note: 'nungguan = menunggu (kata dari kosakata dasar, sama untuk semua tingkat).'
+			},
+			{
+				speaker: 'Guru',
+				su: 'Nya geus. Hayu diuk. PR-na geus dijieun?',
+				id: 'Ya sudah. Ayo duduk. PR-nya sudah dibuat?',
+				note: 'dijieun = dibuat (loma). PR = pagawéan imah, dipakai di Pamekar.'
+			},
+			{
+				speaker: 'Murid',
+				su: 'Parantos, Bu. Ieu bukuna.',
+				id: 'Sudah, Bu. Ini bukunya.',
+				note: 'parantos = sudah (lemes).'
+			},
+			{
+				speaker: 'Guru',
+				su: 'Alus. Buka bukuna kana kaca dua puluh.',
+				id: 'Bagus. Buka bukunya ke halaman dua puluh.',
+				note: 'kaca = halaman. Perintah loma dari guru.'
+			},
+			{
+				speaker: 'Murid',
+				su: 'Bu, abdi badé naros. Hartosna kecap ieu naon?',
+				id: 'Bu, saya mau bertanya. Arti kata ini apa?',
+				note: 'naros = bertanya (diri sendiri), hartos = arti (lemes).'
+			},
+			{
+				speaker: 'Guru',
+				su: 'Mangga, tuduhkeun. Engké urang bahas babarengan.',
+				id: 'Silakan, tunjukkan. Nanti kita bahas bersama.',
+				note: 'urang = kita (guru kepada murid).'
+			}
+		],
+		sources: [
+			'sapopoe-balai-kamus',
+			'sapopoe-pamekar-4',
+			'arifin-2016-undak-usuk',
+			'detik-lemes-30'
+		]
+	},
+	{
+		id: 'di-kantor',
+		title: 'Dua rekan kerja di kantor',
+		situation: `Dua rekan kerja yang sebaya, Bu Dewi dan Pa Asép, saling meminta tolong. Hubungan resmi tetapi akrab: lemes ringan, saling memanggil Bu dan Pa. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Bu Dewi',
+				su: 'Pa Asép, punten. Tiasa ngabantosan abdi sakedap?',
+				id: 'Pak Asep, permisi. Bisa membantu saya sebentar?',
+				note: 'ngabantosan = membantu (bentuk hormat kepada penolong menurut tabel Wikipédia Sunda; Wikipedia Indonesia menyebut bantos lemes dusun, jadi perlu cek). abdi = saya.'
+			},
+			{
+				speaker: 'Pa Asép',
+				su: 'Mangga, Bu. Aya naon?',
+				id: 'Silakan, Bu. Ada apa?'
+			},
+			{
+				speaker: 'Bu Dewi',
+				su: 'Laporanana teu tiasa dibuka. Pa Asép gaduh filena?',
+				id: 'Laporannya tidak bisa dibuka. Pak Asep punya filenya?',
+				note: 'gaduh = punya (lemes), dipakai untuk Pa Asép (orang lain).'
+			},
+			{
+				speaker: 'Pa Asép',
+				su: 'Aya. Engké abdi kintun ka WhatsApp Ibu.',
+				id: 'Ada. Nanti saya kirim ke WhatsApp Ibu.',
+				note: 'kintun = kirim (lemes; kirim menjadi kintun menurut Kats, Suherman dan Coolsma).'
+			},
+			{
+				speaker: 'Bu Dewi',
+				su: 'Nuhun, Pa. Rapat jam sabaraha, nya?',
+				id: 'Terima kasih, Pak. Rapat jam berapa ya?',
+				note: 'rapat = pertemuan (Balai).'
+			},
+			{
+				speaker: 'Pa Asép',
+				su: 'Jam salapan, Bu. Ulah hilap nyandak laptop.',
+				id: 'Jam sembilan, Bu. Jangan lupa membawa laptop.',
+				note: 'nyandak = membawa (bentuk untuk orang lain). ngabantun hanya untuk diri sendiri.'
+			},
+			{
+				speaker: 'Bu Dewi',
+				su: 'Muhun, Pa. Abdi badé nyiapkeun bahan heula.',
+				id: 'Iya, Pak. Saya mau menyiapkan bahan dulu.'
+			}
+		],
+		sources: ['sapopoe-balai-kamus', 'arifin-2016-undak-usuk', 'detik-lemes-30', 'mamikos-kalimat']
+	},
+	{
+		id: 'wanohkeun-diri',
+		title: 'Perkenalan lengkap dengan orang yang lebih tua',
+		situation: `Hanif, mahasiswa, berkenalan dengan Pa Haji, tetangga ayah temannya. Hanif memakai lemes; Pa Haji loma yang akrab dan menyebut dirinya Bapa. ${COMPOSED}`,
+		register: 'lemes',
+		lines: [
+			{
+				speaker: 'Pa Haji',
+				su: 'Saha ngaranna, Jang? Ti mana?',
+				id: 'Siapa namanya, Nak? Dari mana?',
+				note: 'Pa Haji memakai loma: saha ngaranna.'
+			},
+			{
+				speaker: 'Hanif',
+				su: 'Nami abdi Hanif, Pa. Abdi ti Bandung, nuju kuliah di dieu.',
+				id: 'Nama saya Hanif, Pak. Saya dari Bandung, sedang kuliah di sini.',
+				note: 'nami untuk diri sendiri berasal dari pengetahuan umum (lihat catatan levels.ts); wasta juga ada. nuju = sedang.'
+			},
+			{
+				speaker: 'Pa Haji',
+				su: 'Kuliah di mana? Jurusan naon?',
+				id: 'Kuliah di mana? Jurusan apa?'
+			},
+			{
+				speaker: 'Hanif',
+				su: 'Di Unpad, Pa. Jurusan basa Sunda. Abdi hoyong tiasa basa Sunda.',
+				id: 'Di Unpad, Pak. Jurusan bahasa Sunda. Saya ingin bisa berbahasa Sunda.',
+				note: 'hoyong = ingin (diri sendiri).'
+			},
+			{
+				speaker: 'Pa Haji',
+				su: 'Wah, alus pisan. Imah kolot hidep di mana?',
+				id: 'Wah, bagus sekali. Rumah orang tuamu di mana?',
+				note: 'hidep = kamu (orang tua kepada anak muda).'
+			},
+			{
+				speaker: 'Hanif',
+				su: 'Rorompok kolot abdi di Tasikmalaya, Pa.',
+				id: 'Rumah orang tua saya di Tasikmalaya, Pak.',
+				note: 'rorompok = rumah saya (merendah).'
+			},
+			{
+				speaker: 'Pa Haji',
+				su: 'Atuh kapan geus kawas urang dieu. Sok nyimpang ka imah.',
+				id: 'Wah, berarti sudah seperti orang sini. Silakan mampir ke rumah.',
+				note: 'kapan = kan. nyimpang = mampir.'
+			},
+			{
+				speaker: 'Hanif',
+				su: 'Hatur nuhun, Pa. Insya Allah, abdi nyimpang.',
+				id: 'Terima kasih, Pak. Insya Allah, saya mampir.'
+			}
+		],
+		sources: ['sapopoe-balai-kamus', 'arifin-2016-undak-usuk', 'mamikos-kalimat', 'haibunda-110']
 	}
 ];
