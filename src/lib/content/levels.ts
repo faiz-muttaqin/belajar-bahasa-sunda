@@ -221,8 +221,8 @@ export const levels: LevelEntry[] = [
 		loma: 'méré, mikeun',
 		lemesSorangan: 'masihan, maparin',
 		lemesBatur: 'ngahaturanan',
-		note: 'Arifin 2016 meletakkan maparin dan masihan di kolom sorangan dan ngahaturanan di kolom batur. Sumber lain sering membaliknya (maparin = pemberian oleh orang yang dihormati). Perlu cek penutur asli.',
-		sources: ['arifin-2016-undak-usuk']
+		note: 'Untuk memberi, kolom menunjuk siapa yang menerima: maparin atau masihan saat yang dihormati memberi kepada kita ("Bapa maparin artos ka abdi"), ngahaturanan atau nyanggakeun saat kita memberi kepada yang dihormati. Pembacaan ini disimpulkan dari tabel Wikipédia Sunda dan Arifin; contoh disusun, perlu cek penutur asli.',
+		sources: ['arifin-2016-undak-usuk', 'suwiki-tatakrama-mere']
 	},
 	{
 		id: 'lihat',

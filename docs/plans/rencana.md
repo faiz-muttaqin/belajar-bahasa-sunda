@@ -43,28 +43,28 @@ Tiga workflow Claude Code dihentikan karena cakupannya melebar dan agen saling t
 
 ### `sunda-jenjang-research` (run `wf_c20ce9c7-086`)
 
-| Topik                 | Berkas                | Tulis                                                         | Periksa                    | Perbaiki                                                                                    |
-| --------------------- | --------------------- | ------------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------- |
-| SD                    | `jenjang/sd.ts`       | belum ada berkas                                              | -                          | -                                                                                           |
-| SMP                   | `jenjang/smp.ts`      | belum ada berkas                                              | -                          | -                                                                                           |
-| SMA                   | `jenjang/sma.ts`      | belum ada berkas                                              | -                          | -                                                                                           |
-| Kuliah                | `jenjang/kuliah.ts`   | selesai: 12 unit, 25 tata basa, 5 tema 173 istilah, 61 sumber | terhenti di tengah         | belum                                                                                       |
-| Babasan dan paribasa  | `jenjang/babasan.ts`  | selesai: 83 babasan, 107 paribasa, 29 sumber                  | terhenti di tengah         | belum                                                                                       |
-| Kecap anteuran        | `jenjang/anteuran.ts` | selesai: 9 tema, 178 kata                                     | selesai (24 dan 22 temuan) | selesai                                                                                     |
-| Alam                  | `jenjang/alam.ts`     | berkas ada, agen belum melapor selesai (bisa belum lengkap)   | -                          | -                                                                                           |
-| Kehidupan sehari-hari | `jenjang/sapopoe.ts`  | belum ada berkas                                              | -                          | -                                                                                           |
-| Bahasa gaul dan chat  | `jenjang/gaul.ts`     | selesai: 6 tema, 137 kata, 37 sumber                          | selesai (17 dan 22 temuan) | belum: temuan di [verifikasi-tertunda/gaul.json](../research/verifikasi-tertunda/gaul.json) |
-| Kritikus kelengkapan  | -                     | belum                                                         | -                          | -                                                                                           |
+| Topik                 | Berkas                | Tulis                                                         | Periksa                    | Perbaiki                                         |
+| --------------------- | --------------------- | ------------------------------------------------------------- | -------------------------- | ------------------------------------------------ |
+| SD                    | `jenjang/sd.ts`       | belum ada berkas                                              | -                          | -                                                |
+| SMP                   | `jenjang/smp.ts`      | belum ada berkas                                              | -                          | -                                                |
+| SMA                   | `jenjang/sma.ts`      | belum ada berkas                                              | -                          | -                                                |
+| Kuliah                | `jenjang/kuliah.ts`   | selesai: 12 unit, 25 tata basa, 5 tema 173 istilah, 61 sumber | terhenti di tengah         | belum                                            |
+| Babasan dan paribasa  | `jenjang/babasan.ts`  | selesai: 83 babasan, 107 paribasa, 29 sumber                  | terhenti di tengah         | belum                                            |
+| Kecap anteuran        | `jenjang/anteuran.ts` | selesai: 9 tema, 178 kata                                     | selesai (24 dan 22 temuan) | selesai                                          |
+| Alam                  | `jenjang/alam.ts`     | selesai: 13 tema, 359 kata, 30 sumber                         | belum                      | belum                                            |
+| Kehidupan sehari-hari | `jenjang/sapopoe.ts`  | belum ada berkas                                              | -                          | -                                                |
+| Bahasa gaul dan chat  | `jenjang/gaul.ts`     | selesai: 6 tema, 136 kata                                     | selesai                    | selesai ([catatan](../research/jenjang/gaul.md)) |
+| Kritikus kelengkapan  | -                     | belum                                                         | -                          | -                                                |
 
 ### `sunda-undak-usuk` (run `wf_8a10ab9a-5bb`)
 
-| Topik                       | Berkas                         | Tulis                                  | Periksa                    | Perbaiki                                                                                                |
-| --------------------------- | ------------------------------ | -------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Kamus kata kerja            | `undak-usuk/kamus-pagawean.ts` | berkas ada, agen belum melapor selesai | -                          | -                                                                                                       |
-| Kamus kelas kata lain       | `undak-usuk/kamus-lain.ts`     | selesai: 220 entri, 18 sumber          | selesai (16 dan 22 temuan) | belum: temuan di [verifikasi-tertunda/kamus-lain.json](../research/verifikasi-tertunda/kamus-lain.json) |
-| Aturan dan sebutan keluarga | `undak-usuk/aturan.ts`         | berkas ada, agen belum melapor selesai | -                          | -                                                                                                       |
-| Dialog keluarga dan latihan | `undak-usuk/latihan.ts`        | selesai: 13 dialog, 48 latihan         | terhenti di tengah         | belum                                                                                                   |
-| Kritikus kelengkapan        | -                              | belum                                  | -                          | -                                                                                                       |
+| Topik                       | Berkas                         | Tulis                                      | Periksa         | Perbaiki                                                  |
+| --------------------------- | ------------------------------ | ------------------------------------------ | --------------- | --------------------------------------------------------- |
+| Kamus kata kerja            | `undak-usuk/kamus-pagawean.ts` | selesai: 194 entri, 21 sumber              | audit arah saja | -                                                         |
+| Kamus kelas kata lain       | `undak-usuk/kamus-lain.ts`     | selesai: 218 entri                         | selesai         | selesai ([catatan](../research/undak-usuk/kamus-lain.md)) |
+| Aturan dan sebutan keluarga | `undak-usuk/aturan.ts`         | selesai: 18 aturan, 101 sebutan, 29 sumber | audit arah saja | 2 contoh diperbaiki                                       |
+| Dialog keluarga dan latihan | `undak-usuk/latihan.ts`        | selesai: 13 dialog, 48 latihan             | audit arah saja | `ameng` diperbaiki                                        |
+| Kritikus kelengkapan        | -                              | belum                                      | -               | -                                                         |
 
 ### `sunda-dictionary-search` (run `wf_106aaabb-0f1`)
 
@@ -75,6 +75,7 @@ Pencarian dari empat sudut selesai (dataset NLP 32, leksikon terbuka 23, kamus r
 - Melanjutkan dari cache (`resumeFromRunId`) hanya bisa di sesi Claude Code yang sama. Di sesi baru, menjalankan skrip berarti mengulang semuanya, jadi jangan jalankan skrip utuh lagi.
 - Lanjutkan per topik dan sempit. Contoh: "terapkan temuan di `docs/research/verifikasi-tertunda/gaul.json` ke `jenjang/gaul.ts`", atau "tulis `jenjang/sd.ts` memakai brief SD di `docs/workflows/sunda-jenjang-research.js`".
 - Berkas yang statusnya "agen belum melapor selesai" diperiksa dulu kelengkapannya (jumlah entri, sumber, type-check) sebelum dianggap jadi.
+- Audit arah hormat: `bun run audit:undak-usuk` ([catatan](../research/undak-usuk/arah-hormat.md)). Jalankan setiap kali menambah dialog, latihan atau contoh.
 - Brief bersama (aturan riset, ejaan, gaya kode) ada di konstanta `COMMON` dalam skrip. Brief per topik ada di `TASKS`. `ROOT` di skrip menunjuk ke path lokal dan perlu disesuaikan di mesin lain.
 
 ## Sesudah kamus

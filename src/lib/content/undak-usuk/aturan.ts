@@ -632,7 +632,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Mamah tuang di tengah bumi. Abdi neda di tengah bumi.',
 				id: 'Mama makan di ruang tengah. Saya makan di ruang tengah.',
 				literal: 'Mama makan(hormat) di tengah rumah. saya makan(merendah) di tengah rumah',
-				note: 'Pamekar IV. Satu tempat, dua kata kerja.'
+				note: 'Pamekar IV. Satu tempat, dua kata kerja. bumi di sini rumah orang tua; rumah milik sendiri disebut rorompok.'
 			},
 			{
 				su: 'Bapak, mangga dituang atuh, punten saayana wé di lembur mah.',
@@ -1271,10 +1271,10 @@ export const uuRules: GrammarPoint[] = [
 			'Sebelum bicara: siapa pelakunya? Saya → keur sorangan | Orang yang dihormati → keur batur | Panggil dengan sebutan, bukan anjeun',
 		examples: [
 			{
-				su: 'Punten pisan, abdi teu ngabantun gentos.',
-				id: 'Maaf sekali, saya tidak membawa gantinya.',
-				literal: 'maaf sekali, saya tidak membawa(merendah) ganti',
-				note: 'Angket Suherman 2022 memakai "abdi teu nyandak" sebagai kalimat salah; nyandak untuk orang lain. Arti gentos di sini tidak dijelaskan sumber.'
+				su: 'Punten pisan, abdi teu ngabantun nanaon.',
+				id: 'Maaf sekali, saya tidak membawa apa-apa.',
+				literal: 'maaf sekali, saya tidak membawa(merendah) apa-apa',
+				note: 'contoh disusun. Angket Suherman 2022 memakai "abdi teu nyandak" sebagai kalimat salah; nyandak untuk orang lain.'
 			},
 			{
 				su: 'Ieu acuk téh kénging mésér abdi di Pasar Baru.',
@@ -2026,9 +2026,9 @@ export const familyTerms: VocabTheme[] = [
 				alt: 'Ceuceu (lebih akrab)',
 				class: 'barang',
 				example: {
-					su: 'Tétéh, abdi tiasa nyuhunkeun bantosan ngadamel PR?',
-					id: 'Kak, bolehkah saya minta bantuan mengerjakan PR?',
-					note: 'Navita dkk. 2025.'
+					su: 'Tétéh, abdi tiasa nyuhunkeun bantosan?',
+					id: 'Kak, bolehkah saya minta bantuan?',
+					note: 'Diringkas dari Navita dkk. 2025.'
 				},
 				note: 'Orang tua sering memanggil anak perempuan sulung Tétéh supaya adiknya ikut (Afsari dkk. 2023). Jangan tertukar dengan partikel téh.'
 			},

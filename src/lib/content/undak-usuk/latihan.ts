@@ -445,9 +445,9 @@ export const uuDialogues: Dialogue[] = [
 			},
 			{
 				speaker: 'Incu',
-				su: 'Muhun, Ni. Abdi moal ameng ka walungan.',
+				su: 'Muhun, Ni. Abdi moal ulin ka walungan.',
 				id: 'Iya, Nek. Saya tidak akan main ke sungai.',
-				note: 'ameng = main (lemes); dipakai anak dalam dialog Sonora ("Da tara ameng heula").'
+				note: 'Untuk diri sendiri ulin; ameng untuk orang lain (tabel Wikipédia Sunda). Dalam dialog Sonora anak juga memakai ameng ("Da tara ameng heula"), jadi keduanya terdengar.'
 			},
 			{
 				speaker: 'Nini',
@@ -1965,13 +1965,13 @@ export const uuExercises: ReplyExercise[] = [
 		context: 'Nini bertanya ketika kamu pulang sore.',
 		choices: [
 			{
-				su: 'Abdi ameng ka bumina Dédi, Ni.',
+				su: 'Abdi ulin ka bumina Dédi, Ni.',
 				id: 'Saya main ke rumah Dedi, Nek.',
 				correct: true,
-				why: 'ameng = main (lemes, dialog Sonora). Rumah orang lain disebut bumi (detikJabar: "abdi mondok di bumina Asep").'
+				why: 'Untuk diri sendiri pakai ulin; ameng untuk orang lain (tabel Wikipédia Sunda). Sebagian penutur, seperti dalam dialog Sonora, juga memakai ameng. Rumah orang lain disebut bumi (detikJabar: "abdi mondok di bumina Asep").'
 			},
 			{
-				su: 'Abdi ameng ka rorompok Dédi, Ni.',
+				su: 'Abdi ulin ka rorompok Dédi, Ni.',
 				id: 'Saya main ke rumah Dedi, Nek.',
 				correct: false,
 				why: 'rorompok hanya untuk rumah sendiri.'
@@ -1980,7 +1980,7 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Ulin ka imah Dédi.',
 				id: 'Main ke rumah Dedi.',
 				correct: false,
-				why: 'ulin dan imah adalah loma.'
+				why: 'imah adalah loma (rumah orang lain disebut bumi), dan tanpa abdi serta sapaan Ni terdengar ketus.'
 			}
 		],
 		sources: ['uu-ps-sonora-dialog', 'uu-ps-detik-tidur', 'uu-ps-suwiki-tatakrama']

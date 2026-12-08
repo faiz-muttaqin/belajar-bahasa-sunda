@@ -162,5 +162,11 @@ export const sources: Source[] = [
 		url: 'https://muhsinpamungkas.wordpress.com/2011/05/11/kasusastraan-sunda-kecap-anteuran-jeung-kecap-panganteb-bagian-kasapuluh/',
 		author: 'Muhsin Pamungkas',
 		note: 'Daftar kecap anteuran (pok ngomong, gék diuk) dan kecap panganteb penguat sifat (hideung meles).'
+	},
+	{
+		id: 'suwiki-tatakrama-mere',
+		title: 'Citakan Tatakrama méré nyokot (Wikipédia basa Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Citakan:Tatakrama_m%C3%A9r%C3%A9_nyokot',
+		note: 'Tabel tingkat untuk memberi, menyerahkan, mengganti dan menerima.'
 	}
 ];
