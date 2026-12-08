@@ -161,3 +161,56 @@ export function lanjutan(p: Progres, urutan: readonly string[]): Lanjutan {
 	const belum = urutan.find((id) => !(id in p.selesai));
 	return belum ? { mode: 'lanjut', id: belum } : { mode: 'selesai' };
 }
+
+/** Keys of memorised items due on or before `sekarang`: oldest due date first, then lower box. */
+export function butirJatuhTempo(p: Progres, sekarang: Date): string[] {
+	const hari = tanggal(sekarang);
+	return Object.entries(p.butir)
+		.filter(([, b]) => b.jatuhTempo <= hari)
+		.sort(
+			([ka, a], [kb, b]) =>
+				a.jatuhTempo.localeCompare(b.jatuhTempo) || a.kotak - b.kotak || ka.localeCompare(kb)
+		)
+		.map(([key]) => key);
+}
+
+/** How many memorised items sit in each Leitner box. */
+export function hitungKotak(p: Progres): Record<Kotak, number> {
+	const out: Record<Kotak, number> = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+	for (const b of Object.values(p.butir)) out[b.kotak]++;
+	return out;
+}
+
+export type Ringkasan = { selesai: number; butir: number; latihan: number };
+
+export function ringkasan(p: Progres): Ringkasan {
+	return {
+		selesai: Object.keys(p.selesai).length,
+		butir: Object.keys(p.butir).length,
+		latihan: Object.keys(p.latihan).length
+	};
+}
+
+/** The backup file is the stored object itself, so it can be validated with `bacaProgres`. */
+export function eksporProgres(p: Progres): string {
+	return JSON.stringify(p, null, 2) + '\n';
+}
+
+/** Largest backup file accepted (a real progress file is a few kilobytes). */
+export const MAKS_BERKAS = 1_000_000;
+
+export type HasilImpor = { ok: true; progres: Progres } | { ok: false; alasan: string };
+
+/** Validate the text of a backup file. Anything that is not a version 1 progress object is refused. */
+export function imporProgres(teks: string): HasilImpor {
+	if (teks.length > MAKS_BERKAS)
+		return { ok: false, alasan: 'Berkas terlalu besar untuk berkas progres.' };
+	const hasil = bacaProgres(teks);
+	if (hasil.status !== 'ok')
+		return {
+			ok: false,
+			alasan:
+				'Berkas ini bukan berkas progres yang dikenal (harus JSON dengan "v": 1). Tidak ada yang diubah.'
+		};
+	return { ok: true, progres: hasil.progres };
+}

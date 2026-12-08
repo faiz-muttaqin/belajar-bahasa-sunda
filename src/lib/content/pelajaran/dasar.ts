@@ -1,6 +1,6 @@
 /**
- * Stage `dasar`, lessons D01 to D12 (docs/plans/jalur-pelajaran.md, section 3.3). Lessons only
- * point at existing material by id; nothing is copied. D13 to D22 are a later task.
+ * Stage `dasar`, lessons D01 to D22 (docs/plans/jalur-pelajaran.md, sections 3.3 and 3.4). Lessons
+ * only point at existing material by id; nothing is copied.
  */
 import type { Lesson } from './types.js';
 
@@ -662,5 +662,615 @@ export const dasar: Lesson[] = [
 		},
 		note: 'Dua dialog dibaca utuh sebagai ujian, tanpa petunjuk. Ulangan gabungan D01 sampai D12, 20 butir acak.',
 		sources: ['mamikos-kalimat', 'kuliah-wiki-rk-pang-keun']
+	},
+	{
+		id: 'd13',
+		stage: 'dasar',
+		seq: 13,
+		title: 'Makanan, rasa, dan warung makan',
+		canDo: [
+			'memesan makanan dan minuman di warung',
+			'menyebut rasa dan menyatakan lapar atau kenyang',
+			'menyatakan "paling" dengan pang-...-na'
+		],
+		requires: ['d06', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Makanan dan minuman',
+				items: [vocab('makanan', ['sangu', 'hayam', 'sambel', 'cikopi'])]
+			},
+			{
+				cara: 'hafal',
+				title: 'Rasa, lapar dan kenyang',
+				items: [
+					vocab('makanan', ['ngeunah', 'lada', 'lapar', 'seubeuh']),
+					vocab('alam-rasa-bau', ['pait', 'asin'])
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Menjual, banyak, kecil, besar: loma dan lemes',
+				items: level('jual', 'banyak', 'kecil', 'besar')
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Paling dengan pang-...-na',
+				grammarIds: ['sa-pang-banding'],
+				rule: 'pang- + kata sifat + -na berarti "paling": panggedéna = paling besar.',
+				sources: ['mamikos-kalimat', 'denafri-2019-afiks']
+			}
+		],
+		dialogueIds: ['warung-nasi'],
+		exerciseIds: ['uu-x-palay-tuang'],
+		review: { from: ['d12', 'd06'] },
+		note: 'Bentuk lemes ngeunah adalah raos; dalam dialog pembeli memakai lemes kepada penjual.',
+		sources: ['mamikos-kalimat', 'denafri-2019-afiks']
+	},
+	{
+		id: 'd14',
+		stage: 'dasar',
+		seq: 14,
+		title: 'Tubuh, sehat dan sakit',
+		canDo: [
+			'menyebut bagian tubuh',
+			'mengatakan bagian mana yang sakit dan bagaimana keadaanmu',
+			'mengenali sisipan -ar- untuk jamak dan ka-...-an untuk "terkena"'
+		],
+		requires: ['d08', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Bagian tubuh',
+				items: [
+					vocab('tubuh', [
+						'panon',
+						'irung',
+						'ceuli',
+						'sungut',
+						'huntu',
+						'beungeut',
+						'buuk',
+						'ramo',
+						'beuteung',
+						'tonggong',
+						'awak'
+					])
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Tangan, kepala, mandi, sakit: loma dan lemes',
+				items: level('tangan', 'kepala', 'mandi', 'sakit')
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Sisipan -ar- untuk jamak',
+				grammarIds: ['jamak-ar'],
+				rule: 'Sisipan -ar- disisipkan setelah konsonan pertama dan menambah arti "banyak"; menjadi -al- bila kata dasar berawalan l atau berakhiran r, dan menjadi awalan ar- bila berawalan vokal.',
+				exceptions: [
+					{
+						su: 'curiga, caruriga',
+						id: 'Bila r ada di awal suku kata berikutnya, sisipannya tetap -ar- (bukan caluriga).'
+					},
+					{
+						su: 'barudak, arulin, dalahar, balageur',
+						id: 'Kata yang lazim memakai -ar- tidak punya daftar; bentuk lazim dihafal.'
+					}
+				],
+				sources: ['kuliah-wiki-rk-ar', 'wikipedia-sundanese']
+			},
+			{
+				cara: 'pola',
+				title: 'ka-...-an: terkena',
+				grammarIds: ['ka-an'],
+				rule: 'ka-...-an sering berarti "terkena tanpa sengaja" atau "kelewat" (kahujanan, kabeurangan, katiisan), dan juga membentuk kata benda abstrak (kaéndahan) dan nama wilayah (kacamatan).',
+				exceptions: [{ su: 'kapeutingan, katiisan, kabeurangan', id: 'Bentuk lazim dihafal.' }],
+				sources: ['kuliah-wiki-rk-ka-an', 'denafri-2019-afiks']
+			}
+		],
+		dialogueIds: ['ka-dokter'],
+		exerciseIds: ['uu-x-pangestu-ua'],
+		review: { from: ['d13', 'd08'] },
+		note: 'Latihan -ar- ada di bagian "Latih polanya". Pelajaran ini tidak mengajarkan nama penyakit.',
+		sources: [
+			'kuliah-wiki-rk-ar',
+			'kuliah-wiki-rk-ka-an',
+			'wikipedia-sundanese',
+			'denafri-2019-afiks'
+		]
+	},
+	{
+		id: 'd15',
+		stage: 'dasar',
+		seq: 15,
+		title: 'Perasaan dan seruan',
+		canDo: [
+			'menyebut perasaan sendiri',
+			'menanggapi dengan seruan seperti Edun!, Adeuh! dan Euleuh!',
+			'menarik ucapan sendiri dengan kétang'
+		],
+		requires: ['d04', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Perasaan',
+				items: [
+					vocab('perasaan', [
+						'bungah',
+						'ambek',
+						'sieun',
+						'éra',
+						'sono',
+						'resep',
+						'hoream',
+						'capé',
+						'reuwas',
+						'karunya'
+					])
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Seruan',
+				items: [
+					vocab('gaul-emosi', ['Edun!', 'Adeuh!', 'Euleuh / euleuh-euleuh']),
+					...particle('seruan', 'ketang')
+				]
+			}
+		],
+		pola: [],
+		dialogueIds: ['makan-teman'],
+		exerciseIds: ['ex-euy', 'uu-x-calik'],
+		review: { from: ['d14', 'd04'] },
+		note: 'Tidak ada pola baru: perasaan dan seruan dihafal lewat pemakaian.',
+		sources: ['wahya-2021-fatis']
+	},
+	{
+		id: 'd16',
+		stage: 'dasar',
+		seq: 16,
+		title: 'Sifat dan perbandingan',
+		canDo: [
+			'menyebut sifat benda dan orang',
+			'membandingkan dengan leuwih ... ti dan sarua',
+			'menyatakan "terlalu" dengan teuing dan "mungkin" dengan meureun'
+		],
+		requires: ['d13'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Sifat',
+				items: [
+					vocab('kata-sifat', [
+						'alus',
+						'goréng',
+						'geulis',
+						'kasép',
+						'bageur',
+						'pinter',
+						'gampang',
+						'saeutik',
+						'beurat',
+						'gancang',
+						'tiis',
+						'panas'
+					]),
+					...level('susah')
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Terlalu dan mungkin',
+				items: particle('teuing', 'meureun')
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Lebih dan sama',
+				grammarIds: ['sa-pang-banding'],
+				rule: 'leuwih (lemes langkung) + kata sifat + ti + pembanding berarti "lebih ... dari ..."; sarua berarti "sama".',
+				sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
+			}
+		],
+		dialogueIds: ['cuaca', 'meuli-papakean'],
+		exerciseIds: [],
+		review: { from: ['d15', 'd13'] },
+		note: 'Latihan membaca perbandingan ada di bagian "Latih polanya".',
+		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
+	},
+	{
+		id: 'd17',
+		stage: 'dasar',
+		seq: 17,
+		title: 'Partikel lanjut',
+		canDo: [
+			'memahami ari, lah, téa dan heg-tuluy',
+			'menunjuk benda dan tempat dengan ieu, éta, dieu, dinya, ditu, kieu dan kitu'
+		],
+		requires: ['d04', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Partikel lanjut',
+				items: particle('ari', 'lah', 'heg-tuluy', 'tea')
+			},
+			{
+				cara: 'hafal',
+				title: 'Kata penunjuk',
+				items: [vocab('penunjuk', ['ieu', 'éta', 'dieu', 'dinya', 'ditu', 'kieu', 'kitu'])]
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Topik dengan téa',
+				grammarIds: ['topik-komentar'],
+				particleIds: ['tea'],
+				rule: 'Seperti téh dan mah, partikel téa menempel di kanan frasa; téa memanggil kembali hal yang sudah pernah dibicarakan atau dianggap pengetahuan bersama.',
+				exceptions: [
+					{
+						su: 'téh',
+						id: 'Bukan aturan kaku: artinya dipelajari lewat contoh, dan téh juga berarti "kakak" dan "teh".'
+					}
+				],
+				sources: ['wisatajabar-mah-teh-tea', 'furihata-2019']
+			}
+		],
+		dialogueIds: ['kenalan'],
+		exerciseIds: ['ex-ari'],
+		review: { from: ['d16', 'd04'] },
+		sources: ['wisatajabar-mah-teh-tea', 'furihata-2019']
+	},
+	{
+		id: 'd18',
+		stage: 'dasar',
+		seq: 18,
+		title: 'Alasan dan kalimat majemuk',
+		canDo: [
+			'memberi alasan dengan sabab',
+			'menyambung kalimat dengan jeung, tur, atawa dan tapi',
+			'menyatakan syarat dan urutan dengan lamun, saméméh dan sanggeus'
+		],
+		requires: ['d12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Kata depan dan kata sambung',
+				items: [
+					vocab('kata-depan-sambung', [
+						'di',
+						'ka',
+						'ti',
+						'dina',
+						'ku',
+						'jeung',
+						'tur',
+						'atawa',
+						'tapi',
+						'sabab',
+						'lamun',
+						'saméméh',
+						'sanggeus'
+					])
+				]
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Menyambung klausa',
+				grammarIds: ['penghubung'],
+				rule: 'Kata hubung menyambung dua klausa; klausa syarat dengan lamun sering ditutup mah ("Lamun hujan mah, ...").',
+				exceptions: [
+					{
+						su: 'sareng, nanging, upami, saparantos, sateuacan',
+						id: 'Pasangan lemes dari jeung, tapi, lamun, sanggeus dan saméméh dihafal.'
+					}
+				],
+				sources: ['arifin-2016-undak-usuk', 'wikipedia-sundanese', 'mamikos-kalimat']
+			}
+		],
+		dialogueIds: ['izin-maaf', 'angkot'],
+		exerciseIds: ['uu-x-udur'],
+		review: { from: ['d17', 'd12'] },
+		sources: ['arifin-2016-undak-usuk', 'wikipedia-sundanese', 'mamikos-kalimat']
+	},
+	{
+		id: 'd19',
+		stage: 'dasar',
+		seq: 19,
+		title: 'Telepon dan chat',
+		canDo: [
+			'membuka dan menutup telepon atau chat dengan sopan',
+			'memahami ungkapan chat sehari-hari',
+			'mengenali singkatan chat yang sering muncul'
+		],
+		requires: ['d10', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Ungkapan chat',
+				items: [
+					vocab('gaul-chat', [
+						'Kunaon?',
+						'Nuju naon?',
+						'Nuju nyalsé',
+						'Ti mana waé?',
+						'Teu apal',
+						'Duka',
+						'Éta pisan',
+						'Gaskeun',
+						'Wayahna',
+						'Piraku',
+						'Mugia',
+						'Kadé',
+						'males',
+						'ngomén'
+					])
+				]
+			},
+			{
+				cara: 'kenal',
+				title: 'Singkatan: dikenali, tidak perlu dipakai',
+				items: [vocab('gaul-singkatan', ['etpis', 'hanupis', 'asbun', 'karhud'])]
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Chat kepada orang tua dan mertua',
+				grammarIds: ['uu-r-wa-telepon'],
+				rule: 'Perlakukan chat dan telepon kepada orang tua dan mertua seperti bicara langsung: buka dengan salam dan sebutan, minta maaf mengganggu, pakai kata lemes untuk mereka dan untuk dirimu sendiri, lalu tutup dengan hatur nuhun.',
+				tentative:
+					'Tidak ada sumber yang memberi aturan khusus untuk chat atau telepon; urutan ini saran yang disusun dari aturan undak-usuk, bukan kutipan.',
+				exceptions: [
+					{
+						su: 'euy, aing, manéh',
+						id: 'Tidak dipakai kepada orang tua atau mertua.'
+					}
+				],
+				sources: ['uu-rs-azzahra-2025', 'uu-rs-asteka-2024']
+			}
+		],
+		dialogueIds: ['telepon', 'whatsapp', 'uu-d-nelepon-mamah', 'janji-panggih'],
+		exerciseIds: ['uu-x-sono'],
+		review: { from: ['d18', 'd10'] },
+		sources: ['uu-rs-azzahra-2025', 'uu-rs-asteka-2024']
+	},
+	{
+		id: 'd20',
+		stage: 'dasar',
+		seq: 20,
+		title: 'Silaturahmi, mertua, Lebaran',
+		canDo: [
+			'menyebut dan menyapa mertua, menantu, ipar dan besan',
+			'membaca silsilah dengan pancakaki',
+			'mengikuti percakapan keluarga besar saat Lebaran'
+		],
+		requires: ['d08', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Keluarga karena pernikahan',
+				items: [
+					vocab('uu-k-kulawarga-gede', [
+						'mitoha',
+						'minantu',
+						'bésan',
+						'dahuan',
+						'adi beuteung',
+						'baraya'
+					])
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Silsilah dan leluhur',
+				items: [
+					vocab('uu-k-pancakaki', [
+						'pancakaki',
+						'perenah',
+						'buyut',
+						'karuhun',
+						'sesepuh',
+						'bibit buit'
+					]),
+					...level('meninggal')
+				]
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Menyebut pasangan dan mertua',
+				grammarIds: ['uu-r-pasangan-mitoha'],
+				rule: 'Pasangan sendiri disebut pun bojo (istri) atau pun lanceuk (suami); pasangan orang lain tuang rai, tuang istri atau geureuha (istri), carogé atau tuang raka (suami). Mertua: mitoha (loma), mertua (hormat).',
+				tentative:
+					'Tidak ada sumber yang meneliti tingkat bahasa antara suami istri atau kepada mertua secara langsung; memakai lemes penuh kepada mertua adalah asumsi, tanyakan kepada pasanganmu.',
+				sources: [
+					'uu-rs-suwiki-tatakrama',
+					'uu-rs-idwiki-hormat',
+					'uu-rs-suherman-2022',
+					'uu-rs-mojok-panggilan-sayang',
+					'uu-rs-suwiki-pancakaki'
+				]
+			},
+			{
+				cara: 'pola',
+				title: 'Tingkat yang bercampur',
+				grammarIds: ['uu-r-campur'],
+				rule: 'Dalam percakapan nyata tingkat sering dicampur; yang paling sering kata bantu loma (rék, geus) dengan kata kerja lemes (mésér, tuang). Yang tetap dinilai salah adalah kata untuk orang lain dipakai untuk diri sendiri.',
+				tentative:
+					'Tidak ada sumber yang menyatakan loma kepada orang tua "boleh"; di keluarga pasangan, mulailah dengan lemes penuh dan ikuti cara pasanganmu (saran, bukan dari sumber).',
+				sources: [
+					'uu-rs-afsari-2023',
+					'uu-rs-navita-2025',
+					'uu-rs-azzahra-2025',
+					'uu-rs-asteka-2024'
+				]
+			}
+		],
+		dialogueIds: [
+			'uu-d-minantu-mitoha',
+			'uu-d-lebaran-ua',
+			'uu-d-tamu-imah-kolot',
+			'uu-d-wanohkeun-kabogoh',
+			'uu-d-salaki-pamajikan',
+			'uu-d-incu-nini',
+			'wanohkeun-diri'
+		],
+		exerciseIds: [
+			'uu-x-mitoha-sumping',
+			'uu-x-pangestu-ua',
+			'uu-x-udur',
+			'uu-x-ua-kawin',
+			'uu-x-ngadeuheus'
+		],
+		review: { from: ['d19', 'd07', 'd08'] },
+		sources: ['uu-rs-suwiki-pancakaki', 'uu-rs-detik-pancakaki', 'uu-rs-suherman-2022']
+	},
+	{
+		id: 'd21',
+		stage: 'dasar',
+		seq: 21,
+		title: 'Babasan dan paribasa harian',
+		canDo: [
+			'memahami arti dan makna harfiah 16 ungkapan yang lazim dipakai',
+			'mengenali ungkapan itu saat muncul dalam percakapan atau bacaan'
+		],
+		requires: ['d12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Babasan',
+				items: [
+					{ type: 'idiom', id: 'bp-amis-budi' },
+					{ type: 'idiom', id: 'bp-gede-hulu' },
+					{ type: 'idiom', id: 'bp-beurat-birit' },
+					{ type: 'idiom', id: 'bp-hampang-birit' },
+					{ type: 'idiom', id: 'bp-ateul-biwir' },
+					{ type: 'idiom', id: 'bp-beuteung-karet' },
+					{ type: 'idiom', id: 'bp-apal-cangkem' },
+					{ type: 'idiom', id: 'bp-handap-asor' }
+				]
+			},
+			{
+				cara: 'hafal',
+				title: 'Paribasa',
+				items: [
+					{ type: 'idiom', id: 'bp-silih-asih-silih-asah-silih-asuh' },
+					{ type: 'idiom', id: 'bp-kawas-gula-jeung-peueut' },
+					{ type: 'idiom', id: 'bp-sapapait-samamanis' },
+					{ type: 'idiom', id: 'bp-ciri-sabumi-cara-sadesa' },
+					{ type: 'idiom', id: 'bp-cikaracak-ninggang-batu' },
+					{ type: 'idiom', id: 'bp-ulah-kumeok-memeh-dipacok' },
+					{ type: 'idiom', id: 'bp-nete-taraje-nincak-hambalan' },
+					{ type: 'idiom', id: 'bp-lodong-kosong-sok-ngalentrung' }
+				]
+			}
+		],
+		pola: [],
+		dialogueIds: [],
+		exerciseIds: [],
+		review: { from: ['d20', 'd13'] },
+		note: 'Dipilih dari 190 butir di berkas babasan: hanya yang punya contoh kalimat dan yang catatannya tidak menandai satu sumber atau arti yang belum dicek. Latihan khusus babasan belum ada.',
+		sources: ['bp-src-rani-6sd', 'bp-src-suwiki-babasan']
+	},
+	{
+		id: 'd22',
+		stage: 'dasar',
+		seq: 22,
+		title: 'Undak-usuk intensif',
+		canDo: [
+			'memakai 16 pasangan kata yang paling sering muncul di percakapan keluarga situs ini',
+			'membedakan kata lemes, sedeng dan lemes énténg',
+			'menghindari kesalahan arah yang paling umum'
+		],
+		requires: ['d08', 'd12'],
+		hafal: [
+			{
+				cara: 'hafal',
+				title: 'Kata kerja: loma dan lemes',
+				items: level(
+					'uu-v-selesai',
+					'uu-v-sarapan',
+					'uu-v-bermain',
+					'uu-v-mampir',
+					'uu-v-mengambil',
+					'uu-v-bertamu',
+					'uu-v-menjenguk',
+					'uu-v-membayar'
+				)
+			},
+			{
+				cara: 'hafal',
+				title: 'Kata lain: loma dan lemes',
+				items: level(
+					'uu-o-sembuh',
+					'uu-o-kalau',
+					'uu-o-kabar',
+					'uu-o-uang',
+					'uu-o-baru-saja',
+					'uu-o-hanya',
+					'uu-o-untuk',
+					'uu-o-hari'
+				)
+			}
+		],
+		pola: [
+			{
+				cara: 'pola',
+				title: 'Jenis kata dan ragam',
+				grammarIds: ['uu-r-ragam-kecap'],
+				rule: 'Ragam berbeda dengan jenis kata: kata lemes meninggikan orang lain, kata sedeng merendahkan diri sendiri, dan sekitar 400 sampai 500 kata loma punya padanan lemes, sisanya tidak bertingkat.',
+				exceptions: [
+					{
+						su: 'sareng, upami, supados, badé, kedah, sesah, hapunten',
+						id: 'Kata lemes énténg: satu bentuk untuk kedua arah, dihafal.'
+					},
+					{
+						su: 'carios, hapunten, wargi',
+						id: 'Pola bunyi (-os, -nten, a menjadi i) membantu menebak, tetapi banyak kata lemes tidak beraturan dan harus dihafal.'
+					}
+				],
+				sources: [
+					'uu-rs-idwiki-kata-loma',
+					'uu-rs-idwiki-kata-sedeng',
+					'uu-rs-idwiki-kata-lemes-enteng',
+					'uu-rs-suherman-2022'
+				]
+			},
+			{
+				cara: 'pola',
+				title: 'Kesalahan umum',
+				grammarIds: ['uu-r-kasalahan'],
+				rule: 'Kesalahan paling umum adalah memakai kata untuk orang lain bagi diri sendiri (abdi badé tuang); pakailah sebutan keluarga, bukan anjeun, kepada orang tua dan mertua.',
+				exceptions: [
+					{
+						su: 'neda, tuang',
+						id: 'neda benar untuk dirimu sendiri; untuk orang tua yang makan dipakai tuang.'
+					}
+				],
+				sources: ['uu-rs-suherman-2022', 'uu-rs-mojok-kasar']
+			}
+		],
+		dialogueIds: ['di-sakola', 'di-kantor', 'uu-d-ngabejaan-gering', 'uu-d-rapat-kulawarga'],
+		exerciseIds: [
+			'uu-x-ka-mamah-mios',
+			'uu-x-ka-mamah-tuang',
+			'uu-x-ka-mamah-wangsul',
+			'uu-x-ka-bapa-angkat',
+			'uu-x-saur-mamah',
+			'uu-x-saurna'
+		],
+		review: { from: ['d21', 'd20', 'd08'], mixed: true },
+		note: 'Pasangan dipilih menurut seberapa sering kata itu muncul di dialog dan latihan situs ini, bukan menurut frekuensi bahasa sebenarnya (data frekuensi Sunda tidak ditemukan, celah G2). Kata keluarga dan kata tanya yang sudah muncul di pelajaran lain tidak diulang.',
+		sources: ['uu-rs-suherman-2022', 'uu-rs-idwiki-kata-loma', 'uu-rs-mojok-kasar']
 	}
 ];

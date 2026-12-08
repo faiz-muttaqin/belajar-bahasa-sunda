@@ -6,7 +6,7 @@
 	import { sectionIcons } from '#lib/components/layout/section-icons.js';
 	import { lessonById, lessons } from '#lib/content/pelajaran/index.js';
 	import { sections } from '#lib/navigation.js';
-	import { lanjutan } from '#lib/pelajaran/progres.js';
+	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import { SITE_NAME } from '#lib/site.js';
 
@@ -22,6 +22,7 @@
 		)
 	);
 	let target = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
+	let jatuhTempo = $derived(progres.siap ? jumlahJatuhTempo(progres.data, new Date()) : 0);
 	let lanjut = $derived(progres.siap && next.mode === 'lanjut');
 </script>
 
@@ -42,7 +43,7 @@
 	<section class="mt-8 max-w-[60ch]" aria-labelledby="mulai-h">
 		<h2 id="mulai-h" class="sr-only">Mulai belajar</h2>
 		{#if progres.siap && next.mode === 'selesai'}
-			<p class="font-semibold">Dua belas pelajaran pertama sudah selesai.</p>
+			<p class="font-semibold">Semua pelajaran Dasar sudah selesai.</p>
 			<a
 				href={resolve('pelajaran/')}
 				class="mt-3 inline-flex min-h-11 items-center rounded-lg bg-primary px-5 font-semibold text-primary-foreground"
@@ -58,6 +59,15 @@
 				{t.id.toUpperCase()}
 			</a>
 			<p class="mt-2 text-muted-foreground">{t.id.toUpperCase()} {t.title}</p>
+		{/if}
+		{#if jatuhTempo > 0}
+			<p class="mt-3">
+				<a
+					href={resolve('pelajaran/ulasan/')}
+					class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
+					>Ulasan hafalan: {jatuhTempo} butir jatuh tempo</a
+				>
+			</p>
 		{/if}
 	</section>
 {/if}
