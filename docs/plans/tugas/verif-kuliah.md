@@ -19,7 +19,8 @@ Boleh diubah: `src/lib/content/jenjang/kuliah.ts`, `docs/research/jenjang/kuliah
 1. Ambil teks ke-61 sumber. Catat yang gagal dibuka.
 2. Cocokkan setiap istilah, unit, tata basa dan contoh dengan sumbernya; cek klaim di `note` dan contoh yang disebut kutipan.
 3. Perbaiki: buang kutipan palsu, betulkan arti, tandai yang hanya dari pengetahuan umum.
-4. Tambahkan keterangan verifikasi di kepala berkas dan bagian "Verifikasi" di catatan riset, termasuk yang masih lemah.
+4. Sekalian, dari temuan `jalur-desain` (bagian 7 di `docs/plans/jalur-pelajaran.md`): lambang IPA untuk eu berbeda antarsumber (/ɤ/ dan /ɨ/); catat perbedaannya di `note` `kuliah-vokal` bila sumbernya memang begitu. Temuan lain (angka, ka-an, N-, -al-) dikerjakan tugas `rapikan-data`, jangan disentuh di sini kecuali menyangkut berkas kuliah.
+5. Tambahkan keterangan verifikasi di kepala berkas dan bagian "Verifikasi" di catatan riset, termasuk yang masih lemah.
 
 ## Selesai jika
 

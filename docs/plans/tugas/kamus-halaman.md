@@ -15,7 +15,8 @@ Boleh diubah: `src/routes/kamus/**`, komponen baru di `src/lib/components/`, nav
 1. Kerangka halaman di-prerender dan terbaca tanpa JavaScript (keterangan dan cara pakai); data dimuat saat dibuka.
 2. Pencarian cepat untuk sekitar beberapa ribu entri, aman untuk huruf é dan eu (cari "eu" juga cocok tanpa diakritik).
 3. Tampilkan tingkat (loma, lemes sorangan, lemes batur) dengan primitif dari `ux-teks`, dan sumber tiap entri.
-4. Atribusi lisensi di halaman kamus dan `/tentang/`.
+4. Tabel kata di halaman Undak-usuk (585 baris) sangat panjang di ponsel sejak bertumpuk (temuan `ux-teks`). Pindahkan pencarian kata ke kamus dan pertimbangkan paginasi atau tautan "cari di kamus" di Undak-usuk.
+5. Atribusi lisensi di halaman kamus dan `/tentang/`.
 
 ## Selesai jika
 
