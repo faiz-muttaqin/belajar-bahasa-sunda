@@ -54,7 +54,7 @@ Isi: 12 unit mata kuliah, 25 butir tata bahasa tingkat lanjut, 5 tema istilah li
 1. **Rakitan dalit dan rakitan anggang dipakai terbalik.** Wikipédia: rakitan dalit = kantétan yang unsurnya sudah lebur (panonpoé), éksoséntris. Kamus Élmuning (OCR): kantétan anggang = yang sudah lebur, tetapi rujukan silangnya menyebut éndoséntris = rakitan dalit. Di situs, contoh diberikan tanpa memaksakan label.
 2. **Tingkesan dan tangkesan** tertukar di teks OCR Kamus Élmuning. Situs memakai tingkesan = akronim, mengikuti rujukan "akronim > kecap tingkesan".
 3. **Istilah "rarangkén bareng"** tidak ditemukan; sumber memakai rarangkén gabung (Sudaryat) atau rarangkén gabungan (Wikipédia).
-4. **Vokal akhir e pepet menjadi eu** (métode > métodeu): dari teks OCR yang rusak di bagian simbol fonem; perlu dicek.
+4. **Vokal akhir e pepet menjadi eu** (métode > métodeu): teks OCR rusak di bagian simbol fonem, tetapi sudah dicocokkan dengan gambar halaman buku (lihat bagian Verifikasi); benar.
 5. **Kata bilangan bantu Coolsma (1904)**: apakah sele, siki (untuk orang, "jalma tilu siki"), heulay, huntu, regot masih dipakai sekarang. OCR menulis "Sia" di tempat yang jelas maksudnya siki.
 6. **Candrasangkala "Sirna ilang kertaning bumi"**: Kamus Élmuning (OCR) mencetak angka 8 7 4 1 dan 1478 Saka (1556 M), padahal bacaan yang lazim 1400 Saka (1478 M). Contoh ini tidak dipakai; situs memakai "nora catur sagara wulan" (1440 Saka) dari Wikipédia.
 7. **Jumlah rarangkén aksara**: Wikipédia Aksara Sunda Baku menulis 14 rarangkén (5 luhur, 3 handap, 5 sajajar, yang jumlahnya 13), lalu tabel handap memuat pamintel dan papasangan juga. Situs hanya mendaftar 13 yang dijelaskan dengan contoh.
@@ -70,3 +70,57 @@ Isi: 12 unit mata kuliah, 25 butir tata bahasa tingkat lanjut, 5 tema istilah li
 ## Contoh yang disusun
 
 Contoh bertanda "contoh disusun" dibuat untuk situs ini dari kata yang ada di sumber, misalnya "Isuk-isuk Bapa geus nyawah", "Barudak arulin di buruan", "Budak téh ulin momobilan di tepas", "Ema meuli cau dua sisir jeung kalapa sahulu", "Kuring kacopétan di pasar". Semua perlu dibaca penutur asli.
+
+## Verifikasi
+
+Dikerjakan 8 Desember 2026 oleh sub sesi `verif-kuliah` dengan metode di `docs/plans/tugas/README.md` ("Cara verifikasi materi"). Hasilnya dipakai jalur pelajaran berjenjang (`docs/plans/jalur-pelajaran.md`).
+
+### Metode
+
+1. Teks ke-61 sumber diambil ulang ke folder sementara di luar repo: halaman web diubah menjadi teks polos, teks OCR `_djvu.txt` untuk tiga buku archive.org, `pdftotext` untuk PDF. Semua 61 tautan terbuka (HTTP 200), tetapi tiga di antaranya hanya halaman abstrak atau repositori yang memerlukan PDF tertaut: Sudaryat 2009 (PDF jurnal Sosiohumaniora), Heryadi 2014 (PDF Widyariset) dan Moriyama 1996 (PDF lewat API repositori Kyoto, karena halamannya dirender JavaScript). Ketiganya dibaca dari PDF; catatan sumbernya sekarang menyebut hal ini.
+2. Istilah dan contoh dicocokkan dengan skrip: tiap `su` dari 173 istilah dicari sebagai kata utuh (tanpa tanda diakritik) di sumber yang dikutip temanya; tiap contoh tata bahasa yang bukan "contoh disusun" dicari di sumber yang dikutip butir itu. Lalu tiap kutipan klaim di `explanation` dan `note` (daftar kata, tabel, tahun, angka, kutipan "menurut X") dicari di sumber bernama. Yang gagal dibaca langsung di teks sumbernya.
+3. Arti istilah Kamus Élmuning dibandingkan dengan baris "(Ind: ...)" kamus itu (34 entri langsung punya padanan Indonesia tercetak; 108 dicek lewat rujuk silang atau definisi; 31 istilah sastra dan aksara berasal dari halaman Wikipédia dan dicek di halaman itu).
+4. Nama dan semester mata kuliah yang disebut unit dicocokkan dengan portal UPI dan tabel mata kuliah pedoman Unpad.
+5. Satu klaim yang bergantung pada simbol fonem OCR (e pepet tidak muncul di akhir kata) dicek lewat gambar halaman 29 buku (PDF archive.org).
+
+### Hasil
+
+| Yang dicek           | Jumlah | Hasil                                                                                                    |
+| -------------------- | ------ | -------------------------------------------------------------------------------------------------------- |
+| Sumber diambil ulang | 61     | 61 terbuka; 3 memerlukan PDF tertaut; 4 halaman Wikipédia yang dibaca tetapi belum tercantum ditambahkan |
+| Unit                 | 12     | nama mata kuliah dan semester cocok; 1 topik diperbaiki                                                  |
+| Butir tata bahasa    | 25     | semua dicek; 7 butir diperbaiki                                                                          |
+| Contoh tata bahasa   | 102    | 87 dari sumber (semua ditemukan), 15 "contoh disusun"                                                    |
+| Istilah              | 173    | semua ada di sumber temanya dan artinya cocok dengan sumber; tidak ada yang diubah                       |
+
+Tidak ada istilah yang dikutip ke sumber yang tidak memuatnya. Dari contoh tata bahasa, satu kata (perbawa) tidak ada di sumber mana pun dan lima kata ada di halaman yang belum tercantum sebagai sumber. Kualitasnya lebih dekat ke verifikasi alam (3 catatan keliru) daripada babasan (15 kutipan palsu).
+
+### Perbaikan
+
+1. **Kutipan hilang.** Contoh sidéang, parasadérék, balayar, barempug, pertanda ada di halaman Wikipédia Rarangkén si-, para-, ba-, per- yang dibaca tetapi tidak tercantum sebagai sumber. Keempat halaman sekarang ditambahkan sebagai sumber (`kuliah-wiki-rk-si`, `-ba`, `-para`, `-per`) pada butir `kuliah-rarangken-hareup`.
+2. **Contoh tanpa sumber.** `perbawa` (contoh per-) tidak ada di sumber mana pun; diganti `perlambang`, yang ada di halaman per-. Arti para- diperbaiki dari "jamak orang" menjadi "banyak atau semua" (paramitra, parasadérék, paraibu).
+3. **Arti salah.** Kamus Élmuning mengartikan hampang birit "babari dititah" (mudah disuruh), bukan "rajin". Diperbaiki di `kuliah-morfem-rundayan` dan `kuliah-harti`. (Data babasan memakai "rajin, mudah disuruh", tidak diubah di sini.)
+4. **Klaim yang tidak ada di sumber.** (a) Kecap panuduh: ieu, éta, itu bukan "dekat, agak jauh, jauh"; Wikipédia Kecap menaruhnya sebagai panuduh wacana, dan jarak (dieu dekat, dinya agak dekat, ditu jauh) berlaku untuk kata tempat. (b) kaula "seperti tokoh raja dalam cerita" tidak ada di sumber; sumbernya hanya "ngaluhurkeun ajén sorangan". (c) "Dalam percakapan, pasif sering terdengar lebih halus" dihapus karena tidak ada sumbernya. (d) Contoh katanjembaran (panghuleng jentulna, bukan panghulengna jentul): Wikipédia menyebut ketiga bentuk tanpa menandai mana yang salah; dirumuskan ulang sesuai sumber.
+5. **Jenis kamus.** Topik unit leksikografi menyebut "tribasa" dan "énsiklopédis". Wikipédia Kamus memuat ékabasa, dwibasa, anéka basa (tiga bahasa atau lebih) dan, menurut isi, kamus mini, kecil dan besar. Topik dan catatan sumber disesuaikan.
+6. **Sumber pasif.** Contoh diseratkeun dan diseratan ada di tabel Kecap rundayan; sumber itu ditambahkan ke `kuliah-kalimah-pasif`.
+7. **Lambang IPA eu** (temuan `jalur-desain`, bagian 7 jalur pelajaran). Sumbernya memang berbeda: Wikipedia bahasa Inggris menulis fonem /ɨ/ dengan realisasi [ɯ], [ɘ] atau [ɤ] (Bandung /ɤ/, Tangerang /ɯ/) tetapi tabel abjadnya memakai [ɤ]; Wikipédia Sunda (Aksara Sunda Baku) menulis [ɤ] untuk paneuleung dan [ə] untuk pamepet; tabel Kamus Élmuning memakai lambang lain untuk eu (tercetak seperti /Ò/ di PDF) dan /ə/ untuk e pepet. Dicatat di `explanation` butir `kuliah-vokal`; situs tetap memakai /ɨ/.
+8. **Penjelasan umum.** Perbandingan bunyi e pepet dengan "kemarin", e taling dengan "bebek", dan petunjuk cara ucap eu di `kuliah-vokal` sekarang ditandai sebagai penjelasan umum, bukan kutipan sumber.
+9. **Catatan kalimat Banten.** Kata doang di contoh Banten diberi arti "seperti" di tabel Wikipedia yang sama; perannya di kalimat itu tetap tidak jelas dan sekarang dicatat di contoh.
+
+### Yang sudah benar dan sempat diragukan
+
+- Klaim e pepet tidak bisa di akhir kata dan métode > métodeu (catatan 4 di atas): benar menurut gambar halaman 29 buku; tabel distribusi vokal bahkan menandai halte dengan tanda bintang di kolom akhir.
+- Contoh Sudaryat 2009 (Mang Ewo téh ti Ciamis; subjek psikologis, gramatikal, logis): ada di PDF (contoh 13 dan 14 sampai 17), tanpa tanda é di PDF.
+- Angka Heryadi 2014 (metatesis, protesis, epentesis, apokop; ambang 21-30% dan 51-80%) ada di PDF, di bagian kesimpulan dan landasan teori. Ejaan nama kata ulang cam cauh dan lainnya cocok.
+- Moriyama 1996 memuat De Wilde 1841, Rigg 1862 dan kritik Koorders.
+- Daftar 17 pupuh, guru wilangan, guru lagu, kacapi dan juru pantun, rajah pamuka, 727 kekecapan, kronogram nora catur sagara wulan (1440 Saka, 1518 M), semua cocok dengan halaman Wikipédia.
+- Kata bilangan bantu Coolsma (pasal 137-138): sele, siki, hulu, leunjeur, lambar, sisir, heulay, huntu, keureut, regot, leguk, kata urang hanya dalam sabaraha urang, dan contoh jalma tilu siki cocok dengan teks terjemahan.
+- Nama dan semester mata kuliah UPI dan Unpad cocok.
+
+### Yang masih lemah
+
+- Sebagian besar sumber adalah Wikipédia Sunda yang pendek; banyak halaman rarangkén ditandai "teu boga rujukan" (N-, para-, per-), jadi arti dan contohnya hanya setingkat artikel itu. Perbandingannya hanya terhadap teks halaman, bukan terhadap kebenaran linguistik.
+- Wikipédia Kekecapan, Kecap dan Kalimah merangkum Sudaryat dan Yudibrata 2007 yang tidak dibaca langsung. Daftar dan tabel yang kita ambil cocok dengan halaman itu, bukan dengan bukunya.
+- Beberapa glos dari pengetahuan umum tetap ada dan sudah ditandai di `note`: tidagor, atuda, piduit, gumeulis, tulas-tulis dan tujang-tajong, tatajong, makna kiasan Cikaracak ninggang batu. Penjelasan umum di bagian "Hati-hati" dan "kesalahan umum pemula" pada butir tatakrama tidak dikutip dari sumber.
+- Teks OCR Kamus Élmuning rusak di beberapa tempat (tingkesan dan tangkesan, tanda é, simbol fonem); pegangannya tetap rujukan silang dan gambar halaman.
+- Semua butir masih `draft` dan belum dibaca penutur asli atau dosen.

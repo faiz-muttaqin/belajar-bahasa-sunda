@@ -28,8 +28,10 @@ Semua item tercek, perbaikan tercatat, pemeriksaan README lulus (tidak ada perub
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Data babasan (`bp-hampang-birit`) mengartikan hampang birit "rajin, mudah disuruh"; Kamus Élmuning hanya "babari dititah" (mudah disuruh). Tidak diubah di sini; bisa dipersempit saat ada tugas babasan berikutnya.
+- Wikipédia Sunda Rarangkén para- dan per- adalah artikel pendek tanpa rujukan; sebaiknya tidak dijadikan sumber tunggal di jalur pelajaran.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-08: sub sesi `verif-kuliah`: 61 sumber diambil ulang (3 lewat PDF tertaut, termasuk API repositori Kyoto untuk Moriyama); 173 istilah, 102 contoh dan klaim di `explanation` dan `note` dicocokkan; 9 perbaikan dan 4 sumber Wikipédia ditambahkan (rincian di bagian Verifikasi `docs/research/jenjang/kuliah.md`); catatan eu IPA ditambahkan di `kuliah-vokal`. Unduhan: PDF Sudaryat 2009 (320 KB), Heryadi 2014 (636 KB), Moriyama 1996 (1,9 MB), PDF Kamus Élmuning (2,3 MB, hanya untuk satu halaman) dan pedoman Unpad (31 MB), semuanya di folder sementara di luar repo. `check`, `lint`, `test:unit`, `test:e2e` lulus (lihat PR).
