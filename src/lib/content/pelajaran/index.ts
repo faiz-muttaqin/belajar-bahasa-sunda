@@ -20,13 +20,14 @@ import type {
 	VocabItem
 } from '../types.js';
 import { dasar } from './dasar.js';
+import { kuliah } from './kuliah.js';
 import { sekolah } from './sekolah.js';
 import type { Cara, ItemRef, Lesson, PolaBlock } from './types.js';
 
 export * from './types.js';
 
-/** Every lesson in path order. The university stage (K01 to K07) is added when it is built. */
-export const lessons: Lesson[] = [...dasar, ...sekolah].sort((a, b) => a.seq - b.seq);
+/** Every lesson in path order: Dasar, then the school stages and the university stage (K01 to K07). */
+export const lessons: Lesson[] = [...dasar, ...sekolah, ...kuliah].sort((a, b) => a.seq - b.seq);
 
 const byId = new Map(lessons.map((l) => [l.id, l]));
 

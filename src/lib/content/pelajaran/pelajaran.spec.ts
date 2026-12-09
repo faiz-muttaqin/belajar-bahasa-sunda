@@ -226,7 +226,7 @@ describe('lessons', () => {
 
 	it('every school lesson has goals, units, and something to study (themes, patterns or items)', () => {
 		const school = lessons.filter((x) => x.stage !== 'dasar');
-		expect(school.length).toBe(24);
+		expect(school.length).toBe(31);
 		for (const l of school) {
 			expect(l.canDo.length, l.id).toBeGreaterThan(0);
 			expect((l.unitIds ?? []).length, l.id).toBeGreaterThan(0);
@@ -236,7 +236,7 @@ describe('lessons', () => {
 		}
 	});
 
-	it('cover every SD, SMP and SMA curriculum unit exactly once, in a lesson of the same stage', () => {
+	it('cover every SD, SMP, SMA and university curriculum unit exactly once, in a lesson of the same stage', () => {
 		const owner = new Map<string, string>();
 		for (const l of lessons)
 			for (const id of l.unitIds ?? []) {
@@ -244,9 +244,8 @@ describe('lessons', () => {
 				owner.set(id, l.id);
 				expect(curriculum.find((u) => u.id === id)?.level, `${l.id}: ${id}`).toBe(l.stage);
 			}
-		for (const u of curriculum.filter((x) => x.level !== 'kuliah'))
-			expect(owner.has(u.id), `${u.id} is not covered`).toBe(true);
-		expect(owner.size).toBe(45 + 21 + 22);
+		for (const u of curriculum) expect(owner.has(u.id), `${u.id} is not covered`).toBe(true);
+		expect(owner.size).toBe(45 + 21 + 22 + 12);
 	});
 
 	it('use themes that exist and show each theme only once per lesson', () => {

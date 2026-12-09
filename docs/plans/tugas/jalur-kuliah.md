@@ -20,8 +20,9 @@ Uji rujukan lulus (termasuk semua unit kuliah dirujuk), pemeriksaan README lulus
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Tidak ada pelajaran kuliah yang punya butir `hafal` atau dialog: tahap ini metabahasa, jadi isinya aturan (`pola`) dan istilah (`kenal`). K04 dan K06 tidak punya tema kosakata sendiri karena tabel 3.5 tidak menetapkannya.
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09: K01 sampai K07 dibangun di `pelajaran/kuliah.ts` (seq 47 sampai 53), 12 unit kuliah masing-masing dirujuk sekali, uji rujukan diaktifkan untuk kuliah (31 pelajaran sekolah dan kuliah, 100 unit), kode K dikenali di `KODE_PELAJARAN`, latihan rajékan tampil di K02, kalimat pengantar pengayaan disesuaikan untuk kuliah, e2e ditambah. Lulus: check, lint, test:unit (196), test:e2e (110, port 4193), cek:tampilan 0 masalah (135 halaman), `ukur-js` K02 sama dengan S10, A07 dan D12. Tangkapan layar `/pelajaran/` dan `/pelajaran/k02/` dilihat sendiri.

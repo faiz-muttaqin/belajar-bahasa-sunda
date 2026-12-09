@@ -8,6 +8,8 @@ test.describe('school stages without JavaScript', () => {
 		await expect(page.getByRole('link', { name: /^S01 / })).toBeVisible();
 		await expect(page.getByRole('link', { name: /^M06 / })).toBeVisible();
 		await expect(page.getByRole('link', { name: /^A08 / })).toBeVisible();
+		await expect(page.getByRole('link', { name: /^K01 / })).toBeVisible();
+		await expect(page.getByRole('link', { name: /^K07 / })).toBeVisible();
 		expect(await page.getByText('Pengayaan.').count()).toBeGreaterThanOrEqual(3);
 	});
 
@@ -17,6 +19,16 @@ test.describe('school stages without JavaScript', () => {
 		await expect(page.getByText('Pengayaan.').first()).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'Unit kurikulum yang dicakup' })).toBeVisible();
 		await expect(page.locator('#unit li')).toHaveCount(3);
+		expect(await page.locator('#latih-pola ol > li').count()).toBeGreaterThanOrEqual(6);
+	});
+
+	test('a university lesson shows its rules and the rajékan drills without JavaScript', async ({
+		page
+	}) => {
+		await page.goto('/pelajaran/k02/');
+		await expect(page.locator('h1')).toContainText('K02');
+		await expect(page.getByText('Pengayaan.').first()).toBeVisible();
+		await expect(page.locator('#unit li')).toHaveCount(2);
 		expect(await page.locator('#latih-pola ol > li').count()).toBeGreaterThanOrEqual(6);
 	});
 
