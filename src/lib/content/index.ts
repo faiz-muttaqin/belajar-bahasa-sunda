@@ -4,28 +4,36 @@ import { levels } from './levels.js';
 import { grammar } from './grammar.js';
 import { dialogues } from './dialogues.js';
 import { replyExercises } from './exercises.js';
+import { idiomSources, idioms } from './jenjang/babasan.js';
+import { alamSources, alamVocab } from './jenjang/alam.js';
+import { anteuranSources, anteuranVocab } from './jenjang/anteuran.js';
+import { gaulSources, gaulVocab } from './jenjang/gaul.js';
+import { kuliahGrammar, kuliahSources, kuliahUnits, kuliahVocab } from './jenjang/kuliah.js';
+import { sapopoeSources, sapopoeVocab } from './jenjang/sapopoe.js';
+import { sdSources, sdUnits, sdVocab } from './jenjang/sd.js';
+import { smaSources, smaUnits, smaVocab } from './jenjang/sma.js';
+import { smpSources, smpUnits, smpVocab } from './jenjang/smp.js';
+import { familyTerms, uuRuleSources, uuRules } from './undak-usuk/aturan.js';
+import { uuOtherLevels, uuOtherSources } from './undak-usuk/kamus-lain.js';
+import { uuVerbLevels, uuVerbSources } from './undak-usuk/kamus-pagawean.js';
+import { uuDialogues, uuExercises, uuPracticeSources } from './undak-usuk/latihan.js';
 import type {
 	CurriculumUnit,
 	Dialogue,
 	GrammarPoint,
-	Idiom,
 	LevelEntry,
-	Level,
-	Register,
 	ReplyExercise,
 	Source,
 	VocabTheme
 } from './types.js';
 
 /**
- * Level and speech-level files are loaded by glob, so the site keeps working while a file
- * is still being researched. `EXPECTED_EXPORTS` lists what each file must export once it
- * exists; a unit test checks that every expected export is present exactly once.
+ * Level and speech-level files are imported by name. Browser code does not import this file: page
+ * data is built by server `load` functions (`$lib/server`, prerendered), so the material never
+ * reaches the JavaScript bundle. Small constants for labels live in `labels.ts`. `EXPECTED_EXPORTS`
+ * lists what each file must export; a unit test globs the folders and checks that every file there
+ * is listed and exports each name as an array, so a new file cannot be forgotten here.
  */
-const modules = import.meta.glob<Record<string, unknown>>(['./jenjang/*.ts', './undak-usuk/*.ts'], {
-	eager: true
-});
-
 export const EXPECTED_EXPORTS: Record<string, string[]> = {
 	'./jenjang/sd.ts': ['sdSources', 'sdUnits', 'sdVocab'],
 	'./jenjang/smp.ts': ['smpSources', 'smpUnits', 'smpVocab'],
@@ -42,54 +50,15 @@ export const EXPECTED_EXPORTS: Record<string, string[]> = {
 	'./undak-usuk/latihan.ts': ['uuPracticeSources', 'uuDialogues', 'uuExercises']
 };
 
-/** Which expected files are present, for the unit test and the about page. */
-export const loadedModules = Object.keys(modules);
+/** The level and speech-level files this index imports, for the unit test and the about page. */
+export const loadedModules = Object.keys(EXPECTED_EXPORTS);
 
-function pick<T>(name: string): T[] {
-	return Object.values(modules).flatMap((m) => (Array.isArray(m[name]) ? (m[name] as T[]) : []));
-}
-
-const sdSources = pick<Source>('sdSources');
-const smpSources = pick<Source>('smpSources');
-const smaSources = pick<Source>('smaSources');
-const kuliahSources = pick<Source>('kuliahSources');
-const idiomSources = pick<Source>('idiomSources');
-const anteuranSources = pick<Source>('anteuranSources');
-const alamSources = pick<Source>('alamSources');
-const sapopoeSources = pick<Source>('sapopoeSources');
-const gaulSources = pick<Source>('gaulSources');
-const uuVerbSources = pick<Source>('uuVerbSources');
-const uuOtherSources = pick<Source>('uuOtherSources');
-const uuRuleSources = pick<Source>('uuRuleSources');
-const uuPracticeSources = pick<Source>('uuPracticeSources');
-
-const sdUnits = pick<CurriculumUnit>('sdUnits');
-const smpUnits = pick<CurriculumUnit>('smpUnits');
-const smaUnits = pick<CurriculumUnit>('smaUnits');
-const kuliahUnits = pick<CurriculumUnit>('kuliahUnits');
-
-const sdVocab = pick<VocabTheme>('sdVocab');
-const smpVocab = pick<VocabTheme>('smpVocab');
-const smaVocab = pick<VocabTheme>('smaVocab');
-const kuliahVocab = pick<VocabTheme>('kuliahVocab');
-const anteuranVocab = pick<VocabTheme>('anteuranVocab');
-const alamVocab = pick<VocabTheme>('alamVocab');
-const sapopoeVocab = pick<VocabTheme>('sapopoeVocab');
-const gaulVocab = pick<VocabTheme>('gaulVocab');
-
-const uuVerbLevels = pick<LevelEntry>('uuVerbLevels');
-const uuOtherLevels = pick<LevelEntry>('uuOtherLevels');
-
-export const kuliahGrammar = pick<GrammarPoint>('kuliahGrammar');
-export const idioms = pick<Idiom>('idioms');
-export const uuRules = pick<GrammarPoint>('uuRules');
-export const familyTerms = pick<VocabTheme>('familyTerms');
-export const uuDialogues = pick<Dialogue>('uuDialogues');
-export const uuExercises = pick<ReplyExercise>('uuExercises');
+export { kuliahGrammar, idioms, uuRules, familyTerms, uuDialogues, uuExercises };
 
 export { sources, vocab, levels, grammar, dialogues, replyExercises };
 export { particles } from './particles.js';
 export type * from './types.js';
+export * from './labels.js';
 
 /** Every source, from the base files and from each level and speech-level file. */
 export const allSources: Source[] = [
@@ -152,33 +121,4 @@ export function sourcesFor(ids: readonly string[]): Source[] {
 			return s ? [s] : [];
 		})
 	);
-}
-
-export const REGISTER_LABELS: Record<Register, string> = {
-	loma: 'Loma (akrab)',
-	lemes: 'Lemes (halus)',
-	kasar: 'Kasar',
-	netral: 'Umum'
-};
-
-export const LEVELS: readonly Level[] = ['dasar', 'sd', 'smp', 'sma', 'kuliah'];
-
-export const LEVEL_LABELS: Record<Level, string> = {
-	dasar: 'Sehari-hari',
-	sd: 'SD',
-	smp: 'SMP',
-	sma: 'SMA',
-	kuliah: 'Kuliah'
-};
-
-export const LEVEL_SUMMARIES: Record<Level, string> = {
-	dasar: 'Kosakata dan ungkapan untuk percakapan sehari-hari, termasuk bahasa chat.',
-	sd: 'Muatan lokal Kelas I sampai VI: kakawihan, kaulinan barudak, sisindiran, dongéng, aksara.',
-	smp: 'Kelas VII sampai IX: paguneman, biantara, warta, carpon, sajak, pupuh, drama.',
-	sma: 'Kelas X sampai XII: sastra, sawala, artikel, budaya, adat dan kasenian.',
-	kuliah: 'Linguistik Sunda: fonologi, morfologi (rarangkén), sintaksis, semantik, dialék.'
-};
-
-export function levelOf(item: { level?: Level }): Level {
-	return item.level ?? 'dasar';
 }

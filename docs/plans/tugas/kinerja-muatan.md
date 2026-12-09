@@ -28,8 +28,12 @@ Tabel ukuran JavaScript per halaman sebelum dan sesudah untuk beranda, `/pelajar
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Lapisan tata letak (`0.*.js`, sekitar 141 kB) dan runtime Svelte (sekitar 96 kB) kini menjadi lantai sekitar 265 kB per halaman. Isi tata letak: `tailwind-variants` (sekitar 110 kB), `cn`, `tabbable` dan `bits-ui` (Dialog untuk menu ponsel). Mengurangi ini butuh mengganti pembuat varian tombol shadcn atau memuat Sheet menu saat dibuka; belum dikerjakan karena mengubah komponen UI bersama.
+- `video.ts` (31 kB data) ikut ke halaman pelajaran karena `VideoKartu` mengimpor konstanta dari modul yang sama dengan datanya. Memisahkan konstanta tampilan ke berkas kecil butuh mengubah `video.ts` (berkas materi), jadi tidak dilakukan.
+- HTML beberapa halaman membesar karena data untuk hidrasi diserialisasi di dalamnya (Undak-usuk +54 kB gzip, Babasan +25 kB gzip). Pengurangan lanjutan: kirim hanya kolom yang dipakai tampilan.
+- `latihan-pola.ts` (berkas materi) hanya diubah di bagian akhir: fungsi `drillKey`, `isCorrect`, `normaliseAnswer` dipindah ke `pelajaran/jawab.ts` dan diekspor ulang dari sana. Isi soal tidak berubah.
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09: selesai di cabang `fix/kinerja-muatan`. Penyebab utama: `content/index.ts` memuat berkas materi lewat `import.meta.glob` eager lalu `pick()` dengan nama dinamis, sehingga tidak ada yang bisa dibuang bundler, dan hampir semua komponen mengimpor `index.ts` (label, `sourcesFor`). Perubahan: (1) `index.ts` memakai impor statis dan label dipindah ke `content/labels.ts`; (2) tiap halaman data punya `+page.server.ts` (prerender) dan halaman memakai `data`; (3) sumber yang dikutip halaman dikirim bersama data (`$lib/server/materi.ts` `sumberDari`, konteks `sediakanSumber` di `SourceLinks`); (4) halaman pelajaran memakai `halamanPelajaran()` di server, daftar pelajaran dan beranda memakai ringkasan; (5) pencarian kosakata, ulasan hafalan dan label tabel kamus memuat berkas JSON statis saat dibutuhkan (`/kosakata/semua.json`, `/pelajaran/ulasan/butir.json`, `/kamus/situs.json`, ditulis saat build). Bukti tidak ada perubahan tampilan: HTML 127 halaman identik dengan build `origin/main` (setelah membuang skrip dan komentar), 76 tangkapan layar penuh (19 halaman x ponsel dan desktop x terang dan gelap) identik, `cek:tampilan` 127 halaman 0 masalah, e2e 108 lulus (baru: `tests/e2e/muatan.e2e.ts`, termasuk batas JavaScript per halaman).

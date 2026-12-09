@@ -6,7 +6,13 @@
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
-	import { idioms, LEVEL_LABELS } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
+	import { LEVEL_LABELS } from '#lib/content/labels.js';
+
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+	const idioms = $derived(data.idioms);
 
 	type Kind = 'semua' | 'babasan' | 'paribasa';
 	const kinds: { value: Kind; label: string }[] = [
@@ -25,10 +31,10 @@
 				(!k || [i.su, i.meaning, i.literal].some((s) => s?.toLowerCase().includes(k)))
 		);
 	});
-	const counts = {
+	const counts = $derived({
 		babasan: idioms.filter((i) => i.kind === 'babasan').length,
 		paribasa: idioms.filter((i) => i.kind === 'paribasa').length
-	};
+	});
 </script>
 
 <PageIntro

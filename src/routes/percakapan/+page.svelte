@@ -4,23 +4,27 @@
 	import RegisterBadge from '#lib/components/learning/RegisterBadge.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
-	import { dialogues, uuDialogues } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
 
-	const groups = [
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+
+	const groups = $derived([
 		{
 			id: 'sehari-hari',
 			title: 'Sehari-hari',
 			summary: 'Tetangga, kenalan, warung, jalan, telepon dan chat.',
-			items: dialogues
+			items: data.dialogues
 		},
 		{
 			id: 'keluarga',
 			title: 'Dalam keluarga',
 			summary:
 				'Keluarga yang sama berbicara di tingkat berbeda: lemes ke orang tua dan mertua, loma ke adik dan anak.',
-			items: uuDialogues
+			items: data.uuDialogues
 		}
-	];
+	]);
 
 	/** Hide the Indonesian meaning to test comprehension first. */
 	let hideMeaning = $state(false);

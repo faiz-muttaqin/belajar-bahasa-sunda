@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { resolve } from '$app/paths';
-	import { resolveKey, type ResolvedItem } from '#lib/content/pelajaran/index.js';
+	import type { ResolvedItem } from '#lib/content/pelajaran/index.js';
 	import {
 		INTERVAL_HARI,
 		butirJatuhTempo,
@@ -18,6 +18,8 @@
 	 * fixed when the session starts, so cards do not vanish while you answer them.
 	 */
 	let antrean = $state<{ key: string; r: ResolvedItem }[] | undefined>(undefined);
+	/** Every item that can be marked "Sudah hafal", by progress key (a plain file, see `butir.json`). */
+	let butir = $state.raw<Record<string, ResolvedItem> | undefined>(undefined);
 	let nomor = $state(0);
 	let terbuka = $state(false);
 	let ingat = $state(0);
@@ -26,7 +28,7 @@
 	function mulai() {
 		const now = new Date();
 		antrean = butirJatuhTempo(progres.data, now).flatMap((key) => {
-			const r = resolveKey(key);
+			const r = butir?.[key];
 			return r ? [{ key, r }] : [];
 		});
 		nomor = 0;
@@ -35,10 +37,16 @@
 		belum = 0;
 	}
 
-	onMount(() => progres.start());
+	onMount(() => {
+		progres.start();
+		fetch(resolve('/pelajaran/ulasan/butir.json'))
+			.then((r) => (r.ok ? (r.json() as Promise<Record<string, ResolvedItem>>) : {}))
+			.catch(() => ({}))
+			.then((peta) => (butir = peta));
+	});
 
 	$effect(() => {
-		if (progres.siap && antrean === undefined) untrack(mulai);
+		if (progres.siap && butir && antrean === undefined) untrack(mulai);
 	});
 
 	let kartu = $derived(antrean?.[nomor]);
@@ -78,7 +86,7 @@
 	</p></noscript
 >
 
-{#if !progres.siap}
+{#if !progres.siap || !butir}
 	<p class="text-muted-foreground">Memuat progresmu...</p>
 {:else}
 	<section aria-labelledby="kotak-h" class="space-y-3">

@@ -16,43 +16,30 @@
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import VocabTable from '#lib/components/learning/VocabTable.svelte';
-	import { LEVEL_LABELS } from '#lib/content/index.js';
-	import {
-		dialoguesOf,
-		drillKey,
-		drillsForLesson,
-		exercisesOf,
-		isEnrichment,
-		lessonById,
-		lessonCode,
-		lessonSources,
-		nextLesson,
-		themesOf,
-		unitsOf,
-		resolvePola,
-		resolveRefs,
-		reviewItems,
-		type Lesson
-	} from '#lib/content/pelajaran/index.js';
-	import { kodeDariId, videoUntukPelajaran } from '#lib/content/video.js';
+	import { LEVEL_LABELS } from '#lib/content/labels.js';
+	import { drillKey } from '#lib/content/pelajaran/jawab.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import type { PageProps } from './$types';
 
+	// Everything below comes from the page's `load` (see `$lib/server/pelajaran.ts`): the page does
+	// not import the lessons or the material, so it ships only this lesson.
 	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
 
-	let lesson = $derived(lessonById(data.id) as Lesson);
-	let kode = $derived(lessonCode(lesson));
-	let berikutnya = $derived(nextLesson(lesson));
-	let ulasan = $derived(reviewItems(lesson));
-	let hafal = $derived(lesson.hafal.filter((b) => b.cara === 'hafal'));
-	let pengayaan = $derived(isEnrichment(lesson));
-	let temas = $derived(themesOf(lesson));
-	let units = $derived(unitsOf(lesson));
-	let kenal = $derived(lesson.hafal.filter((b) => b.cara === 'kenal'));
-	let pola = $derived(lesson.pola.map(resolvePola));
-	let dialog = $derived(dialoguesOf(lesson));
-	let soal = $derived(exercisesOf(lesson));
-	let latihPola = $derived(drillsForLesson(lesson.id));
+	let lesson = $derived(data);
+	let kode = $derived(data.kode);
+	let berikutnya = $derived(data.berikutnya);
+	let ulasan = $derived(data.ulasan);
+	let hafal = $derived(data.hafal);
+	let pengayaan = $derived(data.pengayaan);
+	let temas = $derived(data.temas);
+	let units = $derived(data.units);
+	let kenal = $derived(data.kenal);
+	let pola = $derived(data.pola);
+	let dialog = $derived(data.dialog);
+	let soal = $derived(data.soal);
+	let latihPola = $derived(data.latihPola);
 	let skorPola = $derived(
 		progres.siap
 			? latihPola.filter((d) => progres.data.latihan[drillKey(d.id)] === 'benar').length
@@ -61,17 +48,17 @@
 	let dijawabPola = $derived(
 		progres.siap ? latihPola.filter((d) => progres.data.latihan[drillKey(d.id)]).length : 0
 	);
-	let video = $derived(videoUntukPelajaran(kodeDariId(lesson.id)));
-	let selesai = $derived(progres.siap && progres.sudahSelesai(lesson.id));
+	let video = $derived(data.video);
+	let selesai = $derived(progres.siap && progres.sudahSelesai(data.id));
 	let belumSelesai = $derived(
-		progres.siap ? lesson.requires.filter((id) => !progres.sudahSelesai(id)) : []
+		progres.siap ? data.syarat.filter((r) => !progres.sudahSelesai(r.id)) : []
 	);
 
 	onMount(() => progres.start());
 
 	// Remember this lesson as the last opened one, once storage has been read.
 	$effect(() => {
-		const id = lesson.id;
+		const id = data.id;
 		if (progres.siap) untrack(() => progres.buka(id));
 	});
 
@@ -142,21 +129,18 @@
 			{#each lesson.canDo as b (b)}<li>{b}</li>{/each}
 		</ul>
 
-		{#if lesson.requires.length > 0}
+		{#if data.syarat.length > 0}
 			<p class="mt-5">
 				<span class="font-semibold">Sebaiknya sudah selesai:</span>
-				{#each lesson.requires as id, i (id)}
-					{@const r = lessonById(id)}
-					{#if r}
-						<a
-							href={resolve(`pelajaran/${r.id}/`)}
-							class="underline underline-offset-4 hover:text-primary">{lessonCode(r)} {r.title}</a
-						>{#if progres.siap}
-							<span class="ms-1 text-muted-foreground"
-								>({progres.sudahSelesai(id) ? 'selesai' : 'belum selesai'})</span
-							>
-						{/if}{i < lesson.requires.length - 1 ? ', ' : ''}
-					{/if}
+				{#each data.syarat as r, i (r.id)}
+					<a
+						href={resolve(`pelajaran/${r.id}/`)}
+						class="underline underline-offset-4 hover:text-primary">{r.kode} {r.title}</a
+					>{#if progres.siap}
+						<span class="ms-1 text-muted-foreground"
+							>({progres.sudahSelesai(r.id) ? 'selesai' : 'belum selesai'})</span
+						>
+					{/if}{i < data.syarat.length - 1 ? ', ' : ''}
 				{/each}
 			</p>
 			{#if belumSelesai.length > 0}
@@ -195,8 +179,8 @@
 				{/if}
 			</div>
 			{#each hafal as blok, bi (bi)}
-				{@const baris = resolveRefs(blok.items)}
-				{@const lengkap = resolveRefs(blok.supplements)}
+				{@const baris = blok.baris}
+				{@const lengkap = blok.lengkap}
 				<div class="space-y-3">
 					<h3 class="text-xl font-semibold">{blok.title}</h3>
 					<VocabTable items={baris.map((r) => r.item)} caption={blok.title} aksiJudul="Hafal">
@@ -369,7 +353,7 @@
 			{#each kenal as blok, bi (bi)}
 				<div class="space-y-3">
 					<h3 class="text-xl font-semibold">{blok.title}</h3>
-					<VocabTable items={resolveRefs(blok.items).map((r) => r.item)} caption={blok.title} />
+					<VocabTable items={blok.baris.map((r) => r.item)} caption={blok.title} />
 				</div>
 			{/each}
 		</section>
@@ -418,7 +402,7 @@
 					href={resolve(`pelajaran/${berikutnya.id}/`)}
 					class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
 				>
-					Pelajaran berikutnya: {lessonCode(berikutnya)}
+					Pelajaran berikutnya: {berikutnya.kode}
 					{berikutnya.title}
 				</a>
 			{/if}
@@ -428,6 +412,6 @@
 				>Semua pelajaran</a
 			>
 		</div>
-		<SourceLinks ids={lessonSources(lesson)} />
+		<SourceLinks ids={data.sumberPelajaran} />
 	</section>
 </div>

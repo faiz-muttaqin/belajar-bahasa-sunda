@@ -1,8 +1,11 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
-	import { uniqueSources as sources } from '#lib/content/index.js';
+	import type { PageProps } from './$types';
 	import { SUMBER_KAMUS } from '#lib/kamus.js';
+
+	let { data }: PageProps = $props();
+	const sources = $derived(data.sumber);
 </script>
 
 <PageIntro

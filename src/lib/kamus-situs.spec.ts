@@ -1,9 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { KamusBerkas, KamusEntri } from '#lib/content/kamus/types.js';
-import { situsUntukEntri, sumberBedaDariSitus, tingkatSitus } from './kamus-situs.js';
+import { situsUntukEntri as situsUntukEntriDari, sumberBedaDariSitus } from './kamus-situs.js';
+import { bangunTabelSitus, tingkatSitus } from './server/kamus-situs.js';
 
 const berkas = JSON.parse(readFileSync('static/data/kamus.json', 'utf8')) as KamusBerkas;
+const tabel = bangunTabelSitus();
+const situsUntukEntri = (e: KamusEntri) => situsUntukEntriDari(e, tabel);
 const entriDari = (sunda: string) => berkas.entri.filter((e) => e.sunda === sunda);
 
 describe('tingkat menurut tabel situs', () => {

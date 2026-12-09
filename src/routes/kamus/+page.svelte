@@ -13,8 +13,11 @@
 		type KamusArah,
 		type KamusIndeks
 	} from '#lib/kamus.js';
+	import { muatSitus, type TabelSitus } from '#lib/kamus-situs.js';
 
 	const DATA_URL = asset('data/kamus.json');
+	/** Table level of every form in the Undak-usuk tables, written at build time. */
+	const SITUS_URL = resolve('/kamus/situs.json');
 	const PER_HALAMAN = 40;
 	const uid = $props.id();
 
@@ -34,6 +37,7 @@
 	let batas = $state(PER_HALAMAN);
 	let status = $state<'memuat' | 'siap' | 'gagal'>('memuat');
 	let indeks = $state.raw<KamusIndeks>();
+	let situs = $state.raw<TabelSitus>({});
 	/** False in the prerendered HTML and until the page is live. */
 	let hidup = $state(false);
 
@@ -60,8 +64,9 @@
 
 	function muat() {
 		status = 'memuat';
-		muatKamus(DATA_URL).then(
-			(i) => {
+		Promise.all([muatKamus(DATA_URL), muatSitus(SITUS_URL)]).then(
+			([i, s]) => {
+				situs = s;
 				indeks = i;
 				status = 'siap';
 			},
@@ -239,7 +244,7 @@
 		</p>
 		<ul class="space-y-4">
 			{#each hasil.slice(0, batas) as h (h.kelompok.sunda)}
-				<li><HasilKamus hasil={h} onCari={(kata) => setCari(kata, 'su')} /></li>
+				<li><HasilKamus hasil={h} {situs} onCari={(kata) => setCari(kata, 'su')} /></li>
 			{/each}
 		</ul>
 		{#if hasil.length > batas}
