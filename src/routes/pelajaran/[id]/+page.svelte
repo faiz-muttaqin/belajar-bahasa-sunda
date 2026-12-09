@@ -103,8 +103,14 @@
 		<p>Tahap {LEVEL_LABELS[lesson.stage]}, pelajaran ke-{lesson.seq}.</p>
 		{#if pengayaan}
 			<p class="mt-2 text-base">
-				<span class="font-semibold">Pengayaan.</span> Isinya mengikuti kurikulum sekolah untuk penutur
-				asli, jadi tidak menjadi syarat untuk bercakap.
+				<span class="font-semibold">Pengayaan.</span>
+				{#if lesson.stage === 'kuliah'}
+					Isinya istilah dan aturan linguistik Sunda tingkat kuliah, jadi tidak menjadi syarat untuk
+					bercakap.
+				{:else}
+					Isinya mengikuti kurikulum sekolah untuk penutur asli, jadi tidak menjadi syarat untuk
+					bercakap.
+				{/if}
 			</p>
 		{/if}
 	{/snippet}

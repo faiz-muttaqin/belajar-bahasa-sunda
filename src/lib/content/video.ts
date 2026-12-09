@@ -110,11 +110,11 @@ export type VideoTinjau = {
 
 /**
  * Lesson codes: `D01` to `D22` for the basic path, `S01` to `S10` (SD), `M01` to `M06` (SMP) and
- * `A01` to `A08` (SMA) for the enrichment stages.
+ * `A01` to `A08` (SMA) and `K01` to `K07` (university) for the enrichment stages.
  */
 export type KodePelajaran = string;
 
-export const KODE_PELAJARAN = /^(D(0[1-9]|1\d|2[0-2])|S(0[1-9]|10)|M0[1-6]|A0[1-8])$/;
+export const KODE_PELAJARAN = /^(D(0[1-9]|1\d|2[0-2])|S(0[1-9]|10)|M0[1-6]|A0[1-8]|K0[1-7])$/;
 
 export type Video = {
 	/** Order of the research table: `V01` to `V41`. Stable; the lesson map uses it. */

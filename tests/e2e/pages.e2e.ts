@@ -18,6 +18,7 @@ const pages = [
 	'/pelajaran/m01/',
 	'/pelajaran/a02/',
 	'/pelajaran/a08/',
+	'/pelajaran/k02/',
 	'/partikel/',
 	'/tata-basa/',
 	'/undak-usuk/',
