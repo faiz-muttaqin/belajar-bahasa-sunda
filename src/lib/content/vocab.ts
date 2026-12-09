@@ -704,5 +704,298 @@ export const vocab: VocabTheme[] = [
 			{ su: 'Désémber', id: 'Desember', register: 'netral' }
 		],
 		sources: ['wikivoyage-sunda', 'sd-pamekar-2', 'celah-wikikamus-id']
+	},
+	{
+		id: 'kata-ganti',
+		title: 'Kata ganti orang, dari lemes sampai kasar',
+		description:
+			'Orang pertama, kedua dan ketiga, tunggal dan jamak, urut dari paling halus ke paling kasar. Hanya bentuk yang ada di sumber; tidak ada bentuk kasar "mereka" di sumber, jadi tidak diisi. Basa kasar tidak termasuk tatakrama dan dipakai untuk marah, bertengkar atau kepada hewan. Terjemahan contoh adalah dari kami.',
+		items: [
+			{
+				su: 'sim kuring',
+				id: 'saya (orang pertama tunggal)',
+				register: 'lemes',
+				note: 'Paling halus untuk diri sendiri; resmi, kepada yang dihormati. Wikipedia Inggris menyebutnya formal.',
+				example: {
+					su: 'Sim kuring baris nyarengan lumangsungna ieu acara dugi ka réngsé.',
+					id: 'Saya akan menemani jalannya acara ini sampai selesai.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'abdi',
+				id: 'saya (orang pertama tunggal)',
+				register: 'lemes',
+				note: 'Lemes tidak resmi; yang paling umum dipakai kepada orang yang lebih tua atau belum akrab.',
+				example: {
+					su: 'Abdi wangsul ti Buah Batu, Bandung.',
+					id: 'Saya pulang dari Buah Batu, Bandung.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'kuring',
+				id: 'saya, aku',
+				register: 'loma',
+				note: 'Loma biasa. Wikipedia Inggris menyebutnya "formal" di tingkat loma, sedangkan Wikipédia Sunda hanya menulis loma.',
+				example: {
+					su: 'Kuring mah asa kakara manggih euy, domba sukuna lima mah.',
+					id: 'Saya sih rasanya baru menemukan, domba berkaki lima.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'déwék',
+				id: 'saya, aku',
+				register: 'loma',
+				note: 'Loma, sejajar dengan kuring (Wikipédia Sunda).'
+			},
+			{
+				su: 'urang',
+				id: 'saya, aku; kita (inklusif)',
+				register: 'loma',
+				note: 'Loma. Juga berarti "kita" bila lawan bicara ikut termasuk; kata urang lain berarti "orang".'
+			},
+			{
+				su: 'kami / kaula',
+				id: 'saya, aku (meninggikan diri)',
+				register: 'loma',
+				note: 'Loma yang "ngaluhurkeun ajén sorangan" (meninggikan nilai diri sendiri). Wikikamus: dipakai kepada orang yang sudah sangat akrab. Bukan "kami" eksklusif seperti di bahasa Indonesia.',
+				example: {
+					su: 'Kaula rék nitah ka Patih Lirbaya.',
+					id: 'Aku mau menyuruh Patih Lirbaya.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'aing',
+				id: 'aku (kasar)',
+				register: 'kasar',
+				note: 'Kasar; untuk marah, bertengkar, mengecam atau kepada hewan, tidak termasuk tatakrama (Wikipédia Sunda "Tatakrama basa Sunda").',
+				example: {
+					su: 'Teu sudi aing mah panggih jeung jalma kitu.',
+					id: 'Aku tidak sudi bertemu orang seperti itu.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'sim kuring sadayana',
+				id: 'kami (eksklusif)',
+				register: 'lemes',
+				note: 'Lemes resmi, jamak dari sim kuring; lawan bicara tidak ikut.',
+				example: {
+					su: 'Sim kuring sadayana baris dongkap luyu sareng pamundut.',
+					id: 'Kami semua akan datang sesuai permintaan.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'abdi sadayana',
+				id: 'kami (eksklusif)',
+				register: 'lemes',
+				note: 'Lemes tidak resmi, jamak dari abdi.',
+				example: {
+					su: 'Abdi sadayana nyanggakeun kumaha kasapukan balaréa waé.',
+					id: 'Kami semua menyerahkan kepada kesepakatan bersama saja.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'urang samudayana',
+				id: 'kita semua (inklusif)',
+				register: 'lemes',
+				note: 'Hanya di tabel Wikipedia Inggris, tingkat lemes untuk "kita" yang mencakup lawan bicara.'
+			},
+			{
+				su: 'kuring saréréa',
+				id: 'kami semua (eksklusif)',
+				register: 'loma',
+				note: 'Loma, jamak dari kuring.'
+			},
+			{
+				su: 'arurang',
+				id: 'kita (inklusif)',
+				register: 'loma',
+				alt: 'urang',
+				note: 'Wikipedia Inggris: arurang / urang untuk "kita" loma; Wikikamus: arurang = kami, kita.'
+			},
+			{
+				su: 'aing kabéhan',
+				id: 'kami semua (kasar)',
+				register: 'kasar',
+				note: 'Hanya Wikipedia Inggris; bentuk kasar "kami" eksklusif. Tidak ada bentuk kasar "kita" di sumber.'
+			},
+			{
+				su: 'bapa / ibu',
+				id: 'Bapak / Ibu (kamu, untuk yang dihormati)',
+				register: 'lemes',
+				note: 'Orang kedua yang paling halus: kepada yang dihormati dipakai sapaan kekerabatan (bapa, ibu, dan seterusnya), bukan kata ganti.',
+				example: {
+					su: 'Bapa Pupuhu Sakola anu ku sim kuring dipikahormat.',
+					id: 'Bapak Kepala Sekolah yang saya hormati.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'anjeun',
+				id: 'Anda, kamu (sapantaran)',
+				register: 'lemes',
+				note: 'Lemes kepada yang sebaya atau sapantaran; juga dipakai kepada orang yang belum akrab.',
+				example: {
+					su: 'Anjeun téh pinter, ngan hanjakal mun di kelas tara nyarita.',
+					id: 'Kamu pintar, hanya sayang kalau di kelas tidak pernah bicara.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'hidep',
+				id: 'kamu (kepada yang lebih muda)',
+				register: 'lemes',
+				note: 'Wikipedia Inggris dan Wikikamus: lemes atau biasa kepada yang lebih muda atau anak kecil. Wikipédia Sunda (Citakan Tatakrama) menaruhnya di kolom loma bersama manéh; sumber berbeda.'
+			},
+			{
+				su: 'manéh',
+				id: 'kamu, engkau',
+				register: 'loma',
+				note: 'Loma, kepada teman sebaya atau yang lebih muda.',
+				example: {
+					su: 'Manéh mah dibéjaan téh tara ngagugu.',
+					id: 'Kamu itu dikasih tahu tidak pernah menurut.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'silaing',
+				id: 'kamu, engkau',
+				register: 'loma',
+				note: 'Loma, sejajar dengan manéh (Wikipédia Sunda dan Wikipedia Inggris).'
+			},
+			{
+				su: 'sia',
+				id: 'kamu (kasar)',
+				register: 'kasar',
+				note: 'Kasar; sepadan dengan aing.',
+				example: {
+					su: 'Sia ku aing rék diteunggeul.',
+					id: 'Kamu mau kupukul.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'aranjeun',
+				id: 'kalian',
+				register: 'lemes',
+				note: 'Lemes, jamak dari anjeun.',
+				example: {
+					su: 'Aranjeun kudu apal yén organisasi mah kudu digawé babarengan.',
+					id: 'Kalian harus tahu bahwa organisasi itu harus dikerjakan bersama.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'haridep',
+				id: 'kalian (kepada yang lebih muda)',
+				register: 'lemes',
+				note: 'Hanya Wikipedia Inggris dan Wikikamus.'
+			},
+			{
+				su: 'hidep saréréa',
+				id: 'kalian semua (kepada yang lebih muda)',
+				register: 'lemes',
+				note: 'Lemes kepada sahandapeun (yang lebih muda atau lebih rendah).',
+				example: {
+					su: 'Hidep saréréa adi-adi bapa sing junun lamun dialajarna téh.',
+					id: 'Kalian semua, adik-adik Bapak, tekunlah dalam belajar.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'maranéh',
+				id: 'kalian',
+				register: 'loma',
+				note: 'Loma, jamak dari manéh.',
+				example: {
+					su: 'Maranéh kudu bener dina nyanghareupan masalah jeung babaturan téh.',
+					id: 'Kalian harus benar dalam menghadapi masalah dengan teman.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'saria / sararia',
+				id: 'kalian (kasar)',
+				register: 'kasar',
+				note: 'Hanya Wikipedia Inggris (saria, sararia, kolom kasar); Wikikamus mengartikan sararia "kalian (lebih banyak lagi)".'
+			},
+			{
+				su: 'mantenna',
+				id: 'beliau, dia (yang sangat dihormati)',
+				register: 'lemes',
+				note: 'Lemes kepada yang dihormati; lebih tinggi dari anjeunna.',
+				example: {
+					su: 'Mantenna mah parantos jejem ku pangarti jeung pangalaman.',
+					id: 'Beliau sudah matang dengan pengertian dan pengalaman (terjemahan jejem perlu cek).',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'anjeunna',
+				id: 'dia, beliau',
+				register: 'lemes',
+				note: 'Lemes.',
+				example: {
+					su: 'Anjeunna janten conto pamingpin anu wijaksana.',
+					id: 'Dia menjadi contoh pemimpin yang bijaksana.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'manéhna / inyana',
+				id: 'dia',
+				register: 'loma',
+				note: 'Loma.',
+				example: {
+					su: 'Manéhna mah teu apaleun yén harga baju téh dimahalkeun.',
+					id: 'Dia itu tidak tahu bahwa harga baju dimahalkan.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'si éta',
+				id: 'dia (kasar)',
+				register: 'kasar',
+				note: 'Hanya Wikipedia Inggris (kolom kasar untuk orang ketiga).'
+			},
+			{
+				su: 'aranjeunna',
+				id: 'mereka',
+				register: 'lemes',
+				note: 'Lemes, jamak dari anjeunna.',
+				example: {
+					su: 'Aranjeunna mah langkung paos kana pasualan pangajaran di sakola mah.',
+					id: 'Mereka lebih paham soal pengajaran di sekolah (terjemahan paos perlu cek).',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			},
+			{
+				su: 'maranéhna',
+				id: 'mereka',
+				register: 'loma',
+				note: 'Loma, jamak dari manéhna.',
+				example: {
+					su: 'Maranéhna kudu apal kana aturan di pabrik anu teu meunang direumpak.',
+					id: 'Mereka harus tahu aturan di pabrik yang tidak boleh dilanggar.',
+					note: 'Wikipédia Sunda (Citakan Kecap gaganti); terjemahan kami.'
+				}
+			}
+		],
+		sources: [
+			'kuliah-wiki-kecap',
+			'kg-wiki-tatakrama-citakan',
+			'wikipedia-sundanese',
+			'kuliah-wiki-tatakrama',
+			'celah-wikikamus-id',
+			'celah-hibersunda',
+			'alam-wikt-kaikki'
+		]
 	}
 ];
