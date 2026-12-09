@@ -7,7 +7,8 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 - SvelteKit 3 + Svelte 5 runes + TypeScript strict + `adapter-static` + Bun + Vite 8 + Tailwind v4 + selected shadcn-svelte components.
 - Root `+layout.ts`: `prerender = true`, `trailingSlash = 'always'`. Every page must prerender to readable static HTML.
 - No `svelte.config.js`; use `#lib` imports with explicit `.js` extensions; `$app/state`, not `$app/stores`.
-- No server, database or auth. Settings in `localStorage` only.
+- No runtime server, database or auth. `+page.server.ts` and `+server.ts` run only at build time (every route is prerendered). Settings in `localStorage` only.
+- Pages get their content from `load` in `+page.server.ts` (helpers in `src/lib/server/`). Do not import `#lib/content/index.js` or whole content files into components or `+page.svelte`: that ships all content to the browser. Client-side data needs (search, review) use prerendered JSON endpoints. Check page JavaScript with `bun run build && node scripts/ukur-js.mjs`.
 - UI shell (layout, theme, ui components) is copied from the Arabic project. Keep it in sync by hand when useful; do not import across repos.
 
 ## Deployment
