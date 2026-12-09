@@ -35,13 +35,71 @@ test('no asterisk marker reaches the visible HTML of any page', () => {
 	expect(leaks.slice(0, 5)).toEqual([]);
 });
 
-for (const path of ['/kosakata/semua.json', '/kamus/situs.json', '/pelajaran/ulasan/butir.json']) {
-	test(`${path} has no asterisk`, async ({ request }) => {
-		const response = await request.get(path);
-		expect(response.ok()).toBe(true);
-		expect(await response.text()).not.toContain('*');
-	});
-}
+// /kamus/situs.json is matched and shown as plain text, so it must be free of markers. The other
+// two files carry markers on purpose: their notes are rendered through Catatan (see below).
+test('/kamus/situs.json has no asterisk', async ({ request }) => {
+	const response = await request.get('/kamus/situs.json');
+	expect(response.ok()).toBe(true);
+	expect(await response.text()).not.toContain('*');
+});
+
+test('vocabulary search results show notes with Sundanese words marked and no asterisk', async ({
+	page,
+	request
+}) => {
+	const items = (await (await request.get('/kosakata/semua.json')).json()) as {
+		su: string;
+		note?: string;
+	}[];
+	const item = items.find((i) => i.note?.includes('*') && i.su.length > 2);
+	expect(item, 'a vocabulary note with a marker').toBeTruthy();
+	await page.goto('/kosakata/');
+	await page.getByLabel('Cari di semua tema').fill(item?.su ?? '');
+	const baris = page.locator('table tbody tr').filter({ hasText: item?.su });
+	await expect(baris.first()).toBeVisible();
+	const catatan = baris.locator('p', { hasText: 'Catatan:' }).first();
+	await expect(catatan).toBeVisible();
+	expect(await catatan.textContent()).not.toContain('*');
+	await expect(catatan.locator('[lang="su"]').first()).toBeVisible();
+});
+
+test('review cards show notes with Sundanese words marked and no asterisk', async ({
+	page,
+	request
+}) => {
+	const butir = (await (await request.get('/pelajaran/ulasan/butir.json')).json()) as Record<
+		string,
+		{ item: { note?: string } }
+	>;
+	const kunci = Object.keys(butir).find((k) => butir[k]?.item.note?.includes('*'));
+	expect(kunci, 'a review item with a marked note').toBeTruthy();
+	await page.addInitScript(
+		([k, key]) =>
+			localStorage.setItem(
+				k as string,
+				JSON.stringify({
+					v: 1,
+					selesai: {},
+					butir: { [key as string]: { kotak: 1, jatuhTempo: '2020-01-01', dilihat: 0 } },
+					latihan: {}
+				})
+			),
+		['sunda:progres:v1', kunci]
+	);
+	await page.goto('/pelajaran/ulasan/');
+	await page.getByRole('button', { name: 'Tampilkan arti' }).click();
+	const catatan = page.locator('p', { hasText: 'Catatan:' }).first();
+	await expect(catatan).toBeVisible();
+	expect(await catatan.textContent()).not.toContain('*');
+	await expect(catatan.locator('[lang="su"]').first()).toBeVisible();
+});
+
+test('particle search matches text without the markers', async ({ page }) => {
+	await page.goto('/partikel/');
+	// "Bentuk lemesnya *panginten*." is marked in the data; searching a word next to the marker.
+	await page.getByLabel('Saring partikel').fill('bentuk lemesnya panginten');
+	await expect(page.locator('article')).toHaveCount(1);
+});
 
 test('Sundanese words inside explanations are marked up with lang="su"', async ({ page }) => {
 	await page.goto('/tata-basa/');
