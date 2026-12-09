@@ -30,9 +30,12 @@ Catatan lengkap dengan bukti, `bun run lint` lulus, PR dibuka ke `main`.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+Seluruh temuan dan usulan tugasnya ada di [kritik-kelengkapan.md](../../research/kritik-kelengkapan.md). Yang di luar lingkup tugas ini (mengubah materi, kode, `rencana.md`) tidak dikerjakan; daftar dokumen basi ada di bagian 4 catatan itu.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
 - 2026-12-09: dirinci sesi utama sebelum dijalankan.
+- 2026-12-09: sesi `jalur-desain` memulai dari `origin/main` (commit `2ca0c0c`), cabang `fix/kritikus`. Membaca 136 halaman hasil `bun run build`, data pelajaran dan rancangan; menulis `scripts/cek-tautan.mjs` (0 rujukan rusak di 9.479 rujukan internal); pemeriksaan keterbacaan dasar (135 rute, terang dan gelap), penanda "pengetahuan umum" per berkas, konsistensi tingkat bahasa, tautan Kamus dari 282 butir hafalan, tinggi halaman pada 375 px.
+- 2026-12-09: `docs/research/kritik-kelengkapan.md` selesai: tiga temuan P1, delapan P2, sepuluh P3, tabel dokumen basi, rancangan lawan hasil bangun dan lima tugas teratas. Tidak ada unduhan.
+- 2026-12-09: tersisa: ditinjau sesi utama; sesi utama memperbarui `rencana.md` dan membuat tugas dari bagian 7 catatan.
