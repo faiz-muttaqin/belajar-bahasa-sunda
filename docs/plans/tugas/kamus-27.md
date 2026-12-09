@@ -20,8 +20,9 @@ Ke-27 entri diputuskan dengan alasan bersumber, pemeriksaan README lulus, `bun r
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `latihan.ts` menulis `heueuh` sebagai "loma yang sangat akrab" (baris 580, 1309, 1642, 1694, 2460); setelah `heueuh` pindah ke kasar, kata-katanya perlu diselaraskan. `vocab.ts` baris 51 (`alt: 'enya, heueuh (loma)'`) dan `gaul.ts` baris 118 juga.
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09: 27 entri diputuskan (3 diperbaiki: heueuh, kaduga, paéh; 22 dicatat di note). Catatan: docs/research/undak-usuk/kamus-27-label.md.

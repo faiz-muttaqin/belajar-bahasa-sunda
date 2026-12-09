@@ -346,7 +346,9 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'miceun, kabeuratan',
 		lemesBatur: 'kabeuratan',
 		kasar: 'modol',
-		note: 'Wikipédia Sunda punya dua baris, jadi kabeuratan aman untuk keduanya. Sumber berbeda soal modol: Mamikos menaruhnya di daftar kasar, Wikikamus menaruhnya di kolom loma (dengan bubuang sebagai sedeng). Hindari modol di depan orang tua.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Halaman Wikikamus ngising menaruh modol sebagai cohag (ch), sedangkan halaman modol sendiri berlabel loma dan memakai modol sebagai l. Dua halaman Wikikamus saling bertentangan, dan Mamikos menaruh modol di daftar kasar, jadi kolom kasar dipertahankan. ' +
+			'Wikipédia Sunda punya dua baris, jadi kabeuratan aman untuk keduanya. Sumber berbeda soal modol: Mamikos menaruhnya di daftar kasar, Wikikamus menaruhnya di kolom loma (dengan bubuang sebagai sedeng). Hindari modol di depan orang tua.',
 		sources: [SW, WK, CG, AR, RS, 'uu-vs-mamikos-170']
 	},
 	{
@@ -1181,7 +1183,9 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngajuru',
 		lemesSorangan: 'ngalahirkeun',
 		lemesBatur: 'babar, ngowo',
-		note: 'ngowo dari Coolsma (lemes untuk ngajuru). Wikikamus justru menandai ngajuru sebagai lemes. Saat mengabarkan istri sendiri melahirkan kepada mertua, pakai kolom diri sendiri: Ardiansah 2016 mencatat lemes keur sorangan juga dipakai untuk orang di pihak kita saat bicara ke yang lebih tinggi.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: ngowo l. van ngajuru, jadi ngajuru adalah bentuk biasa; label lemes di Wikikamus untuk ngajuru bertentangan dengan Coolsma dan Wikipédia Sunda. ' +
+			'ngowo dari Coolsma (lemes untuk ngajuru). Wikikamus justru menandai ngajuru sebagai lemes. Saat mengabarkan istri sendiri melahirkan kepada mertua, pakai kolom diri sendiri: Ardiansah 2016 mencatat lemes keur sorangan juga dipakai untuk orang di pihak kita saat bicara ke yang lebih tinggi.',
 		sources: [SW, CG, CD, WK, AR, RS, 'uu-vs-ardiansah-2016']
 	},
 	{
@@ -1767,7 +1771,9 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nitah',
 		lemesSorangan: 'ngajurung, ngajurungan',
 		lemesBatur: 'miwarang, miwarangan',
-		note: 'Kats dan Arifin: ngajurung untuk diri sendiri, miwarang untuk orang lain. Wikipédia Sunda bergeser satu kolom (nitah, ngajurung). Diambil bentuk mayoritas. Wikikamus menandai nimbalan sebagai lemes pisan.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: ngajurung s. (sedeng, diri sendiri), nitah k., miwarang l. Ini mendukung tabel; hibersunda menaruh ngajurung di kolom loma pada baris titah, nitah, ngajurung. ' +
+			'Kats dan Arifin: ngajurung untuk diri sendiri, miwarang untuk orang lain. Wikipédia Sunda bergeser satu kolom (nitah, ngajurung). Diambil bentuk mayoritas. Wikikamus menandai nimbalan sebagai lemes pisan.',
 		sources: [SW, WK, KT, AR, RS]
 	},
 	{
@@ -1785,7 +1791,9 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'tulung, nulungan',
 		lemesSorangan: 'pitulung',
 		lemesBatur: 'pitandang',
-		note: 'Hanya Arifin dan Rupa Sundapura; pitulung dan pitandang adalah kata benda (pertolongan).',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: tulung k., pitulung dan pitandang l. (keduanya lemes). hibersunda menaruh pitulung di kolom loma pada baris tulung, pitulung; Arifin menaruhnya di kolom diri sendiri. Tabel mengikuti Arifin. ' +
+			'Hanya Arifin dan Rupa Sundapura; pitulung dan pitandang adalah kata benda (pertolongan).',
 		sources: [AR, RS]
 	},
 	{
@@ -1794,7 +1802,9 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nurut, ngagugu',
 		lemesSorangan: 'nurut',
 		lemesBatur: 'tumut',
-		note: 'Wikikamus menandai ngagugu dan tumut sebagai lemes, berbeda dengan Wikipédia Sunda yang menaruh ngagugu di kolom loma. Coolsma memberi anut sebagai lemes untuk turut.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: gugu (ngagugu) tanpa tanda tingkat. Wikikamus melabelinya lemes pada glos hormat. Tabel tetap loma. ' +
+			'Wikikamus menandai ngagugu dan tumut sebagai lemes, berbeda dengan Wikipédia Sunda yang menaruh ngagugu di kolom loma. Coolsma memberi anut sebagai lemes untuk turut.',
 		sources: [SW, WK, CG, AR, RS]
 	},
 	{
