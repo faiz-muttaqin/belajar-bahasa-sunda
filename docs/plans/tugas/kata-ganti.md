@@ -20,8 +20,10 @@ Tema terverifikasi, pemeriksaan README lulus, `bun run audit:undak-usuk` tanpa t
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Koreksi untuk PR #13: `itu` ada di Wikipédia Sunda "Kecap (basa Sunda)" (kecap panuduh wacana: ieu, éta, itu, kitu, kieu). Tema `penunjuk` di `vocab.ts` belum memuatnya; bisa ditambah di tugas berikutnya.
+- Refleksif (sorangan, nyalira) dan milik (pun, tuang) belum dimuat.
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09: selesai. Tema `kata-ganti` (30 bentuk) di `vocab.ts`, sumber baru `kg-wiki-tatakrama-citakan`, catatan riset `docs/research/kata-ganti.md`. Berkas pelajaran tidak disentuh.

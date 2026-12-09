@@ -182,5 +182,12 @@ export const sources: Source[] = [
 		url: 'https://github.com/hiberin/hibersunda',
 		author: 'Rumah Inovasi Hiberin Digital (MIT)',
 		note: 'Pasangan loma dan lemes: lamun dan upami, sabab dan margi, sanggeus dan saparantos, jeung dan sareng; dibaca lewat static/data/kamus.json.'
+	},
+	{
+		id: 'kg-wiki-tatakrama-citakan',
+		title: 'Citakan Tatakrama gaganti ngaran (Wikipédia Sunda)',
+		url: 'https://su.wikipedia.org/wiki/Citakan:Tatakrama_gaganti_ngaran',
+		author: 'Wikipédia Sunda',
+		note: 'Tabel kata ganti orang menurut loma, hormat ke sorangan dan hormat ke batur, ditambah tabel Citakan Kecap gaganti (jalma kahiji, kadua, katilu, tunggal dan loba, dengan contoh kalimat).'
 	}
 ];
