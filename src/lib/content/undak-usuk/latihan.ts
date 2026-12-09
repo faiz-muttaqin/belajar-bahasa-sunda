@@ -153,67 +153,67 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Mamah',
 				su: 'Jang, geus hudang? Geura mandi, tuluy dahar.',
 				id: 'Nak, sudah bangun? Cepat mandi, lalu makan.',
-				note: 'Orang tua kepada anak memakai loma (geura, dahar). Ini wajar, bukan kasar. Jang (dari Ujang) = sapaan untuk anak laki-laki.'
+				note: 'Orang tua kepada anak memakai loma (*geura*, *dahar*). Ini wajar, bukan kasar. *Jang* (dari *Ujang*) = sapaan untuk anak laki-laki.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Muhun, Mah, abdi tos hudang ti subuh. Mamah parantos tuang?',
 				id: 'Iya, Mah, saya sudah bangun dari subuh. Mamah sudah makan?',
-				note: 'hudang untuk diri sendiri; gugah hanya untuk orang yang dihormati. tuang karena yang makan Mamah.'
+				note: '*hudang* untuk diri sendiri; *gugah* hanya untuk orang yang dihormati. *tuang* karena yang makan Mamah.'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Can, engké baé bareng jeung Bapa. Hidep heula wé.',
 				id: 'Belum, nanti saja bareng Bapak. Kamu duluan saja.',
-				note: 'hidep = kamu, dipakai orang tua kepada anak (dan guru kepada murid). Anak tidak memakai hidep kepada orang tua.'
+				note: '*hidep* = kamu, dipakai orang tua kepada anak (dan guru kepada murid). Anak tidak memakai *hidep* kepada orang tua.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Abdi ogé badé neda engké waé, Mah, sareng Bapa.',
 				id: 'Saya juga mau makan nanti saja, Mah, bersama Bapak.',
-				note: 'neda = makan untuk diri sendiri. Memakai tuang di sini adalah kesalahan klasik: kata hormat untuk orang lain dipakai untuk diri sendiri.'
+				note: '*neda* = makan untuk diri sendiri. Memakai *tuang* di sini adalah kesalahan klasik: kata hormat untuk orang lain dipakai untuk diri sendiri.'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Nya atuh. Poé ieu rék ka mana? Balik jam sabaraha?',
 				id: 'Ya sudah. Hari ini mau ke mana? Pulang jam berapa?',
-				note: 'rék dan balik: loma dari Mamah.'
+				note: '*rék* dan *balik*: loma dari Mamah.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Badé ka kampus, Mah. Insya Allah wangsul sonten.',
 				id: 'Mau ke kampus, Mah. Insya Allah pulang sore.',
-				note: 'wangsul = pulang untuk diri sendiri; mulih untuk orang lain. sonten = sore (lemes).'
+				note: '*wangsul* = pulang untuk diri sendiri; *mulih* untuk orang lain. *sonten* = sore (lemes).'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Kadé, ulah poho mawa payung, bisi hujan.',
 				id: 'Hati-hati, jangan lupa bawa payung, kalau-kalau hujan.',
-				note: 'kadé, poho, mawa, bisi: semuanya loma.'
+				note: '*kadé*, *poho*, *mawa*, *bisi*: semuanya loma.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Muhun, Mah, teu hilap. Payungna tos dibantun.',
 				id: 'Iya, Mah, tidak lupa. Payungnya sudah dibawa.',
-				note: 'hilap (lupa, untuk diri sendiri), bukan lali. dibantun (dibawa oleh saya), bukan dicandak, karena yang membawa diri sendiri.'
+				note: '*hilap* (lupa, untuk diri sendiri), bukan *lali*. *dibantun* (dibawa oleh saya), bukan *dicandak*, karena yang membawa diri sendiri.'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Alus. Ari duit jajan masih aya?',
 				id: 'Bagus. Kalau uang jajan masih ada?',
-				note: 'ari = kalau, membuka topik baru.'
+				note: '*ari* = kalau, membuka topik baru.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Artos mah aya kénéh, Mah. Mangga, abdi mios heula.',
 				id: 'Kalau uang sih masih ada, Mah. Mari, saya berangkat dulu.',
-				note: 'artos = uang (lemes). mios = berangkat untuk diri sendiri; angkat hanya untuk orang lain.'
+				note: '*artos* = uang (lemes). *mios* = berangkat untuk diri sendiri; *angkat* hanya untuk orang lain.'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Heug. Sing salamet di jalan, Jang.',
 				id: 'Ya. Semoga selamat di jalan, Nak.',
-				note: 'salamet adalah loma; bentuk hormatnya wilujeng.'
+				note: '*salamet* adalah loma; bentuk hormatnya *wilujeng*.'
 			}
 		],
 		sources: [
@@ -236,25 +236,25 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Bapa',
 				su: 'Néng, cing pangnyokotkeun kacamata Bapa dina méja.',
 				id: 'Neng, tolong ambilkan kacamata Bapak di meja.',
-				note: 'Bapa menyebut dirinya "Bapa" (kecap sesebutan). Pola "Cing pangnyokotkeun sapatu Bapa!" ada di artikel Kecap sulur.'
+				note: '*Bapa* menyebut dirinya "*Bapa*" (*kecap sesebutan*). Pola "*Cing pangnyokotkeun sapatu Bapa*!" ada di artikel Kecap sulur.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Mangga, Pa, ieu kacamatana. Bapa badé maos koran?',
 				id: 'Silakan, Pak, ini kacamatanya. Bapak mau baca koran?',
-				note: 'maos untuk Bapa. Menurut tabel Wikipédia, untuk diri sendiri cukup maca.'
+				note: '*maos* untuk Bapa. Menurut tabel Wikipédia, untuk diri sendiri cukup *maca*.'
 			},
 			{
 				speaker: 'Bapa',
 				su: 'Enya, rék maca béja heula. Ari hidep, tugas geus anggeus?',
 				id: 'Iya, mau baca berita dulu. Kalau kamu, tugas sudah selesai?',
-				note: 'Bapa memakai maca untuk dirinya (loma).'
+				note: 'Bapa memakai *maca* untuk dirinya (loma).'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Teu acan, Pa. Kantun hiji deui.',
 				id: 'Belum, Pak. Tinggal satu lagi.',
-				note: 'teu acan (belum) dan kantun (tinggal) adalah bentuk lemes.'
+				note: '*teu acan* (belum) dan *kantun* (tinggal) adalah bentuk lemes.'
 			},
 			{
 				speaker: 'Bapa',
@@ -265,19 +265,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Muhun, Pa. Saparantos tugas réngsé, abdi langsung mondok.',
 				id: 'Iya, Pak. Setelah tugas selesai, saya langsung tidur.',
-				note: 'mondok = tidur untuk diri sendiri (tabel Wikipédia, Suherman). detikJabar mencatat mondok juga berarti menginap.'
+				note: '*mondok* = tidur untuk diri sendiri (tabel Wikipédia, Suherman). detikJabar mencatat *mondok* juga berarti menginap.'
 			},
 			{
 				speaker: 'Bapa',
 				su: 'Bapa mah rék saré ayeuna, capé.',
 				id: 'Bapak sih mau tidur sekarang, capek.',
-				note: 'Orang tua boleh memakai saré dan capé untuk dirinya. Anak tidak memakai saré untuk Bapa.'
+				note: 'Orang tua boleh memakai *saré* dan *capé* untuk dirinya. Anak tidak memakai *saré* untuk Bapa.'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Mangga, Pa, kulem heula. Tangtos palay pisan.',
 				id: 'Silakan, Pak, tidur dulu. Pasti capek sekali.',
-				note: 'kulem = tidur untuk orang yang dihormati. palay di sini berarti capai (bentuk hormat dari capé menurut tabel Wikipédia); palay juga berarti ingin. Konteks yang menentukan.'
+				note: '*kulem* = tidur untuk orang yang dihormati. *palay* di sini berarti capai (bentuk hormat dari *capé* menurut tabel Wikipédia); *palay* juga berarti ingin. Konteks yang menentukan.'
 			},
 			{
 				speaker: 'Bapa',
@@ -288,7 +288,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Mamah mah parantos kulem ti tadi, Pa.',
 				id: 'Mamah sih sudah tidur dari tadi, Pak.',
-				note: 'Mamah juga dihormati, jadi kulem, bukan saré atau mondok.'
+				note: 'Mamah juga dihormati, jadi *kulem*, bukan *saré* atau *mondok*.'
 			},
 			{
 				speaker: 'Bapa',
@@ -314,31 +314,31 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Minantu',
 				su: 'Assalamualaikum. Punten, Mah, abdi sareng Kang Asép dongkap.',
 				id: 'Assalamualaikum. Permisi, Mah, saya dan Kang Asep datang.',
-				note: 'dongkap = datang untuk diri sendiri. Menantu memanggil mertua sama seperti suaminya memanggil ibunya (di sini Mamah); ini kebiasaan umum yang berbeda antarkeluarga, perlu cek.'
+				note: '*dongkap* = datang untuk diri sendiri. Menantu memanggil mertua sama seperti suaminya memanggil ibunya (di sini *Mamah*); ini kebiasaan umum yang berbeda antarkeluarga, perlu cek.'
 			},
 			{
 				speaker: 'Mitoha',
 				su: 'Waalaikumsalam. Geuning Nyai. Hayu, asup.',
 				id: 'Waalaikumsalam. Ternyata Nyai. Ayo, masuk.',
-				note: 'Nyai dulu lazim sebagai panggilan sayang mertua kepada menantu (Mojok, dari kesaksian keluarga penulis); sekarang jarang.'
+				note: '*Nyai* dulu lazim sebagai panggilan sayang mertua kepada menantu (Mojok, dari kesaksian keluarga penulis); sekarang jarang.'
 			},
 			{
 				speaker: 'Minantu',
 				su: 'Mamah damang? Hapunten, abdi nembé tiasa ngalongok deui.',
 				id: 'Mamah sehat? Maaf, saya baru bisa menjenguk lagi.',
-				note: 'damang untuk Mamah. nembé = baru; ngalongok = menjenguk, berkunjung.'
+				note: '*damang* untuk Mamah. *nembé* = baru; *ngalongok* = menjenguk, berkunjung.'
 			},
 			{
 				speaker: 'Mitoha',
 				su: 'Alhamdulillah, cageur. Ngan sok rieut saeutik ari peuting.',
 				id: 'Alhamdulillah, sehat. Hanya suka pusing sedikit kalau malam.',
-				note: 'Mertua memakai kata loma (cageur, rieut) untuk dirinya sendiri.'
+				note: 'Mertua memakai kata loma (*cageur*, *rieut*) untuk dirinya sendiri.'
 			},
 			{
 				speaker: 'Minantu',
 				su: 'Duh, Mamah sok puyeng? Parantos ka dokter?',
 				id: 'Aduh, Mamah suka pusing? Sudah ke dokter?',
-				note: 'Untuk Mamah, rieut menjadi puyeng (hormat keur batur, tabel Wikipédia).'
+				note: 'Untuk Mamah, *rieut* menjadi *puyeng* (hormat *keur batur*, tabel Wikipédia).'
 			},
 			{
 				speaker: 'Mitoha',
@@ -349,7 +349,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Minantu',
 				su: 'Ieu abdi ngabantun bolu kanggo Mamah. Mangga dituang.',
 				id: 'Ini saya bawakan bolu untuk Mamah. Silakan dimakan.',
-				note: 'ngabantun karena yang membawa diri sendiri; "abdi teu nyandak" termasuk kesalahan yang paling sering dalam survei Suherman (2022). dituang = dimakan (oleh Mamah).'
+				note: '*ngabantun* karena yang membawa diri sendiri; "*abdi teu nyandak*" termasuk kesalahan yang paling sering dalam survei Suherman (2022). *dituang* = dimakan (oleh Mamah).'
 			},
 			{
 				speaker: 'Mitoha',
@@ -360,13 +360,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Minantu',
 				su: 'Teu sawios, Mah, saayana.',
 				id: 'Tidak apa-apa, Mah, seadanya.',
-				note: 'sawios = tidak apa-apa (lemes). saayana = seadanya (detikJabar: "punten saayana we").'
+				note: '*sawios* = tidak apa-apa (lemes). *saayana* = seadanya (detikJabar: "*punten saayana we*").'
 			},
 			{
 				speaker: 'Mitoha',
 				su: 'Ari Asép ka mana? Geus dahar can manéhna?',
 				id: 'Asep ke mana? Dia sudah makan belum?',
-				note: 'Ibu membicarakan anaknya sendiri dengan loma (manéhna, dahar).'
+				note: 'Ibu membicarakan anaknya sendiri dengan loma (*manéhna*, *dahar*).'
 			},
 			{
 				speaker: 'Minantu',
@@ -378,7 +378,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Mitoha',
 				su: 'Nya atuh, urang antosan.',
 				id: 'Ya sudah, kita tunggu.',
-				note: 'Mertua mencampur loma dengan kata lemes (antosan). Orang tua memang boleh memakai tingkat menengah atau rendah kepada yang lebih muda (Az Zahra dkk. 2025).'
+				note: 'Mertua mencampur loma dengan kata lemes (*antosan*). Orang tua memang boleh memakai tingkat menengah atau rendah kepada yang lebih muda (Az Zahra dkk. 2025).'
 			}
 		],
 		sources: [
@@ -400,43 +400,43 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Incu',
 				su: 'Assalamualaikum, Ni! Abdi dongkap.',
 				id: 'Assalamualaikum, Nek! Saya datang.',
-				note: 'Ni = Nini (nenek). dongkap = datang untuk diri sendiri.'
+				note: '*Ni* = *Nini* (nenek). *dongkap* = datang untuk diri sendiri.'
 			},
 			{
 				speaker: 'Nini',
 				su: 'Waalaikumsalam. Geuning incu Nini. Geus dahar can, Jang?',
 				id: 'Waalaikumsalam. Ternyata cucu Nenek. Sudah makan belum, Nak?',
-				note: 'Nini menyebut dirinya "Nini" (kecap sesebutan), seperti "Rumasa Aki mah geus kolot" di artikel Kecap sulur.'
+				note: '*Nini* menyebut dirinya "*Nini*" (*kecap sesebutan*), seperti "*Rumasa Aki mah geus kolot*" di artikel Kecap sulur.'
 			},
 			{
 				speaker: 'Incu',
 				su: 'Tos, Ni, tadi neda di jalan. Nini parantos tuang?',
 				id: 'Sudah, Nek, tadi makan di jalan. Nenek sudah makan?',
-				note: 'neda untuk diri sendiri dan tuang untuk Nini, dalam satu giliran bicara.'
+				note: '*neda* untuk diri sendiri dan *tuang* untuk *Nini*, dalam satu giliran bicara.'
 			},
 			{
 				speaker: 'Nini',
 				su: 'Nini mah geus. Kadieu, diuk gigireun Nini.',
 				id: 'Nenek sih sudah. Sini, duduk di samping Nenek.',
-				note: 'diuk dan gigireun adalah loma, dari Nini kepada cucu.'
+				note: '*diuk* dan *gigireun* adalah loma, dari Nini kepada cucu.'
 			},
 			{
 				speaker: 'Incu',
 				su: 'Muhun, Ni. Aki ka mana? Teu katingal.',
 				id: 'Iya, Nek. Kakek ke mana? Tidak kelihatan.',
-				note: 'katingal = kelihatan (lemes); buku Pamekar IV: "Bapa sok katingal maos buku".'
+				note: '*katingal* = kelihatan (lemes); buku Pamekar IV: "*Bapa sok katingal maos buku*".'
 			},
 			{
 				speaker: 'Nini',
 				su: 'Aki keur ka sawah. Sakeudeung deui ogé balik.',
 				id: 'Kakek sedang ke sawah. Sebentar lagi juga pulang.',
-				note: 'Nini membicarakan suaminya kepada cucu dengan loma (keur, balik).'
+				note: 'Nini membicarakan suaminya kepada cucu dengan loma (*keur*, *balik*).'
 			},
 			{
 				speaker: 'Incu',
 				su: 'Upami Aki tos mulih, abdi hoyong ngiring ka kebon, Ni.',
 				id: 'Kalau Kakek sudah pulang, saya ingin ikut ke kebun, Nek.',
-				note: 'mulih untuk Aki (bukan wangsul); hoyong untuk diri sendiri (bukan palay); ngiring = ikut.'
+				note: '*mulih* untuk *Aki* (bukan *wangsul*); *hoyong* untuk diri sendiri (bukan *palay*); *ngiring* = ikut.'
 			},
 			{
 				speaker: 'Nini',
@@ -447,13 +447,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Incu',
 				su: 'Muhun, Ni. Abdi moal ulin ka walungan.',
 				id: 'Iya, Nek. Saya tidak akan main ke sungai.',
-				note: 'Untuk diri sendiri ulin; ameng untuk orang lain (tabel Wikipédia Sunda). Dalam dialog Sonora anak juga memakai ameng ("Da tara ameng heula"), jadi keduanya terdengar.'
+				note: 'Untuk diri sendiri *ulin*; *ameng* untuk orang lain (tabel Wikipédia Sunda). Dalam dialog Sonora anak juga memakai *ameng* ("*Da tara ameng heula*"), jadi keduanya terdengar.'
 			},
 			{
 				speaker: 'Nini',
 				su: 'Bageur incu Nini.',
 				id: 'Anak baik, cucu Nenek.',
-				note: 'bageur = baik hati, penurut; juga dipakai orang tua sebagai sapaan sayang (tirto).'
+				note: '*bageur* = baik hati, penurut; juga dipakai orang tua sebagai sapaan sayang (tirto).'
 			}
 		],
 		sources: [
@@ -475,7 +475,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Adi',
 				su: 'Kang, urang nginjeum motor, nya. Rék ka pasar.',
 				id: 'Kang, aku pinjam motor, ya. Mau ke pasar.',
-				note: 'urang = saya (loma). Kepada kakak cukup loma, tetapi sapaannya Kang, bukan manéh.'
+				note: '*urang* = saya (loma). Kepada kakak cukup loma, tetapi sapaannya *Kang*, bukan *manéh*.'
 			},
 			{
 				speaker: 'Akang',
@@ -486,19 +486,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Adi',
 				su: 'Dititah Mamah meuli endog jeung minyak.',
 				id: 'Disuruh Mamah beli telur dan minyak.',
-				note: 'Tabel Wikipédia: titah (loma), nitah (keur sorangan), ngajurung (keur batur). Di obrolan loma antarsaudara dipakai dititah; bentuk yang lebih hormat untuk Mamah belum dicek.'
+				note: 'Tabel Wikipédia: *titah* (loma), *nitah* (keur sorangan), *ngajurung* (keur batur). Di obrolan loma antarsaudara dipakai *dititah*; bentuk yang lebih hormat untuk Mamah belum dicek.'
 			},
 			{
 				speaker: 'Akang',
 				su: 'Ari Mamah geus tuang can?',
 				id: 'Mamah sudah makan belum?',
-				note: 'Kalimatnya loma (geus, can), tetapi untuk Mamah tetap tuang. Pilihan kata ditentukan juga oleh orang yang dibicarakan (Wikipédia, Tatakrama basa Sunda).'
+				note: 'Kalimatnya loma (*geus*, *can*), tetapi untuk Mamah tetap *tuang*. Pilihan kata ditentukan juga oleh orang yang dibicarakan (Wikipédia, Tatakrama basa Sunda).'
 			},
 			{
 				speaker: 'Adi',
 				su: 'Can, Kang. Saurna mah engké baé, rék nungguan Bapa.',
 				id: 'Belum, Kang. Katanya sih nanti saja, mau menunggu Bapak.',
-				note: 'Tabel Wikipédia: cenah (loma dan keur sorangan), saurna (keur batur). Karena yang berkata Mamah, dipakai saurna.'
+				note: 'Tabel Wikipédia: *cenah* (loma dan keur sorangan), *saurna* (keur batur). Karena yang berkata Mamah, dipakai *saurna*.'
 			},
 			{
 				speaker: 'Akang',
@@ -509,13 +509,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Téteh',
 				su: 'Dé, sakalian meuli gula, nya. Ieu duitna.',
 				id: 'Dik, sekalian beli gula, ya. Ini uangnya.',
-				note: 'Dé (dari adé) = panggilan untuk adik atau anak kecil (detikJabar: "Sok ade ayeunamah geura bobo").'
+				note: '*Dé* (dari *adé*) = panggilan untuk adik atau anak kecil (detikJabar: "*Sok ade ayeunamah geura bobo*").'
 			},
 			{
 				speaker: 'Adi',
 				su: 'Siap, Téh. Aya deui?',
 				id: 'Siap, Kak. Ada lagi?',
-				note: 'Téh = Téteh, kakak perempuan, bukan teh minuman.'
+				note: '*Téh* = *Téteh*, kakak perempuan, bukan teh minuman.'
 			},
 			{
 				speaker: 'Téteh',
@@ -526,7 +526,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Adi',
 				su: 'Nuhun, Téh! Kang, urang indit heula.',
 				id: 'Makasih, Kak! Kang, aku berangkat dulu.',
-				note: 'indit (loma) cocok antarsaudara; kepada Mamah akan menjadi mios.'
+				note: '*indit* (loma) cocok antarsaudara; kepada Mamah akan menjadi *mios*.'
 			}
 		],
 		sources: [
@@ -548,13 +548,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Pamajikan',
 				su: 'Kang, isukan jadi ka bumi Mamah?',
 				id: 'Kang, besok jadi ke rumah Mamah?',
-				note: 'bumi (bukan imah) karena itu rumah orang tua yang dihormati, walau obrolannya loma. Akang dipakai istri kepada suami (Mojok).'
+				note: '*bumi* (bukan *imah*) karena itu rumah orang tua yang dihormati, walau obrolannya loma. *Akang* dipakai istri kepada suami (Mojok).'
 			},
 			{
 				speaker: 'Salaki',
 				su: 'Jadi, Néng. Tadi Bapa nelepon, saurna Mamah keur teu damang.',
 				id: 'Jadi, Neng. Tadi Bapak menelepon, katanya Mamah sedang sakit.',
-				note: 'Kalimat loma (keur), tetapi untuk ibu dipakai teu damang dan saurna.'
+				note: 'Kalimat loma (*keur*), tetapi untuk ibu dipakai *teu damang* dan *saurna*.'
 			},
 			{
 				speaker: 'Pamajikan',
@@ -565,25 +565,25 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Salaki',
 				su: 'Saur Bapa mah ngan nyenyepan. Landongna geus aya.',
 				id: 'Kata Bapak sih cuma demam. Obatnya sudah ada.',
-				note: 'nyenyepan = demam (hormat keur batur dari muriang); landong = obat (hormat keur batur dari obat/ubar). Keduanya dari tabel Wikipédia.'
+				note: '*nyenyepan* = demam (hormat keur batur dari *muriang*); *landong* = obat (hormat keur batur dari obat/*ubar*). Keduanya dari tabel Wikipédia.'
 			},
 			{
 				speaker: 'Pamajikan',
 				su: 'Atuh urang mawa naon? Jeruk meureun, nya?',
 				id: 'Kalau begitu kita bawa apa? Jeruk mungkin, ya?',
-				note: 'mawa dan meureun: loma, wajar antara suami dan istri.'
+				note: '*mawa* dan *meureun*: loma, wajar antara suami dan istri.'
 			},
 			{
 				speaker: 'Salaki',
 				su: 'Heueuh, jeruk wé. Mamah resep jeruk.',
 				id: 'Iya, jeruk saja. Mamah suka jeruk.',
-				note: 'heueuh = iya, kasar tetapi lazim antarteman dekat dan pasangan akrab (Coolsma: k.p.; Mojok); jangan dipakai kepada orang tua.'
+				note: '*heueuh* = iya, kasar tetapi lazim antarteman dekat dan pasangan akrab (Coolsma: k.p.; Mojok); jangan dipakai kepada orang tua.'
 			},
 			{
 				speaker: 'Pamajikan',
 				su: 'Akang geus dahar can? Aya sangu jeung sayur.',
 				id: 'Akang sudah makan belum? Ada nasi dan sayur.',
-				note: 'Antara suami dan istri dahar biasa dipakai. Sebagian istri memakai lemes kepada suami; ikuti kebiasaan keluarga (perlu cek).'
+				note: 'Antara suami dan istri *dahar* biasa dipakai. Sebagian istri memakai lemes kepada suami; ikuti kebiasaan keluarga (perlu cek).'
 			},
 			{
 				speaker: 'Salaki',
@@ -599,7 +599,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Salaki',
 				su: 'Nya geus, isuk subuh urang indit, ambéh teu macét.',
 				id: 'Ya sudah, besok subuh kita berangkat, supaya tidak macet.',
-				note: 'ambéh = supaya (loma); lemesnya supados.'
+				note: '*ambéh* = supaya (loma); lemesnya *supados*.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-mojok-akang', 'uu-ps-detik-tidur', 'gaul-mojok-iya']
@@ -614,7 +614,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Assalamualaikum, Wa. Wilujeng boboran siam.',
 				id: 'Assalamualaikum, Wa. Selamat Idulfitri.',
-				note: 'Ua = kakak dari ayah atau ibu (detikJabar). boboran siam = Lebaran (tabel Wikipédia).'
+				note: '*Ua* = kakak dari ayah atau ibu (detikJabar). *boboran siam* = Lebaran (tabel Wikipédia).'
 			},
 			{
 				speaker: 'Ua',
@@ -625,19 +625,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Pangéstu, Wa. Abdi nyuhunkeun dihapunten samudaya kalepatan, lahir sareng batin.',
 				id: 'Baik, Wa. Saya mohon dimaafkan segala kesalahan, lahir dan batin.',
-				note: 'pangéstu untuk keadaan sendiri. nyuhunkeun (minta, untuk diri sendiri), bukan mundut. Rumusan "neda/nyuhunkeun dihapunten ... samudaya kalepatan" ada di kumpulan ucapan tirto dan detikJabar.'
+				note: '*pangéstu* untuk keadaan sendiri. *nyuhunkeun* (minta, untuk diri sendiri), bukan *mundut*. Rumusan "*neda/nyuhunkeun dihapunten ... samudaya kalepatan*" ada di kumpulan ucapan tirto dan detikJabar.'
 			},
 			{
 				speaker: 'Ua',
 				su: 'Sami-sami, Jang. Ua ogé loba salah. Hampura, nya.',
 				id: 'Sama-sama, Nak. Ua juga banyak salah. Maafkan, ya.',
-				note: 'Ua memakai loma (hampura) kepada keponakan; detikJabar memberi "hampura ... nya" untuk orang dekat.'
+				note: '*Ua* memakai loma (*hampura*) kepada keponakan; detikJabar memberi "*hampura ... nya*" untuk orang dekat.'
 			},
 			{
 				speaker: 'Alo',
 				su: 'Ua damang? Saur Bapa, minggu kamari Ua teu damang.',
 				id: 'Ua sehat? Kata Bapak, minggu lalu Ua sakit.',
-				note: 'saur Bapa (kata Bapak) dan teu damang untuk Ua: keduanya hormat keur batur.'
+				note: '*saur Bapa* (kata Bapak) dan *teu damang* untuk *Ua*: keduanya hormat keur batur.'
 			},
 			{
 				speaker: 'Ua',
@@ -654,7 +654,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Hatur nuhun, Bi. Abdi tadi parantos neda di rorompok.',
 				id: 'Terima kasih, Bi. Saya tadi sudah makan di rumah.',
-				note: 'rorompok = rumah sendiri; bumi untuk rumah orang lain (tabel Wikipédia; bacaan Pamekar IV: "Abdi mah tabuh 12.00 ogé tos di rorompok").'
+				note: '*rorompok* = rumah sendiri; *bumi* untuk rumah orang lain (tabel Wikipédia; bacaan Pamekar IV: "*Abdi mah tabuh 12.00 ogé tos di rorompok*").'
 			},
 			{
 				speaker: 'Bibi',
@@ -665,19 +665,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Mangga atuh, Bi, saeutik waé.',
 				id: 'Baiklah, Bi, sedikit saja.',
-				note: 'saeutik sama untuk loma dan keur sorangan; sakedik juga dipakai (tabel Wikipédia).'
+				note: '*saeutik* sama untuk loma dan keur sorangan; *sakedik* juga dipakai (tabel Wikipédia).'
 			},
 			{
 				speaker: 'Emang',
 				su: 'Ari Ujang iraha kawin? Geus boga calon?',
 				id: 'Ujang kapan menikah? Sudah punya calon?',
-				note: 'Emang = adik laki-laki ayah atau ibu.'
+				note: '*Emang* = adik laki-laki ayah atau ibu.'
 			},
 			{
 				speaker: 'Alo',
 				su: "Insya Allah, Mang. Nyuhunkeun du'ana waé.",
 				id: 'Insya Allah, Mang. Minta doanya saja.',
-				note: 'Untuk diri sendiri nyuhunkeun; mundut adalah "minta" untuk orang yang dihormati.'
+				note: 'Untuk diri sendiri *nyuhunkeun*; *mundut* adalah "minta" untuk orang yang dihormati.'
 			}
 		],
 		sources: [
@@ -709,7 +709,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Alhamdulillah, pangéstu, Mah. Mamah sareng Bapa damang?',
 				id: 'Alhamdulillah, baik, Mah. Mamah dan Bapak sehat?',
-				note: 'pangéstu untuk diri sendiri, damang untuk orang tua (Wikivoyage, tabel Wikipédia).'
+				note: '*pangéstu* untuk diri sendiri, *damang* untuk orang tua (Wikivoyage, tabel Wikipédia).'
 			},
 			{
 				speaker: 'Mamah',
@@ -720,7 +720,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Hapunten, Mah, abdi nembé tiasa nelepon. Kamari-kamari abdi répot pisan.',
 				id: 'Maaf, Mah, saya baru bisa menelepon. Kemarin-kemarin saya repot sekali.',
-				note: 'Tabel Wikipédia: ripuh (loma), ripuh atau répot (keur sorangan), répot (keur batur).'
+				note: 'Tabel Wikipédia: *ripuh* (loma), *ripuh* atau *répot* (keur sorangan), *répot* (keur batur).'
 			},
 			{
 				speaker: 'Mamah',
@@ -731,7 +731,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Muhun, Mah, abdi neda teratur. Teu hilap.',
 				id: 'Iya, Mah, saya makan teratur. Tidak lupa.',
-				note: 'neda dan hilap: lemes keur sorangan.'
+				note: '*neda* dan *hilap*: lemes keur sorangan.'
 			},
 			{
 				speaker: 'Mamah',
@@ -742,7 +742,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Abdi ogé sono, Mah. Insya Allah, boboran siam abdi wangsul.',
 				id: 'Saya juga kangen, Mah. Insya Allah, Lebaran saya pulang.',
-				note: 'sono tetap sono untuk diri sendiri; honeng adalah bentuk hormat untuk orang lain. wangsul, bukan mulih.'
+				note: '*sono* tetap *sono* untuk diri sendiri; *honeng* adalah bentuk hormat untuk orang lain. *wangsul*, bukan *mulih*.'
 			},
 			{
 				speaker: 'Mamah',
@@ -772,37 +772,37 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Néng',
 				su: 'Mah, Pa, ieu Dimas, réréncangan abdi nu ti kampus téa.',
 				id: 'Mah, Pak, ini Dimas, teman saya yang dari kampus itu.',
-				note: 'réréncangan = teman (lemes, Suherman). téa = yang sudah pernah dibicarakan.'
+				note: '*réréncangan* = teman (lemes, Suherman). *téa* = yang sudah pernah dibicarakan.'
 			},
 			{
 				speaker: 'Dimas',
 				su: 'Assalamualaikum, Pa, Bu. Wasta abdi Dimas.',
 				id: 'Assalamualaikum, Pak, Bu. Nama saya Dimas.',
-				note: 'wasta = nama untuk diri sendiri; jenengan untuk orang lain (Suherman, tabel 2).'
+				note: '*wasta* = nama untuk diri sendiri; *jenengan* untuk orang lain (Suherman, tabel 2).'
 			},
 			{
 				speaker: 'Bapa',
 				su: 'Waalaikumsalam. Mangga, calik. Ti mana, Jang?',
 				id: 'Waalaikumsalam. Silakan duduk. Dari mana, Nak?',
-				note: 'Kepada tamu muda, Bapa memakai mangga calik (sopan) tetapi tetap santai.'
+				note: 'Kepada tamu muda, *Bapa* memakai *mangga calik* (sopan) tetapi tetap santai.'
 			},
 			{
 				speaker: 'Dimas',
 				su: 'Abdi ti Cimahi, Pa. Rorompok abdi caket stasion.',
 				id: 'Saya dari Cimahi, Pak. Rumah saya dekat stasiun.',
-				note: 'rorompok untuk rumah sendiri, bukan bumi. caket = dekat; tabel Wikipédia menaruh caket di kolom keur batur, Suherman di kedua kolom.'
+				note: '*rorompok* untuk rumah sendiri, bukan *bumi*. *caket* = dekat; tabel Wikipédia menaruh *caket* di kolom keur batur, Suherman di kedua kolom.'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Oh, Cimahi. Ari sepuh masih di Cimahi?',
 				id: 'Oh, Cimahi. Orang tuamu masih di Cimahi?',
-				note: 'sepuh = orang tua (keur batur); untuk orang tua sendiri tabel memberi kolot.'
+				note: '*sepuh* = orang tua (keur batur); untuk orang tua sendiri tabel memberi *kolot*.'
 			},
 			{
 				speaker: 'Dimas',
 				su: 'Sumuhun, Bu. Pun bapa sareng pun biang di Cimahi kénéh.',
 				id: 'Iya, Bu. Ayah dan ibu saya masih di Cimahi.',
-				note: 'pun bapa, pun biang = ayah saya, ibu saya (merendah). Jangan memakai tuang rama atau tuang ibu untuk orang tua sendiri.'
+				note: '*pun bapa, pun biang* = ayah saya, ibu saya (merendah). Jangan memakai *tuang rama* atau *tuang ibu* untuk orang tua sendiri.'
 			},
 			{
 				speaker: 'Bapa',
@@ -813,19 +813,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Dimas',
 				su: 'Abdi janten pagawé bank, Pa, di Bandung.',
 				id: 'Saya jadi pegawai bank, Pak, di Bandung.',
-				note: 'Sumber berbeda soal damel untuk diri sendiri: tabel Wikipédia memberi gawé (sorangan) dan damel (batur), Suherman menganggap "abdi ... ngadamel" keliru. Kalimat ini memakai janten, pola buku Pamekar IV ("Mamah janten guru SD").'
+				note: 'Sumber berbeda soal *damel* untuk diri sendiri: tabel Wikipédia memberi *gawé* (sorangan) dan *damel* (batur), Suherman menganggap "*abdi ... ngadamel*" keliru. Kalimat ini memakai *janten*, pola buku Pamekar IV ("*Mamah janten guru SD*").'
 			},
 			{
 				speaker: 'Mamah',
 				su: 'Mangga atuh, dileueut heula caina.',
 				id: 'Silakan, diminum dulu airnya.',
-				note: 'Kalimat dari daftar Mamikos. dileueut = diminum (lemes).'
+				note: 'Kalimat dari daftar Mamikos. *dileueut* = diminum (lemes).'
 			},
 			{
 				speaker: 'Dimas',
 				su: 'Hatur nuhun, Bu. Hapunten, abdi teu ngabantun nanaon.',
 				id: 'Terima kasih, Bu. Maaf, saya tidak membawa apa-apa.',
-				note: 'ngabantun untuk diri sendiri. "Punten pisan abdi teu nyandak ..." termasuk kalimat yang paling sering dianggap benar padahal keliru dalam survei Suherman (2022).'
+				note: '*ngabantun* untuk diri sendiri. "*Punten pisan abdi teu nyandak ...*" termasuk kalimat yang paling sering dianggap benar padahal keliru dalam survei Suherman (2022).'
 			},
 			{
 				speaker: 'Bapa',
@@ -850,7 +850,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Assalamualaikum, Wa. Punten ngaganggu, aya wartos.',
 				id: 'Assalamualaikum, Wa. Maaf mengganggu, ada kabar.',
-				note: 'wartos = kabar (lemes dari béja atau kabar, tabel Wikipédia).'
+				note: '*wartos* = kabar (lemes dari *béja* atau kabar, tabel Wikipédia).'
 			},
 			{
 				speaker: 'Ua',
@@ -861,7 +861,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Nini teu damang, Wa. Ti kamari nyenyepan, ayeuna rada wales.',
 				id: 'Nini sakit, Wa. Sejak kemarin demam, sekarang agak parah.',
-				note: 'Untuk Nini: teu damang (sakit), nyenyepan (demam), wales (parah). Untuk diri sendiri tabel memberi udur, muriang, répot. Pamekar IV: "Bu Guru teu damang wales di rumah sakit".'
+				note: 'Untuk *Nini*: *teu damang* (sakit), *nyenyepan* (demam), *wales* (parah). Untuk diri sendiri tabel memberi *udur*, *muriang*, *répot*. Pamekar IV: "*Bu Guru teu damang wales di rumah sakit*".'
 			},
 			{
 				speaker: 'Ua',
@@ -872,7 +872,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Parantos, Wa. Ayeuna Nini di rumah sakit. Saur dokter kedah istirahat sababaraha dinten.',
 				id: 'Sudah, Wa. Sekarang Nini di rumah sakit. Kata dokter harus istirahat beberapa hari.',
-				note: 'saur dokter: dokter orang yang dihormati, jadi saur, bukan ceuk.'
+				note: '*saur* dokter: dokter orang yang dihormati, jadi *saur*, bukan *ceuk*.'
 			},
 			{
 				speaker: 'Ua',
@@ -883,19 +883,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Alo',
 				su: 'Aya, Wa. Bapa nuju ngantosan di rumah sakit.',
 				id: 'Ada, Wa. Bapak sedang menunggu di rumah sakit.',
-				note: 'ngantosan sama untuk diri sendiri dan orang lain.'
+				note: '*ngantosan* sama untuk diri sendiri dan orang lain.'
 			},
 			{
 				speaker: 'Ua',
 				su: 'Nya, isuk Ua ka dinya. Ayeuna mah can bisa indit.',
 				id: 'Ya, besok Ua ke sana. Sekarang belum bisa berangkat.',
-				note: 'Ua menyebut dirinya "Ua" dan memakai indit (loma) untuk dirinya.'
+				note: '*Ua* menyebut dirinya "*Ua*" dan memakai *indit* (loma) untuk dirinya.'
 			},
 			{
 				speaker: 'Alo',
 				su: 'Mangga, Wa. Upami Ua sumping énjing, abdi jajapkeun ti stasion.',
 				id: 'Baik, Wa. Kalau Ua datang besok, saya antar dari stasiun.',
-				note: 'sumping untuk Ua. jajap = mengantar, bentuk untuk diri sendiri; nyarengan untuk orang lain (tabel Wikipédia).'
+				note: '*sumping* untuk *Ua*. *jajap* = mengantar, bentuk untuk diri sendiri; *nyarengan* untuk orang lain (tabel Wikipédia).'
 			},
 			{
 				speaker: 'Ua',
@@ -920,13 +920,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Tamu',
 				su: 'Sampurasun.',
 				id: 'Permisi (salam di depan pintu).',
-				note: 'Sampurasun dijawab rampés (IDN Times).'
+				note: '*Sampurasun* dijawab *rampés* (IDN Times).'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Rampés. Geuning Pa Haji. Mangga lebet, Pa.',
 				id: 'Silakan. Ternyata Pak Haji. Silakan masuk, Pak.',
-				note: 'Tabel Wikipédia menaruh rampés di kolom loma untuk "silakan" (lemesnya mangga); IDN Times mengartikannya "dimaafkan". lebet = masuk.'
+				note: 'Tabel Wikipédia menaruh *rampés* di kolom loma untuk "silakan" (lemesnya *mangga*); IDN Times mengartikannya "dimaafkan". *lebet* = masuk.'
 			},
 			{
 				speaker: 'Tamu',
@@ -937,7 +937,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Pun bapa nuju angkat ka pasar, Pa. Sakedap deui ogé mulih. Mangga calik heula.',
 				id: 'Ayah saya sedang pergi ke pasar, Pak. Sebentar lagi juga pulang. Silakan duduk dulu.',
-				note: 'pun bapa (ayah saya) merendah, tetapi angkat dan mulih tetap untuk Bapa. Mamikos memberi pola serupa: "Pun biang nuju nyondong di bumi". Suherman (2022) mencatat bahasa Sunda tidak mengenal pembedaan orang dalam dan orang luar seperti bahasa Jepang. Perlu cek penutur asli.'
+				note: '*pun bapa* (ayah saya) merendah, tetapi *angkat* dan *mulih* tetap untuk *Bapa*. Mamikos memberi pola serupa: "*Pun biang nuju nyondong di bumi*". Suherman (2022) mencatat bahasa Sunda tidak mengenal pembedaan orang dalam dan orang luar seperti bahasa Jepang. Perlu cek penutur asli.'
 			},
 			{
 				speaker: 'Tamu',
@@ -948,19 +948,19 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Pun biang nuju nyondong, Pa. Sakedap, abdi ka lebet heula.',
 				id: 'Ibu saya ada, Pak. Sebentar, saya ke dalam dulu.',
-				note: 'nyondong = sedang ada di tempat (keur batur, tabel Wikipédia).'
+				note: '*nyondong* = sedang ada di tempat (keur batur, tabel Wikipédia).'
 			},
 			{
 				speaker: 'Tamu',
 				su: 'Teu kudu, keun baé. Ieu ngan rék mikeun ondangan.',
 				id: 'Tidak usah, biarkan saja. Ini cuma mau memberi undangan.',
-				note: 'Tamu yang lebih tua boleh memakai loma (keun baé, mikeun).'
+				note: 'Tamu yang lebih tua boleh memakai loma (*keun baé*, *mikeun*).'
 			},
 			{
 				speaker: 'Anak',
 				su: 'Oh, mangga, Pa. Engké ku abdi dihaturkeun ka pun bapa.',
 				id: 'Oh, baik, Pak. Nanti saya sampaikan kepada ayah saya.',
-				note: 'ngahaturkeun = memberikan kepada orang yang dihormati (tabel Wikipédia: bikeun, maparinkeun atau masihkeun, ngahaturkeun atau nyanggakeun).'
+				note: '*ngahaturkeun* = memberikan kepada orang yang dihormati (tabel Wikipédia: *bikeun*, *maparinkeun* atau *masihkeun*, *ngahaturkeun* atau *nyanggakeun*).'
 			},
 			{
 				speaker: 'Tamu',
@@ -971,13 +971,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Mangga, Pa. Hatur nuhun parantos sumping.',
 				id: 'Baik, Pak. Terima kasih sudah datang.',
-				note: 'Mamikos: "Hatur nuhun kana kasumpinganana" dan "Hatur nuhun parantos ngalongok".'
+				note: 'Mamikos: "*Hatur nuhun kana kasumpinganana*" dan "*Hatur nuhun parantos ngalongok*".'
 			},
 			{
 				speaker: 'Tamu',
 				su: 'Sami-sami. Mangga, Jang.',
 				id: 'Sama-sama. Mari, Nak.',
-				note: 'mangga juga dipakai untuk pamit.'
+				note: '*mangga* juga dipakai untuk pamit.'
 			}
 		],
 		sources: [
@@ -997,13 +997,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Ua',
 				su: 'Hayu urang badami heula, kumaha ngurus Nini sabada balik ti rumah sakit.',
 				id: 'Ayo kita musyawarah dulu, bagaimana mengurus Nini setelah pulang dari rumah sakit.',
-				note: 'badami = musyawarah (loma); lemesnya badanten. sabada = sesudah (loma); lemesnya saparantos.'
+				note: '*badami* = musyawarah (loma); lemesnya *badanten*. *sabada* = sesudah (loma); lemesnya *saparantos*.'
 			},
 			{
 				speaker: 'Bapa',
 				su: 'Mangga, Kang. Kumaha saéna waé.',
 				id: 'Silakan, Kang. Bagaimana baiknya saja.',
-				note: 'Bapa memanggil kakaknya Kang dan memakai mangga, saé. Akang juga dipakai untuk orang yang dihormati (Mojok). Seberapa halus adik dewasa kepada kakaknya berbeda antarkeluarga, perlu cek.'
+				note: 'Bapa memanggil kakaknya *Kang* dan memakai *mangga*, *saé*. *Akang* juga dipakai untuk orang yang dihormati (Mojok). Seberapa halus adik dewasa kepada kakaknya berbeda antarkeluarga, perlu cek.'
 			},
 			{
 				speaker: 'Ua',
@@ -1014,7 +1014,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Téteh',
 				su: 'Punten, Wa, upami diwidian, abdi badé ngiring ngajaga Nini unggal Saptu Minggu.',
 				id: 'Permisi, Wa, kalau diizinkan, saya mau ikut menjaga Nini setiap Sabtu Minggu.',
-				note: 'upami diwidian = kalau diizinkan (Suherman; Kecap sulur: "Upami kawidian, abdi badé ngiring ..."). jaga untuk diri sendiri, jagi untuk orang lain.'
+				note: '*upami diwidian* = kalau diizinkan (Suherman; Kecap sulur: "*Upami kawidian, abdi badé ngiring ...*"). *jaga* untuk diri sendiri, *jagi* untuk orang lain.'
 			},
 			{
 				speaker: 'Ua',
@@ -1025,7 +1025,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Abdi sanggem, Wa, ngajajapkeun Nini ka dokter unggal sasih.',
 				id: 'Saya sanggup, Wa, mengantar Nini ke dokter setiap bulan.',
-				note: 'sanggem = sanggup (lemes). Mengantar oleh diri sendiri: ngajajapkeun. sasih = bulan.'
+				note: '*sanggem* = sanggup (lemes). Mengantar oleh diri sendiri: *ngajajapkeun*. *sasih* = bulan.'
 			},
 			{
 				speaker: 'Bapa',
@@ -1041,13 +1041,13 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Téteh',
 				su: 'Mangga, Wa. Upami aya nu kedah dipésér, abdi siap.',
 				id: 'Baik, Wa. Kalau ada yang harus dibeli, saya siap.',
-				note: 'dipésér karena yang membeli diri sendiri; ngagaleuh untuk orang lain.'
+				note: '*dipésér* karena yang membeli diri sendiri; *ngagaleuh* untuk orang lain.'
 			},
 			{
 				speaker: 'Ua',
 				su: 'Nya geus. Rempug kabéh? Nuhun geus kumpul.',
 				id: 'Ya sudah. Semua sepakat? Terima kasih sudah berkumpul.',
-				note: 'rempug = sepakat (loma dan keur sorangan), rempag untuk orang lain. kumpul (loma), kempel (lemes).'
+				note: '*rempug* = sepakat (loma dan keur sorangan), *rempag* untuk orang lain. *kumpul* (loma), *kempel* (lemes).'
 			},
 			{
 				speaker: 'Bapa',
@@ -1072,7 +1072,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Wilujeng énjing, Ni Iyah. Badé angkat ka mana?',
 				id: 'Selamat pagi, Nek Iyah. Mau pergi ke mana?',
-				note: 'Mamikos: "Wilujeng énjing, Bapa/Ibu" dan "Badé angkat ka mana?". angkat karena yang pergi Ni Iyah.'
+				note: 'Mamikos: "*Wilujeng énjing, Bapa/Ibu*" dan "*Badé angkat ka mana*?". *angkat* karena yang pergi Ni Iyah.'
 			},
 			{
 				speaker: 'Ni Iyah',
@@ -1083,7 +1083,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Abdi nembé dongkap kamari sonten, Ni. Nini damang?',
 				id: 'Saya baru datang kemarin sore, Nek. Nenek sehat?',
-				note: 'dongkap untuk diri sendiri. Ni Iyah memakai datang (loma) karena ia lebih tua.'
+				note: '*dongkap* untuk diri sendiri. Ni Iyah memakai *datang* (loma) karena ia lebih tua.'
 			},
 			{
 				speaker: 'Ni Iyah',
@@ -1094,7 +1094,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Alhamdulillah, pun biang sareng pun bapa damang, Ni. Kumaha tuang putra, Kang Dédi?',
 				id: 'Alhamdulillah, ibu dan ayah saya sehat, Nek. Bagaimana putra Nenek, Kang Dedi?',
-				note: 'pun biang, pun bapa = ibu saya, ayah saya; tuang putra = putra Anda (tabel pancakaki Wikipédia). Orang tua sendiri tetap disebut damang, bukan pangéstu; perlu cek penutur asli.'
+				note: '*pun biang*, *pun bapa* = ibu saya, ayah saya; *tuang putra* = putra Anda (tabel pancakaki Wikipédia). Orang tua sendiri tetap disebut *damang*, bukan *pangéstu*; perlu cek penutur asli.'
 			},
 			{
 				speaker: 'Ni Iyah',
@@ -1105,7 +1105,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Anak',
 				su: 'Alhamdulillah. Tuang putu nu cikal parantos sakola, Ni?',
 				id: 'Alhamdulillah. Cucu Nenek yang sulung sudah sekolah, Nek?',
-				note: 'tuang putu = cucu Anda; pun incu = cucu saya. cikal = anak sulung.'
+				note: '*tuang putu* = cucu Anda; *pun incu* = cucu saya. *cikal* = anak sulung.'
 			},
 			{
 				speaker: 'Ni Iyah',
@@ -1144,13 +1144,13 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Parantos, Mah. Abdi tos neda.',
 				id: 'Sudah, Mah. Saya sudah makan.',
 				correct: true,
-				why: 'neda = makan untuk diri sendiri (J-1 di buku guru Pamekar). parantos dan tos = sudah.'
+				why: '*neda* = makan untuk diri sendiri (J-1 di buku guru Pamekar). *parantos* dan *tos* = sudah.'
 			},
 			{
 				su: 'Parantos, Mah. Abdi tos tuang.',
 				id: 'Sudah, Mah. Saya sudah makan.',
 				correct: false,
-				why: 'tuang adalah makan untuk orang yang dihormati. Memakainya untuk diri sendiri sama dengan meninggikan diri. Kesalahan ini umum; daftar Mamikos pun memuat "Abdi tos wareg tuang".'
+				why: '*tuang* adalah makan untuk orang yang dihormati. Memakainya untuk diri sendiri sama dengan meninggikan diri. Kesalahan ini umum; daftar Mamikos pun memuat "*Abdi tos wareg tuang*".'
 			},
 			{
 				su: 'Geus, Mah, geus dahar.',
@@ -1162,7 +1162,7 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Geus nyatu.',
 				id: 'Sudah makan (kasar).',
 				correct: false,
-				why: 'nyatu adalah kata kasar (buku guru Pamekar), biasanya untuk hewan.'
+				why: '*nyatu* adalah kata kasar (buku guru Pamekar), biasanya untuk hewan.'
 			}
 		],
 		sources: [
@@ -1184,25 +1184,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Pa, mangga tuang. Saur Mamah sangu parantos asak.',
 				id: 'Pak, silakan makan. Kata Mamah nasi sudah matang.',
 				correct: true,
-				why: 'tuang untuk Bapa, saur untuk perkataan Mamah. detikJabar: "Bapak mangga dituang atuh".'
+				why: '*tuang* untuk *Bapa*, *saur* untuk perkataan Mamah. detikJabar: "*Bapak mangga dituang atuh*".'
 			},
 			{
 				su: 'Pa, mangga neda heula.',
 				id: 'Pak, silakan makan dulu.',
 				correct: false,
-				why: 'neda adalah bentuk merendah untuk diri sendiri; dipakai untuk Bapa justru tidak sopan.'
+				why: '*neda* adalah bentuk merendah untuk diri sendiri; dipakai untuk *Bapa* justru tidak sopan.'
 			},
 			{
 				su: 'Pa, geura dahar, ceuk Mamah.',
 				id: 'Pak, cepat makan, kata Mamah.',
 				correct: false,
-				why: 'geura, dahar, ceuk: semuanya loma, kurang sopan kepada ayah.'
+				why: '*geura*, *dahar*, *ceuk*: semuanya loma, kurang sopan kepada ayah.'
 			},
 			{
 				su: 'Pa, hayu nyatu.',
 				id: 'Pak, ayo makan (kasar).',
 				correct: false,
-				why: 'nyatu adalah kata kasar.'
+				why: '*nyatu* adalah kata kasar.'
 			}
 		],
 		sources: ['uu-ps-detik-makan', 'uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-guru-2']
@@ -1216,19 +1216,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Insya Allah dinten Saptu abdi wangsul, Mah.',
 				id: 'Insya Allah hari Sabtu saya pulang, Mah.',
 				correct: true,
-				why: 'wangsul = pulang untuk diri sendiri (Pamekar IV: "Abdi wangsul ti sakola"). dinten = hari.'
+				why: '*wangsul* = pulang untuk diri sendiri (Pamekar IV: "*Abdi wangsul ti sakola*"). *dinten* = hari.'
 			},
 			{
 				su: 'Insya Allah dinten Saptu abdi mulih, Mah.',
 				id: 'Insya Allah hari Sabtu saya pulang, Mah.',
 				correct: false,
-				why: 'mulih untuk orang yang dihormati. Dalam survei Suherman (2022), "Nembé pisan abdi mulih ti Jakarta" dianggap benar oleh sebagian besar responden, padahal menurut kaidah keliru.'
+				why: '*mulih* untuk orang yang dihormati. Dalam survei Suherman (2022), "*Nembé pisan abdi mulih ti Jakarta*" dianggap benar oleh sebagian besar responden, padahal menurut kaidah keliru.'
 			},
 			{
 				su: 'Saptu balik, Mah.',
 				id: 'Sabtu pulang, Mah.',
 				correct: false,
-				why: 'balik adalah loma.'
+				why: '*balik* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-pamekar-4', 'uu-ps-suwiki-tatakrama']
@@ -1242,19 +1242,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Teu acan, Mah. Bapa teu acan mulih.',
 				id: 'Belum, Mah. Bapak belum pulang.',
 				correct: true,
-				why: 'mulih untuk Bapa (Pamekar IV: "Bapa mulih ti kantor").'
+				why: '*mulih* untuk Bapa (Pamekar IV: "*Bapa mulih ti kantor*").'
 			},
 			{
 				su: 'Teu acan, Mah. Bapa teu acan wangsul.',
 				id: 'Belum, Mah. Bapak belum pulang.',
 				correct: false,
-				why: 'wangsul adalah pulang untuk diri sendiri; untuk Bapa terdengar merendahkan.'
+				why: '*wangsul* adalah pulang untuk diri sendiri; untuk *Bapa* terdengar merendahkan.'
 			},
 			{
 				su: 'Can, Mah, can balik.',
 				id: 'Belum, Mah, belum pulang.',
 				correct: false,
-				why: 'can dan balik adalah loma.'
+				why: '*can* dan *balik* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-pamekar-4', 'uu-ps-suwiki-tatakrama']
@@ -1268,19 +1268,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Mah, abdi badé mondok. Mamah ogé mangga kulem.',
 				id: 'Iya, Mah, saya mau tidur. Mamah juga silakan tidur.',
 				correct: true,
-				why: 'mondok untuk diri sendiri, kulem untuk Mamah (tabel Wikipédia; Suherman).'
+				why: '*mondok* untuk diri sendiri, *kulem* untuk Mamah (tabel Wikipédia; Suherman).'
 			},
 			{
 				su: 'Muhun, Mah, abdi badé kulem. Mamah ogé mangga mondok.',
 				id: 'Iya, Mah, saya mau tidur. Mamah juga silakan tidur.',
 				correct: false,
-				why: 'Tertukar: kulem untuk orang yang dihormati, mondok untuk diri sendiri.'
+				why: 'Tertukar: *kulem* untuk orang yang dihormati, *mondok* untuk diri sendiri.'
 			},
 			{
 				su: 'Enya, Mah, rék saré. Mamah ogé geura saré.',
 				id: 'Iya, Mah, mau tidur. Mamah juga cepat tidur.',
 				correct: false,
-				why: 'Loma. Menyuruh Mamah "geura saré" kurang sopan.'
+				why: 'Loma. Menyuruh Mamah "*geura saré*" kurang sopan.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022', 'uu-ps-detik-tidur']
@@ -1294,19 +1294,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Ni, abdi tos hudang.',
 				id: 'Iya, Nek, saya sudah bangun.',
 				correct: true,
-				why: 'hudang sama untuk loma dan untuk diri sendiri; gugah hanya untuk orang lain (tabel Wikipédia).'
+				why: '*hudang* sama untuk loma dan untuk diri sendiri; *gugah* hanya untuk orang lain (tabel Wikipédia).'
 			},
 			{
 				su: 'Muhun, Ni, abdi tos gugah.',
 				id: 'Iya, Nek, saya sudah bangun.',
 				correct: false,
-				why: 'gugah adalah bangun untuk orang yang dihormati (Pamekar IV: "Bapa sareng mamah parantos gugah").'
+				why: '*gugah* adalah bangun untuk orang yang dihormati (Pamekar IV: "*Bapa sareng mamah parantos gugah*").'
 			},
 			{
 				su: 'Heueuh, geus.',
 				id: 'Iya, sudah.',
 				correct: false,
-				why: 'heueuh adalah kata kasar yang hanya lazim antarteman dekat; tidak dipakai kepada nenek.'
+				why: '*heueuh* adalah kata kasar yang hanya lazim antarteman dekat; tidak dipakai kepada nenek.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-4', 'gaul-mojok-iya']
@@ -1320,25 +1320,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Badé ka pasar, Pa. Abdi mios heula.',
 				id: 'Mau ke pasar, Pak. Saya berangkat dulu.',
 				correct: true,
-				why: 'mios = pergi untuk diri sendiri (buku guru Pamekar: "Abdi mios ka sakola. Bapa angkat ka kantor").'
+				why: '*mios* = pergi untuk diri sendiri (buku guru Pamekar: "*Abdi mios ka sakola. Bapa angkat ka kantor*").'
 			},
 			{
 				su: 'Abdi badé angkat ka pasar, Pa.',
 				id: 'Saya mau pergi ke pasar, Pak.',
 				correct: false,
-				why: 'angkat adalah pergi untuk orang yang dihormati.'
+				why: '*angkat* adalah pergi untuk orang yang dihormati.'
 			},
 			{
 				su: 'Rék ka pasar, Pa.',
 				id: 'Mau ke pasar, Pak.',
 				correct: false,
-				why: 'rék adalah loma; kepada ayah lebih sopan badé.'
+				why: '*rék* adalah loma; kepada ayah lebih sopan *badé*.'
 			},
 			{
 				su: 'Naon sia nanya-nanya?',
 				id: 'Apa urusanmu tanya-tanya? (kasar)',
 				correct: false,
-				why: 'sia adalah kasar, dipakai saat marah atau bertengkar (Wikipédia, Tatakrama basa Sunda). Tidak pernah kepada orang tua.'
+				why: '*sia* adalah kasar, dipakai saat marah atau bertengkar (Wikipédia, Tatakrama basa Sunda). Tidak pernah kepada orang tua.'
 			}
 		],
 		sources: ['uu-ps-pamekar-guru-2', 'uu-ps-suwiki-tatakrama', 'uu-ps-suwiki-sulur']
@@ -1352,19 +1352,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Parantos dugi, Mah. Abdi nembé dongkap.',
 				id: 'Sudah sampai, Mah. Saya baru datang.',
 				correct: true,
-				why: 'dongkap = datang untuk diri sendiri. dugi (sampai) dan nembé (baru) adalah lemes (tabel Wikipédia).'
+				why: '*dongkap* = datang untuk diri sendiri. *dugi* (sampai) dan *nembé* (baru) adalah lemes (tabel Wikipédia).'
 			},
 			{
 				su: 'Parantos, Mah. Abdi nembé sumping.',
 				id: 'Sudah, Mah. Saya baru datang.',
 				correct: false,
-				why: 'sumping adalah datang untuk orang yang dihormati (buku guru Pamekar memasangkan "Rudi dongkap ti sakola" dengan sumping untuk Bapa Rudi).'
+				why: '*sumping* adalah datang untuk orang yang dihormati (buku guru Pamekar memasangkan "*Rudi dongkap ti sakola*" dengan *sumping* untuk Bapa Rudi).'
 			},
 			{
 				su: 'Geus, Mah, kakara datang.',
 				id: 'Sudah, Mah, baru datang.',
 				correct: false,
-				why: 'geus, kakara, datang: loma.'
+				why: '*geus*, *kakara*, *datang*: loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-guru-2']
@@ -1381,19 +1381,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Waalaikumsalam. Mangga lebet, Mah. Iraha sumping ti Garut?',
 				id: 'Waalaikumsalam. Silakan masuk, Mah. Kapan datang dari Garut?',
 				correct: true,
-				why: 'sumping untuk mertua, lebet = masuk (lemes).'
+				why: '*sumping* untuk mertua, *lebet* = masuk (lemes).'
 			},
 			{
 				su: 'Waalaikumsalam. Mangga lebet, Mah. Iraha dongkap ti Garut?',
 				id: 'Waalaikumsalam. Silakan masuk, Mah. Kapan datang dari Garut?',
 				correct: false,
-				why: 'dongkap adalah datang untuk diri sendiri; untuk mertua harus sumping.'
+				why: '*dongkap* adalah datang untuk diri sendiri; untuk mertua harus *sumping*.'
 			},
 			{
 				su: 'Waalaikumsalam. Asup, Mah. Iraha datang ti Garut?',
 				id: 'Waalaikumsalam. Masuk, Mah. Kapan datang dari Garut?',
 				correct: false,
-				why: 'asup dan datang adalah loma. Kepada mertua paling aman lemes penuh.'
+				why: '*asup* dan *datang* adalah loma. Kepada mertua paling aman lemes penuh.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-guru-2']
@@ -1407,19 +1407,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Ieu, Mah, abdi ngabantun bolu kanggo Mamah.',
 				id: 'Ini, Mah, saya membawa bolu untuk Mamah.',
 				correct: true,
-				why: 'ngabantun = membawa untuk diri sendiri (buku guru Pamekar: "Abdi ka sakola ngabantun sapédah").'
+				why: '*ngabantun* = membawa untuk diri sendiri (buku guru Pamekar: "*Abdi ka sakola ngabantun sapédah*").'
 			},
 			{
 				su: 'Ieu, Mah, abdi nyandak bolu kanggo Mamah.',
 				id: 'Ini, Mah, saya membawa bolu untuk Mamah.',
 				correct: false,
-				why: 'nyandak untuk orang yang dihormati. Dalam survei Suherman (2022) "abdi teu nyandak" sering dianggap benar padahal keliru.'
+				why: '*nyandak* untuk orang yang dihormati. Dalam survei Suherman (2022) "*abdi teu nyandak*" sering dianggap benar padahal keliru.'
 			},
 			{
 				su: 'Ieu, Mah, kuring mawa bolu.',
 				id: 'Ini, Mah, aku bawa bolu.',
 				correct: false,
-				why: 'kuring dan mawa adalah loma; kepada mertua terlalu santai.'
+				why: '*kuring* dan *mawa* adalah loma; kepada mertua terlalu santai.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-pamekar-guru-2', 'uu-ps-suwiki-tatakrama']
@@ -1433,19 +1433,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Pa. Abdi mésér di Pasar Baru.',
 				id: 'Iya, Pak. Saya beli di Pasar Baru.',
 				correct: true,
-				why: 'mésér = membeli untuk diri sendiri.'
+				why: '*mésér* = membeli untuk diri sendiri.'
 			},
 			{
 				su: 'Muhun, Pa. Abdi ngagaleuh di Pasar Baru.',
 				id: 'Iya, Pak. Saya beli di Pasar Baru.',
 				correct: false,
-				why: 'ngagaleuh untuk orang yang dihormati. Suherman (2022) mencatat "Ieu acuk téh kénging ngagaleuh abdi" sebagai kesalahan yang sering.'
+				why: '*ngagaleuh* untuk orang yang dihormati. Suherman (2022) mencatat "*Ieu acuk téh kénging ngagaleuh abdi*" sebagai kesalahan yang sering.'
 			},
 			{
 				su: 'Enya, Pa, meuli di Pasar Baru.',
 				id: 'Iya, Pak, beli di Pasar Baru.',
 				correct: false,
-				why: 'enya dan meuli adalah loma.'
+				why: '*enya* dan *meuli* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-suwiki-tatakrama']
@@ -1459,19 +1459,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Saé pisan, Mah. Ngagaleuh di mana?',
 				id: 'Bagus sekali, Mah. Beli di mana?',
 				correct: true,
-				why: 'ngagaleuh untuk Mamah (Pamekar IV: "Mang Dédi ngagaleuh kulkas ti toko").'
+				why: '*ngagaleuh* untuk Mamah (Pamekar IV: "*Mang Dédi ngagaleuh kulkas ti toko*").'
 			},
 			{
 				su: 'Saé pisan, Mah. Mésér di mana?',
 				id: 'Bagus sekali, Mah. Beli di mana?',
 				correct: false,
-				why: 'mésér adalah membeli untuk diri sendiri.'
+				why: '*mésér* adalah membeli untuk diri sendiri.'
 			},
 			{
 				su: 'Alus, Mah. Meuli di mana?',
 				id: 'Bagus, Mah. Beli di mana?',
 				correct: false,
-				why: 'alus dan meuli adalah loma.'
+				why: '*alus* dan *meuli* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-pamekar-4', 'uu-ps-suwiki-tatakrama']
@@ -1485,25 +1485,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Ieu pun anak, Ni.',
 				id: 'Ini anak saya, Nek.',
 				correct: true,
-				why: 'pun anak = anak saya (merendah), tabel pancakaki Wikipédia.'
+				why: '*pun anak* = anak saya (merendah), tabel pancakaki Wikipédia.'
 			},
 			{
 				su: 'Ieu budak abdi, Ni.',
 				id: 'Ini anak saya, Nek.',
 				correct: true,
-				why: 'budak juga ada di kolom keur sorangan (tabel Wikipédia), jadi tetap sopan.'
+				why: '*budak* juga ada di kolom keur sorangan (tabel Wikipédia), jadi tetap sopan.'
 			},
 			{
 				su: 'Ieu murangkalih abdi, Ni.',
 				id: 'Ini anak saya, Nek.',
 				correct: false,
-				why: 'murangkalih adalah anak orang lain yang dihormati. Suherman (2022) mencatat "Ieu mah sanés murangkalih abdi" sebagai kesalahan yang sering.'
+				why: '*murangkalih* adalah anak orang lain yang dihormati. Suherman (2022) mencatat "*Ieu mah sanés murangkalih abdi*" sebagai kesalahan yang sering.'
 			},
 			{
 				su: 'Ieu anak aing.',
 				id: 'Ini anakku (kasar).',
 				correct: false,
-				why: 'aing adalah kasar, tidak pantas di depan orang tua (CNN Indonesia).'
+				why: '*aing* adalah kasar, tidak pantas di depan orang tua (CNN Indonesia).'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022', 'uu-ps-cnn-aing-maneh']
@@ -1517,19 +1517,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Ni. Kumaha tuang putra, damang?',
 				id: 'Iya, Nek. Bagaimana putra Nenek, sehat?',
 				correct: true,
-				why: 'tuang putra = anak Anda (hormat). tuang di sini berarti "milik Anda", bukan "makan".'
+				why: '*tuang putra* = anak Anda (hormat). *tuang* di sini berarti "milik Anda", bukan "makan".'
 			},
 			{
 				su: 'Muhun, Ni. Kumaha pun anak, damang?',
 				id: 'Iya, Nek. Bagaimana anak saya, sehat?',
 				correct: false,
-				why: 'pun anak berarti anak saya sendiri, jadi maknanya salah.'
+				why: '*pun anak* berarti anak saya sendiri, jadi maknanya salah.'
 			},
 			{
 				su: 'Enya, Ni. Kumaha anak Nini, cageur?',
 				id: 'Iya, Nek. Bagaimana anak Nenek, sehat?',
 				correct: false,
-				why: 'enya dan cageur adalah loma; kepada orang sepuh terlalu santai.'
+				why: '*enya* dan *cageur* adalah loma; kepada orang sepuh terlalu santai.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022']
@@ -1543,19 +1543,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Alhamdulillah, pun biang damang, Ni.',
 				id: 'Alhamdulillah, ibu saya sehat, Nek.',
 				correct: true,
-				why: 'pun biang = ibu saya. Kesehatan ibu tetap disebut damang (perlu cek penutur asli).'
+				why: '*pun biang* = ibu saya. Kesehatan ibu tetap disebut *damang* (perlu cek penutur asli).'
 			},
 			{
 				su: 'Alhamdulillah, tuang ibu damang, Ni.',
 				id: 'Alhamdulillah, ibu Anda sehat, Nek.',
 				correct: false,
-				why: 'tuang ibu = ibu Anda. Untuk ibu sendiri: pun biang.'
+				why: '*tuang ibu* = ibu Anda. Untuk ibu sendiri: *pun biang*.'
 			},
 			{
 				su: 'Alhamdulillah, indung kuring cageur.',
 				id: 'Alhamdulillah, ibuku sehat.',
 				correct: false,
-				why: 'indung, kuring, cageur: loma.'
+				why: '*indung*, *kuring*, *cageur*: loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022', 'uu-ps-mamikos-halus']
@@ -1569,25 +1569,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Wasta abdi Dimas, Pa.',
 				id: 'Nama saya Dimas, Pak.',
 				correct: true,
-				why: 'wasta = nama untuk diri sendiri (Suherman, tabel 2).'
+				why: '*wasta* = nama untuk diri sendiri (Suherman, tabel 2).'
 			},
 			{
 				su: 'Jenengan abdi Dimas, Pa.',
 				id: 'Nama saya Dimas, Pak.',
 				correct: false,
-				why: 'jenengan adalah nama untuk orang yang dihormati.'
+				why: '*jenengan* adalah nama untuk orang yang dihormati.'
 			},
 			{
 				su: 'Ngaran kuring Dimas.',
 				id: 'Namaku Dimas.',
 				correct: false,
-				why: 'ngaran dan kuring adalah loma.'
+				why: '*ngaran* dan *kuring* adalah loma.'
 			},
 			{
 				su: 'Ngaran aing Dimas.',
 				id: 'Namaku Dimas (kasar).',
 				correct: false,
-				why: 'aing adalah kasar.'
+				why: '*aing* adalah kasar.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-cnn-aing-maneh']
@@ -1601,19 +1601,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Rorompok abdi di Cimahi, Bu.',
 				id: 'Rumah saya di Cimahi, Bu.',
 				correct: true,
-				why: 'rorompok = rumah sendiri (Suherman; tabel Wikipédia).'
+				why: '*rorompok* = rumah sendiri (Suherman; tabel Wikipédia).'
 			},
 			{
 				su: 'Bumi abdi di Cimahi, Bu.',
 				id: 'Rumah saya di Cimahi, Bu.',
 				correct: false,
-				why: 'bumi adalah rumah orang lain. Ibu itu memakai bumina karena bertanya tentang rumahmu; kamu menjawab dengan rorompok.'
+				why: '*bumi* adalah rumah orang lain. Ibu itu memakai *bumina* karena bertanya tentang rumahmu; kamu menjawab dengan *rorompok*.'
 			},
 			{
 				su: 'Imah kuring di Cimahi.',
 				id: 'Rumahku di Cimahi.',
 				correct: false,
-				why: 'imah dan kuring adalah loma.'
+				why: '*imah* dan *kuring* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-suwiki-tatakrama']
@@ -1627,19 +1627,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Sumuhun, Bu. Pun bapa sareng pun biang masih di Cimahi.',
 				id: 'Iya, Bu. Ayah dan ibu saya masih di Cimahi.',
 				correct: true,
-				why: 'pun bapa dan pun biang = ayah dan ibu saya (merendah).'
+				why: '*pun bapa* dan *pun biang* = ayah dan ibu saya (merendah).'
 			},
 			{
 				su: 'Sumuhun, Bu. Tuang rama sareng tuang ibu masih di Cimahi.',
 				id: 'Iya, Bu. Ayah dan ibu Anda masih di Cimahi.',
 				correct: false,
-				why: 'tuang rama dan tuang ibu = ayah dan ibu Anda. Untuk orang tua sendiri dipakai pun.'
+				why: '*tuang rama* dan *tuang ibu* = ayah dan ibu Anda. Untuk orang tua sendiri dipakai *pun*.'
 			},
 			{
 				su: 'Heueuh, kolot kuring di Cimahi kénéh.',
 				id: 'Iya, orang tuaku masih di Cimahi.',
 				correct: false,
-				why: 'heueuh adalah kata kasar yang hanya lazim antarteman dekat, dan kuring loma; keduanya terlalu akrab untuk orang yang dihormati.'
+				why: '*heueuh* adalah kata kasar yang hanya lazim antarteman dekat, dan *kuring* loma; keduanya terlalu akrab untuk orang yang dihormati.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022', 'gaul-mojok-iya']
@@ -1653,19 +1653,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi ogé sono, Mah.',
 				id: 'Saya juga kangen, Mah.',
 				correct: true,
-				why: 'Menurut tabel Wikipédia, sono tetap sono untuk diri sendiri.'
+				why: 'Menurut tabel Wikipédia, *sono* tetap *sono* untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi ogé honeng, Mah.',
 				id: 'Saya juga kangen, Mah.',
 				correct: false,
-				why: 'honeng adalah bentuk hormat untuk orang lain (tabel Wikipédia).'
+				why: '*honeng* adalah bentuk hormat untuk orang lain (tabel Wikipédia).'
 			},
 			{
 				su: 'Aing ogé sono.',
 				id: 'Aku juga kangen (kasar).',
 				correct: false,
-				why: 'aing adalah kasar.'
+				why: '*aing* adalah kasar.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-cnn-aing-maneh']
@@ -1679,19 +1679,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Mah. Abdi moal hilap neda.',
 				id: 'Iya, Mah. Saya tidak akan lupa makan.',
 				correct: true,
-				why: 'hilap dan neda: bentuk untuk diri sendiri.'
+				why: '*hilap* dan *neda*: bentuk untuk diri sendiri.'
 			},
 			{
 				su: 'Muhun, Mah. Abdi moal lali tuang.',
 				id: 'Iya, Mah. Saya tidak akan lupa makan.',
 				correct: false,
-				why: 'lali dan tuang adalah bentuk hormat untuk orang lain (tabel Wikipédia).'
+				why: '*lali* dan *tuang* adalah bentuk hormat untuk orang lain (tabel Wikipédia).'
 			},
 			{
 				su: 'Heueuh, moal poho.',
 				id: 'Iya, tidak akan lupa.',
 				correct: false,
-				why: 'heueuh adalah kata kasar dan poho loma.'
+				why: '*heueuh* adalah kata kasar dan *poho* loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-detik-makan', 'gaul-mojok-iya']
@@ -1708,19 +1708,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Teu acan terang, Wa.',
 				id: 'Belum tahu, Wa.',
 				correct: true,
-				why: 'terang = tahu untuk diri sendiri (tabel Wikipédia: nyaho, terang, uninga).'
+				why: '*terang* = tahu untuk diri sendiri (tabel Wikipédia: *nyaho*, *terang*, *uninga*).'
 			},
 			{
 				su: 'Teu acan uninga, Wa.',
 				id: 'Belum tahu, Wa.',
 				correct: false,
-				why: 'uninga adalah tahu untuk orang yang dihormati.'
+				why: '*uninga* adalah tahu untuk orang yang dihormati.'
 			},
 			{
 				su: 'Can nyaho, Wa.',
 				id: 'Belum tahu, Wa.',
 				correct: false,
-				why: 'can dan nyaho adalah loma.'
+				why: '*can* dan *nyaho* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -1734,19 +1734,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Mangga, Pa, abdi ngiring.',
 				id: 'Baik, Pak, saya ikut.',
 				correct: true,
-				why: 'ngiring = ikut (lemes untuk diri sendiri dan orang lain).'
+				why: '*ngiring* = ikut (lemes untuk diri sendiri dan orang lain).'
 			},
 			{
 				su: 'Hayu, milu.',
 				id: 'Ayo, ikut.',
 				correct: false,
-				why: 'hayu dan milu adalah loma.'
+				why: '*hayu* dan *milu* adalah loma.'
 			},
 			{
 				su: 'Mangga, Pa, abdi angkat heula.',
 				id: 'Baik, Pak, saya pergi duluan.',
 				correct: false,
-				why: 'angkat untuk orang lain, dan kalimat ini tidak menjawab ajakan.'
+				why: '*angkat* untuk orang lain, dan kalimat ini tidak menjawab ajakan.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'detik-lemes-30']
@@ -1760,19 +1760,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi hoyong sayur asem, Ni.',
 				id: 'Saya ingin sayur asem, Nek.',
 				correct: true,
-				why: 'hoyong = ingin untuk diri sendiri.'
+				why: '*hoyong* = ingin untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi palay sayur asem, Ni.',
 				id: 'Saya ingin sayur asem, Nek.',
 				correct: false,
-				why: 'palay adalah ingin untuk orang yang dihormati (tabel Wikipédia).'
+				why: '*palay* adalah ingin untuk orang yang dihormati (tabel Wikipédia).'
 			},
 			{
 				su: 'Hayang sayur asem!',
 				id: 'Mau sayur asem!',
 				correct: false,
-				why: 'hayang adalah loma.'
+				why: '*hayang* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -1786,19 +1786,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Mamah palay tuang naon? Ku abdi dipésérkeun.',
 				id: 'Mamah ingin makan apa? Saya belikan.',
 				correct: true,
-				why: 'Tabel Wikipédia untuk "lapar": lapar (loma), hoyong neda (keur sorangan), palay tuang (keur batur). dipésérkeun karena yang membeli kamu.'
+				why: 'Tabel Wikipédia untuk "lapar": lapar (loma), *hoyong neda* (keur sorangan), *palay tuang* (keur batur). *dipésérkeun* karena yang membeli kamu.'
 			},
 			{
 				su: 'Mamah hoyong neda naon?',
 				id: 'Mamah ingin makan apa?',
 				correct: false,
-				why: 'hoyong neda adalah bentuk untuk diri sendiri.'
+				why: '*hoyong neda* adalah bentuk untuk diri sendiri.'
 			},
 			{
 				su: 'Mamah hayang dahar naon?',
 				id: 'Mamah mau makan apa?',
 				correct: false,
-				why: 'hayang dan dahar adalah loma; kepada mertua terlalu santai.'
+				why: '*hayang* dan *dahar* adalah loma; kepada mertua terlalu santai.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -1812,19 +1812,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Pangéstu, Wa. Ua kumaha, damang?',
 				id: 'Baik, Wa. Ua bagaimana, sehat?',
 				correct: true,
-				why: 'pangéstu untuk keadaan sendiri, damang untuk Ua, lalu bertanya balik (Wikivoyage: "Pangéstu, hatur nuhun").'
+				why: '*pangéstu* untuk keadaan sendiri, *damang* untuk *Ua*, lalu bertanya balik (Wikivoyage: "*Pangéstu, hatur nuhun*").'
 			},
 			{
 				su: 'Damang, Wa. Ua kumaha, pangéstu?',
 				id: 'Sehat, Wa. Ua bagaimana, baik?',
 				correct: false,
-				why: 'Tertukar: damang untuk orang lain, pangéstu untuk diri sendiri.'
+				why: 'Tertukar: *damang* untuk orang lain, *pangéstu* untuk diri sendiri.'
 			},
 			{
 				su: 'Cageur, Wa.',
 				id: 'Sehat, Wa.',
 				correct: false,
-				why: 'cageur adalah loma, dan tidak bertanya balik.'
+				why: '*cageur* adalah loma, dan tidak bertanya balik.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'wikivoyage-sunda']
@@ -1838,19 +1838,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Hapunten, Mah, abdi kamari nuju udur.',
 				id: 'Maaf, Mah, kemarin saya sedang sakit.',
 				correct: true,
-				why: 'udur = sakit untuk diri sendiri (tabel Wikipédia: gering, udur, teu damang).'
+				why: '*udur* = sakit untuk diri sendiri (tabel Wikipédia: *gering*, *udur*, *teu damang*).'
 			},
 			{
 				su: 'Hapunten, Mah, abdi kamari nuju teu damang.',
 				id: 'Maaf, Mah, kemarin saya sedang sakit.',
 				correct: false,
-				why: 'Menurut tabel, teu damang adalah bentuk untuk orang lain. Dalam praktik banyak orang memakainya untuk diri sendiri (Wikivoyage memakainya untuk "saya sakit"), jadi tidak terdengar kasar, tetapi udur lebih tepat.'
+				why: 'Menurut tabel, *teu damang* adalah bentuk untuk orang lain. Dalam praktik banyak orang memakainya untuk diri sendiri (Wikivoyage memakainya untuk "saya sakit"), jadi tidak terdengar kasar, tetapi *udur* lebih tepat.'
 			},
 			{
 				su: 'Kuring kamari gering, Mah.',
 				id: 'Aku kemarin sakit, Mah.',
 				correct: false,
-				why: 'kuring dan gering adalah loma.'
+				why: '*kuring* dan *gering* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'wikivoyage-sunda']
@@ -1864,19 +1864,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Saur Mamah, Bapa kedah énggal mulih.',
 				id: 'Kata Mamah, Bapak harus cepat pulang.',
 				correct: true,
-				why: 'saur untuk perkataan Mamah, mulih untuk Bapa (Pamekar IV: "Saur Mamah sareng Bapa ...").'
+				why: '*saur* untuk perkataan *Mamah*, *mulih* untuk *Bapa* (Pamekar IV: "*Saur Mamah sareng Bapa ...*").'
 			},
 			{
 				su: 'Sanggem Mamah, Bapa kedah énggal wangsul.',
 				id: 'Kata Mamah, Bapak harus cepat pulang.',
 				correct: false,
-				why: 'sanggem dan wangsul adalah bentuk untuk diri sendiri (Suherman: ceuk, sanggem, saur).'
+				why: '*sanggem* dan *wangsul* adalah bentuk untuk diri sendiri (Suherman: *ceuk*, *sanggem*, *saur*).'
 			},
 			{
 				su: 'Ceuk Mamah, Bapa kudu gancang balik.',
 				id: 'Kata Mamah, Bapak harus cepat pulang.',
 				correct: false,
-				why: 'ceuk, kudu, gancang, balik: loma.'
+				why: '*ceuk*, *kudu*, *gancang*, *balik*: loma.'
 			}
 		],
 		sources: ['uu-ps-pamekar-4', 'uu-ps-suherman-2022', 'uu-ps-suwiki-tatakrama']
@@ -1890,19 +1890,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Saurna mah énjing sumping, Bi.',
 				id: 'Katanya sih besok datang, Bi.',
 				correct: true,
-				why: 'saurna = katanya, untuk orang yang dihormati; sumping untuk Bapa; énjing = besok.'
+				why: '*saurna* = katanya, untuk orang yang dihormati; *sumping* untuk *Bapa*; *énjing* = besok.'
 			},
 			{
 				su: 'Saurna mah énjing dongkap, Bi.',
 				id: 'Katanya sih besok datang, Bi.',
 				correct: false,
-				why: 'dongkap adalah datang untuk diri sendiri, bukan untuk Bapa.'
+				why: '*dongkap* adalah datang untuk diri sendiri, bukan untuk *Bapa*.'
 			},
 			{
 				su: 'Cenah mah isukan datang, Bi.',
 				id: 'Katanya sih besok datang, Bi.',
 				correct: false,
-				why: 'cenah, isukan, datang: loma.'
+				why: '*cenah*, *isukan*, *datang*: loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -1916,19 +1916,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Wa, abdi ngadeuheus, sakalian silaturahmi.',
 				id: 'Iya, Wa, saya berkunjung, sekalian silaturahmi.',
 				correct: true,
-				why: 'ngadeuheus = berkunjung untuk diri sendiri (tabel Wikipédia: nganjang, ngadeuheus, natamu).'
+				why: '*ngadeuheus* = berkunjung untuk diri sendiri (tabel Wikipédia: *nganjang*, *ngadeuheus*, *natamu*).'
 			},
 			{
 				su: 'Muhun, Wa, abdi natamu ka Ua.',
 				id: 'Iya, Wa, saya bertamu ke Ua.',
 				correct: false,
-				why: 'natamu adalah berkunjung untuk orang yang dihormati.'
+				why: '*natamu* adalah berkunjung untuk orang yang dihormati.'
 			},
 			{
 				su: 'Enya, Wa, nganjang wé.',
 				id: 'Iya, Wa, main saja.',
 				correct: false,
-				why: 'enya dan nganjang adalah loma.'
+				why: '*enya* dan *nganjang* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -1942,19 +1942,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Sami-sami, Ni. Abdi nyuhunkeun dihapunten samudaya kalepatan.',
 				id: 'Sama-sama, Nek. Saya mohon dimaafkan segala kesalahan.',
 				correct: true,
-				why: 'nyuhunkeun = minta untuk diri sendiri; rumusan ini ada di kumpulan ucapan sungkem tirto.'
+				why: '*nyuhunkeun* = minta untuk diri sendiri; rumusan ini ada di kumpulan ucapan sungkem tirto.'
 			},
 			{
 				su: 'Sami-sami, Ni. Abdi mundut dihapunten samudaya kalepatan.',
 				id: 'Sama-sama, Nek. Saya minta dimaafkan segala kesalahan.',
 				correct: false,
-				why: 'mundut adalah "minta" untuk orang yang dihormati (tabel Wikipédia: ménta, neda atau nyuhunkeun, mundut).'
+				why: '*mundut* adalah "minta" untuk orang yang dihormati (tabel Wikipédia: *ménta*, *neda* atau *nyuhunkeun*, *mundut*).'
 			},
 			{
 				su: 'Sami-sami, Ni. Hampura, nya.',
 				id: 'Sama-sama, Nek. Maaf, ya.',
 				correct: false,
-				why: 'hampura adalah loma; detikJabar memakainya untuk teman ("hampura lahir batin nya").'
+				why: '*hampura* adalah loma; detikJabar memakainya untuk teman ("*hampura lahir batin nya*").'
 			}
 		],
 		sources: ['uu-ps-tirto-sungkem', 'uu-ps-suwiki-tatakrama', 'uu-ps-detik-lebaran-2023']
@@ -1968,19 +1968,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi ulin ka bumina Dédi, Ni.',
 				id: 'Saya main ke rumah Dedi, Nek.',
 				correct: true,
-				why: 'Untuk diri sendiri pakai ulin; ameng untuk orang lain (tabel Wikipédia Sunda). Sebagian penutur, seperti dalam dialog Sonora, juga memakai ameng. Rumah orang lain disebut bumi (detikJabar: "abdi mondok di bumina Asep").'
+				why: 'Untuk diri sendiri pakai *ulin*; *ameng* untuk orang lain (tabel Wikipédia Sunda). Sebagian penutur, seperti dalam dialog Sonora, juga memakai *ameng*. Rumah orang lain disebut *bumi* (detikJabar: "*abdi mondok di bumina Asep*").'
 			},
 			{
 				su: 'Abdi ulin ka rorompok Dédi, Ni.',
 				id: 'Saya main ke rumah Dedi, Nek.',
 				correct: false,
-				why: 'rorompok hanya untuk rumah sendiri.'
+				why: '*rorompok* hanya untuk rumah sendiri.'
 			},
 			{
 				su: 'Ulin ka imah Dédi.',
 				id: 'Main ke rumah Dedi.',
 				correct: false,
-				why: 'imah adalah loma (rumah orang lain disebut bumi), dan tanpa abdi serta sapaan Ni terdengar ketus.'
+				why: '*imah* adalah loma (rumah orang lain disebut *bumi*), dan tanpa *abdi* serta sapaan *Ni* terdengar ketus.'
 			}
 		],
 		sources: ['uu-ps-sonora-dialog', 'uu-ps-detik-tidur', 'uu-ps-suwiki-tatakrama']
@@ -1994,19 +1994,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi mondok di bumina Asép, Mah.',
 				id: 'Saya menginap di rumah Asep, Mah.',
 				correct: true,
-				why: 'Kalimat contoh detikJabar. mondok = tidur atau menginap untuk diri sendiri.'
+				why: 'Kalimat contoh detikJabar. *mondok* = tidur atau menginap untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi kulem di bumina Asép, Mah.',
 				id: 'Saya tidur di rumah Asep, Mah.',
 				correct: false,
-				why: 'kulem adalah tidur untuk orang lain yang dihormati.'
+				why: '*kulem* adalah tidur untuk orang lain yang dihormati.'
 			},
 			{
 				su: 'Saré di imah Asép.',
 				id: 'Tidur di rumah Asep.',
 				correct: false,
-				why: 'saré dan imah adalah loma.'
+				why: '*saré* dan *imah* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-detik-tidur', 'uu-ps-suwiki-tatakrama']
@@ -2020,25 +2020,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi badé mios ka pasar, Mah.',
 				id: 'Saya mau pergi ke pasar, Mah.',
 				correct: true,
-				why: 'abdi, badé, mios: semuanya bentuk untuk diri sendiri.'
+				why: '*abdi*, *badé*, *mios*: semuanya bentuk untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi badé angkat ka pasar, Mah.',
 				id: 'Saya mau pergi ke pasar, Mah.',
 				correct: false,
-				why: 'angkat adalah pergi untuk orang yang dihormati (buku guru Pamekar: "Abdi mios ka sakola. Bapa angkat ka kantor").'
+				why: '*angkat* adalah pergi untuk orang yang dihormati (buku guru Pamekar: "*Abdi mios ka sakola. Bapa angkat ka kantor*").'
 			},
 			{
 				su: 'Kuring badé indit ka pasar, Mah.',
 				id: 'Aku mau pergi ke pasar, Mah.',
 				correct: false,
-				why: 'Setengah jadi: kuring dan indit masih loma.'
+				why: 'Setengah jadi: *kuring* dan *indit* masih loma.'
 			},
 			{
 				su: 'Aing rék indit ka pasar.',
 				id: 'Aku mau pergi ke pasar (kasar).',
 				correct: false,
-				why: 'aing adalah kasar, tidak pantas diucapkan di depan orang tua (CNN Indonesia).'
+				why: '*aing* adalah kasar, tidak pantas diucapkan di depan orang tua (CNN Indonesia).'
 			}
 		],
 		sources: ['uu-ps-pamekar-guru-2', 'uu-ps-cnn-aing-maneh', 'uu-ps-suwiki-tatakrama']
@@ -2052,25 +2052,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Mamah parantos tuang?',
 				id: 'Mamah sudah makan?',
 				correct: true,
-				why: 'Kepada ibu, ganti kata ganti dengan sapaan Mamah dan pakai tuang.'
+				why: 'Kepada ibu, ganti kata ganti dengan sapaan *Mamah* dan pakai *tuang*.'
 			},
 			{
 				su: 'Anjeun parantos neda?',
 				id: 'Anda sudah makan?',
 				correct: false,
-				why: 'neda adalah makan untuk diri sendiri, jadi merendahkan ibu. anjeun juga terasa formal (Mojok); kepada ibu lebih lazim sapaan Mamah.'
+				why: '*neda* adalah makan untuk diri sendiri, jadi merendahkan ibu. *anjeun* juga terasa formal (Mojok); kepada ibu lebih lazim sapaan *Mamah*.'
 			},
 			{
 				su: 'Mamah geus dahar can?',
 				id: 'Mamah sudah makan belum?',
 				correct: false,
-				why: 'Sapaannya sudah benar, tetapi geus, dahar, can adalah loma.'
+				why: 'Sapaannya sudah benar, tetapi *geus*, *dahar*, *can* adalah loma.'
 			},
 			{
 				su: 'Sia geus nyatu?',
 				id: 'Kamu sudah makan? (kasar)',
 				correct: false,
-				why: 'sia dan nyatu adalah kasar.'
+				why: '*sia* dan *nyatu* adalah kasar.'
 			}
 		],
 		sources: [
@@ -2089,19 +2089,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi parantos wangsul ti kantor, Mah.',
 				id: 'Saya sudah pulang dari kantor, Mah.',
 				correct: true,
-				why: 'wangsul = pulang untuk diri sendiri.'
+				why: '*wangsul* = pulang untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi parantos mulih ti kantor, Mah.',
 				id: 'Saya sudah pulang dari kantor, Mah.',
 				correct: false,
-				why: 'mulih untuk orang lain. Ini kesalahan paling sering di survei Suherman (2022).'
+				why: '*mulih* untuk orang lain. Ini kesalahan paling sering di survei Suherman (2022).'
 			},
 			{
 				su: 'Kuring tos balik ti kantor, Mah.',
 				id: 'Aku sudah pulang dari kantor, Mah.',
 				correct: false,
-				why: 'Campuran: kuring dan balik masih loma.'
+				why: 'Campuran: *kuring* dan *balik* masih loma.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-pamekar-4']
@@ -2115,19 +2115,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Bapa parantos kulem, Mah.',
 				id: 'Bapak sudah tidur, Mah.',
 				correct: true,
-				why: 'kulem untuk Bapa (Pamekar IV: "Bapa sareng mamah mah parantos kulem").'
+				why: '*kulem* untuk *Bapa* (Pamekar IV: "*Bapa sareng mamah mah parantos kulem*").'
 			},
 			{
 				su: 'Bapa parantos mondok, Mah.',
 				id: 'Bapak sudah tidur, Mah.',
 				correct: false,
-				why: 'mondok adalah tidur untuk diri sendiri; untuk Bapa terdengar merendahkan.'
+				why: '*mondok* adalah tidur untuk diri sendiri; untuk *Bapa* terdengar merendahkan.'
 			},
 			{
 				su: 'Bapa geus saré, Mah.',
 				id: 'Bapak sudah tidur, Mah.',
 				correct: false,
-				why: 'saré adalah loma; untuk Bapa pakai kulem.'
+				why: '*saré* adalah loma; untuk *Bapa* pakai *kulem*.'
 			}
 		],
 		sources: ['uu-ps-pamekar-4', 'uu-ps-suwiki-tatakrama']
@@ -2141,19 +2141,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi hoyong mandi heula, Mah.',
 				id: 'Saya ingin mandi dulu, Mah.',
 				correct: true,
-				why: 'Untuk diri sendiri tetap mandi; siram untuk orang lain (tabel Wikipédia; latihan Pamekar IV: "Wa Jéjén nuju siram di jamban"). hoyong = ingin.'
+				why: 'Untuk diri sendiri tetap *mandi*; *siram* untuk orang lain (tabel Wikipédia; latihan Pamekar IV: "*Wa Jéjén nuju siram di jamban*"). *hoyong* = ingin.'
 			},
 			{
 				su: 'Abdi palay siram heula, Mah.',
 				id: 'Saya ingin mandi dulu, Mah.',
 				correct: false,
-				why: 'palay dan siram adalah bentuk hormat untuk orang lain.'
+				why: '*palay* dan *siram* adalah bentuk hormat untuk orang lain.'
 			},
 			{
 				su: 'Kuring hayang mandi heula, Mah.',
 				id: 'Aku mau mandi dulu, Mah.',
 				correct: false,
-				why: 'kuring dan hayang adalah loma.'
+				why: '*kuring* dan *hayang* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-pamekar-4', 'uu-ps-suwiki-tatakrama']
@@ -2167,19 +2167,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi teu gaduh artos, Mah.',
 				id: 'Saya tidak punya uang, Mah.',
 				correct: true,
-				why: 'gaduh = punya untuk diri sendiri; artos = uang (tabel Wikipédia: malarat, jalmi teu gaduh, teu kagungan nanaon).'
+				why: '*gaduh* = punya untuk diri sendiri; *artos* = uang (tabel Wikipédia: *malarat*, *jalmi teu gaduh, teu kagungan nanaon*).'
 			},
 			{
 				su: 'Abdi teu kagungan artos, Mah.',
 				id: 'Saya tidak punya uang, Mah.',
 				correct: false,
-				why: 'kagungan adalah punya untuk orang yang dihormati (Mamikos: "Ieu mobil téh kagungan pun bapa").'
+				why: '*kagungan* adalah punya untuk orang yang dihormati (Mamikos: "*Ieu mobil téh kagungan pun bapa*").'
 			},
 			{
 				su: 'Kuring teu boga duit, Mah.',
 				id: 'Aku tidak punya uang, Mah.',
 				correct: false,
-				why: 'kuring, boga, duit: loma.'
+				why: '*kuring*, *boga*, *duit*: loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-mamikos-halus']
@@ -2196,13 +2196,13 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Antosan sakedap, Mah, abdi badé sambéang heula.',
 				id: 'Tunggu sebentar, Mah, saya mau salat dulu.',
 				correct: true,
-				why: 'Tabel Wikipédia: solat (loma), sambéang (keur sorangan), netepan (keur batur). antosan = tunggu.'
+				why: 'Tabel Wikipédia: *solat* (loma), *sambéang* (keur sorangan), *netepan* (keur batur). *antosan* = tunggu.'
 			},
 			{
 				su: 'Antosan sakedap, Mah, abdi badé netepan heula.',
 				id: 'Tunggu sebentar, Mah, saya mau salat dulu.',
 				correct: false,
-				why: 'Menurut tabel, netepan untuk orang lain. Catatan: dalam dialog Sonora seorang anak memakai netepan untuk dirinya, jadi pemakaian sehari-hari longgar.'
+				why: 'Menurut tabel, *netepan* untuk orang lain. Catatan: dalam dialog Sonora seorang anak memakai *netepan* untuk dirinya, jadi pemakaian sehari-hari longgar.'
 			},
 			{
 				su: 'Dagoan sakeudeung, Mah, kuring rék solat heula.',
@@ -2222,19 +2222,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Abdi hilap ngabantun konci, Mah.',
 				id: 'Saya lupa membawa kunci, Mah.',
 				correct: true,
-				why: 'hilap dan ngabantun: bentuk untuk diri sendiri.'
+				why: '*hilap* dan *ngabantun*: bentuk untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi lali nyandak konci, Mah.',
 				id: 'Saya lupa membawa kunci, Mah.',
 				correct: false,
-				why: 'lali dan nyandak adalah bentuk hormat untuk orang lain.'
+				why: '*lali* dan *nyandak* adalah bentuk hormat untuk orang lain.'
 			},
 			{
 				su: 'Kuring poho mawa konci, Mah.',
 				id: 'Aku lupa bawa kunci, Mah.',
 				correct: false,
-				why: 'Hanya ditambah "Mah"; semua kata masih loma.'
+				why: 'Hanya ditambah "*Mah*"; semua kata masih loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022']
@@ -2248,19 +2248,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Bapa badé angkat ka mana?',
 				id: 'Bapak mau pergi ke mana?',
 				correct: true,
-				why: 'angkat untuk orang yang dihormati (Suherman: "Pak Matsushima badé angkat ka Bandung").'
+				why: '*angkat* untuk orang yang dihormati (Suherman: "*Pak Matsushima badé angkat ka Bandung*").'
 			},
 			{
 				su: 'Bapa badé mios ka mana?',
 				id: 'Bapak mau pergi ke mana?',
 				correct: false,
-				why: 'mios adalah pergi untuk diri sendiri.'
+				why: '*mios* adalah pergi untuk diri sendiri.'
 			},
 			{
 				su: 'Bapa rék indit ka mana?',
 				id: 'Bapak mau pergi ke mana?',
 				correct: false,
-				why: 'Sapaannya benar, tetapi rék dan indit adalah loma.'
+				why: 'Sapaannya benar, tetapi *rék* dan *indit* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suherman-2022', 'uu-ps-mamikos-halus']
@@ -2274,7 +2274,7 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Rék ka warung, Kang.',
 				id: 'Mau ke warung, Kang.',
 				correct: true,
-				why: 'Antarsaudara loma wajar; yang penting adik memakai sapaan Kang.'
+				why: 'Antarsaudara loma wajar; yang penting adik memakai sapaan *Kang*.'
 			},
 			{
 				su: 'Badé ka warung, Kang.',
@@ -2286,13 +2286,13 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Rék ka warung. Ari manéh rék ka mana?',
 				id: 'Mau ke warung. Kalau kamu mau ke mana?',
 				correct: false,
-				why: 'manéh untuk teman sebaya (CNN Indonesia); kepada kakak lebih sopan memakai sapaan Akang.'
+				why: '*manéh* untuk teman sebaya (CNN Indonesia); kepada kakak lebih sopan memakai sapaan *Akang*.'
 			},
 			{
 				su: 'Naon sia?',
 				id: 'Apa urusanmu? (kasar)',
 				correct: false,
-				why: 'sia adalah kasar.'
+				why: '*sia* adalah kasar.'
 			}
 		],
 		sources: ['uu-ps-cnn-aing-maneh', 'uu-ps-mojok-akang']
@@ -2306,25 +2306,25 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Parantos tuang, Kang, tadi sareng abdi.',
 				id: 'Sudah makan, Kang, tadi bersama saya.',
 				correct: true,
-				why: 'tuang untuk mertua.'
+				why: '*tuang* untuk mertua.'
 			},
 			{
 				su: 'Geus tuang, Kang.',
 				id: 'Sudah makan, Kang.',
 				correct: true,
-				why: 'Antara suami dan istri boleh loma (geus), asal kata untuk ibu tetap tuang.'
+				why: 'Antara suami dan istri boleh loma (*geus*), asal kata untuk ibu tetap *tuang*.'
 			},
 			{
 				su: 'Parantos neda, Kang.',
 				id: 'Sudah makan, Kang.',
 				correct: false,
-				why: 'neda adalah bentuk untuk diri sendiri; untuk mertua merendahkan.'
+				why: '*neda* adalah bentuk untuk diri sendiri; untuk mertua merendahkan.'
 			},
 			{
 				su: 'Geus nyatu.',
 				id: 'Sudah makan (kasar).',
 				correct: false,
-				why: 'nyatu adalah kasar, biasanya untuk hewan (Az Zahra dkk. 2025).'
+				why: '*nyatu* adalah kasar, biasanya untuk hewan (Az Zahra dkk. 2025).'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-almaarief-2025']
@@ -2338,19 +2338,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: "Insya Allah, Wa. Nyuhunkeun du'ana waé.",
 				id: 'Insya Allah, Wa. Minta doanya saja.',
 				correct: true,
-				why: 'nyuhunkeun = minta untuk diri sendiri.'
+				why: '*nyuhunkeun* = minta untuk diri sendiri.'
 			},
 			{
 				su: "Insya Allah, Wa. Mundut du'ana waé.",
 				id: 'Insya Allah, Wa. Minta doanya saja.',
 				correct: false,
-				why: 'mundut adalah minta untuk orang yang dihormati.'
+				why: '*mundut* adalah minta untuk orang yang dihormati.'
 			},
 			{
 				su: 'Embung ah, Wa, engké wé.',
 				id: 'Nggak mau ah, Wa, nanti saja.',
 				correct: false,
-				why: 'embung adalah loma dan terdengar ketus; untuk diri sendiri lemesnya alim (tabel Wikipédia).'
+				why: '*embung* adalah loma dan terdengar ketus; untuk diri sendiri lemesnya *alim* (tabel Wikipédia).'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama']
@@ -2364,13 +2364,13 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Rampés. Mangga lebet, Pa.',
 				id: 'Silakan. Silakan masuk, Pak.',
 				correct: true,
-				why: 'Sampurasun dijawab rampés (IDN Times), lalu persilakan masuk dengan lebet.'
+				why: '*Sampurasun* dijawab *rampés* (IDN Times), lalu persilakan masuk dengan *lebet*.'
 			},
 			{
 				su: 'Sampurasun, Pa.',
 				id: 'Permisi, Pak.',
 				correct: false,
-				why: 'Salam ini dijawab rampés, bukan diulang.'
+				why: 'Salam ini dijawab *rampés*, bukan diulang.'
 			},
 			{
 				su: 'Saha éta? Asup wé.',
@@ -2390,19 +2390,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Bapa nuju angkat ka masjid, Pa. Mangga calik heula.',
 				id: 'Bapak sedang pergi ke masjid, Pak. Silakan duduk dulu.',
 				correct: true,
-				why: 'angkat untuk ayahmu, walau berbicara kepada orang luar (bandingkan Mamikos: "Pun biang nuju nyondong di bumi").'
+				why: '*angkat* untuk ayahmu, walau berbicara kepada orang luar (bandingkan Mamikos: "*Pun biang nuju nyondong di bumi*").'
 			},
 			{
 				su: 'Bapa nuju mios ka masjid, Pa.',
 				id: 'Bapak sedang pergi ke masjid, Pak.',
 				correct: false,
-				why: 'mios adalah pergi untuk diri sendiri; ayah tetap dihormati.'
+				why: '*mios* adalah pergi untuk diri sendiri; ayah tetap dihormati.'
 			},
 			{
 				su: 'Keur indit ka masjid.',
 				id: 'Sedang pergi ke masjid.',
 				correct: false,
-				why: 'keur dan indit adalah loma.'
+				why: '*keur* dan *indit* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-mamikos-halus', 'uu-ps-suherman-2022', 'uu-ps-suwiki-tatakrama']
@@ -2416,19 +2416,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Mangga calik heula, Mah.',
 				id: 'Silakan duduk dulu, Mah.',
 				correct: true,
-				why: 'Tabel Wikipédia memberi calik dan linggih untuk orang lain. Catatan: tabel lain di situs ini menaruh calik di kolom diri sendiri.'
+				why: 'Tabel Wikipédia memberi *calik* dan *linggih* untuk orang lain. Catatan: tabel lain di situs ini menaruh *calik* di kolom diri sendiri.'
 			},
 			{
 				su: 'Mangga linggih heula, Mah.',
 				id: 'Silakan duduk dulu, Mah.',
 				correct: true,
-				why: 'linggih untuk orang lain (Mamikos: "Mangga linggih heula, Pa").'
+				why: '*linggih* untuk orang lain (Mamikos: "*Mangga linggih heula, Pa*").'
 			},
 			{
 				su: 'Diuk heula, Mah.',
 				id: 'Duduk dulu, Mah.',
 				correct: false,
-				why: 'diuk adalah loma.'
+				why: '*diuk* adalah loma.'
 			}
 		],
 		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-mamikos-halus']
@@ -2445,19 +2445,19 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Muhun, Pa. Abdi émut.',
 				id: 'Iya, Pak. Saya ingat.',
 				correct: true,
-				why: 'émut = ingat (lemes untuk diri sendiri dan orang lain).'
+				why: '*émut* = ingat (lemes untuk diri sendiri dan orang lain).'
 			},
 			{
 				su: 'Muhun, Pa. Hidep ogé kedah émut.',
 				id: 'Iya, Pak. Kamu juga harus ingat.',
 				correct: false,
-				why: 'hidep dipakai orang tua atau guru kepada anak (Kecap sulur, tirto); anak tidak memakainya kepada Bapa.'
+				why: '*hidep* dipakai orang tua atau guru kepada anak (Kecap sulur, tirto); anak tidak memakainya kepada *Bapa*.'
 			},
 			{
 				su: 'Heueuh, nyaho.',
 				id: 'Iya, tahu.',
 				correct: false,
-				why: 'heueuh adalah kata kasar dan nyaho loma; keduanya terdengar ketus.'
+				why: '*heueuh* adalah kata kasar dan *nyaho* loma; keduanya terdengar ketus.'
 			}
 		],
 		sources: [

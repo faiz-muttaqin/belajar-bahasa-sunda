@@ -230,9 +230,9 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Sejarah: dari banyak tingkat menjadi basa hormat dan basa loma',
 		level: 'sma',
 		explanation:
-			'Dulu undak-usuk basa dibagi menjadi banyak tingkat, dan setiap ahli membaginya berbeda. Suherman (2022) mencatat: Ardiwinata membagi lemes pisan, lemes biasa, lemes keur sorangan, sedeng, songong, dan songong paranti nyarékan; Coolsma membagi lemes pisan, lemes, sedeng, kasar, kasar pisan; R.I. Adiwidjaja membagi luhur, lemes, sedeng, panengah, kasar, kasar pisan; Djajawiguna membagi lemes, sedeng, panengah, wajar (loma), dan cohag. Wikipedia Inggris meringkasnya menjadi enam: kasar, sedeng, lemes, lemes pisan, kasar pisan, dan panengah.\n' +
+			'Dulu *undak-usuk basa* dibagi menjadi banyak tingkat, dan setiap ahli membaginya berbeda. Suherman (2022) mencatat: Ardiwinata membagi lemes pisan, lemes biasa, lemes *keur sorangan*, sedeng, songong, dan songong paranti nyarékan; Coolsma membagi lemes pisan, lemes, sedeng, kasar, kasar pisan; R.I. Adiwidjaja membagi luhur, lemes, sedeng, panengah, kasar, kasar pisan; Djajawiguna membagi lemes, sedeng, panengah, wajar (loma), dan cohag. Wikipedia Inggris meringkasnya menjadi enam: kasar, sedeng, lemes, lemes pisan, kasar pisan, dan panengah.\n' +
 			'Tingkat lama ini mengikuti masyarakat feodal. Basa luhur atau lemes pisan dipakai bawahan kepada bupati, residen, raja, dan dalam doa kepada Tuhan. Panengah dipakai menak muda kepada rakyat yang lebih tua, atau pejabat kepada bawahannya. Kasar pisan dipakai bangsawan kepada orang rendahan, orang yang bertengkar, dan untuk hewan (Wikipedia Indonesia).\n' +
-			'Kongrés Basa Sunda tahun 1988 di Cipayung, Bogor, menyederhanakannya menjadi dua ragam: basa hormat (lemes) dan basa loma. Istilah undak-usuk basa diganti dengan tatakrama basa, karena undak-usuk dianggap membedakan kelas sosial, sedangkan tatakrama dimaksudkan untuk saling menghormati (Wikipédia Sunda). Satu catatan kaki di Wikipedia Indonesia menyebut kongres itu sebagai kongres ke-5 tahun 1986; sumber lain menulis 1988. Suherman (2022, mengutip Gunardi dkk. 1996) juga mencatat penelitian pragmatik tahun 1991 yang membagi dua: kasar dan lemes. Konferensi Internasional Budaya Sunda 2001 tetap membagi dua, sedangkan Kongrés Basa Sunda VII 2001 di Garut menyebut tiga: loma, hormat keur sorangan, hormat keur batur. Basa kasar tetap ada, tetapi tidak dihitung sebagai bagian dari tatakrama.\n' +
+			'Kongrés Basa Sunda tahun 1988 di Cipayung, Bogor, menyederhanakannya menjadi dua ragam: *basa hormat* (lemes) dan *basa loma*. Istilah *undak-usuk basa* diganti dengan *tatakrama basa*, karena undak-usuk dianggap membedakan kelas sosial, sedangkan tatakrama dimaksudkan untuk saling menghormati (Wikipédia Sunda). Satu catatan kaki di Wikipedia Indonesia menyebut kongres itu sebagai kongres ke-5 tahun 1986; sumber lain menulis 1988. Suherman (2022, mengutip Gunardi dkk. 1996) juga mencatat penelitian pragmatik tahun 1991 yang membagi dua: kasar dan lemes. Konferensi Internasional Budaya Sunda 2001 tetap membagi dua, sedangkan Kongrés Basa Sunda VII 2001 di Garut menyebut tiga: loma, hormat *keur sorangan*, hormat *keur batur*. *Basa kasar* tetap ada, tetapi tidak dihitung sebagai bagian dari tatakrama.\n' +
 			'Asal-usul: Wikipedia Indonesia menyebut tingkatan bahasa mulai muncul pada masa bahasa Sunda Klasik (abad ke-17 sampai pertengahan abad ke-19), diadopsi dari kebudayaan monarki bercorak Islam. Tulisan populer sering menghubungkannya dengan kekuasaan Mataram atas Priangan; klaim ini tidak ada di sumber yang dibaca langsung, jadi anggap belum terverifikasi. CNN (2017) mencatat orang Baduy tidak mengenal undak-usuk. Bandingkan dengan bahasa Jawa: Az Zahra dkk. (2025) menilai sistem Sunda lebih sederhana daripada krama, madya, ngoko di Jawa.',
 		pattern:
 			'Dulu: lemes pisan > lemes > sedeng > panengah > kasar (loma) > kasar pisan (cohag)\nSekarang: basa hormat (keur batur, keur sorangan) | basa loma | basa kasar di luar tatakrama',
@@ -241,25 +241,25 @@ export const uuRules: GrammarPoint[] = [
 				su: 'ngajangkor, indit, miang, mios, angkat, jengkar',
 				id: 'pergi, dari tingkat paling kasar sampai paling halus',
 				literal: 'cohag, loma, panengah, sedeng, lemes, lemes pisan',
-				note: 'Tabel enam jenis kata di Wikipedia Indonesia. Sekarang yang perlu dikuasai: indit (loma), mios (untuk diri sendiri), angkat (untuk orang yang dihormati).'
+				note: 'Tabel enam jenis kata di Wikipedia Indonesia. Sekarang yang perlu dikuasai: *indit* (loma), *mios* (untuk diri sendiri), *angkat* (untuk orang yang dihormati).'
 			},
 			{
 				su: 'aing, déwék, kuring, abdi, jisim abdi, abdi gusti',
 				id: 'saya, dari tingkat paling kasar sampai paling halus',
 				literal: 'cohag, loma, panengah, sedeng, lemes, lemes pisan',
-				note: 'Tabel yang sama. Abdi sudah cukup untuk bicara sopan; jisim abdi dan abdi gusti adalah bentuk zaman feodal.'
+				note: 'Tabel yang sama. *Abdi* sudah cukup untuk bicara sopan; *jisim abdi* dan *abdi gusti* adalah bentuk zaman feodal.'
 			},
 			{
 				su: 'kojor, paéh, maot, nilar, pupus, perlaya',
 				id: 'mati, meninggal, dari tingkat paling kasar sampai paling halus',
 				literal: 'cohag, loma, panengah, sedeng, lemes, lemes pisan',
-				note: 'Wikipedia menaruh paéh di loma dan kojor di cohag; levels.ts memberi paéh sebagai kasar. Untuk orang yang dihormati pakai pupus.'
+				note: 'Wikipedia menaruh *paéh* di loma dan *kojor* di cohag; levels.ts memberi *paéh* sebagai kasar. Untuk orang yang dihormati pakai *pupus*.'
 			},
 			{
 				su: 'Mang Lebé, ulah teuing mulang ayeuna atuh.',
 				id: 'Mang Lebé, jangan pulang sekarang dong.',
 				literal: 'Mang Lebé, jangan sampai pulang(panengah) sekarang ATUH',
-				note: 'Contoh ragam panengah zaman dulu (Wikipedia Indonesia, Loma). Sekarang mulang dianggap kata loma biasa.'
+				note: 'Contoh ragam panengah zaman dulu (Wikipedia Indonesia, Loma). Sekarang *mulang* dianggap kata loma biasa.'
 			},
 			{
 				su: 'Tong, kuring mah rék indit téh poé isuk baé, méméh lohor.',
@@ -292,16 +292,16 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Jenis kata di balik tingkat: loma, sedeng, lemes, lemes énténg, lemes pisan, cohag',
 		level: 'kuliah',
 		explanation:
-			'Ragam (cara bicara) berbeda dengan jenis kata. Kata loma adalah dasar semua kosakata. Sekitar 400 sampai 500 kata loma punya padanan lemes; sisanya tak bertingkat dan dipakai di semua ragam, misalnya naon, saha, iraha, sabaraha, kunaon, genep (Wikipedia Indonesia, Kata loma).\n' +
+			'Ragam (cara bicara) berbeda dengan jenis kata. Kata loma adalah dasar semua kosakata. Sekitar 400 sampai 500 kata loma punya padanan lemes; sisanya tak bertingkat dan dipakai di semua ragam, misalnya *naon*, *saha*, *iraha*, *sabaraha*, *kunaon*, *genep* (Wikipedia Indonesia, Kata loma).\n' +
 			'Jenis kata yang perlu dikenali:\n' +
-			'- Kata lemes: meninggikan orang lain (tuang, kulem, mulih, bumi).\n' +
-			'- Kata sedeng: merendahkan diri sendiri (neda, mondok, wangsul, bantun, rorompok, bojo).\n' +
-			'- Kata lemes énténg: satu bentuk lemes untuk kedua arah (sareng, upami, supados, badé, kedah, sesah, hapunten).\n' +
-			'- Kata panengah: dulu ragam tersendiri (mulang, panon, maot, cunduk), sekarang dianggap loma.\n' +
-			'- Kata lemes pisan: untuk bangsawan dan Tuhan (linggih, kakasih, galih, ngandika), sekarang jarang dan sering disamakan dengan lemes biasa.\n' +
-			'- Kata cohag (kasar pisan, garihal): bentuknya lain sama sekali (kokod, molor, gegembung).\n' +
-			'Banyak kata lemes dibentuk dengan pola bunyi: akhiran -os (carita > carios, harti > hartos, rasa > raos), -nten (hampura > hapunten, kira > kinten, percaya > percanten), a menjadi i (warga > wargi, rupa > rupi, coba > cobi), u menjadi a (kudu > kedah, tepung > tepang), -jeng (laju > lajeng, buru > bujeng). Pola ini membantu menebak, tetapi banyak kata lemes tidak beraturan dan harus dihafal (Suherman 2022).\n' +
-			'Jebakan istilah: kamus dan tata bahasa lama (Coolsma) menandai kata loma dengan k atau K, kependekan kasar. Jadi "kecap kasar" di buku lama sering berarti loma, bukan makian. Dalam bahasa Indonesia, sisa sistem ini hanya terasa pada kata seperti beliau dan berkenan (Afsari dkk. 2023).',
+			'- Kata lemes: meninggikan orang lain (*tuang*, *kulem*, *mulih*, *bumi*).\n' +
+			'- Kata sedeng: merendahkan diri sendiri (*neda*, *mondok*, *wangsul*, *bantun*, *rorompok*, *bojo*).\n' +
+			'- Kata lemes énténg: satu bentuk lemes untuk kedua arah (*sareng*, *upami*, *supados*, *badé*, *kedah*, *sesah*, *hapunten*).\n' +
+			'- Kata panengah: dulu ragam tersendiri (*mulang*, *panon*, *maot*, *cunduk*), sekarang dianggap loma.\n' +
+			'- Kata lemes pisan: untuk bangsawan dan Tuhan (*linggih*, *kakasih*, *galih*, *ngandika*), sekarang jarang dan sering disamakan dengan lemes biasa.\n' +
+			'- Kata cohag (kasar pisan, garihal): bentuknya lain sama sekali (*kokod*, *molor*, *gegembung*).\n' +
+			'Banyak kata lemes dibentuk dengan pola bunyi: akhiran -os (*carita* > *carios*, *harti* > *hartos*, *rasa* > *raos*), -nten (*hampura* > *hapunten*, *kira* > *kinten*, *percaya* > *percanten*), a menjadi i (*warga* > *wargi*, *rupa* > *rupi*, *coba* > *cobi*), u menjadi a (*kudu* > *kedah*, *tepung* > *tepang*), -jeng (*laju* > *lajeng*, *buru* > *bujeng*). Pola ini membantu menebak, tetapi banyak kata lemes tidak beraturan dan harus dihafal (Suherman 2022).\n' +
+			'Jebakan istilah: kamus dan tata bahasa lama (Coolsma) menandai kata loma dengan k atau K, kependekan kasar. Jadi "*kecap kasar*" di buku lama sering berarti loma, bukan makian. Dalam bahasa Indonesia, sisa sistem ini hanya terasa pada kata seperti beliau dan berkenan (Afsari dkk. 2023).',
 		pattern:
 			'loma (dasar) → sedeng (untuk diri) / lemes (untuk orang lain); lemes énténg = sama untuk keduanya',
 		examples: [
@@ -339,7 +339,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'diuk, calik, linggih',
 				id: 'duduk',
 				literal: 'loma, lemes, lemes pisan',
-				note: 'Wikipedia Indonesia, Kata lemes pisan. Dalam pemakaian sekarang calik dan linggih sering sama-sama dipakai untuk orang yang dihormati (lihat catatan levels.ts).'
+				note: 'Wikipedia Indonesia, Kata lemes pisan. Dalam pemakaian sekarang *calik* dan *linggih* sering sama-sama dipakai untuk orang yang dihormati (lihat catatan levels.ts).'
 			},
 			{
 				su: 'kokod, leungeun, panangan',
@@ -365,10 +365,10 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Basa hormat punya dua arah: meninggikan orang lain, merendahkan diri sendiri',
 		explanation:
 			'Bahasa Indonesia hampir tidak punya kata khusus untuk menghormati; paling-paling beliau dan berkenan. Bahasa Sunda punya dua arah sekaligus:\n' +
-			'- Hormat keur batur (lemes untuk orang lain): untuk perbuatan, barang, dan tubuh orang yang dihormati. Bapa mulih, Mamah tuang, bumi Aki.\n' +
-			'- Hormat keur sorangan (lemes untuk diri sendiri): untuk perbuatan dan milikmu sendiri saat bicara dengan orang yang dihormati. Abdi wangsul, abdi neda, rorompok abdi.\n' +
+			'- Hormat *keur batur* (lemes untuk orang lain): untuk perbuatan, barang, dan tubuh orang yang dihormati. *Bapa mulih*, *Mamah tuang*, *bumi Aki*.\n' +
+			'- Hormat *keur sorangan* (lemes untuk diri sendiri): untuk perbuatan dan milikmu sendiri saat bicara dengan orang yang dihormati. *Abdi wangsul*, *abdi neda*, *rorompok abdi*.\n' +
 			'Kalimat yang sama bisa memakai keduanya: kata untuk orang tua tinggi, kata untuk diri sendiri rendah. Ini mirip sonkeigo dan kenjougo dalam bahasa Jepang (Suherman 2022) dan krama inggil dan krama andhap dalam bahasa Jawa (perbandingan Jawa dari pengetahuan umum). Bedanya dengan Jepang: tidak ada konsep orang dalam dan orang luar (uchi-soto); yang menentukan hanya apakah orang itu lebih dihormati (Suherman 2022).\n' +
-			'Cara memakainya: sebelum memilih kata kerja, tanya siapa pelakunya. Pelakunya saya: kata keur sorangan. Pelakunya orang yang dihormati: kata keur batur. Pelakunya teman atau adik: kata loma.',
+			'Cara memakainya: sebelum memilih kata kerja, tanya siapa pelakunya. Pelakunya saya: kata *keur sorangan*. Pelakunya orang yang dihormati: kata *keur batur*. Pelakunya teman atau adik: kata loma.',
 		pattern:
 			'Pelaku saya → keur sorangan (neda, wangsul, mios) | Pelaku orang yang dihormati → keur batur (tuang, mulih, angkat)',
 		examples: [
@@ -382,32 +382,32 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Abdi wangsul ti sakola siang kénéh.',
 				id: 'Saya pulang dari sekolah masih siang.',
 				literal: 'saya pulang(merendah) dari sekolah siang masih',
-				note: 'Pasangan kalimat di atas (Pamekar IV). Versi loma: Kuring balik ti sakola beurang kénéh.'
+				note: 'Pasangan kalimat di atas (Pamekar IV). Versi loma: *Kuring balik ti sakola beurang kénéh*.'
 			},
 			{
 				su: 'Pak Matsushima badé angkat ka Bandung.',
 				id: 'Pak Matsushima akan pergi ke Bandung.',
 				literal: 'Pak Matsushima akan pergi(hormat) ke Bandung',
-				note: 'Suherman 2022: angkat untuk guru, orang tua, pejabat.'
+				note: 'Suherman 2022: *angkat* untuk guru, orang tua, pejabat.'
 			},
 			{
 				su: 'Sim kuring badé mios ka Bandung.',
 				id: 'Saya akan pergi ke Bandung.',
 				literal: 'saya(formal) akan pergi(merendah) ke Bandung',
-				note: 'Suherman 2022: mios untuk diri sendiri.'
+				note: 'Suherman 2022: *mios* untuk diri sendiri.'
 			},
 			{
 				su: 'Waktos énjing-énjing, abdi mios ka bumi pun Aki ngabantun ketu kanggo dipasihkeun ka anjeunna.',
 				id: 'Pagi-pagi saya pergi ke rumah kakek saya membawa peci untuk diberikan kepadanya.',
 				literal:
 					'waktu pagi-pagi, saya pergi(merendah) ke rumah(hormat) PUN kakek membawa(merendah) peci untuk diberikan kepada beliau',
-				note: 'Cerita contoh Wikipedia Indonesia. Rumah kakek bumi, peci yang masih milik pembicara ketu (sedeng), setelah diterima kakek disebut kopéah (lemes).'
+				note: 'Cerita contoh Wikipedia Indonesia. Rumah kakek *bumi*, peci yang masih milik pembicara *ketu* (sedeng), setelah diterima kakek disebut *kopéah* (lemes).'
 			},
 			{
 				su: 'Teras abdi wangsul ka rorompok.',
 				id: 'Lalu saya pulang ke rumah (saya).',
 				literal: 'lalu saya pulang(merendah) ke rumah(merendah)',
-				note: 'Akhir cerita yang sama. Versi loma: Tuluy kuring balik ka imah.'
+				note: 'Akhir cerita yang sama. Versi loma: *Tuluy kuring balik ka imah*.'
 			}
 		],
 		sources: [
@@ -422,13 +422,13 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Siapa mendapat tingkat apa, dan mengapa',
 		explanation:
 			'Pilihan tingkat ditentukan oleh umur, kedudukan, ilmu, keakraban, dan situasi, baik dari pembicara, lawan bicara, maupun orang yang dibicarakan (Wikipedia Indonesia).\n' +
-			'- Basa hormat: orang yang lebih tua atau lebih tinggi kedudukannya, siapa saja yang dihormati, suasana resmi, dan orang yang belum dikenal (Wikipédia Sunda).\n' +
-			'- Basa loma: teman sebaya yang sudah akrab, dan orang yang lebih muda yang sudah akrab (Wikipedia Indonesia).\n' +
-			'- Basa kasar: marah, bertengkar, mengejek, hewan; di luar tatakrama.\n' +
+			'- *Basa hormat*: orang yang lebih tua atau lebih tinggi kedudukannya, siapa saja yang dihormati, suasana resmi, dan orang yang belum dikenal (Wikipédia Sunda).\n' +
+			'- *Basa loma*: teman sebaya yang sudah akrab, dan orang yang lebih muda yang sudah akrab (Wikipedia Indonesia).\n' +
+			'- *Basa kasar*: marah, bertengkar, mengejek, hewan; di luar tatakrama.\n' +
 			'Hubungannya tidak simetris: anak wajib lemes kepada orang tua, sedangkan orang tua boleh memakai loma kepada anak; murid lemes kepada guru, guru boleh lebih santai (Az Zahra dkk. 2025). Ini seperti bahasa Indonesia "Bapak sudah makan?" dari anak, dibalas "Kamu sudah makan?" dari bapak, tetapi di Sunda kata kerjanya juga berubah.\n' +
 			'Ringkasnya untuk orang di luar keluarga:\n' +
 			'- Guru, dosen, atasan, tamu: lemes.\n' +
-			'- Orang asing: lemes, juga dari orang yang lebih tua kepada orang muda yang belum dikenal (sopir angkot kepada penumpang: Badé angkat ka mana, Neng?).\n' +
+			'- Orang asing: lemes, juga dari orang yang lebih tua kepada orang muda yang belum dikenal (sopir angkot kepada penumpang: *Badé angkat ka mana, Neng*?).\n' +
 			'- Pedagang yang lebih tua: lemes. Asteka dkk. (2024) menilai siswa yang memakai loma kepada pedagang kantin yang lebih tua kurang pantas.\n' +
 			'- Teman sebaya yang akrab: loma. Teman baru: hormat dulu.\n' +
 			'Untuk anggota keluarga, lihat aturan berikutnya.',
@@ -451,7 +451,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Hayang cilokna lima rébu.',
 				id: 'Mau ciloknya lima ribu.',
 				literal: 'mau(loma) cilok-nya lima ribu',
-				note: 'Siswa kepada pedagang kantin yang lebih tua; peneliti menilai loma ini kurang pantas (Asteka dkk. 2024). Versi hormat yang disusun dari levels.ts: Hoyong cilokna lima rébu.'
+				note: 'Siswa kepada pedagang kantin yang lebih tua; peneliti menilai loma ini kurang pantas (Asteka dkk. 2024). Versi hormat yang disusun dari levels.ts: *Hoyong cilokna lima rébu*.'
 			},
 			{
 				su: 'Hayu ah urang dahar di warung nu di péngkolan téa.',
@@ -489,11 +489,11 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Di dalam keluarga: orang tua, kakek-nenek, uwa, paman, bibi, kakak, adik',
 		explanation:
 			'Keluarga adalah tempat undak-usuk paling dijaga. Az Zahra dkk. (2025), mengutip Haerudin (2019), mencatat 79,7% orang tua membiasakan anak memakai lemes kepada mereka. Pola yang terlihat di sumber:\n' +
-			'- Orang tua (Bapa, Apa, Mamah, Ema, Ibu): anak memakai lemes. Perbuatan orang tua memakai kata keur batur (Bapa mulih, Mamah tuang), perbuatan sendiri kata keur sorangan (abdi wangsul, abdi neda). Orang tua membalas dengan loma.\n' +
-			'- Kakek dan nenek (Aki, Nini, Abah, Ende, kadang Ema): lemes, seperti kepada orang tua. Kakek-nenek kepada cucu memakai loma (Afsari dkk. 2023).\n' +
-			'- Uwa, emang, bibi: lemes. Buku sekolah memakai kata keur batur untuk mereka (Wa Jéjén nuju siram, Mang Dédi ngagaleuh). Tetapi hubungan keponakan dengan paman bisa santai (Mang, ngiring!).\n' +
-			'- Kakak (Aa, Akang, Tétéh, Ceu): paling beragam. Ada contoh lemes (Téh, sawios Dadan mios ti payun?) dan contoh loma (Aa, meni ka mana waé?). Latihan Pamekar IV memasangkan "Bapa sareng mamah parantos gugah" dengan isian tentang Aa yang, menurut pola latihannya, diisi kata biasa; jadi kakak tidak setinggi orang tua (kesimpulan dari pola latihan, jawabannya tidak dicetak). Ikuti kebiasaan keluarga.\n' +
-			'- Adik, anak, keponakan, cucu: loma. Orang tua sering memanggil anak sulung Tétéh atau Akang supaya adik-adiknya ikut menghormatinya (Afsari dkk. 2023).\n' +
+			'- Orang tua (*Bapa, Apa, Mamah, Ema, Ibu*): anak memakai lemes. Perbuatan orang tua memakai kata *keur batur* (*Bapa mulih*, *Mamah tuang*), perbuatan sendiri kata *keur sorangan* (*abdi wangsul*, *abdi neda*). Orang tua membalas dengan loma.\n' +
+			'- Kakek dan nenek (*Aki, Nini, Abah, Ende*, kadang *Ema*): lemes, seperti kepada orang tua. Kakek-nenek kepada cucu memakai loma (Afsari dkk. 2023).\n' +
+			'- *Uwa, emang, bibi*: lemes. Buku sekolah memakai kata *keur batur* untuk mereka (*Wa Jéjén nuju siram*, *Mang Dédi ngagaleuh*). Tetapi hubungan keponakan dengan paman bisa santai (*Mang, ngiring*!).\n' +
+			'- Kakak (*Aa, Akang, Tétéh, Ceu*): paling beragam. Ada contoh lemes (*Téh, sawios Dadan mios ti payun*?) dan contoh loma (*Aa, meni ka mana waé*?). Latihan Pamekar IV memasangkan "*Bapa sareng mamah parantos gugah*" dengan isian tentang *Aa* yang, menurut pola latihannya, diisi kata biasa; jadi kakak tidak setinggi orang tua (kesimpulan dari pola latihan, jawabannya tidak dicetak). Ikuti kebiasaan keluarga.\n' +
+			'- Adik, anak, keponakan, cucu: loma. Orang tua sering memanggil anak sulung *Tétéh* atau *Akang* supaya adik-adiknya ikut menghormatinya (Afsari dkk. 2023).\n' +
 			'Saran (bukan dari sumber): kalau ragu, mulai dengan lemes. Turun ke loma hanya kalau orang yang lebih tua sendiri mengajak dan suasananya memang akrab.',
 		pattern:
 			'Ke atas (orang tua, mertua, kakek-nenek, uwa, paman, bibi): lemes | Ke samping (kakak): ikuti keluarga | Ke bawah (adik, anak, cucu): loma',
@@ -502,13 +502,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Bapa sareng Mamah mah parantos kulem.',
 				id: 'Bapak dan Mama sudah tidur.',
 				literal: 'Bapak dan Mama MAH sudah tidur(hormat)',
-				note: 'Pamekar IV. Versi loma: Bapa jeung Mamah mah geus saré.'
+				note: 'Pamekar IV. Versi loma: *Bapa jeung Mamah mah geus saré*.'
 			},
 			{
 				su: 'Aki, abdi badé nyuhunkeun carita baheula, kumaha waktu Aki ngora?',
 				id: 'Kek, saya mau minta cerita zaman dulu, bagaimana waktu Kakek muda?',
 				literal: 'Kakek, saya mau minta(merendah) cerita dulu, bagaimana waktu Kakek muda',
-				note: 'Cucu kepada kakek, Pandeglang (Navita dkk. 2025). Kakek dipanggil Aki, bukan anjeun.'
+				note: 'Cucu kepada kakek, Pandeglang (Navita dkk. 2025). Kakek dipanggil *Aki*, bukan *anjeun*.'
 			},
 			{
 				su: 'Wa Jéjén nuju siram di jamban.',
@@ -526,7 +526,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Téh, sawios Dadan mios ti payun?',
 				id: 'Kak, tidak apa-apa Dadan berangkat duluan?',
 				literal: 'Kak(perempuan), tidak apa-apa Dadan pergi(merendah) dari depan',
-				note: 'Adik kepada kakak perempuan: menyebut diri dengan nama dan memakai mios (Wikipedia Indonesia).'
+				note: 'Adik kepada kakak perempuan: menyebut diri dengan nama dan memakai *mios* (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Aa, meni ka mana waé? Panggih téh lebaran wé hungkul.',
@@ -557,12 +557,12 @@ export const uuRules: GrammarPoint[] = [
 		explanation:
 			'Tidak ada sumber yang dibaca yang meneliti tingkat bahasa antara suami-istri atau kepada mertua secara langsung. Jadi bagian ini memisahkan yang bersumber dan yang asumsi.\n' +
 			'Bersumber:\n' +
-			'- Menyebut pasangan sendiri secara hormat: pun bojo (istri saya), pun lanceuk (suami saya). Menyebut pasangan orang lain: tuang rai, tuang istri, atau geureuha (istri Anda); carogé atau tuang raka (suami Anda) (tabel pancakaki Wikipédia Sunda; Suherman 2022 memberi tuang garwa untuk istri).\n' +
-			'- Sapaan antarpasangan: istri memanggil suami akang, kang, engkang (lebih hormat), atau aa; suami memanggil istri nyai, nyi, eneng, atau néng (Mojok 2022).\n' +
-			'- Mertua: mitoha (loma), mertua (hormat). Menantu: minantu, untuk menantu orang lain mantu. Besan: bésan atau warang. Kakak ipar: dahuan. Adik ipar: adi beuteung.\n' +
+			'- Menyebut pasangan sendiri secara hormat: *pun bojo* (istri saya), *pun lanceuk* (suami saya). Menyebut pasangan orang lain: *tuang rai*, *tuang istri*, atau *geureuha* (istri Anda); *carogé* atau *tuang raka* (suami Anda) (tabel pancakaki Wikipédia Sunda; Suherman 2022 memberi *tuang garwa* untuk istri).\n' +
+			'- Sapaan antarpasangan: istri memanggil suami *akang*, *kang*, *engkang* (lebih hormat), atau *aa*; suami memanggil istri *nyai*, *nyi*, *eneng*, atau *néng* (Mojok 2022).\n' +
+			'- Mertua: *mitoha* (loma), mertua (hormat). Menantu: *minantu*, untuk menantu orang lain *mantu*. Besan: *bésan* atau *warang*. Kakak ipar: *dahuan*. Adik ipar: *adi beuteung*.\n' +
 			'Asumsi (tanyakan kepada pasanganmu):\n' +
-			'- Kepada mertua, pakai lemes penuh seperti kepada orang tua sendiri, dan panggil mereka dengan sapaan yang dipakai pasanganmu (Bapa, Apa, Abah; Mamah, Ema, Ibu).\n' +
-			'- Kepada kakak ipar, pakai Akang, Aa, atau Tétéh dengan kata kerja lemes sampai mereka sendiri memakai loma kepadamu.\n' +
+			'- Kepada mertua, pakai lemes penuh seperti kepada orang tua sendiri, dan panggil mereka dengan sapaan yang dipakai pasanganmu (*Bapa, Apa, Abah*; *Mamah, Ema, Ibu*).\n' +
+			'- Kepada kakak ipar, pakai *Akang*, *Aa*, atau *Tétéh* dengan kata kerja lemes sampai mereka sendiri memakai loma kepadamu.\n' +
 			'- Antara suami dan istri, banyak pasangan memakai loma; kata kerja lemes untuk pasangan menambah kesan hormat.',
 		pattern:
 			'Pasangan sendiri: pun bojo / pun lanceuk | Pasangan orang lain: tuang rai, geureuha / carogé, tuang raka | Mertua: mitoha (loma), mertua (hormat)',
@@ -571,7 +571,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Tuang rai Kang Ahmad mah geulis kacida.',
 				id: 'Istri Kang Ahmad cantik sekali.',
 				literal: 'istri(hormat) Kang Ahmad MAH cantik sekali',
-				note: 'Hormat ka batur (Wikipedia Indonesia). tuang di sini kata ganti milik, bukan "makan".'
+				note: 'Hormat *ka batur* (Wikipedia Indonesia). *tuang* di sini kata ganti milik, bukan "makan".'
 			},
 			{
 				su: 'pamajikan, pun bojo, tuang rai / tuang istri / geureuha',
@@ -589,18 +589,18 @@ export const uuRules: GrammarPoint[] = [
 				su: 'mitoha, mertua; minantu, mantu',
 				id: 'mertua; menantu',
 				literal: 'loma, hormat',
-				note: 'Tabel pancakaki Wikipédia Sunda: mertua dipakai untuk kedua arah hormat; mantu hanya untuk menantu orang lain.'
+				note: 'Tabel pancakaki Wikipédia Sunda: mertua dipakai untuk kedua arah hormat; *mantu* hanya untuk menantu orang lain.'
 			},
 			{
 				su: 'Aa Aep, Neng Intan',
 				id: 'panggilan sayang untuk suami atau pacar (Aa) dan istri atau pacar (Neng)',
-				note: 'Mojok 2022. Engkang terasa lebih hormat dari akang, tetapi menurut penulisnya jarang terdengar di Bandung sekarang.'
+				note: 'Mojok 2022. *Engkang* terasa lebih hormat dari *akang*, tetapi menurut penulisnya jarang terdengar di Bandung sekarang.'
 			},
 			{
 				su: 'Mah, abdi badé wangsul heula. Hatur nuhun.',
 				id: 'Ma, saya pulang dulu. Terima kasih.',
 				literal: 'Mama(mertua), saya mau pulang(merendah) dulu. terima kasih',
-				note: 'Disusun sendiri dari kosakata sumber, bukan kutipan. Asumsi: mertua dipanggil Mamah seperti oleh pasangan.'
+				note: 'Disusun sendiri dari kosakata sumber, bukan kutipan. Asumsi: mertua dipanggil *Mamah* seperti oleh pasangan.'
 			}
 		],
 		sources: [
@@ -616,9 +616,9 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-tuang-neda',
 		title: 'Kesalahan klasik: "abdi badé tuang"',
 		explanation:
-			'tuang berarti makan, tetapi hanya untuk orang yang dihormati. Untuk dirimu sendiri pakai neda. "Abdi badé tuang" memakai kata penghormatan untuk diri sendiri; kalimat yang benar adalah "Abdi badé neda". Perhatikan bahwa badé sendiri tidak salah: badé adalah kata lemes yang sama untuk kedua arah. Yang salah hanya kata kerjanya.\n' +
-			'Pasangan yang paling sering tertukar (kiri untuk diri sendiri, kanan untuk orang yang dihormati): neda / tuang, mondok / kulem, wangsul / mulih, mios / angkat, dongkap / sumping, rorompok / bumi, ngabantun / nyandak, mésér / ngagaleuh, wasta / jenengan, budak, pun anak / murangkalih, tuang putra.\n' +
-			'Bukan hanya pelajar yang keliru. Suherman (2022) memberi angket kalimat yang sengaja salah kepada 22 dosen bahasa Jepang berbahasa ibu Sunda dan 13 orang dari masyarakat umum. Banyak yang menganggap mulih, nyandak, ngagaleuh, dan murangkalih abdi adalah bentuk untuk diri sendiri. Penyebabnya: banyak kata lemes memang sama untuk kedua arah (badé, teu acan, lebet, dupi, supados), sehingga orang mengira semuanya begitu.',
+			'*tuang* berarti makan, tetapi hanya untuk orang yang dihormati. Untuk dirimu sendiri pakai *neda*. "*Abdi badé tuang*" memakai kata penghormatan untuk diri sendiri; kalimat yang benar adalah "*Abdi badé neda*". Perhatikan bahwa *badé* sendiri tidak salah: *badé* adalah kata lemes yang sama untuk kedua arah. Yang salah hanya kata kerjanya.\n' +
+			'Pasangan yang paling sering tertukar (kiri untuk diri sendiri, kanan untuk orang yang dihormati): *neda* / *tuang*, *mondok* / *kulem*, *wangsul* / *mulih*, *mios* / *angkat*, *dongkap* / *sumping*, *rorompok* / *bumi*, *ngabantun* / *nyandak*, *mésér* / *ngagaleuh*, *wasta* / *jenengan*, *budak*, *pun anak* / *murangkalih*, *tuang putra*.\n' +
+			'Bukan hanya pelajar yang keliru. Suherman (2022) memberi angket kalimat yang sengaja salah kepada 22 dosen bahasa Jepang berbahasa ibu Sunda dan 13 orang dari masyarakat umum. Banyak yang menganggap *mulih*, *nyandak*, *ngagaleuh*, dan *murangkalih abdi* adalah bentuk untuk diri sendiri. Penyebabnya: banyak kata lemes memang sama untuk kedua arah (*badé*, *teu acan*, *lebet*, *dupi*, *supados*), sehingga orang mengira semuanya begitu.',
 		pattern:
 			'abdi + kata keur sorangan (neda, mondok, wangsul, mios) | Bapa/Ibu + kata keur batur (tuang, kulem, mulih, angkat)',
 		examples: [
@@ -626,13 +626,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Abdi badé neda heula nya, sakedap.',
 				id: 'Saya mau makan dulu ya, sebentar.',
 				literal: 'saya mau makan(merendah) dulu NYA sebentar',
-				note: 'detikJabar. Bukan: abdi badé tuang.'
+				note: 'detikJabar. Bukan: *abdi badé tuang*.'
 			},
 			{
 				su: 'Mamah tuang di tengah bumi. Abdi neda di tengah bumi.',
 				id: 'Mama makan di ruang tengah. Saya makan di ruang tengah.',
 				literal: 'Mama makan(hormat) di tengah rumah. saya makan(merendah) di tengah rumah',
-				note: 'Pamekar IV. Satu tempat, dua kata kerja. bumi di sini rumah orang tua; rumah milik sendiri disebut rorompok.'
+				note: 'Pamekar IV. Satu tempat, dua kata kerja. *bumi* di sini rumah orang tua; rumah milik sendiri disebut *rorompok*.'
 			},
 			{
 				su: 'Bapak, mangga dituang atuh, punten saayana wé di lembur mah.',
@@ -644,7 +644,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Nembé pisan abdi wangsul ti Jakarta.',
 				id: 'Saya baru saja pulang dari Jakarta.',
 				literal: 'baru sekali saya pulang(merendah) dari Jakarta',
-				note: 'Angket Suherman 2022 memakai "abdi mulih" sebagai kalimat salah; 13 dari 22 dosen menganggapnya benar.'
+				note: 'Angket Suherman 2022 memakai "*abdi mulih*" sebagai kalimat salah; 13 dari 22 dosen menganggapnya benar.'
 			},
 			{
 				su: 'dahar, neda, tuang',
@@ -664,10 +664,10 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Kata yang sama untuk dua arah, dan kata loma untuk diri sendiri',
 		explanation:
 			'Tidak semua kata punya tiga bentuk. Ada tiga kemungkinan:\n' +
-			'1. Lemes énténg: satu bentuk lemes untuk kedua arah. Contoh: badé, parantos, teu acan, nuju, kedah, tiasa, kénging, sareng, upami, supados, dupi, bilih, sawios, lebet, émut, raos, séép, bénten (Suherman 2022; Wikipedia Indonesia). Kata ini aman dipakai untuk diri sendiri.\n' +
-			'2. Kata lemes yang tidak punya bentuk keur sorangan. Untuk diri sendiri dipakai kata loma biasa: nginum, hudang, mandi, nangtung, leumpang (Wikipedia Indonesia, Hormat). Jadi "Wa Jéjén nuju siram", tetapi "abdi badé mandi"; "Bapa parantos gugah", tetapi "abdi nembé hudang".\n' +
-			'3. Kata tak bertingkat: naon, saha, iraha, sabaraha, kunaon, angka. Dipakai sama di semua ragam.\n' +
-			'Catatan: levels.ts memberi ngaleueut untuk minum diri sendiri, sedangkan Wikipedia Indonesia memberi nginum. Kedua bentuk tercatat; nginum untuk diri sendiri lebih sesuai dengan aturan nomor 2.',
+			'1. Lemes énténg: satu bentuk lemes untuk kedua arah. Contoh: *badé*, *parantos*, *teu acan*, *nuju*, *kedah*, *tiasa*, *kénging*, *sareng*, *upami*, *supados*, *dupi*, *bilih*, *sawios*, *lebet*, *émut*, *raos*, *séép*, *bénten* (Suherman 2022; Wikipedia Indonesia). Kata ini aman dipakai untuk diri sendiri.\n' +
+			'2. Kata lemes yang tidak punya bentuk *keur sorangan*. Untuk diri sendiri dipakai kata loma biasa: *nginum*, *hudang*, *mandi*, *nangtung*, *leumpang* (Wikipedia Indonesia, Hormat). Jadi "*Wa Jéjén nuju siram*", tetapi "*abdi badé mandi*"; "*Bapa parantos gugah*", tetapi "*abdi nembé hudang*".\n' +
+			'3. Kata tak bertingkat: *naon*, *saha*, *iraha*, *sabaraha*, *kunaon*, angka. Dipakai sama di semua ragam.\n' +
+			'Catatan: levels.ts memberi *ngaleueut* untuk minum diri sendiri, sedangkan Wikipedia Indonesia memberi *nginum*. Kedua bentuk tercatat; *nginum* untuk diri sendiri lebih sesuai dengan aturan nomor 2.',
 		pattern:
 			'Lemes énténg (badé, parantos, nuju, kedah, tiasa): untuk siapa saja | Tidak ada bentuk keur sorangan: diri sendiri pakai loma (mandi, hudang, nginum)',
 		examples: [
@@ -675,31 +675,31 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Abdi mah teu acan lebet ka kelas, margi ngantosan réréncangan.',
 				id: 'Saya belum masuk kelas karena menunggu teman.',
 				literal: 'saya MAH belum masuk ke kelas, karena menunggu teman',
-				note: 'Hormat ka sorangan (Wikipedia Indonesia). teu acan, lebet, margi, ngantosan sama untuk kedua arah.'
+				note: 'Hormat *ka sorangan* (Wikipedia Indonesia). *teu acan*, *lebet*, *margi*, *ngantosan* sama untuk kedua arah.'
 			},
 			{
 				su: 'Abdi mah ké sonten badé ngadu langlayangan.',
 				id: 'Saya nanti sore mau adu layang-layang.',
 				literal: 'saya MAH nanti sore mau mengadu layang-layang',
-				note: 'Wikipedia Indonesia: ngadu tidak punya padanan lemes, jadi tetap kata loma dalam kalimat hormat.'
+				note: 'Wikipedia Indonesia: *ngadu* tidak punya padanan lemes, jadi tetap kata loma dalam kalimat hormat.'
 			},
 			{
 				su: 'Wa Jéjén nuju siram. Abdi badé mandi heula.',
 				id: 'Uwa Jéjén sedang mandi. Saya mau mandi dulu.',
 				literal: 'Uwa Jéjén sedang mandi(hormat). saya mau mandi(biasa) dulu',
-				note: 'Kalimat pertama dari Pamekar IV; kalimat kedua disusun mengikuti aturan Wikipedia Indonesia (mandi untuk diri sendiri).'
+				note: 'Kalimat pertama dari Pamekar IV; kalimat kedua disusun mengikuti aturan Wikipedia Indonesia (*mandi* untuk diri sendiri).'
 			},
 			{
 				su: 'Upami kawidian, abdi badé ngiring ka Bali.',
 				id: 'Kalau diizinkan, saya mau ikut ke Bali.',
 				literal: 'kalau diizinkan, saya mau ikut ke Bali',
-				note: 'Kecap sulur. upami, badé, ngiring: lemes yang aman untuk diri sendiri.'
+				note: 'Kecap sulur. *upami*, *badé*, *ngiring*: lemes yang aman untuk diri sendiri.'
 			},
 			{
 				su: 'atawa > atanapi, sangkan > supados, béda > bénten',
 				id: 'atau, supaya, beda',
 				literal: 'loma > lemes énténg',
-				note: 'Tabel Suherman 2022: bentuk keur sorangan dan keur batur sama.'
+				note: 'Tabel Suherman 2022: bentuk *keur sorangan* dan *keur batur* sama.'
 			}
 		],
 		sources: [
@@ -716,10 +716,10 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Keluarga sendiri memakai pun, keluarga orang lain memakai tuang',
 		explanation:
 			'Dalam bahasa hormat, kata "saya punya" dan "Anda punya" untuk anggota keluarga diganti dengan kata di depan sebutan:\n' +
-			'- pun + sebutan biasa = anggota keluargaku (merendah): pun bapa, pun biang, pun lanceuk, pun adi, pun aki, pun nini, pun anak, pun incu, pun bojo.\n' +
-			'- tuang + sebutan lemes = anggota keluarga lawan bicara (meninggikan): tuang rama, tuang ibu, tuang raka, tuang rai, tuang putra, tuang putu, tuang éyang.\n' +
-			'tuang di sini adalah kata ganti milik, berbeda dari tuang "makan" (Wikipedia Indonesia).\n' +
-			'pun hanya merendahkan kata "milikku". Kalau anggota keluargamu lebih tua darimu, perbuatannya tetap boleh memakai kata keur batur: dalam cerita contoh Wikipedia, pembicara menyebut "pun Aki", tetapi peci yang dipakai kakek disebut kopéah dan dipakai di mastaka (kepala, lemes). Mamikos juga menulis "kagungan pun bapa" (milik ayah saya) dengan kata keur batur kagungan.\n' +
+			'- *pun* + sebutan biasa = anggota keluargaku (merendah): *pun bapa, pun biang, pun lanceuk, pun adi, pun aki, pun nini, pun anak, pun incu, pun bojo*.\n' +
+			'- *tuang* + sebutan lemes = anggota keluarga lawan bicara (meninggikan): *tuang rama, tuang ibu, tuang raka, tuang rai, tuang putra, tuang putu, tuang éyang*.\n' +
+			'*tuang* di sini adalah kata ganti milik, berbeda dari *tuang* "makan" (Wikipedia Indonesia).\n' +
+			'*pun* hanya merendahkan kata "milikku". Kalau anggota keluargamu lebih tua darimu, perbuatannya tetap boleh memakai kata *keur batur*: dalam cerita contoh Wikipedia, pembicara menyebut "*pun Aki*", tetapi peci yang dipakai kakek disebut *kopéah* dan dipakai di *mastaka* (kepala, lemes). Mamikos juga menulis "*kagungan pun bapa*" (milik ayah saya) dengan kata *keur batur kagungan*.\n' +
 			'Bahasa Indonesia tidak punya pola ini; paling dekat "ayah saya" dan "ayahanda Bapak".',
 		pattern: 'pun + sebutan (keluarga sendiri) | tuang + sebutan lemes (keluarga lawan bicara)',
 		examples: [
@@ -727,13 +727,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Pun adi mah nembé kelas dua.',
 				id: 'Adik saya baru kelas dua.',
 				literal: 'PUN adik MAH baru kelas dua',
-				note: 'Hormat ka sorangan (Wikipedia Indonesia). Versi loma: Adi kuring mah kakara kelas dua.'
+				note: 'Hormat *ka sorangan* (Wikipedia Indonesia). Versi loma: *Adi kuring mah kakara kelas dua*.'
 			},
 			{
 				su: 'Dupi tuang putra iraha ciosna badé angkat ka Bali téh?',
 				id: 'Putra Anda kapan jadinya berangkat ke Bali?',
 				literal: 'apakah TUANG anak(hormat) kapan jadinya akan pergi(hormat) ke Bali TÉH',
-				note: 'Hormat ka batur (Wikipedia Indonesia).'
+				note: 'Hormat *ka batur* (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Ieu mobil téh kagungan pun bapa.',
@@ -749,7 +749,7 @@ export const uuRules: GrammarPoint[] = [
 			{
 				su: 'pun lanceuk / tuang raka; pun adi / tuang rai',
 				id: 'kakak saya / kakak Anda; adik saya / adik Anda',
-				note: 'Tabel pancakaki Wikipédia Sunda. Perhatikan pun lanceuk juga berarti suami saya, dan tuang rai juga istri Anda.'
+				note: 'Tabel pancakaki Wikipédia Sunda. Perhatikan *pun lanceuk* juga berarti suami saya, dan *tuang rai* juga istri Anda.'
 			},
 			{
 				su: 'pun incu / tuang putu; pun aki, pun nini / tuang éyang',
@@ -771,19 +771,19 @@ export const uuRules: GrammarPoint[] = [
 			'Kata ganti per tingkat: aing, urang, kuring, abdi, sim kuring; sia, manéh, anjeun, salira',
 		explanation:
 			'Saya:\n' +
-			'- aing: kasar. CNN (2017): tidak pantas diucapkan di depan siapa pun, terutama orang tua. Mojok (2024): tetap umum antarteman akrab.\n' +
-			'- urang: loma, akrab; juga berarti kita. déwék: loma santai.\n' +
-			'- kuring: loma yang lebih formal, umum dalam tulisan. kami: loma dengan nada lebih tinggi dari lawan bicara.\n' +
-			'- abdi: lemes, pilihan aman sehari-hari kepada orang yang dihormati.\n' +
-			'- sim kuring (juga ditulis simkuring): lemes formal, misalnya dalam pidato. jisim abdi: lemes pisan, kuno.\n' +
+			'- *aing*: kasar. CNN (2017): tidak pantas diucapkan di depan siapa pun, terutama orang tua. Mojok (2024): tetap umum antarteman akrab.\n' +
+			'- *urang*: loma, akrab; juga berarti kita. *déwék*: loma santai.\n' +
+			'- *kuring*: loma yang lebih formal, umum dalam tulisan. *kami*: loma dengan nada lebih tinggi dari lawan bicara.\n' +
+			'- *abdi*: lemes, pilihan aman sehari-hari kepada orang yang dihormati.\n' +
+			'- *sim kuring* (juga ditulis *simkuring*): lemes formal, misalnya dalam pidato. *jisim abdi*: lemes pisan, kuno.\n' +
 			'Kamu:\n' +
-			'- sia: kasar. silaing: loma dengan nada dari atas ke bawah.\n' +
-			'- manéh: loma, untuk teman sebaya; jangan untuk orang tua (CNN 2017). di dinya (harfiah "di situ"): loma akrab.\n' +
-			'- anjeun: sopan dan netral. Wikipedia Inggris dan CNN menaruhnya di lemes, Wikipedia Indonesia di panengah. Aman untuk sebaya yang belum akrab, tetapi kepada orang tua lebih baik sebutan keluarga.\n' +
-			'- salira: lemes. sadérék: lemes formal, misalnya kepada hadirin.\n' +
-			'- hidep: dari orang tua kepada anak atau guru kepada murid; jangan dipakai ke atas.\n' +
-			'Dia: manéhna (loma), anjeunna (hormat), manténna (sangat hormat). Mereka: maranéhna, aranjeunna.\n' +
-			'Jangan mencampur aing atau manéh ke dalam kalimat bahasa Indonesia; CNN menyarankan aku-kamu atau saya-Anda.',
+			'- *sia*: kasar. *silaing*: loma dengan nada dari atas ke bawah.\n' +
+			'- *manéh*: loma, untuk teman sebaya; jangan untuk orang tua (CNN 2017). *di dinya* (harfiah "di situ"): loma akrab.\n' +
+			'- *anjeun*: sopan dan netral. Wikipedia Inggris dan CNN menaruhnya di lemes, Wikipedia Indonesia di panengah. Aman untuk sebaya yang belum akrab, tetapi kepada orang tua lebih baik sebutan keluarga.\n' +
+			'- *salira*: lemes. *sadérék*: lemes formal, misalnya kepada hadirin.\n' +
+			'- *hidep*: dari orang tua kepada anak atau guru kepada murid; jangan dipakai ke atas.\n' +
+			'Dia: *manéhna* (loma), *anjeunna* (hormat), *manténna* (sangat hormat). Mereka: *maranéhna*, *aranjeunna*.\n' +
+			'Jangan mencampur *aing* atau *manéh* ke dalam kalimat bahasa Indonesia; CNN menyarankan aku-kamu atau saya-Anda.',
 		pattern:
 			'saya: aing < urang, kuring < abdi < sim kuring | kamu: sia < manéh < anjeun < salira | dia: manéhna < anjeunna < manténna',
 		examples: [
@@ -797,7 +797,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Kuring rék indit ka sakola.',
 				id: 'Saya mau pergi ke sekolah.',
 				literal: 'saya(loma) mau pergi ke sekolah',
-				note: 'Kecap sulur. Versi lemes: Abdi badé mios ka sakola.'
+				note: 'Kecap sulur. Versi lemes: *Abdi badé mios ka sakola*.'
 			},
 			{
 				su: 'Langkung ti payun, sim kuring ngahaturkeun nuhun ka sadérék sadayana.',
@@ -827,7 +827,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Hidep téh geus déwasa, geus kudu boga pacabakan.',
 				id: 'Kamu sudah dewasa, sudah harus punya pekerjaan.',
 				literal: 'kamu(orang tua ke anak) TÉH sudah dewasa, sudah harus punya pekerjaan',
-				note: 'Kecap sulur. hidep dari atas ke bawah.'
+				note: 'Kecap sulur. *hidep* dari atas ke bawah.'
 			}
 		],
 		sources: [
@@ -843,12 +843,12 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-sesebutan',
 		title: 'Ganti "kamu" dengan sebutan keluarga: Bapa badé ka mana?',
 		explanation:
-			'Dalam bahasa Indonesia kita juga berkata "Bapak mau ke mana?", bukan "Kamu mau ke mana?" kepada ayah. Bahasa Sunda memakai pola ini lebih luas. Kecap sesebutan (bapa, ema, emang, aki, bibi, alo) bisa menggantikan kata ganti orang pertama, kedua, dan ketiga (Kecap sulur).\n' +
-			'- Kepada orang tua, mertua, kakek-nenek, uwa, paman, bibi, dan kakak: pakai sebutan, bukan anjeun, apalagi manéh.\n' +
-			'- Orang yang lebih tua juga menyebut dirinya dengan sebutan: Ema rék ka warung heula, Aki mah geus kolot.\n' +
-			'- Orang yang lebih muda bisa menyebut dirinya dengan nama: Téh, sawios Dadan mios ti payun?\n' +
-			'- Sebutan bisa digabung dengan nama: Kang Wira, Pa Aslim, Ambu Ekob (Afsari dkk. 2023).\n' +
-			'Saat marah, sapaan berubah: ibu memanggil anaknya dengan nama lengkap, ayah memakai manéh (Afsari dkk. 2023).',
+			'Dalam bahasa Indonesia kita juga berkata "Bapak mau ke mana?", bukan "Kamu mau ke mana?" kepada ayah. Bahasa Sunda memakai pola ini lebih luas. *Kecap sesebutan* (*bapa, ema, emang, aki, bibi, alo*) bisa menggantikan kata ganti orang pertama, kedua, dan ketiga (Kecap sulur).\n' +
+			'- Kepada orang tua, mertua, kakek-nenek, uwa, paman, bibi, dan kakak: pakai sebutan, bukan *anjeun*, apalagi *manéh*.\n' +
+			'- Orang yang lebih tua juga menyebut dirinya dengan sebutan: *Ema rék ka warung heula*, *Aki mah geus kolot*.\n' +
+			'- Orang yang lebih muda bisa menyebut dirinya dengan nama: *Téh, sawios Dadan mios ti payun*?\n' +
+			'- Sebutan bisa digabung dengan nama: *Kang Wira*, *Pa Aslim*, *Ambu Ekob* (Afsari dkk. 2023).\n' +
+			'Saat marah, sapaan berubah: ibu memanggil anaknya dengan nama lengkap, ayah memakai *manéh* (Afsari dkk. 2023).',
 		pattern: 'Sebutan + badé/nuju/parantos + kata kerja keur batur → Bapa badé angkat ka mana?',
 		examples: [
 			{
@@ -861,7 +861,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Uwa, badé ka leuweung deui?',
 				id: 'Uwa, mau ke hutan lagi?',
 				literal: 'Uwa, mau ke hutan lagi',
-				note: 'Navita dkk. 2025 (sumber menulis "dei", bentuk lisan deui).'
+				note: 'Navita dkk. 2025 (sumber menulis "*dei*", bentuk lisan *deui*).'
 			},
 			{
 				su: 'Iraha Engkang sumping?',
@@ -879,7 +879,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Tong ka mamana nya, Ema rék ka warung heula.',
 				id: 'Jangan ke mana-mana ya, Ibu mau ke warung dulu.',
 				literal: 'jangan ke mana-mana NYA, Ibu(menyebut diri) mau ke warung dulu',
-				note: 'Kecap sulur: ibu menyebut dirinya Ema kepada anak.'
+				note: 'Kecap sulur: ibu menyebut dirinya *Ema* kepada anak.'
 			},
 			{
 				su: 'Anak Bibi mah geus karawin, Jang.',
@@ -907,10 +907,10 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Membicarakan orang ketiga: anjeunna dan kata keur batur',
 		explanation:
 			'Kata kerja tidak hanya ditentukan oleh lawan bicara, tetapi juga oleh orang yang dibicarakan.\n' +
-			'- Membicarakan orang yang dihormati (orang tua, mertua, guru, tokoh): pakai anjeunna (beliau) dan kata keur batur, walaupun lawan bicaramu teman. Wikipedia Indonesia: hormat ka batur dipakai untuk menceritakan orang lain yang lebih tua.\n' +
-			'- manténna untuk orang yang sangat dihormati, misalnya dalam doa untuk orang yang sudah wafat.\n' +
-			'- Membicarakan orang yang lebih muda (adikmu, anakmu) kepada orang yang dihormati: pakai kata keur sorangan, karena ia "di pihakmu". Wikipedia Indonesia: hormat ka sorangan juga dipakai untuk membicarakan pihak ketiga yang usia dan kedudukannya lebih rendah.\n' +
-			'Bandingkan dengan bahasa Indonesia: kita berkata "beliau sudah berangkat" tentang guru, tetapi kata kerjanya tetap "berangkat". Di Sunda, kata kerjanya ikut naik (angkat) atau turun (mios).',
+			'- Membicarakan orang yang dihormati (orang tua, mertua, guru, tokoh): pakai *anjeunna* (beliau) dan kata *keur batur*, walaupun lawan bicaramu teman. Wikipedia Indonesia: hormat *ka batur* dipakai untuk menceritakan orang lain yang lebih tua.\n' +
+			'- *manténna* untuk orang yang sangat dihormati, misalnya dalam doa untuk orang yang sudah wafat.\n' +
+			'- Membicarakan orang yang lebih muda (adikmu, anakmu) kepada orang yang dihormati: pakai kata *keur sorangan*, karena ia "di pihakmu". Wikipedia Indonesia: hormat *ka sorangan* juga dipakai untuk membicarakan pihak ketiga yang usia dan kedudukannya lebih rendah.\n' +
+			'Bandingkan dengan bahasa Indonesia: kita berkata "beliau sudah berangkat" tentang guru, tetapi kata kerjanya tetap "berangkat". Di Sunda, kata kerjanya ikut naik (*angkat*) atau turun (*mios*).',
 		pattern:
 			'Orang ketiga dihormati: anjeunna + kata keur batur | Orang ketiga lebih muda di depan orang yang dihormati: pun + kata keur sorangan',
 		examples: [
@@ -918,13 +918,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Ramana parantos angkat ka Hongkong, wengi tadi.',
 				id: 'Ayahnya sudah berangkat ke Hongkong tadi malam.',
 				literal: 'ayahnya(hormat) sudah pergi(hormat) ke Hongkong, malam tadi',
-				note: 'Hormat ka batur (Wikipedia Indonesia).'
+				note: 'Hormat *ka batur* (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Pa Dani nembé lebet ka bumina.',
 				id: 'Pak Dani baru masuk ke rumahnya.',
 				literal: 'Pak Dani baru masuk ke rumah(hormat)-nya',
-				note: 'Hormat ka batur (Wikipedia Indonesia, Hormat).'
+				note: 'Hormat *ka batur* (Wikipedia Indonesia, Hormat).'
 			},
 			{
 				su: 'Anjeunna kungsi janten guru SMP di Garut.',
@@ -942,7 +942,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Pun adi parantos mios sareng réréncanganana ka Palémbang.',
 				id: 'Adik saya sudah berangkat bersama teman-temannya ke Palembang.',
 				literal: 'PUN adik sudah pergi(merendah) bersama teman-temannya ke Palembang',
-				note: 'Membicarakan adik kepada orang yang dihormati: mios, bukan angkat (Wikipedia Indonesia).'
+				note: 'Membicarakan adik kepada orang yang dihormati: *mios*, bukan *angkat* (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Manéhna téh kakara balik ti Jepang!',
@@ -957,22 +957,22 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-pananya-negasi',
 		title: 'Kata tanya, negasi, dan kata bantu dalam kalimat lemes',
 		explanation:
-			'Kata tanya hampir tidak berubah. naon, saha, iraha, sabaraha, kunaon adalah kata tak bertingkat (Wikipedia Indonesia); kumaha dan ka mana dipakai sama dalam contoh lemes. Yang berubah:\n' +
-			'- Pembuka tanya: ari (loma) menjadi dupi (lemes).\n' +
-			'- Kata kerja di dalam pertanyaan: badé angkat, nuju naon, parantos tuang.\n' +
-			'Negasi: teu dan henteu tetap. lain menjadi sanés. embung menjadi alim (diri sendiri) atau teu kersa (orang lain). can, acan menjadi teu acan. euweuh menjadi teu aya. moal tetap (Wikipedia Inggris).\n' +
+			'Kata tanya hampir tidak berubah. *naon*, *saha*, *iraha*, *sabaraha*, *kunaon* adalah kata tak bertingkat (Wikipedia Indonesia); *kumaha* dan *ka mana* dipakai sama dalam contoh lemes. Yang berubah:\n' +
+			'- Pembuka tanya: *ari* (loma) menjadi *dupi* (lemes).\n' +
+			'- Kata kerja di dalam pertanyaan: *badé angkat*, *nuju naon*, *parantos tuang*.\n' +
+			'Negasi: *teu* dan *henteu* tetap. *lain* menjadi *sanés*. *embung* menjadi *alim* (diri sendiri) atau *teu kersa* (orang *lain*). *can*, *acan* menjadi *teu acan*. *euweuh* menjadi *teu aya*. *moal* tetap (Wikipedia Inggris).\n' +
 			'Kata bantu (semuanya lemes énténg, jadi aman untuk diri sendiri):\n' +
-			'- rék, arék → badé, seja (akan, mau)\n' +
-			'- geus → parantos, sering disingkat atos atau tos (sudah)\n' +
-			'- keur → nuju (sedang)\n' +
-			'- kudu → kedah (harus)\n' +
-			'- bisa → tiasa (bisa)\n' +
-			'- beunang → kénging (dapat)\n' +
-			'- kakara → nembé (baru)\n' +
-			'- bisi → bilih (kalau-kalau)\n' +
-			'- lamun → upami (kalau)\n' +
-			'- keun baé → sawios (tidak apa-apa)\n' +
-			'- tuluy → teras, lajeng (lalu)\n' +
+			'- *rék*, *arék* → *badé*, *seja* (akan, mau)\n' +
+			'- *geus* → *parantos*, sering disingkat *atos* atau *tos* (sudah)\n' +
+			'- *keur* → *nuju* (sedang)\n' +
+			'- *kudu* → *kedah* (harus)\n' +
+			'- *bisa* → *tiasa* (bisa)\n' +
+			'- *beunang* → *kénging* (dapat)\n' +
+			'- *kakara* → *nembé* (baru)\n' +
+			'- *bisi* → *bilih* (kalau-kalau)\n' +
+			'- *lamun* → *upami* (kalau)\n' +
+			'- *keun baé* → *sawios* (tidak apa-apa)\n' +
+			'- *tuluy* → *teras*, *lajeng* (lalu)\n' +
 			'Sumber: tabel Suherman 2022, Wikipedia Indonesia, dan levels.ts.',
 		pattern: 'Dupi + sebutan + badé / parantos / nuju + kata kerja keur batur ... ?',
 		examples: [
@@ -986,7 +986,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Dupi tuang putra iraha ciosna badé angkat ka Bali téh?',
 				id: 'Putra Anda kapan jadinya berangkat ke Bali?',
 				literal: 'apakah TUANG anak kapan jadinya akan pergi(hormat) ke Bali TÉH',
-				note: 'Hormat (Wikipedia Indonesia). iraha tetap; ari menjadi dupi.'
+				note: 'Hormat (Wikipedia Indonesia). *iraha* tetap; *ari* menjadi *dupi*.'
 			},
 			{
 				su: 'Abdi teu acan neda. / Urang acan dahar.',
@@ -1004,13 +1004,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Abdi moal tiasa mios ayeuna.',
 				id: 'Saya tidak akan bisa berangkat sekarang.',
 				literal: 'saya tidak akan bisa pergi(merendah) sekarang',
-				note: 'Wikipedia Indonesia, Hormat. Versi loma: Kuring moal bisa indit ayeuna.'
+				note: 'Wikipedia Indonesia, Hormat. Versi loma: *Kuring moal bisa indit ayeuna*.'
 			},
 			{
 				su: 'Dupi Akang nuju damel?',
 				id: 'Apakah Kakak sedang bekerja?',
 				literal: 'apakah Kakak sedang bekerja(lemes)',
-				note: 'Mamikos 2025 (ditulis "Dupi Akang/Tétéh nuju damel?").'
+				note: 'Mamikos 2025 (ditulis "*Dupi Akang/Tétéh nuju damel*?").'
 			}
 		],
 		sources: [
@@ -1026,13 +1026,13 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-partikel',
 		title: 'Partikel dalam kalimat lemes: téh, mah, nya, waé, atuh, dan euy',
 		explanation:
-			'Partikel tidak punya bentuk lemes khusus. Sumber memperlihatkan téh, mah, téa, nya, baé atau waé, bahkan atuh dan wé, muncul dalam kalimat lemes kepada orang yang dihormati:\n' +
-			'- "Dupi Emang mulih téh cios énjing téa?" (Wikipedia Indonesia)\n' +
-			'- "Mangga angkat waé ti payun" (Wikipedia Indonesia)\n' +
-			'- "Bapak, mangga dituang atuh, punten saayana wé di lembur mah" kepada tamu (detikJabar)\n' +
-			'Jadi atuh dan wé tidak otomatis tidak sopan; nadanya yang menentukan. Ini berbeda dari anggapan umum bahwa atuh dan wé hanya untuk loma.\n' +
-			'Yang dibatasi sumber hanya euy. Wahya (2019) menyatakan euy hanya muncul dalam tuturan lisan tidak resmi pada tingkat tutur akrab, bukan halus, dalam hubungan pertemanan. Mojok (2021): euy untuk lawan bicara sebaya atau sangat akrab; kepada orang yang lebih tua terkesan tidak sopan. Orang tua boleh memakai euy kepada anak-anak (contoh tua kampung di novel Budak Teuneung).\n' +
-			'Saran (bukan dari sumber): dalam lemes, pilih waé atau baé daripada wé, dan pakai atuh bersama mangga atau sok (Mangga atuh, Sok atuh).',
+			'Partikel tidak punya bentuk lemes khusus. Sumber memperlihatkan *téh*, *mah*, *téa*, *nya*, *baé* atau *waé*, bahkan *atuh* dan *wé*, muncul dalam kalimat lemes kepada orang yang dihormati:\n' +
+			'- "*Dupi Emang mulih téh cios énjing téa*?" (Wikipedia Indonesia)\n' +
+			'- "*Mangga angkat waé ti payun*" (Wikipedia Indonesia)\n' +
+			'- "*Bapak, mangga dituang atuh, punten saayana wé di lembur mah*" kepada tamu (detikJabar)\n' +
+			'Jadi *atuh* dan *wé* tidak otomatis tidak sopan; nadanya yang menentukan. Ini berbeda dari anggapan umum bahwa *atuh* dan *wé* hanya untuk loma.\n' +
+			'Yang dibatasi sumber hanya *euy*. Wahya (2019) menyatakan *euy* hanya muncul dalam tuturan lisan tidak resmi pada tingkat tutur akrab, bukan halus, dalam hubungan pertemanan. Mojok (2021): *euy* untuk lawan bicara sebaya atau sangat akrab; kepada orang yang lebih tua terkesan tidak sopan. Orang tua boleh memakai *euy* kepada anak-anak (contoh tua kampung di novel Budak Teuneung).\n' +
+			'Saran (bukan dari sumber): dalam lemes, pilih *waé* atau *baé* daripada *wé*, dan pakai *atuh* bersama *mangga* atau *sok* (Mangga *atuh*, Sok *atuh*).',
 		pattern:
 			'Aman dalam lemes: téh, mah, téa, nya, waé/baé, atuh (dengan mangga/sok) | Hanya loma: euy',
 		examples: [
@@ -1040,19 +1040,19 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Mangga nya dilajengkeun ngaleueutna.',
 				id: 'Silakan ya, lanjutkan minumnya.',
 				literal: 'silakan NYA dilanjutkan minum(lemes)-nya',
-				note: 'Siswa kepada teman di kantin (Asteka dkk. 2024; sumber menulis "dilajeungkeun").'
+				note: 'Siswa kepada teman di kantin (Asteka dkk. 2024; sumber menulis "*dilajeungkeun*").'
 			},
 			{
 				su: 'Sok atuh dieueut heula ci kopina.',
 				id: 'Silakan diminum dulu kopinya.',
 				literal: 'silakan ATUH diminum(lemes) dulu air kopinya',
-				note: 'detikJabar menandai eueut sebagai halus.'
+				note: 'detikJabar menandai *eueut* sebagai halus.'
 			},
 			{
 				su: 'Mangga angkat waé ti payun, teu kedah ngantosan abdi!',
 				id: 'Silakan duluan saja, tidak usah menunggu saya!',
 				literal: 'silakan pergi(hormat) WAÉ dari depan, tidak harus menunggu saya',
-				note: 'Hormat ka batur (Wikipedia Indonesia).'
+				note: 'Hormat *ka batur* (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Ih, ulah pundung, euy.',
@@ -1081,12 +1081,12 @@ export const uuRules: GrammarPoint[] = [
 		title: 'Mencampur tingkat, dan kapan loma kepada orang tua bisa terjadi',
 		explanation:
 			'Dalam percakapan nyata, orang sering mencampur tingkat:\n' +
-			'- Afsari dkk. (2023), data mahasiswa Sastra Sunda dari pinggiran Bandung: anak kepada ibu "Mah, Endes rék mésér pulsa" (rék loma, mésér lemes); adik kepada kakak memakai loma; nenek kepada cucu memakai loma dengan kata lemes pangmésérkeun.\n' +
-			'- Navita dkk. (2025), Pandeglang: kakak menyebut dirinya "Aa angkat ka kota", memakai angkat (kata untuk orang lain) untuk dirinya.\n' +
+			'- Afsari dkk. (2023), data mahasiswa Sastra Sunda dari pinggiran Bandung: anak kepada ibu "*Mah, Endes rék mésér pulsa*" (*rék* loma, *mésér* lemes); adik kepada kakak memakai loma; nenek kepada cucu memakai loma dengan kata lemes *pangmésérkeun*.\n' +
+			'- Navita dkk. (2025), Pandeglang: kakak menyebut dirinya "*Aa angkat ka kota*", memakai *angkat* (kata untuk orang lain) untuk dirinya.\n' +
 			'- Az Zahra dkk. (2025): keluarga dan komunitas tradisional masih menjaga lemes, tetapi remaja kota sering memakai loma bahkan kepada orang yang lebih tua, yang menurut norma tradisional tidak sopan.\n' +
 			'- Asteka dkk. (2024): siswa yang terbiasa lemes di rumah juga memakai lemes kepada teman.\n' +
-			'Tidak ada sumber yang menyatakan loma kepada orang tua "boleh". Yang ada: hal itu terjadi, terutama di kota, dalam suasana santai, dan di keluarga yang sudah berbahasa campur dengan bahasa Indonesia. Campuran yang paling sering di data: kata bantu loma (rék, geus) dengan kata kerja lemes (mésér, tuang). Yang tetap dinilai salah oleh buku dan penelitian: kata keur batur untuk diri sendiri.\n' +
-			'Saran (bukan dari sumber): di keluarga pasangan, mulai dengan lemes penuh. Perhatikan cara pasanganmu dan saudara-saudaranya bicara kepada orang tua mereka, lalu ikuti. Jangan mencampur aing atau manéh ke dalam kalimat bahasa Indonesia (CNN 2017).',
+			'Tidak ada sumber yang menyatakan loma kepada orang tua "boleh". Yang ada: hal itu terjadi, terutama di kota, dalam suasana santai, dan di keluarga yang sudah berbahasa campur dengan bahasa Indonesia. Campuran yang paling sering di data: kata bantu loma (*rék*, *geus*) dengan kata kerja lemes (*mésér*, *tuang*). Yang tetap dinilai salah oleh buku dan penelitian: kata *keur batur* untuk diri sendiri.\n' +
+			'Saran (bukan dari sumber): di keluarga pasangan, mulai dengan lemes penuh. Perhatikan cara pasanganmu dan saudara-saudaranya bicara kepada orang tua mereka, lalu ikuti. Jangan mencampur *aing* atau *manéh* ke dalam kalimat bahasa Indonesia (CNN 2017).',
 		pattern:
 			'Campuran umum: kata bantu loma (rék, geus) + kata kerja lemes | Tetap salah: kata keur batur untuk diri sendiri',
 		examples: [
@@ -1094,7 +1094,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Mah, Endes rék mésér pulsa heula ka konter.',
 				id: 'Ma, Endes mau beli pulsa dulu ke konter.',
 				literal: 'Ma, Endes(menyebut diri) mau(loma) beli(merendah) pulsa dulu ke konter',
-				note: 'Anak kepada ibu (Afsari dkk. 2023). Lemes penuh: Mah, abdi badé mésér pulsa heula.'
+				note: 'Anak kepada ibu (Afsari dkk. 2023). Lemes penuh: *Mah, abdi badé mésér pulsa heula*.'
 			},
 			{
 				su: 'Cu, buru Éma pangmésérkeun bako ka hareup.',
@@ -1106,26 +1106,26 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Muhun, engké Aa angkat ka kota, hayu titip waé.',
 				id: 'Iya, nanti Kakak pergi ke kota, ayo titip saja.',
 				literal: 'iya, nanti Aa(menyebut diri) pergi(hormat) ke kota, ayo titip WAÉ',
-				note: 'Kakak menjawab adik (Navita dkk. 2025). Menurut aturan baku, untuk diri sendiri dipakai mios.'
+				note: 'Kakak menjawab adik (Navita dkk. 2025). Menurut aturan baku, untuk diri sendiri dipakai *mios*.'
 			},
 			{
 				su: 'Mak, abdi lapar. Badé tuang naon ayeuna?',
 				id: 'Mak, saya lapar. Mau makan apa sekarang?',
 				literal: 'Mak, saya lapar. mau makan(hormat) apa sekarang',
-				note: 'Anak kepada ibu, Pandeglang (Navita dkk. 2025). Kalau yang makan si anak, aturan baku memakai neda. Bisa variasi Banten atau pertanyaan tentang makanan ibu; perlu cek.'
+				note: 'Anak kepada ibu, Pandeglang (Navita dkk. 2025). Kalau yang makan si anak, aturan baku memakai *neda*. Bisa variasi Banten atau pertanyaan tentang makanan ibu; perlu cek.'
 			},
 			{
 				su: 'Ari ditanya ku kolot téh tong sok api-api teu ngadéngé, tuman, angger manéh mah.',
 				id: 'Kalau ditanya orang tua jangan pura-pura tidak dengar, kebiasaan, kamu tidak berubah.',
 				literal:
 					'kalau ditanya oleh orang tua TÉH jangan suka pura-pura tidak dengar, kebiasaan, tetap kamu MAH',
-				note: 'Ayah yang marah berpindah dari panggilan sayang ke manéh (Afsari dkk. 2023). Sumber menulis "ngadéngétuman"; pemisahan menjadi ngadéngé, tuman adalah tafsiran.'
+				note: 'Ayah yang marah berpindah dari panggilan sayang ke *manéh* (Afsari dkk. 2023). Sumber menulis "*ngadéngétuman*"; pemisahan menjadi *ngadéngé*, *tuman* adalah tafsiran.'
 			},
 			{
 				su: 'Rin, abdi teu janten kénging liburan gratis ka Bali.',
 				id: 'Rin, saya tidak jadi dapat liburan gratis ke Bali.',
 				literal: 'Rin, saya tidak jadi dapat(lemes) liburan gratis ke Bali',
-				note: 'Siswa kepada teman sebaya memakai abdi dan kénging (Asteka dkk. 2024).'
+				note: 'Siswa kepada teman sebaya memakai *abdi* dan *kénging* (Asteka dkk. 2024).'
 			}
 		],
 		sources: [
@@ -1140,15 +1140,15 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-kasar',
 		title: 'Basa kasar: kapan kamu akan mendengarnya',
 		explanation:
-			'Basa kasar (garihal, cohag, kasar pisan) dipakai saat marah, memarahi, bertengkar, mengejek, dan untuk hewan; karena itu tidak dihitung sebagai bagian tatakrama (Wikipédia Sunda). Wikipedia Inggris menambahkan: juga untuk menunjukkan keakraban, dan terutama dikenal di dialek Priangan.\n' +
-			'Ciri kata kasar: bentuknya lain sama sekali dari loma dan lemes. Contoh: kokod (tangan), cokor (kaki hewan), molor (tidur), gegembung (perut), kéok (kalah), bentét (kenyang), sudi (mau), begug (bisa), mantog (pergi, pulang), kojor (mati). nyatu (makan) dipakai untuk hewan; untuk manusia dianggap kasar (Az Zahra dkk. 2025). Kata ganti: aing dan sia.\n' +
+			'Basa kasar (*garihal*, *cohag*, kasar pisan) dipakai saat marah, memarahi, bertengkar, mengejek, dan untuk hewan; karena itu tidak dihitung sebagai bagian tatakrama (Wikipédia Sunda). Wikipedia Inggris menambahkan: juga untuk menunjukkan keakraban, dan terutama dikenal di dialek Priangan.\n' +
+			'Ciri kata kasar: bentuknya lain sama sekali dari loma dan lemes. Contoh: *kokod* (tangan), *cokor* (kaki hewan), *molor* (tidur), *gegembung* (perut), *kéok* (kalah), *bentét* (kenyang), *sudi* (mau), *begug* (bisa), *mantog* (pergi, pulang), *kojor* (mati). *nyatu* (makan) dipakai untuk hewan; untuk manusia dianggap kasar (Az Zahra dkk. 2025). Kata ganti: *aing* dan *sia*.\n' +
 			'Di mana kamu akan mendengarnya:\n' +
-			'- Antarteman yang sangat akrab, terutama remaja dan laki-laki (Mojok 2024: aing dan sia umum di tongkrongan).\n' +
+			'- Antarteman yang sangat akrab, terutama remaja dan laki-laki (Mojok 2024: *aing* dan *sia* umum di tongkrongan).\n' +
 			'- Saat marah atau bertengkar (CNN 2017).\n' +
 			'- Saat bicara tentang atau kepada hewan.\n' +
-			'- Sebagai identitas, misalnya "Aing Sunda" (CNN 2017).\n' +
+			'- Sebagai identitas, misalnya "*Aing Sunda*" (CNN 2017).\n' +
 			'Untuk pelajar: pahami, jangan dipakai, kecuali teman sebaya yang sangat akrab memang mengajak.\n' +
-			'Jebakan istilah: buku lama menyebut kata loma sebagai "kecap kasar" (Wikipedia Indonesia), dan Asteka dkk. (2024) menggolongkan manéh dan urang antarteman sebagai kasar. Jadi saat orang berkata "itu kasar", tanyakan: kasar dalam arti loma (kurang sopan ke orang tua) atau kasar dalam arti makian?',
+			'Jebakan istilah: buku lama menyebut kata loma sebagai "*kecap kasar*" (Wikipedia Indonesia), dan Asteka dkk. (2024) menggolongkan *manéh* dan *urang* antarteman sebagai kasar. Jadi saat orang berkata "itu kasar", tanyakan: kasar dalam arti loma (kurang sopan ke orang tua) atau kasar dalam arti makian?',
 		pattern:
 			'Kasar: aing, sia, kokod, molor, nyatu, mantog → marah, bertengkar, hewan, teman sangat akrab',
 		examples: [
@@ -1162,7 +1162,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Cekel cokor hayam téh, ngarah teu teterejelan baé.',
 				id: 'Pegang kaki ayam itu, supaya tidak meronta terus.',
 				literal: 'pegang kaki(hewan) ayam TÉH, supaya tidak meronta-ronta BAÉ',
-				note: 'Kosakata hewan (Wikipedia Indonesia, tanpa terjemahan; arti teterejelan perkiraan, perlu cek). cokor untuk kaki manusia terdengar menghina.'
+				note: 'Kosakata hewan (Wikipedia Indonesia, tanpa terjemahan; arti *teterejelan* perkiraan, perlu cek). *cokor* untuk kaki manusia terdengar menghina.'
 			},
 			{
 				su: 'Sia téh rék jadi naon atuh, mana bangor-bangor teuing!',
@@ -1174,7 +1174,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Ngajedog atuh manéh téh!',
 				id: 'Diam dong kamu!',
 				literal: 'diam(kasar) ATUH kamu TÉH',
-				note: 'Mojok 2024. Bentuk biasa: cicing.'
+				note: 'Mojok 2024. Bentuk biasa: *cicing*.'
 			},
 			{
 				su: 'molor, héés, kulem',
@@ -1186,7 +1186,7 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Wud, ek ka endi manéh?',
 				id: 'Wud, mau ke mana kamu?',
 				literal: 'Wud, mau ke mana kamu',
-				note: 'Antarsiswa di Majalengka, digolongkan peneliti sebagai kasar (Asteka dkk. 2024). Di sumber lain manéh disebut loma.'
+				note: 'Antarsiswa di Majalengka, digolongkan peneliti sebagai kasar (Asteka dkk. 2024). Di sumber lain *manéh* disebut loma.'
 			}
 		],
 		sources: [
@@ -1206,13 +1206,13 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-wa-telepon',
 		title: 'WhatsApp dan telepon dengan orang tua dan mertua',
 		explanation:
-			'Tidak ada sumber yang dibaca yang memberi aturan khusus untuk chat atau telepon. Yang ada: penelitian menemukan media sosial membuat orang mengabaikan undak-usuk. Murid mengirim pesan kepada guru atau mengomentari unggahan orang tua tanpa bentuk sopan; kesopanan pindah ke emoji dan campuran seperti "punten guys" atau "hatur nuhun bestie" (Az Zahra dkk. 2025).\n' +
+			'Tidak ada sumber yang dibaca yang memberi aturan khusus untuk chat atau telepon. Yang ada: penelitian menemukan media sosial membuat orang mengabaikan undak-usuk. Murid mengirim pesan kepada guru atau mengomentari unggahan orang tua tanpa bentuk sopan; kesopanan pindah ke emoji dan campuran seperti "*punten* guys" atau "*hatur nuhun* bestie" (Az Zahra dkk. 2025).\n' +
 			'Saran (disusun dari aturan di atas, bukan dari sumber): anggap chat dan telepon kepada orang tua dan mertua sama dengan bicara langsung.\n' +
-			'1. Buka dengan salam dan sebutan: Assalamualaikum, Mah / Pa / Wa.\n' +
-			'2. Minta maaf mengganggu: hapunten ngawagel (dipakai siswa kepada guru, Asteka dkk. 2024).\n' +
-			'3. Isi: kata keur batur untuk mereka (tuang, kulem, damang), kata keur sorangan untuk dirimu (dongkap, wangsul, neda).\n' +
-			'4. Tutup dengan hatur nuhun.\n' +
-			'Singkatan tos (parantos) muncul dalam ucapan sopan siswa (Asteka dkk. 2024), jadi wajar juga dalam chat. Jangan memakai euy, aing, atau manéh.',
+			'1. Buka dengan salam dan sebutan: Assalamualaikum, *Mah* / *Pa* / *Wa*.\n' +
+			'2. Minta maaf mengganggu: *hapunten ngawagel* (dipakai siswa kepada guru, Asteka dkk. 2024).\n' +
+			'3. Isi: kata *keur batur* untuk mereka (*tuang*, *kulem*, *damang*), kata *keur sorangan* untuk dirimu (*dongkap*, *wangsul*, *neda*).\n' +
+			'4. Tutup dengan *hatur nuhun*.\n' +
+			'Singkatan *tos* (*parantos*) muncul dalam ucapan sopan siswa (Asteka dkk. 2024), jadi wajar juga dalam chat. Jangan memakai *euy*, *aing*, atau *manéh*.',
 		pattern:
 			'Salam + sebutan + hapunten ngawagel + isi (keur batur untuk mereka, keur sorangan untuk diri) + hatur nuhun',
 		examples: [
@@ -1233,13 +1233,13 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Pa, abdi parantos dongkap di Bandung. Hatur nuhun.',
 				id: 'Pak, saya sudah sampai di Bandung. Terima kasih.',
 				literal: 'Pak, saya sudah datang(merendah) di Bandung. terima kasih',
-				note: 'Disusun sendiri. Bukan "abdi parantos sumping": sumping untuk orang lain (Wikipedia Indonesia).'
+				note: 'Disusun sendiri. Bukan "*abdi parantos sumping*": *sumping* untuk orang lain (Wikipedia Indonesia).'
 			},
 			{
 				su: 'Wa, kumaha damang?',
 				id: 'Wa, apa kabar?',
 				literal: 'Uwa, bagaimana sehat(hormat)',
-				note: 'Disusun sendiri dari Pamekar IV (Wa) dan levels.ts (damang). Jawabannya biasanya pangéstu.'
+				note: 'Disusun sendiri dari Pamekar IV (*Wa*) dan levels.ts (*damang*). Jawabannya biasanya *pangéstu*.'
 			},
 			{
 				su: 'punten guys; hatur nuhun bestie',
@@ -1258,15 +1258,15 @@ export const uuRules: GrammarPoint[] = [
 		id: 'uu-r-kasalahan',
 		title: 'Kesalahan umum orang Indonesia',
 		explanation:
-			'1. Kata keur batur untuk diri sendiri: abdi badé tuang, abdi mulih, abdi angkat, abdi kulem, abdi sumping. Penutur asli pun sering keliru: Suherman (2022) mencatat 22% kesalahan pada dosen berbahasa ibu Sunda dan 15% pada masyarakat umum.\n' +
-			'2. Mengira semua kata lemes sama untuk kedua arah, karena banyak yang memang sama (badé, teu acan, lebet, dupi).\n' +
-			'3. Memakai anjeun kepada orang tua atau mertua. Pakai sebutan keluarga.\n' +
-			'4. Menyebut anak sendiri murangkalih. Pakai budak atau pun anak.\n' +
-			'5. Menyebut rumah sendiri bumi kepada tamu. Pakai rorompok (Wikipedia Inggris).\n' +
-			'6. Meniru euy, aing, atau sia dari media sosial karena terdengar "khas Sunda".\n' +
-			'7. Percaya artikel populer tanpa cek. Contoh: Mojok (2024) menyarankan neda sebagai kata sopan untuk makan "di depan orang tua"; untuk dirimu sendiri itu benar, tetapi untuk orang tua yang makan dipakai tuang.\n' +
-			'8. Mencampur aing atau manéh ke dalam kalimat bahasa Indonesia (CNN 2017).\n' +
-			'9. Membaca "kecap kasar" di buku sekolah sebagai makian, padahal sering berarti loma.',
+			'1. Kata keur batur untuk diri sendiri: *abdi badé tuang*, *abdi mulih*, *abdi angkat*, *abdi kulem*, *abdi sumping*. Penutur asli pun sering keliru: Suherman (2022) mencatat 22% kesalahan pada dosen berbahasa ibu Sunda dan 15% pada masyarakat umum.\n' +
+			'2. Mengira semua kata lemes sama untuk kedua arah, karena banyak yang memang sama (*badé*, *teu acan*, *lebet*, *dupi*).\n' +
+			'3. Memakai *anjeun* kepada orang tua atau mertua. Pakai sebutan keluarga.\n' +
+			'4. Menyebut anak sendiri *murangkalih*. Pakai *budak* atau *pun anak*.\n' +
+			'5. Menyebut rumah sendiri *bumi* kepada tamu. Pakai *rorompok* (Wikipedia Inggris).\n' +
+			'6. Meniru *euy*, *aing*, atau *sia* dari media sosial karena terdengar "khas Sunda".\n' +
+			'7. Percaya artikel populer tanpa cek. Contoh: Mojok (2024) menyarankan *neda* sebagai kata sopan untuk makan "di depan orang tua"; untuk dirimu sendiri itu benar, tetapi untuk orang tua yang makan dipakai *tuang*.\n' +
+			'8. Mencampur *aing* atau *manéh* ke dalam kalimat bahasa Indonesia (CNN 2017).\n' +
+			'9. Membaca "*kecap kasar*" di buku sekolah sebagai makian, padahal sering berarti loma.',
 		pattern:
 			'Sebelum bicara: siapa pelakunya? Saya → keur sorangan | Orang yang dihormati → keur batur | Panggil dengan sebutan, bukan anjeun',
 		examples: [
@@ -1274,30 +1274,30 @@ export const uuRules: GrammarPoint[] = [
 				su: 'Punten pisan, abdi teu ngabantun nanaon.',
 				id: 'Maaf sekali, saya tidak membawa apa-apa.',
 				literal: 'maaf sekali, saya tidak membawa(merendah) apa-apa',
-				note: 'contoh disusun. Angket Suherman 2022 memakai "abdi teu nyandak" sebagai kalimat salah; nyandak untuk orang lain.'
+				note: 'contoh disusun. Angket Suherman 2022 memakai "*abdi teu nyandak*" sebagai kalimat salah; *nyandak* untuk orang lain.'
 			},
 			{
 				su: 'Ieu acuk téh kénging mésér abdi di Pasar Baru.',
 				id: 'Baju ini saya beli di Pasar Baru.',
 				literal: 'ini baju TÉH hasil beli(merendah) saya di Pasar Baru',
-				note: 'Angket Suherman 2022 memakai "kénging ngagaleuh abdi" sebagai kalimat salah.'
+				note: 'Angket Suherman 2022 memakai "*kénging ngagaleuh abdi*" sebagai kalimat salah.'
 			},
 			{
 				su: 'Ieu mah sanés budak abdi.',
 				id: 'Ini bukan anak saya.',
 				literal: 'ini MAH bukan anak saya',
-				note: 'Angket Suherman 2022 memakai "sanés murangkalih abdi" sebagai kalimat salah. Bentuk hormat lain: sanés pun anak.'
+				note: 'Angket Suherman 2022 memakai "*sanés murangkalih abdi*" sebagai kalimat salah. Bentuk hormat lain: *sanés pun anak*.'
 			},
 			{
 				su: 'Bapak, badé ka sawah dinten ieu?',
 				id: 'Pak, mau ke sawah hari ini?',
 				literal: 'Bapak, mau ke sawah hari ini',
-				note: 'Navita dkk. 2025. Bukan: Anjeun badé ka sawah?'
+				note: 'Navita dkk. 2025. Bukan: *Anjeun badé ka sawah*?'
 			},
 			{
 				su: 'rorompok abdi / bumi Bapa',
 				id: 'rumah saya / rumah Bapak',
-				note: 'Wikipedia Inggris: rorompok rumah sendiri, bumi rumah orang lain.'
+				note: 'Wikipedia Inggris: *rorompok* rumah sendiri, *bumi* rumah orang lain.'
 			}
 		],
 		sources: [
@@ -1329,7 +1329,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kalau ditanya orang tua jangan pura-pura tidak dengar.',
 					note: 'Afsari dkk. 2023.'
 				},
-				note: 'kolot juga kata sifat "tua"; sepuh bentuk hormatnya (Wikipedia Indonesia).'
+				note: '*kolot* juga kata sifat "tua"; *sepuh* bentuk hormatnya (Wikipedia Indonesia).'
 			},
 			{
 				su: 'bapa',
@@ -1349,7 +1349,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun biang (ibu saya), tuang ibu (ibu Anda)',
 				class: 'barang',
-				note: 'Navita dkk. 2025: indung terasa klasik dan dalam; sebagai panggilan lebih sering Ema, Emak, Mamah, Ibu.'
+				note: 'Navita dkk. 2025: *indung* terasa klasik dan dalam; sebagai panggilan lebih sering *Ema, Emak, Mamah, Ibu*.'
 			},
 			{
 				su: 'anak',
@@ -1369,7 +1369,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'murangkalih (anak orang lain, hormat)',
 				class: 'barang',
-				note: 'Untuk anak sendiri tetap budak; murangkalih untuk anak sendiri dinilai salah (Suherman 2022).'
+				note: 'Untuk anak sendiri tetap *budak*; *murangkalih* untuk anak sendiri dinilai salah (Suherman 2022).'
 			},
 			{
 				su: 'lanceuk',
@@ -1377,7 +1377,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun lanceuk (kakak saya), tuang raka (kakak Anda)',
 				class: 'barang',
-				note: 'Wikipédia Sunda: sering disebut aceuk. pun lanceuk juga berarti suami saya.'
+				note: 'Wikipédia Sunda: sering disebut *aceuk*. *pun lanceuk* juga berarti suami saya.'
 			},
 			{
 				su: 'adi',
@@ -1397,7 +1397,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun lanceuk (suami saya), carogé atau tuang raka (suami Anda)',
 				class: 'barang',
-				note: 'Wikipédia Sunda (Pancakaki) menyamakan salaki dengan carogé; tabel tatakrama menaruh carogé di kolom hormat keur batur.'
+				note: 'Wikipédia Sunda (Pancakaki) menyamakan *salaki* dengan *carogé*; tabel tatakrama menaruh *carogé* di kolom hormat keur batur.'
 			},
 			{
 				su: 'carogé',
@@ -1418,7 +1418,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Istri Kang Ahmad cantik sekali.',
 					note: 'Wikipedia Indonesia.'
 				},
-				note: 'tuang garwa dari Suherman 2022; yang lain dari tabel Wikipédia Sunda.'
+				note: '*tuang garwa* dari Suherman 2022; yang lain dari tabel Wikipédia Sunda.'
 			},
 			{
 				su: 'bojo',
@@ -1426,7 +1426,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'lemes',
 				alt: 'pamajikan (loma), geureuha (istri orang lain)',
 				class: 'barang',
-				note: 'Kata sedeng (Wikipedia Indonesia), dipakai sebagai pun bojo.'
+				note: 'Kata sedeng (Wikipedia Indonesia), dipakai sebagai *pun bojo*.'
 			},
 			{
 				su: 'geureuha',
@@ -1473,14 +1473,14 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'wargi (hormat); réréhan (saudara sendiri, merendah)',
 				class: 'barang',
-				note: 'Tabel pancakaki Wikipédia Sunda memberi bentuk hormat ini untuk baraya / dulur.'
+				note: 'Tabel pancakaki Wikipédia Sunda memberi bentuk hormat ini untuk *baraya* / *dulur*.'
 			},
 			{
 				su: 'dulur teges',
 				id: 'saudara kandung, seibu sebapak',
 				register: 'netral',
 				class: 'barang',
-				note: 'Sinonim: dulur pet ku hinis, dulur pituin (Wikipédia Sunda, detikJabar).'
+				note: 'Sinonim: *dulur pet ku hinis*, *dulur pituin* (Wikipédia Sunda, detikJabar).'
 			},
 			{
 				su: 'téré',
@@ -1488,7 +1488,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'kawalon (hormat keur batur)',
 				class: 'sipat',
-				note: 'indung téré (ibu tiri), bapa téré (ayah tiri), anak téré (anak tiri), dulur patétéréan (saudara tiri).'
+				note: '*indung téré* (ibu tiri), *bapa téré* (ayah tiri), *anak téré* (anak tiri), *dulur patétéréan* (saudara tiri).'
 			},
 			{
 				su: 'kulawarga',
@@ -1527,7 +1527,7 @@ export const familyTerms: VocabTheme[] = [
 				example: {
 					su: 'Rumasa Aki mah geus kolot, huntu ogé geus arompong.',
 					id: 'Kakek merasa sudah tua, gigi juga sudah ompong.',
-					note: 'Kecap sulur: kakek menyebut dirinya Aki.'
+					note: 'Kecap sulur: kakek menyebut dirinya *Aki*.'
 				}
 			},
 			{
@@ -1543,7 +1543,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'lemes',
 				alt: 'aki, nini (loma)',
 				class: 'barang',
-				note: 'Dipakai sebagai tuang éyang.'
+				note: 'Dipakai sebagai *tuang éyang*.'
 			},
 			{
 				su: 'uwa',
@@ -1555,7 +1555,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Uwa Jéjén sedang mandi di kamar mandi.',
 					note: 'Pamekar IV: kata kerja hormat untuk uwa.'
 				},
-				note: 'Juga ditulis ua, toa (detikJabar); panggilan Wa. Tidak ada bentuk hormat khusus di sumber.'
+				note: 'Juga ditulis *ua*, *toa* (detikJabar); panggilan *Wa*. Tidak ada bentuk hormat khusus di sumber.'
 			},
 			{
 				su: 'paman / emang',
@@ -1563,7 +1563,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun paman (paman saya), tuang rama (paman Anda)',
 				class: 'barang',
-				note: 'Juga mamang. Wikipédia Sunda memberi tuang rama, sama dengan untuk ayah.'
+				note: 'Juga *mamang*. Wikipédia Sunda memberi *tuang rama*, sama dengan untuk ayah.'
 			},
 			{
 				su: 'bibi',
@@ -1571,7 +1571,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun bibi (bibi saya), tuang ibu (bibi Anda)',
 				class: 'barang',
-				note: 'Wikipédia Sunda memberi tuang ibu, sama dengan untuk ibu.'
+				note: 'Wikipédia Sunda memberi *tuang ibu*, sama dengan untuk ibu.'
 			},
 			{
 				su: 'alo',
@@ -1579,7 +1579,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'pun alo (keponakan saya), kapiputra (keponakan Anda)',
 				class: 'barang',
-				note: 'Wikipédia Sunda: alo anak kakak, suan anak adik. detikJabar: alo atau suan untuk anak kakak maupun adik.'
+				note: 'Wikipédia Sunda: *alo* anak kakak, *suan* anak adik. detikJabar: *alo* atau *suan* untuk anak kakak maupun adik.'
 			},
 			{
 				su: 'suan',
@@ -1592,7 +1592,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'sepupu',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar juga memberi dulur sabrayna dan dulur sabaraya.'
+				note: 'detikJabar juga memberi *dulur sabrayna* dan *dulur sabaraya*.'
 			},
 			{
 				su: 'kapilanceuk',
@@ -1656,7 +1656,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'adik ipar: adik suami atau istri',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kata ipar tidak muncul di daftar pancakaki yang dibaca; yang dipakai dahuan dan adi beuteung.'
+				note: 'Kata ipar tidak muncul di daftar pancakaki yang dibaca; yang dipakai *dahuan* dan *adi beuteung*.'
 			},
 			{
 				su: 'maru',
@@ -1735,7 +1735,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'letak hubungan dalam keluarga',
 				register: 'netral',
 				class: 'barang',
-				note: 'Arti disimpulkan dari contoh detikJabar dan frasa "mapay perenahna kabarayaan" di Wikipédia Sunda; perlu cek kamus.'
+				note: 'Arti disimpulkan dari contoh detikJabar dan frasa "*mapay perenahna kabarayaan*" di Wikipédia Sunda; perlu cek kamus.'
 			},
 			{
 				su: 'incu',
@@ -1749,7 +1749,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'buyut: orang tua kakek-nenek; juga cicit (anak cucu)',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar memakai buyut ke atas dan ke bawah. Wikipédia Sunda: uyut atau buyut ke atas.'
+				note: 'detikJabar memakai *buyut* ke atas dan ke bawah. Wikipédia Sunda: *uyut* atau *buyut* ke atas.'
 			},
 			{
 				su: 'uyut',
@@ -1769,49 +1769,49 @@ export const familyTerms: VocabTheme[] = [
 				id: 'orang tua bao (versi Wikipédia Sunda)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Tidak ada di daftar detikJabar; di sana janggawaréng juga ditulis canggahwaréng.'
+				note: 'Tidak ada di daftar detikJabar; di sana *janggawaréng* juga ditulis *canggahwaréng*.'
 			},
 			{
 				su: 'janggawaréng',
 				id: 'generasi berikutnya setelah bao (ke atas atau ke bawah)',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar: anak bao (turunan kelima). Wikipédia Sunda (ke atas): orang tua canggah. Juga ditulis canggahwaréng.'
+				note: 'detikJabar: anak *bao* (turunan kelima). Wikipédia Sunda (ke atas): orang tua *canggah*. Juga ditulis *canggahwaréng*.'
 			},
 			{
 				su: 'udeg-udeg',
 				id: 'generasi setelah janggawaréng (ke atas atau ke bawah)',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar: anak janggawaréng, cucu bao.'
+				note: 'detikJabar: anak *janggawaréng*, cucu *bao*.'
 			},
 			{
 				su: 'gantung siwur / kakait siwur',
 				id: 'generasi setelah udeg-udeg (ke atas atau ke bawah)',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar menulis gantung-siwur atau kait siwur; Wikipédia Sunda kakait siwur.'
+				note: 'detikJabar menulis *gantung-siwur* atau *kait siwur*; Wikipédia Sunda *kakait siwur*.'
 			},
 			{
 				su: 'bau sinduk',
 				id: 'generasi setelah gantung siwur (versi detikJabar)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Berbeda dari ungkapan bau-bau sinduk (masih kerabat walaupun jauh).'
+				note: 'Berbeda dari ungkapan *bau-bau sinduk* (masih kerabat walaupun jauh).'
 			},
 			{
 				su: 'gerpak',
 				id: 'orang tua kakait siwur (versi Wikipédia Sunda)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Hanya di Wikipédia Sunda, sesudahnya tambak galeng.'
+				note: 'Hanya di Wikipédia Sunda, sesudahnya *tambak galeng*.'
 			},
 			{
 				su: 'umpi',
 				id: 'turunan ketiga, anak cucu (versi Wikipédia Sunda)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Wikipédia Sunda ke bawah: anak, incu, umpi, cicip, muning, angga santana, kula santana, preti santana, wit wekas. detikJabar ke bawah: anak, incu, buyut, bao, janggawaréng, udeg-udeg, gantung siwur.'
+				note: 'Wikipédia Sunda ke bawah: *anak, incu, umpi, cicip, muning, angga santana, kula santana, preti santana, wit wekas*. detikJabar ke bawah: *anak, incu, buyut, bao, janggawaréng, udeg-udeg, gantung siwur*.'
 			},
 			{
 				su: 'cicip',
@@ -1874,7 +1874,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Pak, mau ke sawah hari ini?',
 					note: 'Navita dkk. 2025.'
 				},
-				note: 'Pa + nama atau jabatan untuk orang luar: Pa Guru, Pa Maman (Pamekar IV, Afsari dkk. 2023).'
+				note: '*Pa* + nama atau jabatan untuk orang luar: *Pa Guru*, *Pa Maman* (Pamekar IV, Afsari dkk. 2023).'
 			},
 			{
 				su: 'Apa',
@@ -1892,7 +1892,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'Ayah; di sebagian keluarga kakek; juga tokoh yang dihormati',
 				register: 'netral',
 				class: 'barang',
-				note: 'Afsari dkk. 2023: sapaan untuk ayah (juga pasangan abah-umi). Navita dkk. 2025: untuk kakek, terasa dekat.'
+				note: 'Afsari dkk. 2023: sapaan untuk ayah (juga pasangan *abah*-*umi*). Navita dkk. 2025: untuk kakek, terasa dekat.'
 			},
 			{
 				su: 'Ama',
@@ -1906,7 +1906,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'Papa (sapaan modern)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Afsari dkk. 2023: pengaruh bahasa Belanda dan Inggris, berpasangan dengan Mamah / Mamih.'
+				note: 'Afsari dkk. 2023: pengaruh bahasa Belanda dan Inggris, berpasangan dengan *Mamah* / *Mamih*.'
 			},
 			{
 				su: 'Ema / Ma',
@@ -1936,7 +1936,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Ma, Endes mau beli pulsa dulu ke konter.',
 					note: 'Afsari dkk. 2023: anak menyebut dirinya dengan nama.'
 				},
-				note: 'Afsari dkk. 2023 menggolongkan mamah sebagai kata Indonesia.'
+				note: 'Afsari dkk. 2023 menggolongkan *mamah* sebagai kata Indonesia.'
 			},
 			{
 				su: 'Ibu / Bu',
@@ -1954,7 +1954,7 @@ export const familyTerms: VocabTheme[] = [
 				id: 'Ibu (variasi sapaan)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Afsari dkk. 2023 juga mencatat embi. Umi dari bahasa Arab.'
+				note: 'Afsari dkk. 2023 juga mencatat *embi*. *Umi* dari bahasa Arab.'
 			},
 			{
 				su: 'Aki',
@@ -1966,7 +1966,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kek, saya mau minta cerita zaman dulu, bagaimana waktu Kakek muda?',
 					note: 'Navita dkk. 2025.'
 				},
-				note: 'Bentuk pendek Ki tidak ditemukan di sumber yang dibaca.'
+				note: 'Bentuk pendek *Ki* tidak ditemukan di sumber yang dibaca.'
 			},
 			{
 				su: 'Nini / Ende',
@@ -1978,7 +1978,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Nek, bolehkah saya minta cerita waktu Nenek muda?',
 					note: 'Navita dkk. 2025.'
 				},
-				note: 'Navita dkk. 2025: ende umum di beberapa daerah. Bentuk pendek Ni tidak ditemukan di sumber.'
+				note: 'Navita dkk. 2025: *ende* umum di beberapa daerah. Bentuk pendek *Ni* tidak ditemukan di sumber.'
 			},
 			{
 				su: 'Aa / A',
@@ -1991,7 +1991,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kak, bolehkah saya titip beli buku di toko?',
 					note: 'Navita dkk. 2025.'
 				},
-				note: 'Afsari dkk. 2023 juga mencatat kakang, kaka, aang.'
+				note: 'Afsari dkk. 2023 juga mencatat *kakang*, *kaka*, *aang*.'
 			},
 			{
 				su: 'Akang / Kang',
@@ -2004,7 +2004,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Apakah Kakak sedang bekerja?',
 					note: 'Mamikos 2025.'
 				},
-				note: 'Mojok 2021: lebih formal dan bersahabat daripada Aa. Kang + nama: Kang Wira (Afsari dkk. 2023).'
+				note: 'Mojok 2021: lebih formal dan bersahabat daripada *Aa*. *Kang* + nama: *Kang Wira* (Afsari dkk. 2023).'
 			},
 			{
 				su: 'Engkang',
@@ -2017,7 +2017,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kapan Kakak datang?',
 					note: 'Wikipedia Indonesia.'
 				},
-				note: 'Tabel gaganti ngaran Wikipédia Sunda: akang / akang / engkang. Mojok 2022: panggilan istri kepada suami yang lebih hormat.'
+				note: 'Tabel gaganti ngaran Wikipédia Sunda: *akang* / *akang* / *engkang*. Mojok 2022: panggilan istri kepada suami yang lebih hormat.'
 			},
 			{
 				su: 'Tétéh / Téh',
@@ -2030,7 +2030,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kak, bolehkah saya minta bantuan?',
 					note: 'Diringkas dari Navita dkk. 2025.'
 				},
-				note: 'Orang tua sering memanggil anak perempuan sulung Tétéh supaya adiknya ikut (Afsari dkk. 2023). Jangan tertukar dengan partikel téh.'
+				note: 'Orang tua sering memanggil anak perempuan sulung *Tétéh* supaya adiknya ikut (Afsari dkk. 2023). Jangan tertukar dengan partikel *téh*.'
 			},
 			{
 				su: 'Ceuceu / Euceu / Ceu',
@@ -2038,7 +2038,7 @@ export const familyTerms: VocabTheme[] = [
 				register: 'loma',
 				alt: 'Tétéh (lebih sopan)',
 				class: 'barang',
-				note: 'Mojok 2021: kurang sopan dari tétéh, terasa kuno; jangan dipakai kepada perempuan yang tidak dikenal.'
+				note: 'Mojok 2021: kurang sopan dari *tétéh*, terasa kuno; jangan dipakai kepada perempuan yang tidak dikenal.'
 			},
 			{
 				su: 'Eneng / Néng',
@@ -2059,7 +2059,7 @@ export const familyTerms: VocabTheme[] = [
 				example: {
 					su: 'Nyai, pangmésérkeun bako kangge Bi Minar.',
 					id: 'Nak, tolong belikan tembakau untuk Bi Minar.',
-					note: 'Kakek kepada cucu perempuan (Afsari dkk. 2023; sumber menulis pangmeseurkeun).'
+					note: 'Kakek kepada cucu perempuan (Afsari dkk. 2023; sumber menulis *pangmeseurkeun*).'
 				},
 				note: 'Mojok 2021: hati-hati, pernah bermakna gundik pada zaman kolonial.'
 			},
@@ -2105,9 +2105,9 @@ export const familyTerms: VocabTheme[] = [
 				example: {
 					su: 'Yi, kumaha keluarga di dinya, saréhat?',
 					id: 'Dik, bagaimana keluarga di sana, sehat semua?',
-					note: 'Kakak kepada adik laki-laki (Afsari dkk. 2023; sumber menulis sarehat). Kata Sunda untuk keluarga: kulawarga.'
+					note: 'Kakak kepada adik laki-laki (Afsari dkk. 2023; sumber menulis *sarehat*). Kata Sunda untuk keluarga: *kulawarga*.'
 				},
-				note: 'Mojok 2021: lebih ramah dan sopan daripada jang.'
+				note: 'Mojok 2021: lebih ramah dan sopan daripada *jang*.'
 			},
 			{
 				su: 'Adé / Dé',
@@ -2152,7 +2152,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Paman, ikut!',
 					note: 'Keponakan kepada paman (Mojok 2020).'
 				},
-				note: 'Paman juga menyebut dirinya amang: "ku amang dijajapkeun" (Afsari dkk. 2023).'
+				note: 'Paman juga menyebut dirinya *amang*: "*ku amang dijajapkeun*" (Afsari dkk. 2023).'
 			},
 			{
 				su: 'Bi / Ibi',
@@ -2164,7 +2164,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Anak-anak Bibi sudah menikah semua, Nak.',
 					note: 'Kecap sulur: bibi menyebut dirinya Bibi.'
 				},
-				note: 'Afsari dkk. 2023 juga mencatat embi.'
+				note: 'Afsari dkk. 2023 juga mencatat *embi*.'
 			},
 			{
 				su: 'Alo',
@@ -2188,7 +2188,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Anda mungkin sudah lupa kepada saya.',
 					note: 'Kecap sulur.'
 				},
-				note: 'Wikipedia Indonesia menaruh anjeun di panengah, bukan lemes. Kepada orang tua lebih baik sebutan keluarga.'
+				note: 'Wikipedia Indonesia menaruh *anjeun* di panengah, bukan lemes. Kepada orang tua lebih baik sebutan keluarga.'
 			},
 			{
 				su: 'salira',
@@ -2223,7 +2223,7 @@ export const familyTerms: VocabTheme[] = [
 					id: 'Kamu sudah dewasa, sudah harus punya pekerjaan.',
 					note: 'Kecap sulur.'
 				},
-				note: 'Wikipedia Inggris menaruh hidep di lemes (untuk yang lebih muda); Wikipedia Indonesia di panengah. Jangan dipakai ke atas.'
+				note: 'Wikipedia Inggris menaruh *hidep* di lemes (untuk yang lebih muda); Wikipedia Indonesia di panengah. Jangan dipakai ke atas.'
 			},
 			{
 				su: 'di dinya',
@@ -2233,7 +2233,7 @@ export const familyTerms: VocabTheme[] = [
 				example: {
 					su: 'Lamun di dinya rék milu, engké disampeur ku di dieu.',
 					id: 'Kalau kamu mau ikut, nanti dijemput oleh saya.',
-					note: 'Kecap sulur: di dieu (di sini) = saya.'
+					note: 'Kecap sulur: *di dieu* (di sini) = saya.'
 				}
 			}
 		],

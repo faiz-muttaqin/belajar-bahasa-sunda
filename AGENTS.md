@@ -22,6 +22,7 @@ Personal Sundanese learning site for Indonesian speakers. Goal: understand every
 - Local study material (curriculum PDFs, textbook text) lives in the gitignored `data-local/`; build it with `python3 scripts/siapkan-bahan.py`. Inventory and unprocessed items: `docs/research/bahan-lokal.md`. Never commit it: the repo is public.
 - Content lives in `src/lib/content/*.ts` and follows `types.ts`. Every item cites ids from `sources.ts`; `content.spec.ts` enforces this.
 - Material comes from internet research, not a teacher. Never invent a word or meaning without a source; where sources disagree or a gloss is from general knowledge, say so in `note`. Record research in `docs/research/`.
+- Mark Sundanese words and phrases inside the prose fields `explanation`, `note`, `pitfalls`, `why` and `function` with `*kata*` (a span holds no `*` or line break; do not mark source names, level labels such as loma and lemes, or affix notation). Render those fields with `Penjelasan`, `Catatan` or `TeksCampur`, which show each span as `Su` (`lang="su"`). Strip the markers with `tanpaPenanda` only where the text is really plain (search matching, attributes, meta); keep them in data that a component renders, such as the vocabulary search and review JSON. `penanda.spec.ts` and `penanda.e2e.ts` check pairing and that no `*` is visible.
 - Spelling: use é (e taling) and eu as in standard Sundanese orthography. Mark speech level (loma, lemes, kasar) on vocabulary and dialogues.
 - Indonesian UI text, no em dashes.
 

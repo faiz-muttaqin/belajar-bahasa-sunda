@@ -249,7 +249,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Hewan-hewan besar jasanya bagi manusia.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Bentuk jamak: sasatoan. Kata binatang juga dipakai (Wiktionary).'
+				note: 'Bentuk jamak: *sasatoan*. Kata binatang juga dipakai (Wiktionary).'
 			},
 			{
 				su: 'ingon-ingon',
@@ -283,7 +283,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Apalagi hewan jinak yang biasa dipelihara.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Lawannya galak (Coolsma).'
+				note: 'Lawannya *galak* (Coolsma).'
 			},
 			{
 				su: 'jalu',
@@ -295,14 +295,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Anak kucingnya yang jantan dua, yang betina juga dua.',
 					note: 'Pamekar Kelas II.'
 				},
-				note: 'Coolsma: terutama untuk hewan. Untuk manusia dipakai lalaki.'
+				note: 'Coolsma: terutama untuk hewan. Untuk manusia dipakai *lalaki*.'
 			},
 			{
 				su: 'bikang',
 				id: 'betina (hewan)',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Coolsma: dipakai untuk semua hewan betina. Untuk manusia dipakai awéwé.'
+				note: 'Coolsma: dipakai untuk semua hewan betina. Untuk manusia dipakai *awéwé*.'
 			},
 			{
 				su: 'maung',
@@ -314,7 +314,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Harimau makanan kesukaannya daging.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Pamekar Kelas I: bulu belang coréléng disebut maung lodya, bulu totol-totol maung tutul, bulu hitam maung kumbang.'
+				note: 'Pamekar Kelas I: bulu belang *coréléng* disebut *maung lodya*, bulu totol-totol *maung tutul*, bulu hitam *maung kumbang*.'
 			},
 			{
 				su: 'lutung',
@@ -377,7 +377,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Anjingnya menggonggong terus dari tadi.',
 					note: 'contoh disusun'
 				},
-				note: 'detikJabar menulis gogog sebagai sebutan lain. Kata anjing juga dipakai sebagai makian kasar (pengetahuan umum).'
+				note: 'detikJabar menulis *gogog* sebagai sebutan lain. Kata anjing juga dipakai sebagai makian kasar (pengetahuan umum).'
 			},
 			{
 				su: 'embé',
@@ -400,7 +400,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Domba jantan menanduk pagar sekuat tenaga.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Adjar dan bsjr juga menulis doma.'
+				note: 'Adjar dan bsjr juga menulis *doma*.'
 			},
 			{
 				su: 'munding',
@@ -467,7 +467,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kijang melompati selokan.',
 					note: 'Pamekar Kelas I, dipendekkan.'
 				},
-				note: 'Wiktionary: muntjac. Coolsma membandingkannya dengan uncal.'
+				note: 'Wiktionary: muntjac. Coolsma membandingkannya dengan *uncal*.'
 			},
 			{
 				su: 'peucang',
@@ -512,7 +512,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Babi hutan suka merusak kebun singkong.',
 					note: 'contoh disusun'
 				},
-				note: 'bsjr dan Adjar juga menulis begu untuk babi hutan, padahal daftar lain memakai begu untuk anak bagong.'
+				note: 'bsjr dan Adjar juga menulis *begu* untuk babi hutan, padahal daftar lain memakai *begu* untuk anak bagong.'
 			},
 			{
 				su: 'careuh',
@@ -530,14 +530,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'kalong (kelelawar besar)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: kelelawar terbesar di Jawa. Kelelawar biasa disebut lalay.'
+				note: 'Coolsma: kelelawar terbesar di Jawa. Kelelawar biasa disebut *lalay*.'
 			},
 			{
 				su: 'lalay',
 				id: 'kelelawar (kecil)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma dan Wiktionary. bsjr menerjemahkan kelelawar dengan kalong saja.'
+				note: 'Coolsma dan Wiktionary. bsjr menerjemahkan kelelawar dengan *kalong* saja.'
 			},
 			{
 				su: 'oray',
@@ -568,7 +568,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Bagaimana bunyi cicak dan tokek?',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Tokek: toké (Pamekar Kelas I, Coolsma).'
+				note: 'Tokek: *toké* (Pamekar Kelas I, Coolsma).'
 			},
 			{
 				su: 'buhaya',
@@ -580,7 +580,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Buaya suka menyambar dengan mulutnya.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'bsjr dan Adjar menulis buaya; Pamekar dan Wiktionary menulis buhaya.'
+				note: 'bsjr dan Adjar menulis *buaya*; Pamekar dan Wiktionary menulis *buhaya*.'
 			}
 		],
 		sources: [
@@ -619,7 +619,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'anak anjing',
 				register: 'netral',
 				class: 'barang',
-				note: 'Juga kicik. Coolsma: kicik lebih umum dipakai daripada kirik.'
+				note: 'Juga *kicik*. Coolsma: *kicik* lebih umum dipakai daripada *kirik*.'
 			},
 			{
 				su: 'ciak',
@@ -631,35 +631,35 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Anak-anak ayamnya mengikuti induknya.',
 					note: 'contoh disusun'
 				},
-				note: 'Daftar sekolah: ciak atau pitik. Coolsma hanya mencatat pitik (anak ayam kecil) dan anak hayam.'
+				note: 'Daftar sekolah: *ciak* atau *pitik*. Coolsma hanya mencatat *pitik* (anak ayam kecil) dan *anak hayam*.'
 			},
 			{
 				su: 'piyik',
 				id: 'anak burung merpati',
 				register: 'netral',
 				class: 'barang',
-				note: 'Hanya dari daftar web (anak japati); tidak ditemukan di Coolsma.'
+				note: 'Hanya dari daftar web (*anak japati*); tidak ditemukan di Coolsma.'
 			},
 			{
 				su: 'titit',
 				id: 'anak itik, anak entok',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: anak itik atau angsa. Daftar sekolah: anak meri dan anak éntog.'
+				note: 'Coolsma: anak itik atau angsa. Daftar sekolah: *anak meri* dan *anak éntog*.'
 			},
 			{
 				su: 'cémé',
 				id: 'anak kambing',
 				register: 'netral',
 				class: 'barang',
-				note: 'Hanya dari daftar web (anak embé); tidak ditemukan di Coolsma.'
+				note: 'Hanya dari daftar web (*anak embé*); tidak ditemukan di Coolsma.'
 			},
 			{
 				su: 'pedét',
 				id: 'anak sapi',
 				register: 'netral',
 				class: 'barang',
-				note: 'Daftar web menulis pedet atau pedét. Coolsma hanya menulis anak sapi. Ejaan perlu dicek.'
+				note: 'Daftar web menulis *pedet* atau *pedét*. Coolsma hanya menulis anak sapi. Ejaan perlu dicek.'
 			},
 			{
 				su: 'énéng',
@@ -687,21 +687,21 @@ export const alamVocab: VocabTheme[] = [
 				id: 'anak harimau',
 				register: 'netral',
 				class: 'barang',
-				note: 'SDN Kampungsawah dan detik: juag atau aom/aum; bsjr: jug atau aum. Hanya dari daftar web.'
+				note: 'SDN Kampungsawah dan detik: *juag* atau *aom*/*aum*; bsjr: *jug* atau *aum*. Hanya dari daftar web.'
 			},
 			{
 				su: 'begog',
 				id: 'anak monyet',
 				register: 'netral',
 				class: 'barang',
-				note: 'Dari daftar web. Coolsma mencatat konyel (Banten Selatan) untuk anak monyet.'
+				note: 'Dari daftar web. Coolsma mencatat *konyel* (Banten Selatan) untuk anak monyet.'
 			},
 			{
 				su: 'bilatung',
 				id: 'anak kucing (sebutan pantangan)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Arti pertamanya belatung (Coolsma, Rigg). Coolsma: di Banten Selatan dipakai sebagai sebutan halus untuk anak ucing karena ada kepercayaan induknya akan membunuh anaknya kalau disebut anak ucing.'
+				note: 'Arti pertamanya belatung (Coolsma, Rigg). Coolsma: di Banten Selatan dipakai sebagai sebutan halus untuk *anak ucing* karena ada kepercayaan induknya akan membunuh anaknya kalau disebut *anak ucing*.'
 			},
 			{
 				su: 'bocokok',
@@ -715,14 +715,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'berudu, anak katak',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: larva katak, juga katak muda. bsjr dan Adjar menulis buyur.'
+				note: 'Coolsma: larva katak, juga katak muda. bsjr dan Adjar menulis *buyur*.'
 			},
 			{
 				su: 'burayak',
 				id: 'anak ikan, benih ikan',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: sebutan semua anak ikan yang belum jelas jenisnya. Daftar web juga menyebut kebul.'
+				note: 'Coolsma: sebutan semua anak ikan yang belum jelas jenisnya. Daftar web juga menyebut *kebul*.'
 			},
 			{
 				su: 'cingok',
@@ -736,14 +736,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'anak ikan kancra',
 				register: 'netral',
 				class: 'barang',
-				note: 'Budi Rahayu Tamsyah (Jabar News): badar. detik dan bsjr: badal. kisunda menulis badak, kemungkinan salah ketik.'
+				note: 'Budi Rahayu Tamsyah (Jabar News): *badar*. detik dan bsjr: *badal*. kisunda menulis *badak*, kemungkinan salah ketik.'
 			},
 			{
 				su: 'rarong',
 				id: 'anak udang',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: rarong, dengan kata lain anak hurang. Juga di detik.'
+				note: 'Coolsma: *rarong*, dengan kata lain *anak hurang*. Juga di detik.'
 			},
 			{
 				su: 'hileud',
@@ -755,14 +755,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Hama ulat di daun.',
 					note: 'Pamekar Kelas I, pupuh.'
 				},
-				note: 'Coolsma: ulat pada tanaman atau buah. Daftar web: anak kukupu.'
+				note: 'Coolsma: ulat pada tanaman atau buah. Daftar web: *anak kukupu*.'
 			},
 			{
 				su: 'utek-utek',
 				id: 'jentik nyamuk',
 				register: 'netral',
 				class: 'barang',
-				note: 'Hanya dari daftar web (anak reungit).'
+				note: 'Hanya dari daftar web (*anak reungit*).'
 			}
 		],
 		sources: [
@@ -795,7 +795,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Bagaimana bunyi jangkrik?',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Dipakai untuk hewan, alat dan benda. Jamaknya disarada.'
+				note: 'Dipakai untuk hewan, alat dan benda. Jamaknya *disarada*.'
 			},
 			{
 				su: 'kongkorongok',
@@ -826,28 +826,28 @@ export const alamVocab: VocabTheme[] = [
 				id: 'menggonggong',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma dan Rigg (gogog).'
+				note: 'Coolsma dan Rigg (*gogog*).'
 			},
 			{
 				su: 'babaung',
 				id: 'melolong (anjing)',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma: terus melolong keras. Daftar sekolah juga menyebut nyungungung.'
+				note: 'Coolsma: terus melolong keras. Daftar sekolah juga menyebut *nyungungung*.'
 			},
 			{
 				su: 'ngéong',
 				id: 'mengeong',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma mencatat éyong (suara kucing mengeong); bentuk ngéong dari pengetahuan umum, perlu dicek.'
+				note: 'Coolsma mencatat *éyong* (suara kucing mengeong); bentuk *ngéong* dari pengetahuan umum, perlu dicek.'
 			},
 			{
 				su: 'ngabérélé',
 				id: 'mengembik (kambing, domba)',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma: bérélé, embikan. Daftar sekolah: sora domba dan embé.'
+				note: 'Coolsma: *bérélé*, *embikan*. Daftar sekolah: sora domba dan embé.'
 			},
 			{
 				su: 'emoh',
@@ -860,7 +860,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'meringkik (kuda)',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Daftar sekolah: ngahiem. Coolsma menulis hiyem/hiem.'
+				note: 'Daftar sekolah: *ngahiem*. Coolsma menulis *hiyem*/*hiem*.'
 			},
 			{
 				su: 'ngagerem',
@@ -878,7 +878,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'mengaum',
 				register: 'netral',
 				class: 'pagawéan',
-				note: 'Coolsma: mengaum seperti harimau atau singa. Daftar web menulis juga gagaur.'
+				note: 'Coolsma: mengaum seperti harimau atau singa. Daftar web menulis juga *gagaur*.'
 			},
 			{
 				su: 'récét',
@@ -889,7 +889,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Burung jarang terdengar berkicau di pepohonan.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Daftar sekolah: ricit atau récét.'
+				note: 'Daftar sekolah: *ricit* atau *récét*.'
 			},
 			{
 				su: 'ngawékwék',
@@ -927,14 +927,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'kandang binatang buas',
 				register: 'netral',
 				class: 'barang',
-				note: 'kisunda: karangkéng atau garogol untuk maung.'
+				note: 'kisunda: *karangkéng* atau *garogol* untuk maung.'
 			},
 			{
 				su: 'paranjé',
 				id: 'kandang ayam (dan ternak kecil)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: tempat ayam atau ternak kecil. kisunda: hayam, domba, embé; Adjar: ayam atau itik.'
+				note: 'Coolsma: tempat ayam atau ternak kecil. kisunda: *hayam*, *domba*, *embé*; Adjar: ayam atau itik.'
 			},
 			{
 				su: 'gedogan',
@@ -947,7 +947,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'kandang kerbau (kandang berpagar)',
 				register: 'netral',
 				class: 'barang',
-				note: 'kisunda: kandang munding. Coolsma lebih umum: tempat berpagar untuk itik, domba dan lain-lain.'
+				note: 'kisunda: *kandang munding*. Coolsma lebih umum: tempat berpagar untuk itik, domba dan lain-lain.'
 			},
 			{
 				su: 'tanduk',
@@ -965,7 +965,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'taring',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: taring atau gading hewan. Contoh ada pada ngagerem.'
+				note: 'Coolsma: taring atau gading hewan. Contoh ada pada *ngagerem*.'
 			},
 			{
 				su: 'panyeureud',
@@ -977,7 +977,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Tawon suka menyengat.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'kisunda: panyeureud. Pamekar Kelas IV menulis seuseureud.'
+				note: 'kisunda: *panyeureud*. Pamekar Kelas IV menulis *seuseureud*.'
 			},
 			{
 				su: 'pamatuk',
@@ -1076,7 +1076,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Tekukur termasuk golongan burung, bulunya abu-abu, badannya lebih kecil dari merpati.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'Pamekar Kelas IV: dipelihara karena suaranya. Daftar sekolah menyebut suaranya ngantuk.'
+				note: 'Pamekar Kelas IV: dipelihara karena suaranya. Daftar sekolah menyebut suaranya *ngantuk*.'
 			},
 			{
 				su: 'jalak',
@@ -1088,14 +1088,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Bahkan kadang terdengar suara jalak.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Coolsma: kérak sama dengan jalak. Pamekar menyebut kérak dan jalak berdampingan.'
+				note: 'Coolsma: *kérak* sama dengan *jalak*. Pamekar menyebut *kérak* dan *jalak* berdampingan.'
 			},
 			{
 				su: 'ékék',
 				id: 'burung betet hijau',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: nuri hijau, lebih besar dari sarendet. Padanan Indonesia dari pengetahuan umum, perlu dicek.'
+				note: 'Coolsma: nuri hijau, lebih besar dari *sarendet*. Padanan Indonesia dari pengetahuan umum, perlu dicek.'
 			},
 			{
 				su: 'cangkurileung',
@@ -1139,21 +1139,21 @@ export const alamVocab: VocabTheme[] = [
 				id: 'burung hantu',
 				register: 'netral',
 				class: 'barang',
-				note: 'Pamekar Kelas IV dan Adjar. bsjr menulis incuing untuk burung hantu.'
+				note: 'Pamekar Kelas IV dan Adjar. bsjr menulis *incuing* untuk burung hantu.'
 			},
 			{
 				su: 'julang',
 				id: 'burung rangkong (besar)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Pamekar Kelas IV: rangkong dan julang termasuk burung langka. Coolsma: rangkong tanpa cula, lebih besar dari rangkong.'
+				note: 'Pamekar Kelas IV: *rangkong* dan *julang* termasuk burung langka. Coolsma: *rangkong* tanpa cula, lebih besar dari *rangkong*.'
 			},
 			{
 				su: 'walét',
 				id: 'burung walet',
 				register: 'netral',
 				class: 'barang',
-				note: 'Pamekar Kelas IV: walét dan kapinis diambil sarangnya untuk makanan.'
+				note: 'Pamekar Kelas IV: *walét* dan *kapinis* diambil sarangnya untuk makanan.'
 			},
 			{
 				su: 'puyuh',
@@ -1172,7 +1172,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Éngang dalam bahasa Indonesia tawon, sedangkan nyiruan itu lebah.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'Penghasil madu lain: odéng dan teuweul (Pamekar Kelas IV, Coolsma).'
+				note: 'Penghasil madu lain: *odéng* dan *teuweul* (Pamekar Kelas IV, Coolsma).'
 			},
 			{
 				su: 'éngang',
@@ -1201,7 +1201,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'orong-orong, anjing tanah',
 				register: 'netral',
 				class: 'barang',
-				note: 'Wiktionary: mole cricket. Coolsma memberi arti yang sama untuk kasir; keduanya ada di daftar Pamekar Kelas IV.'
+				note: 'Wiktionary: mole cricket. Coolsma memberi arti yang sama untuk *kasir*; keduanya ada di daftar Pamekar Kelas IV.'
 			},
 			{
 				su: 'simeut',
@@ -1214,7 +1214,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'kupu-kupu',
 				register: 'netral',
 				class: 'barang',
-				note: 'Anaknya hileud (ulat).'
+				note: 'Anaknya *hileud* (ulat).'
 			},
 			{
 				su: 'congcorang',
@@ -1299,7 +1299,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'laba-laba',
 				register: 'netral',
 				class: 'barang',
-				note: 'Bukan serangga, tetapi dikelompokkan di sini. Anaknya disebut aom menurut daftar web (perlu dicek).'
+				note: 'Bukan serangga, tetapi dikelompokkan di sini. Anaknya disebut *aom* menurut daftar web (perlu dicek).'
 			}
 		],
 		sources: [
@@ -1360,7 +1360,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Mujairlah yang selalu ada di kolam.',
 					note: 'Jabar News.'
 				},
-				note: 'Juga jaér (Jabar News).'
+				note: 'Juga *jaér* (Jabar News).'
 			},
 			{
 				su: 'guramé',
@@ -1384,14 +1384,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'ikan bogo (sejenis gabus kecil)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Jabar News dan Coolsma. Anaknya cingok.'
+				note: 'Jabar News dan Coolsma. Anaknya *cingok*.'
 			},
 			{
 				su: 'deleg',
 				id: 'ikan gabus',
 				register: 'netral',
 				class: 'barang',
-				note: 'Jabar News: gabus, disebut juga deleg atau boncél. Wiktionary: Channa striata.'
+				note: 'Jabar News: gabus, disebut juga *deleg* atau *boncél*. Wiktionary: Channa striata.'
 			},
 			{
 				su: 'beunteur',
@@ -1410,7 +1410,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'ikan paray (wader)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Jabar News: sejenis beunteur tetapi agak pipih. Coolsma: sedikit lebih besar dari beunteur. Padanan wader dari pengetahuan umum.'
+				note: 'Jabar News: sejenis *beunteur* tetapi agak pipih. Coolsma: sedikit lebih besar dari *beunteur*. Padanan wader dari pengetahuan umum.'
 			},
 			{
 				su: 'tawés',
@@ -1429,14 +1429,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'belut',
 				register: 'netral',
 				class: 'barang',
-				note: 'Anaknya kuntit menurut daftar web.'
+				note: 'Anaknya *kuntit* menurut daftar web.'
 			},
 			{
 				su: 'lubang',
 				id: 'sidat besar',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: belut yang sangat besar dan bertelinga, tinggal di lubang. Anaknya leungli menurut daftar web.'
+				note: 'Coolsma: belut yang sangat besar dan bertelinga, tinggal di lubang. Anaknya *leungli* menurut daftar web.'
 			},
 			{
 				su: 'hurang',
@@ -1490,7 +1490,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Malam-malam katak berbunyi di sawah.',
 					note: 'contoh disusun'
 				},
-				note: 'bsjr: katak hijau disebut koak.'
+				note: 'bsjr: katak hijau disebut *koak*.'
 			},
 			{
 				su: 'hiu',
@@ -1513,7 +1513,7 @@ export const alamVocab: VocabTheme[] = [
 				example: {
 					su: 'Sisitna kawas pérak.',
 					id: 'Sisiknya seperti perak.',
-					note: 'Jabar News, tentang ikan tawés.'
+					note: 'Jabar News, tentang ikan *tawés*.'
 				}
 			},
 			{
@@ -1526,7 +1526,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ayah sedang memancing di sungai.',
 					note: 'contoh disusun'
 				},
-				note: 'Coolsma: useup = kail. Jabar News memakai diuseupan.'
+				note: 'Coolsma: *useup* = kail. Jabar News memakai *diuseupan*.'
 			}
 		],
 		sources: [
@@ -1634,7 +1634,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ibu menanam bermacam-macam bunga.',
 					note: 'Pamekar Kelas II.'
 				},
-				note: 'Bunga beberapa tanaman punya nama sendiri (kisunda): jantung = kembang cau, mayang = kembang jambé, aléwoh = kembang waluh.'
+				note: 'Bunga beberapa tanaman punya nama sendiri (kisunda): jantung = *kembang cau*, *mayang* = *kembang jambé*, *aléwoh* = *kembang waluh*.'
 			},
 			{
 				su: 'siki',
@@ -1668,7 +1668,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Halaman penuh daun kering.',
 					note: 'contoh disusun'
 				},
-				note: 'putrasunda. Daun yang sedang melayang jatuh disebut koleang.'
+				note: 'putrasunda. Daun yang sedang melayang jatuh disebut *koleang*.'
 			},
 			{
 				su: 'kararas',
@@ -1724,7 +1724,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'lumut',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: tumbuhan hijau halus di air atau tempat lembap. bsjr: héjo lukut = hijau lumut.'
+				note: 'Coolsma: tumbuhan hijau halus di air atau tempat lembap. bsjr: *héjo lukut* = hijau lumut.'
 			},
 			{
 				su: 'paku',
@@ -1742,14 +1742,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Jembatan bambu roboh terbawa banjir.',
 					note: 'Diadaptasi dari latihan Pamekar Kelas III.'
 				},
-				note: 'Coolsma: nama umum bambu. Haur = bambu beruas pendek berdaun kecil.'
+				note: 'Coolsma: nama umum bambu. *Haur* = bambu beruas pendek berdaun kecil.'
 			},
 			{
 				su: 'kawung',
 				id: 'pohon aren, enau',
 				register: 'netral',
 				class: 'barang',
-				note: 'Gula aren disebut gula kawung (Sukabumiupdate). Buahnya caruluk (putrasunda).'
+				note: 'Gula aren disebut *gula kawung* (Sukabumiupdate). Buahnya *caruluk* (putrasunda).'
 			},
 			{
 				su: 'caringin',
@@ -1789,7 +1789,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Bunga mawar ada beberapa macam.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Pamekar Kelas IV menulis kembang ros.'
+				note: 'Pamekar Kelas IV menulis *kembang ros*.'
 			},
 			{
 				su: 'sedep malem',
@@ -1812,7 +1812,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ada dua jenis, yaitu anggrek bulan dan anggrek merpati.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Wiktionary menulis anggrék.'
+				note: 'Wiktionary menulis *anggrék*.'
 			}
 		],
 		sources: [
@@ -1846,7 +1846,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kata cau (pisang) termasuk nama buah-buahan.',
 					note: 'Pamekar Kelas II.'
 				},
-				note: 'Pamekar Kelas II menulis bubuahan; sumber lain banyak menulis bungbuahan.'
+				note: 'Pamekar Kelas II menulis *bubuahan*; sumber lain banyak menulis *bungbuahan*.'
 			},
 			{
 				su: 'buah',
@@ -1858,7 +1858,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Membeli mangga sekilo di pasar.',
 					note: 'contoh disusun'
 				},
-				note: 'wisatabdg dan putrasunda: mangga = buah. Jangan tertukar dengan mangga (silakan). Buah juga berarti buah secara umum.'
+				note: 'wisatabdg dan putrasunda: *mangga* = buah. Jangan tertukar dengan *mangga* (silakan). Buah juga berarti buah secara umum.'
 			},
 			{
 				su: 'kadu',
@@ -1870,14 +1870,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Durian itu banyak durinya.',
 					note: 'contoh disusun, diilhami soal Pamekar Kelas II'
 				},
-				note: 'Wiktionary juga mencatat durén.'
+				note: 'Wiktionary juga mencatat *durén*.'
 			},
 			{
 				su: 'manggu',
 				id: 'manggis',
 				register: 'netral',
 				class: 'barang',
-				note: 'putrasunda menulis mangu.'
+				note: 'putrasunda menulis *mangu*.'
 			},
 			{
 				su: 'gedang',
@@ -1889,7 +1889,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Pepayanya sudah matang.',
 					note: 'contoh disusun'
 				},
-				note: 'Dalam bahasa Jawa gedang berarti pisang (pengetahuan umum), jadi hati-hati.'
+				note: 'Dalam bahasa Jawa *gedang* berarti pisang (pengetahuan umum), jadi hati-hati.'
 			},
 			{
 				su: 'rambutan',
@@ -1901,7 +1901,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Buah yang merah-merah dan berbulu disebut rambutan.',
 					note: 'Diadaptasi dari soal Pamekar Kelas II.'
 				},
-				note: 'wisatabdg: tundun atau rambutan. Coolsma: tundun = nama rambutan.'
+				note: 'wisatabdg: *tundun* atau rambutan. Coolsma: *tundun* = nama rambutan.'
 			},
 			{
 				su: 'dukuh',
@@ -1960,7 +1960,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'sirsak',
 				register: 'netral',
 				class: 'barang',
-				note: 'wisatabdg: nangka walanda atau sirsak. Pamekar Kelas III menyebut tangkal manalika; Wiktionary menulis mandalika (soursop).'
+				note: 'wisatabdg: *nangka walanda* atau sirsak. Pamekar Kelas III menyebut *tangkal manalika*; Wiktionary menulis *mandalika* (soursop).'
 			},
 			{
 				su: 'salak',
@@ -1984,7 +1984,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'kelapa',
 				register: 'netral',
 				class: 'barang',
-				note: 'Bibit kelapa yang belum ditanam disebut kitri (putrasunda, Coolsma).'
+				note: 'Bibit kelapa yang belum ditanam disebut *kitri* (putrasunda, Coolsma).'
 			},
 			{
 				su: 'dawegan',
@@ -2002,7 +2002,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'nanas',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: ganas = danas, ananas.'
+				note: 'Coolsma: *ganas* = *danas*, ananas.'
 			},
 			{
 				su: 'alpuket',
@@ -2057,7 +2057,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'matang (buah)',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Juga berarti masak (sudah dimasak). Contoh ada pada gedang dan jambu aér.'
+				note: 'Juga berarti masak (sudah dimasak). Contoh ada pada *gedang* dan *jambu aér*.'
 			},
 			{
 				su: 'atah',
@@ -2075,7 +2075,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'bakal buah yang masih sangat kecil',
 				register: 'netral',
 				class: 'barang',
-				note: 'putrasunda: pentil buah (mangga) = pakel, pentil kalapa = baruluk, pentil nangka = tongtolang.'
+				note: 'putrasunda: pentil buah (mangga) = *pakel*, pentil kalapa = *baruluk*, pentil nangka = *tongtolang*.'
 			}
 		],
 		sources: [
@@ -2123,7 +2123,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'terung',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: rasa terung yang sepat-getir disebut peuheur.'
+				note: 'Coolsma: rasa terung yang sepat-getir disebut *peuheur*.'
 			},
 			{
 				su: 'leunca',
@@ -2165,14 +2165,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'pare',
 				register: 'netral',
 				class: 'barang',
-				note: 'Jangan tertukar dengan paré (padi).'
+				note: 'Jangan tertukar dengan *paré* (padi).'
 			},
 			{
 				su: 'émés',
 				id: 'gambas, oyong',
 				register: 'netral',
 				class: 'barang',
-				note: 'Adjar. Coolsma: émés = lopang, tanaman rambat yang buahnya dimakan dengan nasi.'
+				note: 'Adjar. Coolsma: *émés* = *lopang*, tanaman rambat yang buahnya dimakan dengan nasi.'
 			},
 			{
 				su: 'surawung',
@@ -2220,7 +2220,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'ubi jalar',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: hui kumeli = kentang; wisatabdg: kumeli = kentang putih.'
+				note: 'Coolsma: *hui kumeli* = kentang; wisatabdg: *kumeli* = kentang putih.'
 			},
 			{
 				su: 'taleus',
@@ -2261,7 +2261,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Nasi kuning diberi warna dengan kunyit.',
 					note: 'contoh disusun'
 				},
-				note: 'Konéng juga berarti kuning (lihat tema warna).'
+				note: '*Konéng* juga berarti kuning (lihat tema warna).'
 			},
 			{
 				su: 'jahé',
@@ -2291,7 +2291,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Supnya diberi merica sedikit.',
 					note: 'contoh disusun'
 				},
-				note: 'Jebakan: dalam basa Sunda lada berarti pedas, sedangkan merica atau lada disebut pedes (Adjar, wisatabdg). Sukabumiupdate menulis pedes bodas.'
+				note: 'Jebakan: dalam basa Sunda *lada* berarti pedas, sedangkan merica atau lada disebut *pedes* (Adjar, wisatabdg). Sukabumiupdate menulis *pedes bodas*.'
 			},
 			{
 				su: 'muncang',
@@ -2315,7 +2315,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ada los daging, ada los bumbu.',
 					note: 'Pamekar Kelas IV, dipendekkan.'
 				},
-				note: 'Adjar: bumbu dapur juga disebut samara.'
+				note: 'Adjar: bumbu dapur juga disebut *samara*.'
 			}
 		],
 		sources: [
@@ -2359,7 +2359,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Musim hujan disebut juga usum ngijih, sedangkan musim kemarau disebut usum katiga.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Coolsma: ngijih = hujan terus-menerus.'
+				note: 'Coolsma: *ngijih* = hujan terus-menerus.'
 			},
 			{
 				su: 'usum halodo / usum katiga',
@@ -2377,7 +2377,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'musim pancaroba menjelang musim hujan',
 				register: 'netral',
 				class: 'barang',
-				note: 'Coolsma: peralihan dari musim kering ke musim hujan. Adjar juga menyebut usum dangdangrat (antara musim hujan dan kemarau), yang tidak ditemukan di Coolsma.'
+				note: 'Coolsma: peralihan dari musim kering ke musim hujan. Adjar juga menyebut *usum dangdangrat* (antara musim hujan dan kemarau), yang tidak ditemukan di Coolsma.'
 			},
 			{
 				su: 'hujan',
@@ -2400,7 +2400,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kalau hujannya tidak besar disebut hujan miripis atau gerimis.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Pamekar Kelas I: hujan murupuy lebih halus lagi daripada girimis.'
+				note: 'Pamekar Kelas I: hujan *murupuy* lebih halus lagi daripada *girimis*.'
 			},
 			{
 				su: 'hujan poyan',
@@ -2445,7 +2445,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Petir menggelegar keras sekali, sampai memekakkan telinga.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Jebakan: gelap bukan berarti gelap; gelap dalam bahasa Indonesia adalah poék.'
+				note: 'Jebakan: *gelap* bukan berarti gelap; gelap dalam bahasa Indonesia adalah *poék*.'
 			},
 			{
 				su: 'kilat',
@@ -2530,7 +2530,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Langit sering mendung.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Coolsma: berawan, gelap, muram. Adjar juga menyebut reueuk (mendung, berkabut).'
+				note: 'Coolsma: berawan, gelap, muram. Adjar juga menyebut *reueuk* (mendung, berkabut).'
 			},
 			{
 				su: 'halimun',
@@ -2565,7 +2565,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Tapi kalau sudah malam berubah jadi dingin.',
 					note: 'Pamekar Kelas III.'
 				},
-				note: 'Bandingkan tiis (sejuk) di kosakata dasar.'
+				note: 'Bandingkan *tiis* (sejuk) di kosakata dasar.'
 			},
 			{
 				su: 'béngras',
@@ -2610,7 +2610,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Musim hujan juga bisa menyebabkan banjir.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Pamekar Kelas I juga memakai cileuncang untuk genangan air hujan.'
+				note: 'Pamekar Kelas I juga memakai *cileuncang* untuk genangan air hujan.'
 			},
 			{
 				su: 'urug',
@@ -2650,7 +2650,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'gerhana',
 				register: 'netral',
 				class: 'barang',
-				note: 'Pamekar Kelas I: siang yang tiba-tiba gelap karena samagaha; bisa juga saat terang bulan. Coolsma: gerhana matahari atau bulan.'
+				note: 'Pamekar Kelas I: siang yang tiba-tiba gelap karena *samagaha*; bisa juga saat terang bulan. Coolsma: gerhana matahari atau bulan.'
 			}
 		],
 		sources: [
@@ -2690,7 +2690,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Pagi-pagi matahari muncul dari sebelah timur, dunia jadi terang.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Sinonim: srangéngé (Wiktionary, Coolsma). Pamekar Kelas I: panonpoé tilem di beulah kulon (terbenam di barat).'
+				note: 'Sinonim: *srangéngé* (Wiktionary, Coolsma). Pamekar Kelas I: *panonpoé tilem di beulah kulon* (terbenam di barat).'
 			},
 			{
 				su: 'béntang',
@@ -2724,7 +2724,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Rumahnya di balik bukit.',
 					note: 'contoh disusun'
 				},
-				note: 'Jebakan: pasir bukan pasir pantai. putrasunda: gunung leutik sarta handap. Pasir pantai disebut keusik.'
+				note: 'Jebakan: *pasir* bukan pasir pantai. putrasunda: *gunung leutik sarta handap*. Pasir pantai disebut *keusik*.'
 			},
 			{
 				su: 'keusik',
@@ -2754,14 +2754,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kampung itu ada di kaki gunung.',
 					note: 'contoh disusun'
 				},
-				note: 'Pamekar Kelas III: tutugan gunung = suku gunung atawa bagian handapna gunung.'
+				note: 'Pamekar Kelas III: *tutugan gunung* = *suku gunung atawa bagian handapna gunung*.'
 			},
 			{
 				su: 'lebak',
 				id: 'lembah, daerah rendah',
 				register: 'netral',
 				class: 'barang',
-				note: 'Lawannya tonggoh. Adjar juga menyebut landeuh untuk tempat yang lebih rendah.'
+				note: 'Lawannya *tonggoh*. Adjar juga menyebut *landeuh* untuk tempat yang lebih rendah.'
 			},
 			{
 				su: 'tonggoh',
@@ -2806,7 +2806,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Jangan membuang sampah ke sungai.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Sungai besar disebut juga wahangan (putrasunda, Wiktionary).'
+				note: 'Sungai besar disebut juga *wahangan* (putrasunda, Wiktionary).'
 			},
 			{
 				su: 'susukan',
@@ -2869,7 +2869,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Air sungai di hulu masih jernih.',
 					note: 'contoh disusun'
 				},
-				note: 'Lawannya hilir (Coolsma).'
+				note: 'Lawannya *hilir* (Coolsma).'
 			},
 			{
 				su: 'hilir',
@@ -2899,7 +2899,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'danau (kecil), situ',
 				register: 'netral',
 				class: 'barang',
-				note: 'putrasunda: seperti balong tetapi jauh lebih besar, sering dari sungai yang dibendung.'
+				note: 'putrasunda: seperti *balong* tetapi jauh lebih besar, sering dari sungai yang dibendung.'
 			},
 			{
 				su: 'balong',
@@ -2955,14 +2955,14 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Dibatasi oleh pematang sawah.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'Coolsma: galeng atau galengan.'
+				note: 'Coolsma: *galeng* atau *galengan*.'
 			},
 			{
 				su: 'kebon',
 				id: 'kebun',
 				register: 'netral',
 				class: 'barang',
-				note: 'Contoh ada pada engkol (tema sayuran). Ladang kering untuk padi disebut huma (putrasunda).'
+				note: 'Contoh ada pada *engkol* (tema sayuran). Ladang kering untuk padi disebut *huma* (putrasunda).'
 			},
 			{
 				su: 'taneuh',
@@ -3020,14 +3020,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'warna',
 				register: 'netral',
 				class: 'barang',
-				note: 'detikJabar dan Adjar: warna dalam basa Sunda disebut pulas. Coolsma merujuk ke ulas.'
+				note: 'detikJabar dan Adjar: warna dalam basa Sunda disebut *pulas*. Coolsma merujuk ke *ulas*.'
 			},
 			{
 				su: 'kelir',
 				id: 'warna',
 				register: 'netral',
 				class: 'barang',
-				note: 'Dipakai di Pamekar Kelas III (lihat contoh pada kayas).'
+				note: 'Dipakai di Pamekar Kelas III (lihat contoh pada *kayas*).'
 			},
 			{
 				su: 'beureum',
@@ -3039,7 +3039,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ada bunga yang bagus yaitu bunga mawar. Warnanya merah-merah.',
 					note: 'Pamekar Kelas IV.'
 				},
-				note: 'Bareureum adalah bentuk jamak (banyak benda).'
+				note: '*Bareureum* adalah bentuk jamak (banyak benda).'
 			},
 			{
 				su: 'bodas',
@@ -3073,7 +3073,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Hijaunya pepohonan, indahnya pemandangan.',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Coolsma: héjo juga berarti segar (sayur).'
+				note: 'Coolsma: *héjo* juga berarti segar (sayur).'
 			},
 			{
 				su: 'konéng',
@@ -3085,28 +3085,28 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Pepaya matang warnanya kuning.',
 					note: 'contoh disusun'
 				},
-				note: 'Konéng juga berarti kunyit (lihat tema bumbu).'
+				note: '*Konéng* juga berarti kunyit (lihat tema bumbu).'
 			},
 			{
 				su: 'bulao',
 				id: 'biru',
 				register: 'netral',
 				class: 'sipat',
-				note: 'bsjr: dari bahasa Belanda blauw. Coolsma: pada zamannya bilao lebih umum.'
+				note: 'bsjr: dari bahasa Belanda blauw. Coolsma: pada zamannya *bilao* lebih umum.'
 			},
 			{
 				su: 'biru',
 				id: 'biru',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Dipakai di Pamekar Kelas I. bsjr menduga biru juga kata Sunda asli (nama tempat Cibiru).'
+				note: 'Dipakai di Pamekar Kelas I. bsjr menduga *biru* juga kata Sunda asli (nama tempat Cibiru).'
 			},
 			{
 				su: 'paul',
 				id: 'biru muda, biru langit',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Coolsma: biru muda. detikJabar: biru paul = biru langit.'
+				note: 'Coolsma: biru muda. detikJabar: *biru paul* = biru langit.'
 			},
 			{
 				su: 'kayas',
@@ -3132,14 +3132,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'abu-abu kusam',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Coolsma: kelabu seperti abu. detikJabar: hawuk = abu. detikJabar juga menulis geuneuk = abu tua, padahal Coolsma memberi arti memerah (wajah), jadi geuneuk tidak dimasukkan.'
+				note: 'Coolsma: kelabu seperti abu. detikJabar: *hawuk* = abu. detikJabar juga menulis *geuneuk* = abu tua, padahal Coolsma memberi arti memerah (wajah), jadi *geuneuk* tidak dimasukkan.'
 			},
 			{
 				su: 'coklat',
 				id: 'cokelat',
 				register: 'netral',
 				class: 'sipat',
-				note: 'detikJabar juga menyebut kopi (cokelat) dan kopi tutung (cokelat tua).'
+				note: 'detikJabar juga menyebut *kopi* (cokelat) dan *kopi tutung* (cokelat tua).'
 			},
 			{
 				su: 'wungu',
@@ -3153,28 +3153,28 @@ export const alamVocab: VocabTheme[] = [
 				id: 'ungu (seperti bunga bungur)',
 				register: 'netral',
 				class: 'sipat',
-				note: 'bsjr: bungur sebenarnya nama pohon yang bunganya ungu. bsjr dan detikJabar juga menyebut gandola, Adjar gandola saja.'
+				note: 'bsjr: *bungur* sebenarnya nama pohon yang bunganya ungu. bsjr dan detikJabar juga menyebut *gandola*, Adjar *gandola* saja.'
 			},
 			{
 				su: 'nila',
 				id: 'nila, biru nila',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Warna pelangi di Pamekar Kelas I. bsjr: disebut juga tarum, nama tumbuhan nila (Indigofera).'
+				note: 'Warna pelangi di Pamekar Kelas I. bsjr: disebut juga *tarum*, nama tumbuhan nila (Indigofera).'
 			},
 			{
 				su: 'oranyeu',
 				id: 'oranye, jingga',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Ejaan Pamekar Kelas I. Adjar menulis orén; detikJabar dan Adjar juga konéng gedang (kuning pepaya) untuk oranye.'
+				note: 'Ejaan Pamekar Kelas I. Adjar menulis *orén*; detikJabar dan Adjar juga *konéng gedang* (kuning pepaya) untuk oranye.'
 			},
 			{
 				su: 'gading',
 				id: 'warna gading',
 				register: 'netral',
 				class: 'sipat',
-				note: 'bsjr: seperti gading gajah atau pepaya setengah matang (gedang gumading).'
+				note: 'bsjr: seperti gading gajah atau pepaya setengah matang (*gedang gumading*).'
 			},
 			{
 				su: 'pérak',
@@ -3204,21 +3204,21 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kucing yang betina warnanya belang loreng.',
 					note: 'Pamekar Kelas II.'
 				},
-				note: 'bsjr: warna bulu kucing yang bergaris seperti kulit kacang hiris. Bulu ayam hitam bertotol putih disebut carambang (Coolsma, bsjr).'
+				note: 'bsjr: warna bulu kucing yang bergaris seperti kulit *kacang hiris*. Bulu ayam hitam bertotol putih disebut *carambang* (Coolsma, bsjr).'
 			},
 			{
 				su: 'héjo ngora',
 				id: 'hijau muda',
 				register: 'netral',
 				class: 'sipat',
-				note: 'Ngora (muda) dan kolot (tua) dipakai untuk semua warna, misalnya biru kolot = biru tua (detikJabar).'
+				note: '*Ngora* (muda) dan *kolot* (tua) dipakai untuk semua warna, misalnya *biru kolot* = biru tua (detikJabar).'
 			},
 			{
 				su: 'pias',
 				id: 'pucat (warna)',
 				register: 'netral',
 				class: 'sipat',
-				note: 'detikJabar: konéng pias = kuning pucat, bodas pias = putih pudar.'
+				note: 'detikJabar: *konéng pias* = kuning pucat, *bodas pias* = putih pudar.'
 			},
 			{
 				su: 'warna-warni',
@@ -3272,7 +3272,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Makanannya enak sekali.',
 					note: 'contoh disusun'
 				},
-				note: 'Adjar: raos = enak (halus).'
+				note: 'Adjar: *raos* = enak (halus).'
 			},
 			{
 				su: 'pait',
@@ -3358,7 +3358,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'getir dan sepat (seperti terung)',
 				register: 'netral',
 				class: 'sipat',
-				note: 'wisatabdg dan Coolsma (térong peuheur).'
+				note: 'wisatabdg dan Coolsma (*térong peuheur*).'
 			},
 			{
 				su: 'pahang',
@@ -3437,7 +3437,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Tangan bau amis setelah membersihkan ikan.',
 					note: 'contoh disusun'
 				},
-				note: 'Jebakan: amis dalam basa Sunda berarti manis; bau amis disebut hanyir (Adjar, Coolsma).'
+				note: 'Jebakan: *amis* dalam basa Sunda berarti manis; bau *amis* disebut *hanyir* (Adjar, Coolsma).'
 			},
 			{
 				su: 'hangru',
@@ -3490,7 +3490,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Coba cium, wangi tidak?',
 					note: 'contoh disusun'
 				},
-				note: 'Coolsma menandai ambeu sebagai kasar (cakap biasa) dan ambung, angseu sebagai lemes. Perlu dicek pemakaian sekarang.'
+				note: 'Coolsma menandai *ambeu* sebagai kasar (cakap biasa) dan *ambung*, *angseu* sebagai lemes. Perlu dicek pemakaian sekarang.'
 			},
 			{
 				su: 'dilétak',
@@ -3502,7 +3502,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Kalau dijilat, bagaimana rasanya air laut?',
 					note: 'Pamekar Kelas I.'
 				},
-				note: 'Coolsma: ngalétak = menjilat.'
+				note: 'Coolsma: *ngalétak* = menjilat.'
 			}
 		],
 		sources: [
@@ -3537,7 +3537,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'lewat tengah malam (saat semua tidur lelap)',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kira-kira 00.30 (Wikipédia Sunda, Adjar) atau 01.00 (GNFI, Wiktionary). GNFI: dari torék (tuli), karena sunyi.'
+				note: 'Kira-kira 00.30 (Wikipédia Sunda, Adjar) atau 01.00 (GNFI, Wiktionary). GNFI: dari *torék* (tuli), karena sunyi.'
 			},
 			{
 				su: 'janari leutik',
@@ -3558,7 +3558,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'saat ayam berkokok',
 				register: 'netral',
 				class: 'barang',
-				note: 'GNFI: 04.00. Wikipédia Sunda membedakan kokok pertama (disada rorongkéng, 02.30) dan kokok kedua (03.30).'
+				note: 'GNFI: 04.00. Wikipédia Sunda membedakan kokok pertama (*disada rorongkéng*, 02.30) dan kokok kedua (03.30).'
 			},
 			{
 				su: 'janari',
@@ -3570,7 +3570,7 @@ export const alamVocab: VocabTheme[] = [
 					id: 'Ibu sudah bangun sejak dini hari.',
 					note: 'contoh disusun'
 				},
-				note: 'Pamekar Kelas II: janari = subuh-subuh. Wikipédia Sunda: kira-kira 04.00.'
+				note: 'Pamekar Kelas II: *janari* = subuh-subuh. Wikipédia Sunda: kira-kira 04.00.'
 			},
 			{
 				su: 'balébat',
@@ -3589,14 +3589,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'saat mulai terang pagi',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kira-kira 05.30 (Wikipédia Sunda, Adjar menulis carancang) atau 06.00 (GNFI: sinar matahari menembus pepohonan).'
+				note: 'Kira-kira 05.30 (Wikipédia Sunda, Adjar menulis *carancang*) atau 06.00 (GNFI: sinar matahari menembus pepohonan).'
 			},
 			{
 				su: 'murag ciibun',
 				id: 'saat embun jatuh',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kira-kira 07.00 (Wikipédia Sunda, Adjar). GNFI dan Adjar menyebut juga méléték panonpoé (matahari sudah terbit penuh).'
+				note: 'Kira-kira 07.00 (Wikipédia Sunda, Adjar). GNFI dan Adjar menyebut juga *méléték panonpoé* (matahari sudah terbit penuh).'
 			},
 			{
 				su: 'haneut moyan',
@@ -3686,7 +3686,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'saat langit senja memerah',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kira-kira 17.00 (GNFI) atau 18.00 (Wikipédia Sunda). Layung = cahaya merah senja.'
+				note: 'Kira-kira 17.00 (GNFI) atau 18.00 (Wikipédia Sunda). *Layung* = cahaya merah senja.'
 			},
 			{
 				su: 'sareupna',
@@ -3705,14 +3705,14 @@ export const alamVocab: VocabTheme[] = [
 				id: 'waktu senja (pantang bermain di luar)',
 				register: 'netral',
 				class: 'barang',
-				note: 'GNFI: nama lain sareupna; anak-anak disuruh masuk rumah. Wiktionary: makhluk halus yang menculik anak yang bermain di luar saat senja.'
+				note: 'GNFI: nama lain *sareupna*; anak-anak disuruh masuk rumah. Wiktionary: makhluk halus yang menculik anak yang bermain di luar saat senja.'
 			},
 			{
 				su: 'harieum beungeut',
 				id: 'saat wajah mulai sulit dikenali',
 				register: 'netral',
 				class: 'barang',
-				note: 'Kira-kira 18.30 (Wikipédia Sunda) atau 19.00 (GNFI). Adjar menyamakannya dengan sareupna.'
+				note: 'Kira-kira 18.30 (Wikipédia Sunda) atau 19.00 (GNFI). Adjar menyamakannya dengan *sareupna*.'
 			},
 			{
 				su: 'sareureuh budak',
@@ -3744,7 +3744,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'senja, petang',
 				register: 'netral',
 				class: 'barang',
-				note: 'Wiktionary: evening, dusk. Bentuk turunan kaburitan dipakai di Pamekar.'
+				note: 'Wiktionary: evening, dusk. Bentuk turunan *kaburitan* dipakai di Pamekar.'
 			},
 			{
 				su: 'kaburitan',
@@ -3762,7 +3762,7 @@ export const alamVocab: VocabTheme[] = [
 				id: 'siang hari bolong',
 				register: 'netral',
 				class: 'katerangan',
-				note: 'Pamekar Kelas I memakainya saat menjelaskan samagaha (siang yang tiba-tiba gelap).'
+				note: 'Pamekar Kelas I memakainya saat menjelaskan *samagaha* (siang yang tiba-tiba gelap).'
 			}
 		],
 		sources: [

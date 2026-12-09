@@ -241,7 +241,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		isi: 'penjelasan dengan contoh',
 		hasText: 'belum-dicek',
 		lessons: ['D04'],
-		note: 'Topiknya mah, atuh, téa, téh: sama dengan inti D04.',
+		note: 'Topiknya *mah*, *atuh*, *téa*, *téh*: sama dengan inti D04.',
 		checkedOn: CEK
 	},
 	{
@@ -402,7 +402,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		isi: 'undak-usuk basa dalam paguneman',
 		hasText: 'belum-dicek',
 		lessons: ['D08', 'D22'],
-		note: 'Judul menyebut paguneman: peluang melihat loma dan lemes dalam dialog.',
+		note: 'Judul menyebut *paguneman*: peluang melihat loma dan lemes dalam dialog.',
 		checkedOn: CEK
 	},
 	{
@@ -694,7 +694,7 @@ const daftarMentah: Omit<Video, 'review'>[] = [
 		isi: 'materi paguneman kelas 7',
 		hasText: 'belum-dicek',
 		lessons: ['D12', 'M01'],
-		note: 'Pembahasan paguneman; ada contoh dialog menurut judul.',
+		note: 'Pembahasan *paguneman*; ada contoh dialog menurut judul.',
 		checkedOn: CEK
 	},
 	{

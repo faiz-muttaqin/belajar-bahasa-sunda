@@ -3,6 +3,7 @@
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
+	import { tanpaPenanda } from '#lib/components/learning/penanda-sunda.js';
 	import RegisterBadge from '#lib/components/learning/RegisterBadge.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
@@ -19,7 +20,7 @@
 		const k = q.trim().toLowerCase();
 		if (!k) return particles;
 		return particles.filter((p) =>
-			[p.word, p.idEquivalent, p.function].some((t) => t.toLowerCase().includes(k))
+			[p.word, p.idEquivalent, tanpaPenanda(p.function)].some((t) => t.toLowerCase().includes(k))
 		);
 	});
 </script>

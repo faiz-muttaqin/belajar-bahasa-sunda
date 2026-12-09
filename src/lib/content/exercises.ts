@@ -14,19 +14,19 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Pangéstu, Bu. Ibu kumaha, damang?',
 				id: 'Baik, Bu. Ibu bagaimana, sehat?',
 				correct: true,
-				why: 'Pangéstu untuk diri sendiri, damang untuk orang lain, lalu bertanya balik.'
+				why: '*Pangéstu* untuk diri sendiri, *damang* untuk orang lain, lalu bertanya balik.'
 			},
 			{
 				su: 'Damang pisan abdi mah, Bu.',
 				id: 'Saya sehat sekali, Bu.',
 				correct: false,
-				why: 'damang adalah lemes keur batur; untuk diri sendiri yang tepat pangéstu (meski dalam praktik terdengar juga).'
+				why: '*damang* adalah lemes *keur batur*; untuk diri sendiri yang tepat *pangéstu* (meski dalam praktik terdengar juga).'
 			},
 			{
 				su: 'Cageur, manéh kumaha?',
 				id: 'Sehat, kamu gimana?',
 				correct: false,
-				why: 'Register loma dan manéh tidak sopan untuk orang tua.'
+				why: 'Register loma dan *manéh* tidak sopan untuk orang tua.'
 			}
 		],
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
@@ -40,19 +40,19 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Badé ka pasar, Pa.',
 				id: 'Mau ke pasar, Pak.',
 				correct: true,
-				why: 'Lemes dan tidak memakai angkat untuk diri sendiri.'
+				why: 'Lemes dan tidak memakai *angkat* untuk diri sendiri.'
 			},
 			{
 				su: 'Abdi badé angkat ka pasar.',
 				id: 'Saya mau pergi ke pasar.',
 				correct: false,
-				why: 'angkat adalah lemes keur batur; jangan dipakai untuk diri sendiri.'
+				why: '*angkat* adalah lemes *keur batur*; jangan dipakai untuk diri sendiri.'
 			},
 			{
 				su: 'Rék ka pasar.',
 				id: 'Mau ke pasar.',
 				correct: false,
-				why: 'Maknanya benar tetapi rék adalah loma, kurang sopan ke orang tua.'
+				why: 'Maknanya benar tetapi *rék* adalah loma, kurang sopan ke orang tua.'
 			}
 		],
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
@@ -66,13 +66,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Éta téh kopi.',
 				id: 'Itu tuh kopi.',
 				correct: true,
-				why: 'téh di sini partikel topik, bukan minuman teh.'
+				why: '*téh* di sini partikel topik, bukan minuman teh.'
 			},
 			{
 				su: 'Lain, éta mah lain téh.',
 				id: 'Bukan, itu sih bukan teh.',
 				correct: false,
-				why: 'Salah paham: penanya tidak bertanya apakah itu teh. "Ieu téh" = "ini tuh".'
+				why: 'Salah paham: penanya tidak bertanya apakah itu teh. "*Ieu téh*" = "ini tuh".'
 			},
 			{
 				su: 'Muhun, téh manis.',
@@ -92,19 +92,19 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Mangga, hatur nuhun.',
 				id: 'Boleh, terima kasih.',
 				correct: true,
-				why: 'Téh pertama = panggilan kakak perempuan, téh kedua = minuman.'
+				why: '*Téh* pertama = panggilan kakak perempuan, *téh* kedua = minuman.'
 			},
 			{
 				su: 'Naon téh?',
 				id: 'Apa sih?',
 				correct: false,
-				why: 'Tidak menanggapi tawaran; dua kata téh di prompt jelas dari posisinya.'
+				why: 'Tidak menanggapi tawaran; dua kata *téh* di prompt jelas dari posisinya.'
 			},
 			{
 				su: 'Embung, kuring lain téh.',
 				id: 'Nggak mau, aku bukan teh.',
 				correct: false,
-				why: 'Salah tangkap panggilan Téh sebagai minuman.'
+				why: 'Salah tangkap panggilan *Téh* sebagai minuman.'
 			}
 		],
 		sources: ['wiktionary-teh']
@@ -118,13 +118,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Lain, Ujang mah nu indit ka Ohio.',
 				id: 'Bukan, kalau Ujang sih yang ke Ohio.',
 				correct: true,
-				why: 'Mengoreksi memakai mah, sesuai contoh Kurniawan 2013.'
+				why: 'Mengoreksi memakai *mah*, sesuai contoh Kurniawan 2013.'
 			},
 			{
 				su: 'Lain, Ujang téh nu indit ka Ohio.',
 				id: 'Bukan, Ujang tuh yang ke Ohio.',
 				correct: false,
-				why: 'Bisa dimengerti, tetapi koreksi atau kontras lebih tepat dengan mah.'
+				why: 'Bisa dimengerti, tetapi koreksi atau kontras lebih tepat dengan *mah*.'
 			},
 			{
 				su: 'Enya, ka Iowa.',
@@ -144,13 +144,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Parantos, Bu. Abdi tadi tos neda.',
 				id: 'Sudah, Bu. Saya tadi sudah makan.',
 				correct: true,
-				why: 'neda untuk diri sendiri.'
+				why: '*neda* untuk diri sendiri.'
 			},
 			{
 				su: 'Parantos, Bu. Abdi tadi tos tuang.',
 				id: 'Sudah, Bu. Saya tadi sudah makan.',
 				correct: false,
-				why: 'tuang adalah lemes untuk orang lain, terdengar meninggikan diri sendiri.'
+				why: '*tuang* adalah lemes untuk orang lain, terdengar meninggikan diri sendiri.'
 			},
 			{
 				su: 'Geus, tadi dahar.',
@@ -170,13 +170,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Awis teuing atuh, Bu. Lima welas nya?',
 				id: 'Kemahalan dong, Bu. Lima belas ya?',
 				correct: true,
-				why: 'Menawar dengan sopan; teuing = terlalu, atuh melunakkan.'
+				why: 'Menawar dengan sopan; *teuing* = terlalu, *atuh* melunakkan.'
 			},
 			{
 				su: 'Mahal pisan, sia!',
 				id: 'Mahal banget, lu!',
 				correct: false,
-				why: 'sia adalah kasar, menyinggung.'
+				why: '*sia* adalah kasar, menyinggung.'
 			},
 			{
 				su: 'Mirah pisan, Bu.',
@@ -192,7 +192,7 @@ export const replyExercises: ReplyExercise[] = [
 		prompt: { su: 'Punten...', id: 'Permisi...' },
 		context: 'Ada yang mengetuk pintu rumahmu.',
 		choices: [
-			{ su: 'Mangga!', id: 'Silakan!', correct: true, why: 'Jawaban standar untuk punten.' },
+			{ su: 'Mangga!', id: 'Silakan!', correct: true, why: 'Jawaban standar untuk *punten*.' },
 			{
 				su: 'Hapunten.',
 				id: 'Maaf.',
@@ -203,7 +203,7 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Sami-sami.',
 				id: 'Sama-sama.',
 				correct: false,
-				why: 'Jawaban untuk terima kasih, bukan untuk punten.'
+				why: 'Jawaban untuk terima kasih, bukan untuk *punten*.'
 			}
 		],
 		sources: ['wikivoyage-sunda', 'detik-lemes-30']
@@ -213,12 +213,12 @@ export const replyExercises: ReplyExercise[] = [
 		prompt: { su: 'Sampurasun!', id: 'Permisi! (salam bertamu)' },
 		context: 'Tamu datang ke rumah.',
 		choices: [
-			{ su: 'Rampés!', id: 'Silakan!', correct: true, why: 'Pasangan tradisional sampurasun.' },
+			{ su: 'Rampés!', id: 'Silakan!', correct: true, why: 'Pasangan tradisional *sampurasun*.' },
 			{
 				su: 'Wilujeng wengi.',
 				id: 'Selamat malam.',
 				correct: false,
-				why: 'Salam waktu, bukan jawaban sampurasun.'
+				why: 'Salam waktu, bukan jawaban *sampurasun*.'
 			},
 			{ su: 'Naon?', id: 'Apa?', correct: false, why: 'Kasar dan tidak menjawab salam.' }
 		],
@@ -239,7 +239,7 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Saha éta Euy?',
 				id: 'Siapa itu Euy?',
 				correct: false,
-				why: 'euy bukan nama orang, hanya partikel rasa.'
+				why: '*euy* bukan nama orang, hanya partikel rasa.'
 			},
 			{
 				su: 'Hapunten, abdi teu uninga.',
@@ -259,13 +259,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Hampura, kuring poho.',
 				id: 'Maaf, aku lupa.',
 				correct: true,
-				why: 'kapan = "kan", jadi ini teguran, bukan pertanyaan.'
+				why: '*kapan* = "kan", jadi ini teguran, bukan pertanyaan.'
 			},
 			{
 				su: 'Kamari.',
 				id: 'Kemarin.',
 				correct: false,
-				why: 'Mengira kapan = "kapan?" seperti bahasa Indonesia.'
+				why: 'Mengira *kapan* = "kapan?" seperti bahasa Indonesia.'
 			},
 			{ su: 'Isukan.', id: 'Besok.', correct: false, why: 'Mengira kalimat itu pertanyaan waktu.' }
 		],
@@ -280,7 +280,7 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Urang mah ti Bekasi.',
 				id: 'Kalau aku sih dari Bekasi.',
 				correct: true,
-				why: 'mah membedakan diri dari asal temanmu; register loma cocok.'
+				why: '*mah* membedakan diri dari asal temanmu; register loma cocok.'
 			},
 			{
 				su: 'Abdi mah ti Bekasi.',
@@ -288,7 +288,12 @@ export const replyExercises: ReplyExercise[] = [
 				correct: true,
 				why: 'Benar juga; sedikit lebih sopan, tetap wajar.'
 			},
-			{ su: 'Ari kuring.', id: 'Kalau aku.', correct: false, why: 'Mengulang ari tanpa menjawab.' }
+			{
+				su: 'Ari kuring.',
+				id: 'Kalau aku.',
+				correct: false,
+				why: 'Mengulang *ari* tanpa menjawab.'
+			}
 		],
 		sources: ['wiktionary-mah', 'haibunda-110', 'wikipedia-sundanese']
 	},
@@ -307,13 +312,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Engké heula, kuring keur digawé.',
 				id: 'Nanti dulu, aku lagi kerja.',
 				correct: true,
-				why: 'Menolak halus; keur = sedang.'
+				why: 'Menolak halus; *keur* = sedang.'
 			},
 			{
 				su: 'Atuh saha?',
 				id: 'Dong siapa?',
 				correct: false,
-				why: 'atuh bukan kata yang bisa ditanyakan; tidak nyambung.'
+				why: '*atuh* bukan kata yang bisa ditanyakan; tidak nyambung.'
 			}
 		],
 		sources: ['mamikos-kalimat', 'wiktionary-atuh']
@@ -331,13 +336,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Moal hujan, Mah.',
 				id: 'Nggak bakal hujan, Ma.',
 				correct: true,
-				why: 'Bisa diterima sebagai jawaban santai ke ibu sendiri; moal = tidak akan.'
+				why: 'Bisa diterima sebagai jawaban santai ke ibu sendiri; *moal* = tidak akan.'
 			},
 			{
 				su: 'Payung téh naon?',
 				id: 'Payung tuh apa?',
 				correct: false,
-				why: 'payung sama dengan bahasa Indonesia.'
+				why: '*payung* sama dengan bahasa Indonesia.'
 			}
 		],
 		sources: ['mamikos-kalimat', 'wikipedia-sundanese']
@@ -351,13 +356,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Nuju diajar, Ki.',
 				id: 'Sedang belajar, Kek.',
 				correct: true,
-				why: 'Memakai nuju (lemes) ke kakek.'
+				why: 'Memakai *nuju* (lemes) ke kakek.'
 			},
 			{
 				su: 'Keur diajar.',
 				id: 'Lagi belajar.',
 				correct: false,
-				why: 'Maknanya benar, tetapi keur adalah loma; ke kakek lebih pantas nuju.'
+				why: 'Maknanya benar, tetapi *keur* adalah loma; ke kakek lebih pantas *nuju*.'
 			},
 			{ su: 'Naon nuju?', id: 'Apa sedang?', correct: false, why: 'Hanya membalik kata tanya.' }
 		],
@@ -372,7 +377,7 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Saeutik-saeutik mah bisa.',
 				id: 'Sedikit-sedikit sih bisa.',
 				correct: true,
-				why: 'Merendah dengan mah, wajar.'
+				why: 'Merendah dengan *mah*, wajar.'
 			},
 			{
 				su: 'Muhun, nuju diajar kénéh.',
@@ -384,7 +389,7 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Geuning saha?',
 				id: 'Geuning siapa?',
 				correct: false,
-				why: 'geuning bukan nama; artinya "ternyata".'
+				why: '*geuning* bukan nama; artinya "ternyata".'
 			}
 		],
 		sources: ['wiktionary-geuning', 'mamikos-kalimat']
@@ -404,9 +409,9 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Ka katuhu nya?',
 				id: 'Ke kanan ya?',
 				correct: false,
-				why: 'kénca = kiri, bukan kanan.'
+				why: '*kénca* = kiri, bukan kanan.'
 			},
-			{ su: 'Waé saha?', id: 'Saja siapa?', correct: false, why: 'waé = saja, bukan nama.' }
+			{ su: 'Waé saha?', id: 'Saja siapa?', correct: false, why: '*waé* = saja, bukan nama.' }
 		],
 		sources: ['arifin-2016-undak-usuk', 'haibunda-110']
 	},
@@ -419,13 +424,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Mangga, hatur nuhun.',
 				id: 'Baik, terima kasih.',
 				correct: true,
-				why: 'sok di awal = mempersilakan; jawab dengan menerima.'
+				why: '*sok* di awal = mempersilakan; jawab dengan menerima.'
 			},
 			{
 				su: 'Abdi teu sok.',
 				id: 'Saya tidak sombong.',
 				correct: false,
-				why: 'sok Sunda bukan "sok" sombong dalam bahasa gaul Indonesia.'
+				why: '*sok* Sunda bukan "sok" sombong dalam bahasa gaul Indonesia.'
 			},
 			{
 				su: 'Dileueut ku saha?',
@@ -448,13 +453,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Oké, pagéto nya.',
 				id: 'Oke, lusa ya.',
 				correct: true,
-				why: 'kétang menarik ucapan sebelumnya, jadi yang berlaku lusa.'
+				why: '*kétang* menarik ucapan sebelumnya, jadi yang berlaku lusa.'
 			},
 			{
 				su: 'Oké, isukan nya.',
 				id: 'Oke, besok ya.',
 				correct: false,
-				why: 'Tidak menangkap koreksi kétang.'
+				why: 'Tidak menangkap koreksi *kétang*.'
 			},
 			{
 				su: 'Kétang téh naon?',
@@ -474,13 +479,13 @@ export const replyExercises: ReplyExercise[] = [
 				su: 'Aya, nuju mondok.',
 				id: 'Ada, sedang tidur.',
 				correct: true,
-				why: 'Untuk anak sendiri dipakai lemes keur sorangan (mondok), bukan kulem.'
+				why: 'Untuk anak sendiri dipakai lemes *keur sorangan* (*mondok*), bukan *kulem*.'
 			},
 			{
 				su: 'Aya, nuju kulem.',
 				id: 'Ada, sedang tidur.',
 				correct: false,
-				why: 'kulem meninggikan anak sendiri di depan tamu; menurut tabel dipakai untuk orang yang dihormati.'
+				why: '*kulem* meninggikan anak sendiri di depan tamu; menurut tabel dipakai untuk orang yang dihormati.'
 			},
 			{
 				su: 'Euweuh.',

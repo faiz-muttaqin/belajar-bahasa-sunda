@@ -5,7 +5,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'pola-dasar',
 		title: 'Pola dasar kalimat: S-P-O-K',
 		explanation:
-			'Urutan kata bahasa Sunda pada dasarnya sama dengan bahasa Indonesia: subjek, predikat, objek, keterangan. Wikipedia menggolongkannya sebagai bahasa subjek-verba-objek. Kalimat nominal tidak memakai kata "adalah"; cukup taruh dua frasa berdampingan, sering dengan téh di antaranya. Jadi kalau kamu bisa menyusun kalimat Indonesia, ganti kata per kata dan tambahkan partikel.',
+			'Urutan kata bahasa Sunda pada dasarnya sama dengan bahasa Indonesia: subjek, predikat, objek, keterangan. Wikipedia menggolongkannya sebagai bahasa subjek-verba-objek. Kalimat nominal tidak memakai kata "adalah"; cukup taruh dua frasa berdampingan, sering dengan *téh* di antaranya. Jadi kalau kamu bisa menyusun kalimat Indonesia, ganti kata per kata dan tambahkan partikel.',
 		pattern: 'S + P (+ O) (+ K)',
 		examples: [
 			{
@@ -33,7 +33,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'topik-komentar',
 		title: 'Topik + téh/mah + komentar',
 		explanation:
-			'Ciri khas percakapan Sunda: bagian awal kalimat (subjek atau keterangan) ditandai téh (topik yang sudah diketahui) atau mah (kontras). Partikel menempel di kanan frasa. Dalam bahasa Indonesia lisan ini mirip "Ini tuh ..." atau "Kalau saya sih ...". Kalimat tetap benar tanpa partikel, tetapi terdengar kaku. Lihat juga daftar partikel.',
+			'Ciri khas percakapan Sunda: bagian awal kalimat (subjek atau keterangan) ditandai *téh* (topik yang sudah diketahui) atau *mah* (kontras). Partikel menempel di kanan frasa. Dalam bahasa Indonesia lisan ini mirip "Ini tuh ..." atau "Kalau saya sih ...". Kalimat tetap benar tanpa partikel, tetapi terdengar kaku. Lihat juga daftar partikel.',
 		pattern: 'Topik + téh/mah + Komentar',
 		examples: [
 			{
@@ -46,13 +46,13 @@ export const grammar: GrammarPoint[] = [
 				su: 'Perkara kadua ieu téh.',
 				id: 'Perkara kedua ini tuh.',
 				literal: 'perkara kedua ini TÉH',
-				note: 'Furihata 2019: urutan predikat-subjek juga mungkin, topik + téh pindah ke akhir.'
+				note: 'Furihata 2019: urutan predikat-subjek juga mungkin, topik + *téh* pindah ke akhir.'
 			},
 			{
 				su: 'Harita téh hujan.',
 				id: 'Waktu itu tuh hujan.',
 				literal: 'waktu itu TÉH hujan',
-				note: 'Furihata 2019 memakai "harita téh/mah" sebagai keterangan waktu bertopik; komentar "hujan" disusun.'
+				note: 'Furihata 2019 memakai "*harita téh/mah*" sebagai keterangan waktu bertopik; komentar "hujan" disusun.'
 			}
 		],
 		sources: ['furihata-2019', 'kurniawan-2013']
@@ -61,7 +61,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'kalimat-tanya',
 		title: 'Kata tanya',
 		explanation:
-			'Kata tanya bisa di awal atau di akhir seperti bahasa Indonesia lisan. naon = apa, saha = siapa, iraha = kapan, di mana = di mana, ka mana = ke mana, ti mana = dari mana, kumaha = bagaimana, sabaraha = berapa, naha / kunaon = kenapa, mana = yang mana. Pertanyaan ya/tidak bisa dibuka dengan dupi (lemes) atau ari, atau cukup dengan intonasi. Hati-hati: "kapan" Sunda berarti "kan", bukan "kapan?".',
+			'Kata tanya bisa di awal atau di akhir seperti bahasa Indonesia lisan. *naon* = apa, *saha* = siapa, *iraha* = kapan, di mana = di mana, *ka mana* = ke mana, *ti mana* = dari mana, *kumaha* = bagaimana, *sabaraha* = berapa, *naha* / *kunaon* = kenapa, mana = yang mana. Pertanyaan ya/tidak bisa dibuka dengan *dupi* (lemes) atau *ari*, atau cukup dengan intonasi. Hati-hati: "*kapan*" Sunda berarti "kan", bukan "kapan?".',
 		pattern: 'Kata tanya + P ... ? / P + kata tanya ?',
 		examples: [
 			{
@@ -86,7 +86,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Naha bet telat pisan datang téh?',
 				id: 'Kenapa kok terlambat sekali datangnya?',
 				literal: 'kenapa kok telat sekali datang TÉH',
-				note: 'Dari Mamikos. bet = "kok".'
+				note: 'Dari Mamikos. *bet* = "kok".'
 			}
 		],
 		sources: ['haibunda-110', 'mamikos-kalimat', 'wikipedia-sundanese']
@@ -95,14 +95,14 @@ export const grammar: GrammarPoint[] = [
 		id: 'negasi',
 		title: 'Negasi: teu, henteu, lain, ulah/tong, can, moal, embung',
 		explanation:
-			'teu / henteu = tidak (kata kerja dan sifat). lain (lemes: sanés) = bukan (kata benda). ulah atau tong = jangan. can / tacan (lemes: teu acan) = belum. moal = tidak akan. embung (lemes: alim) = tidak mau. Jangan memakai lain untuk kata kerja: "teu dahar" (tidak makan), bukan "lain dahar", kecuali untuk mengoreksi ("lain dahar, tapi nginum").',
+			'*teu* / *henteu* = tidak (kata kerja dan sifat). *lain* (lemes: *sanés*) = bukan (kata benda). *ulah* atau *tong* = jangan. *can* / *tacan* (lemes: *teu acan*) = belum. *moal* = tidak akan. *embung* (lemes: *alim*) = tidak mau. Jangan memakai *lain* untuk kata kerja: "*teu dahar*" (tidak makan), bukan "*lain dahar*", kecuali untuk mengoreksi ("*lain dahar*, *tapi nginum*").',
 		pattern: 'teu/henteu + P ; lain + nomina ; ulah/tong + P',
 		examples: [
 			{
 				su: 'Abdi teu tiasa dongkap.',
 				id: 'Saya tidak bisa datang.',
 				literal: 'saya tidak bisa datang (lemes)',
-				note: 'Diadaptasi dari Mamikos ("pun bojo teu tiasa dongkap").'
+				note: 'Diadaptasi dari Mamikos ("*pun bojo teu tiasa dongkap*").'
 			},
 			{
 				su: 'Asep mah kuliah di UGM, lain di UNY.',
@@ -129,14 +129,14 @@ export const grammar: GrammarPoint[] = [
 		id: 'aspek',
 		title: 'Penanda waktu dan aspek',
 		explanation:
-			'Kata kerja Sunda tidak berubah bentuk menurut waktu; seperti bahasa Indonesia, dipakai kata bantu di depan kata kerja. keur (lemes: nuju) = sedang; geus (lemes: parantos/atos) = sudah; rék / arék (lemes: badé) = mau, akan; can / tacan = belum; kakara (lemes: nembé) = baru saja; kungsi (lemes: kantos) = pernah; bakal = akan.',
+			'Kata kerja Sunda tidak berubah bentuk menurut waktu; seperti bahasa Indonesia, dipakai kata bantu di depan kata kerja. *keur* (lemes: *nuju*) = sedang; *geus* (lemes: *parantos*/*atos*) = sudah; *rék* / *arék* (lemes: *badé*) = mau, akan; *can* / *tacan* = belum; *kakara* (lemes: *nembé*) = baru saja; *kungsi* (lemes: *kantos*) = pernah; *bakal* = akan.',
 		pattern: 'S + (keur/geus/rék/can) + P',
 		examples: [
 			{
 				su: 'Nuju naon?',
 				id: 'Sedang apa?',
 				literal: 'sedang (lemes) apa',
-				note: 'Dari HaiBunda; versi loma "keur naon?".'
+				note: 'Dari HaiBunda; versi loma "*keur naon*?".'
 			},
 			{
 				su: 'Manéh geus manggihan konci motor?',
@@ -157,7 +157,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'prefiks-nasal',
 		title: 'Prefiks nasal N- (kata kerja aktif)',
 		explanation:
-			'Mirip me- dalam bahasa Indonesia. Huruf awal kata dasar berubah: t menjadi n (tutup, nutup), c dan s menjadi ny (cokot, nyokot; sisi, nyisi), p dan b menjadi m (pacul, macul; bawa, mawa), k menjadi ng (karang, ngarang). Kata dasar berawalan vokal mendapat ng- (inum, nginum). Kata berawalan d, g, h, j, l dan w biasanya mendapat nga- (degung, ngadegung; wuluku, ngawuluku). Sumber berbeda soal huruf lain: Wikipédia Sunda "Rarangkén N-" memasukkan b, m, n dan y ke nga- dan menyebut b lebih sering menjadi ngab- (balik, ngabalik) daripada m- (baca, maca); w kadang ng- (wétan, ngétan) tetapi lebih sering ngaw-. Wikipedia Inggris memasukkan r. Pahami huruf b dan w lewat contoh. Beberapa kata kerja umum tidak memakai prefiks (dahar, diuk).',
+			'Mirip me- dalam bahasa Indonesia. Huruf awal kata dasar berubah: t menjadi n (*tutup*, *nutup*), c dan s menjadi ny (*cokot*, *nyokot*; *sisi*, *nyisi*), p dan b menjadi m (*pacul*, *macul*; *bawa*, *mawa*), k menjadi ng (*karang*, *ngarang*). Kata dasar berawalan vokal mendapat ng- (*inum*, *nginum*). Kata berawalan d, g, h, j, l dan w biasanya mendapat nga- (*degung*, *ngadegung*; *wuluku*, *ngawuluku*). Sumber berbeda soal huruf lain: Wikipédia Sunda "Rarangkén N-" memasukkan b, m, n dan y ke nga- dan menyebut b lebih sering menjadi ngab- (*balik*, *ngabalik*) daripada m- (*baca*, *maca*); w kadang ng- (*wétan*, *ngétan*) tetapi lebih sering ngaw-. Wikipedia Inggris memasukkan r. Pahami huruf b dan w lewat contoh. Beberapa kata kerja umum tidak memakai prefiks (*dahar*, *diuk*).',
 		pattern: 'N- + kata dasar',
 		examples: [
 			{ su: 'cokot, nyokot', id: 'ambil, mengambil', note: 'Dari Denafri dkk. 2019.' },
@@ -176,7 +176,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'di-ka',
 		title: 'Pasif di- ... ku, dan ka- (tidak sengaja)',
 		explanation:
-			'di- membentuk pasif seperti bahasa Indonesia; pelaku ditandai ku (= oleh). ka- membentuk pasif tidak sengaja, mirip ter- (katincak = terinjak). Dalam percakapan, kalimat pasif dengan di- sangat sering dipakai untuk perintah halus: "Mangga dileueut" = silakan diminum.',
+			'di- membentuk pasif seperti bahasa Indonesia; pelaku ditandai *ku* (= oleh). ka- membentuk pasif tidak sengaja, mirip ter- (*katincak* = terinjak). Dalam percakapan, kalimat pasif dengan di- sangat sering dipakai untuk perintah halus: "*Mangga dileueut*" = silakan diminum.',
 		pattern: 'S + di-P + ku + pelaku ; S + ka-P',
 		examples: [
 			{
@@ -205,7 +205,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'keun-an-pang',
 		title: 'Akhiran -keun, -an, dan pang-...-keun',
 		explanation:
-			'-keun mirip -kan Indonesia (sumputkeun = sembunyikan, candakkeun = ambilkan). -an mirip -i atau menandai tindakan berulang/benda (caian = airi). pang- + -keun berarti "tolong lakukan untuk saya" (pangmeserkeun = tolong belikan). Catatan: Denafri dkk. 2019 menyebut -an membentuk kata kerja aktif dan -keun membentuk perintah; glos ini sebagian berbeda dari sumber lain, jadi pahami lewat contoh.',
+			'-keun mirip -kan Indonesia (*sumputkeun* = sembunyikan, *candakkeun* = ambilkan). -an mirip -i atau menandai tindakan berulang/benda (*caian* = airi). pang- + -keun berarti "tolong lakukan untuk saya" (*pangmeserkeun* = tolong belikan). Catatan: Denafri dkk. 2019 menyebut -an membentuk kata kerja aktif dan -keun membentuk perintah; glos ini sebagian berbeda dari sumber lain, jadi pahami lewat contoh.',
 		pattern: 'kata dasar + -keun/-an ; pang- + kata kerja + -keun',
 		examples: [
 			{ su: 'candak, candakkeun', id: 'ambil, ambilkan', note: 'Dari Denafri dkk. 2019.' },
@@ -213,7 +213,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Pang meserkeun uyah sakedik di warung.',
 				id: 'Tolong belikan garam sedikit di warung.',
 				literal: 'PANG-beli-KEUN garam sedikit di warung',
-				note: 'Dari Mamikos (ditulis terpisah, biasanya disambung: pangmeserkeun).'
+				note: 'Dari Mamikos (ditulis terpisah, biasanya disambung: *pangmeserkeun*).'
 			},
 			{
 				su: 'Cing atuh candakkeun baskom anu di dapur.',
@@ -228,7 +228,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'ka-an',
 		title: 'Konfiks ka-...-an (kena, kelewat)',
 		explanation:
-			'ka-...-an sering berarti "terkena" atau "kelewat", mirip ke-...-an Indonesia: kahujanan = kehujanan, kabeurangan = kesiangan, katiisan = kedinginan. Wikipédia Sunda "Rarangkén ka--an" memuat tiga makna utama: kata benda abstrak (kaéndahan, kageulisan), tempat atau wilayah (kacamatan, kabupatén) dan kata kerja atau sifat "tidak sengaja" (kakotoran, kacopétan, kapeutingan, kabeurangan, katiisan). Padanan Indonesia (kesiangan, kedinginan) adalah terjemahan kami, bukan kutipan.',
+			'ka-...-an sering berarti "terkena" atau "kelewat", mirip ke-...-an Indonesia: *kahujanan* = kehujanan, *kabeurangan* = kesiangan, *katiisan* = kedinginan. Wikipédia Sunda "Rarangkén ka--an" memuat tiga makna utama: kata benda abstrak (*kaéndahan*, *kageulisan*), tempat atau wilayah (*kacamatan*, *kabupatén*) dan kata kerja atau sifat "tidak sengaja" (*kakotoran*, *kacopétan*, *kapeutingan*, *kabeurangan*, *katiisan*). Padanan Indonesia (kesiangan, kedinginan) adalah terjemahan kami, bukan kutipan.',
 		pattern: 'ka- + kata dasar + -an',
 		examples: [
 			{
@@ -241,7 +241,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Hapunten, abdi kabeurangan.',
 				id: 'Maaf, saya kesiangan.',
 				literal: 'maaf, saya KA-beurang-AN (beurang = siang)',
-				note: 'Kalimat disusun; kabeurangan ada di daftar Wikipédia Sunda "Rarangkén ka--an" (kasiangan tidak ada di sumber).'
+				note: 'Kalimat disusun; *kabeurangan* ada di daftar Wikipédia Sunda "Rarangkén ka--an" (*kasiangan* tidak ada di sumber).'
 			}
 		],
 		sources: ['denafri-2019-afiks', 'kuliah-wiki-rk-ka-an']
@@ -250,7 +250,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'sa-pang-banding',
 		title: 'sa-, pang- (paling) dan perbandingan',
 		explanation:
-			'sa- = satu atau se- (sarawu = segenggam, saimah = serumah, sapoé = sehari). Superlatif memakai pang- + kata sifat + -na: panggedéna = paling besar. Perbandingan: leuwih ... ti ... (lemes: langkung ... ti ...) = lebih ... dari ...; sarua = sama.',
+			'sa- = satu atau se- (*sarawu* = segenggam, *saimah* = serumah, *sapoé* = sehari). Superlatif memakai pang- + kata sifat + -na: *panggedéna* = paling besar. Perbandingan: *leuwih* ... *ti* ... (lemes: *langkung* ... *ti* ...) = lebih ... dari ...; *sarua* = sama.',
 		pattern: 'leuwih + sifat + ti + pembanding ; pang- + sifat + -na',
 		examples: [
 			{
@@ -269,7 +269,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Bandung leuwih tiis ti batan Jakarta.',
 				id: 'Bandung lebih sejuk daripada Jakarta.',
 				literal: 'Bandung LEUWIH sejuk TI BATAN Jakarta',
-				note: 'Contoh disusun; leuwih/langkung dari Arifin 2016.'
+				note: 'Contoh disusun; *leuwih*/*langkung* dari Arifin 2016.'
 			},
 			{ su: 'sa- + rawu = sarawu', id: 'segenggam', note: 'Dari Denafri dkk. 2019.' }
 		],
@@ -284,7 +284,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'jamak-ar',
 		title: 'Jamak dengan sisipan -ar- / -al-',
 		explanation:
-			'Bahasa Sunda menandai jamak (pelaku atau sifat yang banyak) dengan sisipan -ar- setelah konsonan pertama, bukan dengan pengulangan seperti bahasa Indonesia. budak = anak, barudak = anak-anak. Sisipan menjadi -al- jika kata dasar berawalan l (lieur, lalieur), berakhir r (bageur, balageur; dahar, dalahar) atau memuat gugus konsonan dengan r seperti br, tr, kr, pr (gombrang, galombrang). Bila r berada di awal suku kata berikutnya, tetap -ar- (curiga, caruriga, bukan caluriga; kuru, karuru). Pada kata berawalan vokal, ar- menjadi awalan (alus, aralus; asup, arasup).',
+			'Bahasa Sunda menandai jamak (pelaku atau sifat yang banyak) dengan sisipan -ar- setelah konsonan pertama, bukan dengan pengulangan seperti bahasa Indonesia. *budak* = anak, *barudak* = anak-anak. Sisipan menjadi -al- jika kata dasar berawalan l (*lieur*, *lalieur*), berakhir r (*bageur*, *balageur*; *dahar*, *dalahar*) atau memuat gugus konsonan dengan r seperti br, tr, kr, pr (*gombrang*, *galombrang*). Bila r berada di awal suku kata berikutnya, tetap -ar- (*curiga*, *caruriga*, bukan *caluriga*; *kuru*, *karuru*). Pada kata berawalan vokal, ar- menjadi awalan (*alus*, *aralus*; *asup*, *arasup*).',
 		pattern: 'K + ar + sisa kata',
 		examples: [
 			{
@@ -296,7 +296,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Jalma-jalma di dieu karuru kabéh.',
 				id: 'Orang-orang di sini kurus-kurus semua.',
 				literal: 'orang-orang di sini k-AR-uru semua',
-				note: 'Dari Wahya dkk. 2021 (kuru, karuru).'
+				note: 'Dari Wahya dkk. 2021 (*kuru*, *karuru*).'
 			},
 			{ su: 'dahar, dalahar', id: 'makan (banyak orang)', note: 'Dari Denafri dkk. 2019.' },
 			{
@@ -311,7 +311,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'na-nu',
 		title: 'Akhiran -na (milik, "nya") dan nu / anu (yang)',
 		explanation:
-			'-na sama dengan -nya Indonesia: imahna = rumahnya, ngaranna = namanya, hargana = harganya. Juga untuk "si X-nya": Asepna aya? = Asepnya ada? nu atau anu = yang. Jangan menulis -nya dalam bahasa Sunda; "nya" adalah partikel "ya".',
+			'-na sama dengan -nya Indonesia: *imahna* = rumahnya, *ngaranna* = namanya, *hargana* = harganya. Juga untuk "si X-nya": *Asepna aya*? = Asepnya ada? *nu* atau *anu* = yang. Jangan menulis -nya dalam bahasa Sunda; "*nya*" adalah partikel "ya".',
 		pattern: 'nomina + -na ; nomina + nu/anu + keterangan',
 		examples: [
 			{
@@ -330,7 +330,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Namina saha?',
 				id: 'Namanya siapa?',
 				literal: 'nama-NA siapa',
-				note: 'Dari HaiBunda (nami + -na, bunyi peralihan menjadi namina).'
+				note: 'Dari HaiBunda (*nami* + -na, bunyi peralihan menjadi *namina*).'
 			}
 		],
 		sources: ['haibunda-110', 'mamikos-kalimat', 'denafri-2019-afiks']
@@ -339,7 +339,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'penghubung',
 		title: 'Kata penghubung dalam kalimat majemuk',
 		explanation:
-			'jeung (lemes: sareng) = dan, dengan; tapi (lemes: nanging) = tetapi; sabab / lantaran (lemes: margi) = sebab; lamun / mun (lemes: upami) = kalau; sanggeus (lemes: saparantos) = sesudah; saméméh (lemes: sateuacan) = sebelum; nalika / basa = ketika; sangkan / supaya (lemes: supados) = supaya; bisi (lemes: bilih) = kalau-kalau, takut; atawa (lemes: atanapi) = atau. Klausa syarat sering ditutup mah: "Lamun hujan mah, ...".',
+			'*jeung* (lemes: *sareng*) = dan, dengan; *tapi* (lemes: *nanging*) = tetapi; *sabab* / *lantaran* (lemes: *margi*) = sebab; *lamun* / *mun* (lemes: *upami*) = kalau; *sanggeus* (lemes: *saparantos*) = sesudah; *saméméh* (lemes: *sateuacan*) = sebelum; *nalika* / *basa* = ketika; *sangkan* / *supaya* (lemes: *supados*) = supaya; *bisi* (lemes: *bilih*) = kalau-kalau, takut; *atawa* (lemes: *atanapi*) = atau. Klausa syarat sering ditutup *mah*: "*Lamun hujan mah*, ...".',
 		pattern: 'Klausa 1 + penghubung + Klausa 2',
 		examples: [
 			{
@@ -357,7 +357,7 @@ export const grammar: GrammarPoint[] = [
 			{
 				su: 'Kudu bareng euy, ngetepelna.',
 				id: 'Harus bersama-sama, dong, mengetapelnya.',
-				note: 'Dari Wahya 2019: bareng = bersama.'
+				note: 'Dari Wahya 2019: *bareng* = bersama.'
 			},
 			{
 				su: 'Saé nu mana? Nu héjo atanapi nu beureum?',
@@ -378,7 +378,7 @@ export const grammar: GrammarPoint[] = [
 		id: 'perintah-ajakan',
 		title: 'Perintah, ajakan, dan permintaan sopan',
 		explanation:
-			'Perintah dibuat lebih lembut dengan kata pembuka dan penutup: geura (cepat, segera), cing/cik (coba), hayu (ayo), mangga (silakan, lemes), heula (dulu), atuh (dong). Bentuk pasif di- juga terasa lebih sopan daripada perintah langsung. Untuk meminta tolong ke orang yang dihormati: "Punten, ..." di depan.',
+			'Perintah dibuat lebih lembut dengan kata pembuka dan penutup: *geura* (cepat, segera), *cing*/*cik* (coba), *hayu* (ayo), *mangga* (silakan, lemes), *heula* (dulu), *atuh* (dong). Bentuk pasif di- juga terasa lebih sopan daripada perintah langsung. Untuk meminta tolong ke orang yang dihormati: "*Punten*, ..." di depan.',
 		pattern: '(geura/cing/hayu/mangga) + P + (heula/atuh)',
 		examples: [
 			{
@@ -390,7 +390,7 @@ export const grammar: GrammarPoint[] = [
 				su: 'Punten, tolong pang ngadamelkeun téh manis.',
 				id: 'Maaf, tolong buatkan teh manis.',
 				literal: 'permisi, tolong PANG-buat-KEUN teh manis',
-				note: 'Dari Mamikos. Di sini téh = minuman teh, bukan partikel.'
+				note: 'Dari Mamikos. Di sini *téh* = minuman teh, bukan partikel.'
 			},
 			{
 				su: 'Mangga calik heula di dieu.',

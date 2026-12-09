@@ -26,8 +26,14 @@ Pemeriksaan README lulus termasuk `cek:tampilan`, PR dibuka.
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- **Konvensi untuk penulis materi** belum tercatat di `AGENTS.md` (di luar lingkup tugas ini). Usul satu baris di bagian Content: "Tandai kata dan frasa Sunda di dalam `explanation`, `note`, `pitfalls`, `why` dan `function` dengan `*kata*` (satu rentang tidak berisi `*` atau baris baru); tampilkan lewat `Penjelasan`, `Catatan` atau `TeksCampur`, dan pakai `tanpaPenanda` di setiap jalur teks polos."
+- **Catatan sumber** (`note` pada objek yang punya `url`, tampil di /tentang/) sengaja tidak ditandai: itu keterangan publikasi, bukan materi. Satu di antaranya memuat tanda bintang harfiah (`tatakrama_*`, `kamus-pagawean.ts`); tes HTML mengecualikannya.
+- **Aturan penanda di data (keputusan sesi utama):** buang penanda hanya di jalur yang benar-benar teks polos (pencocokan pencarian, atribut, meta, `/kamus/situs.json`); pertahankan di data yang dirender lewat `Penjelasan`, `Catatan` atau `TeksCampur` (`/kosakata/semua.json`, `/pelajaran/ulasan/butir.json`). Baris konvensinya sudah ada di `AGENTS.md`.
+- **Cakupan penandaan** hanya lima field dalam brief. Kata Sunda di field lain (misalnya `meaning`, `situation`, `summary`, `topics`, `description` tema) belum ditandai.
+- **Kualitas penandaan** dikerjakan per teks dengan penilaian satu per satu, bukan daftar kata otomatis (daftar kata hanya mencapai kira-kira 60 persen ketepatan). Yang sengaja tidak ditandai: nama sumber dan penulis, judul karya, label tingkat (loma, lemes, kasar, sedeng, panengah, cohag), notasi imbuhan (ka-...-an), istilah Indonesia yang bentuknya sama dengan Sunda kecuali bila jelas yang dibahas adalah bentuk Sundanya. Akan ada kata yang terlewat atau berlebih; perbaikan cukup menyisipkan atau membuang tanda bintang.
 
 ## Log
 
 - 2026-12-08: brief dibuat oleh sesi utama.
+- 2026-12-09: sub sesi `ux-teks`: 4.568 penanda ditambahkan di 18 berkas materi (1.573 teks unik); `tanpaPenanda` dan `tanpaPenandaDalam` di `penanda-sunda.ts` dipasang di tiga berkas JSON dan di pencarian partikel; tes unit `penanda.spec.ts` (tidak ada bintang yatim, kosong atau bersarang) dan tes e2e `penanda.e2e.ts` (tanpa `*` di HTML dan tiga JSON); jumlah karakter selain bintang diperiksa sama untuk semua 7.850 isi field sebelum dan sesudah. PR: lihat badan PR.
+- 2026-12-09: tindak lanjut tinjauan PR #28: `tanpaPenandaDalam` dilepas dari `semua.json` dan `butir.json` (tetap di `situs.json` dan pencarian partikel); tes e2e diganti: hasil cari kosakata dan kartu ulasan menampilkan catatan tanpa `*` dan dengan `lang="su"`, pencarian partikel mencocokkan teks tanpa penanda; baris konvensi ditambahkan ke `AGENTS.md`.

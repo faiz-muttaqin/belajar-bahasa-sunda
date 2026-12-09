@@ -19,32 +19,32 @@ export const particles: Particle[] = [
 				su: 'Ieu téh kopi.',
 				id: 'Ini tuh kopi.',
 				literal: 'ini TÉH kopi',
-				note: 'Pola paling dasar: topik + téh + komentar.'
+				note: 'Pola paling dasar: topik + *téh* + komentar.'
 			},
 			{
 				su: 'Ujang téh nu indit ka Iowa téa?',
 				id: 'Ujang itu yang pergi ke Iowa itu, kan?',
 				literal: 'Ujang TÉH yang pergi ke Iowa TÉA',
-				note: 'Dari Kurniawan 2013: Ujang sudah dikenal kedua penutur, jadi pakai téh.'
+				note: 'Dari Kurniawan 2013: Ujang sudah dikenal kedua penutur, jadi pakai *téh*.'
 			},
 			{
 				su: 'Naha Ibu téh teu acan tuang?',
 				id: 'Kenapa Ibu belum makan?',
 				literal: 'kenapa Ibu TÉH belum makan',
-				note: 'Dari Mamikos (lemes). téh tetap dipakai dalam bahasa halus.'
+				note: 'Dari Mamikos (lemes). *téh* tetap dipakai dalam bahasa halus.'
 			},
 			{
 				su: 'Tadi soré téh, jol aya popotongan liwat ka hareupeun imah.',
 				id: 'Tadi sore tuh, tiba-tiba ada mantan lewat depan rumah.',
 				literal: 'tadi sore TÉH, tiba-tiba ada mantan lewat ke depan rumah',
-				note: 'Dari wisatajabar: téh juga menempel pada keterangan waktu di awal kalimat.'
+				note: 'Dari wisatajabar: *téh* juga menempel pada keterangan waktu di awal kalimat.'
 			}
 		],
 		pitfalls: [
-			'téh bukan "teh" minuman. Minuman teh juga ditulis téh (Wiktionary mencatat pinjaman dari Melayu), jadi bedakan dari posisi: partikel selalu sesudah frasa, minuman adalah kata benda: "Ngaleueut téh" = minum teh.',
-			'Téh atau Tétéh (huruf besar, di depan nama) = panggilan kakak perempuan, mis. "Téh Rina". Wiktionary mencatat arti "elder sister" ini.',
-			'Jangan taruh téh sesudah informasi baru di akhir kalimat. Kurniawan 2013 menandai "#Manéhna urang Amérika téh" sebagai janggal untuk arti "Dia orang Amerika".',
-			'téa (dengan a) berbeda: téa = "yang itu, yang tadi dibicarakan".'
+			'*téh* bukan "teh" minuman. Minuman teh juga ditulis *téh* (Wiktionary mencatat pinjaman dari Melayu), jadi bedakan dari posisi: partikel selalu sesudah frasa, minuman adalah kata benda: "*Ngaleueut téh*" = minum teh.',
+			'*Téh* atau *Tétéh* (huruf besar, di depan nama) = panggilan kakak perempuan, mis. "*Téh Rina*". Wiktionary mencatat arti "elder sister" ini.',
+			'Jangan taruh *téh* sesudah informasi baru di akhir kalimat. Kurniawan 2013 menandai "*#Manéhna urang Amérika téh*" sebagai janggal untuk arti "Dia orang Amerika".',
+			'*téa* (dengan a) berbeda: *téa* = "yang itu, yang tadi dibicarakan".'
 		],
 		sources: [
 			'kurniawan-2013',
@@ -66,7 +66,7 @@ export const particles: Particle[] = [
 				su: 'Lain, Ujang mah nu indit ka Ohio.',
 				id: 'Bukan, kalau Ujang sih yang pergi ke Ohio.',
 				literal: 'bukan, Ujang MAH yang pergi ke Ohio',
-				note: 'Dari Kurniawan 2013: mah mengoreksi info sebelumnya.'
+				note: 'Dari Kurniawan 2013: *mah* mengoreksi info sebelumnya.'
 			},
 			{
 				su: 'Abdi mah asalna ti Ciamis.',
@@ -78,19 +78,19 @@ export const particles: Particle[] = [
 				su: 'Kamari mah panas pisan cuaca téh.',
 				id: 'Kemarin sih panas sekali cuacanya.',
 				literal: 'kemarin MAH panas sekali cuaca TÉH',
-				note: 'Dari Mamikos: mah dan téh dalam satu kalimat.'
+				note: 'Dari Mamikos: *mah* dan *téh* dalam satu kalimat.'
 			},
 			{
 				su: 'Mun kitu mah, urang yakin pisan.',
 				id: 'Kalau begitu sih, saya yakin banget.',
 				literal: 'kalau begitu MAH, saya yakin sekali',
-				note: 'Dari wisatajabar: mah sesudah anak kalimat syarat (mun/lamun).'
+				note: 'Dari wisatajabar: *mah* sesudah anak kalimat syarat (*mun*/*lamun*).'
 			}
 		],
 		pitfalls: [
-			'mah bukan "mama/ibu". Kata Jakarta "mah" (Lu mah...) sebenarnya pinjaman dari Sunda dengan fungsi serupa.',
-			'"Abdi mah..." sering terdengar merendah atau membedakan diri, bukan sekadar "saya".',
-			'Menurut Gunawan dan Fauziyah 2021, mah modern tidak dipakai langsung sesudah kata kerja perintah.'
+			'*mah* bukan "mama/ibu". Kata Jakarta "mah" (Lu mah...) sebenarnya pinjaman dari Sunda dengan fungsi serupa.',
+			'"*Abdi mah...*" sering terdengar merendah atau membedakan diri, bukan sekadar "saya".',
+			'Menurut Gunawan dan Fauziyah 2021, *mah* modern tidak dipakai langsung sesudah kata kerja perintah.'
 		],
 		sources: [
 			'kurniawan-2013',
@@ -106,7 +106,7 @@ export const particles: Particle[] = [
 		word: 'téh vs mah',
 		idEquivalent: 'tuh (topik lama) vs sih (kontras/baru)',
 		function:
-			'Keduanya menempel di kanan frasa yang sama, tetapi téh menunjuk hal yang sudah diketahui bersama, sedangkan mah membandingkan atau mengoreksi. Furihata menyebut téh "topik resumtif" dan mah "topik kontrastif"; mah juga diucapkan dengan nada naik lebih tajam sebelum partikel.',
+			'Keduanya menempel di kanan frasa yang sama, tetapi *téh* menunjuk hal yang sudah diketahui bersama, sedangkan *mah* membandingkan atau mengoreksi. Furihata menyebut *téh* "topik resumtif" dan *mah* "topik kontrastif"; *mah* juga diucapkan dengan nada naik lebih tajam sebelum partikel.',
 		register: 'netral',
 		examples: [
 			{
@@ -136,7 +136,7 @@ export const particles: Particle[] = [
 		],
 		pitfalls: [
 			'Kalau ragu, kalimat tanpa partikel tetap benar secara tata bahasa (Kurniawan 2013), hanya terdengar kaku.',
-			'Menurut Kurniawan 2013, pembelajar mahir berbahasa ibu Indonesia bisa menguasai téh dan mah seperti penutur asli, jadi ini bisa dipelajari lewat banyak contoh.'
+			'Menurut Kurniawan 2013, pembelajar mahir berbahasa ibu Indonesia bisa menguasai *téh* dan *mah* seperti penutur asli, jadi ini bisa dipelajari lewat banyak contoh.'
 		],
 		sources: ['kurniawan-2013', 'furihata-2019', 'mojok-partikel']
 	},
@@ -164,11 +164,11 @@ export const particles: Particle[] = [
 				su: 'Aing téa atuh, urusan mawa motor mah pangjagona.',
 				id: 'Aku dong, urusan bawa motor paling jago.',
 				literal: 'aku TÉA ATUH, urusan bawa motor MAH paling jago',
-				note: 'Dari wisatajabar: nada membanggakan diri, register kasar (aing).'
+				note: 'Dari wisatajabar: nada membanggakan diri, register kasar (*aing*).'
 			}
 		],
 		pitfalls: [
-			'téa beda dengan téh. "Kopi téh" = kopinya tuh; "kopi téa" = kopi yang itu (yang sudah kita bicarakan).'
+			'*téa* beda dengan *téh*. "*Kopi téh*" = kopinya tuh; "*kopi téa*" = kopi yang itu (yang sudah kita bicarakan).'
 		],
 		sources: ['wisatajabar-mah-teh-tea', 'kurniawan-2013']
 	},
@@ -177,7 +177,7 @@ export const particles: Particle[] = [
 		word: 'atuh',
 		idEquivalent: 'dong, deh, ya udah, lah',
 		function:
-			'Mendorong, membujuk, atau menegaskan; sering pada ajakan, perintah, dan reaksi. Wahya dkk. 2021 mencatat atuh sebagai fatis penegas paling sering muncul sesudah seruan (ih atuh, is atuh).',
+			'Mendorong, membujuk, atau menegaskan; sering pada ajakan, perintah, dan reaksi. Wahya dkk. 2021 mencatat *atuh* sebagai fatis penegas paling sering muncul sesudah seruan (*ih atuh*, *is atuh*).',
 		register: 'netral',
 		examples: [
 			{
@@ -202,11 +202,11 @@ export const particles: Particle[] = [
 				su: 'Ih, atuh beda deui darajat mandor jeung darajat kuli mah.',
 				id: 'Ih, ya beda lagi derajat mandor dengan derajat kuli.',
 				literal: 'ih ATUH beda lagi derajat mandor dan derajat kuli MAH',
-				note: 'Dari Wahya dkk. 2021: fatis emosi + atuh di awal kalimat.'
+				note: 'Dari Wahya dkk. 2021: fatis emosi + *atuh* di awal kalimat.'
 			}
 		],
 		pitfalls: [
-			'atuh juga dipakai dalam kalimat lemes ("Mangga atuh, Bu"), jadi bukan kata kasar.',
+			'*atuh* juga dipakai dalam kalimat lemes ("*Mangga atuh, Bu*"), jadi bukan kata kasar.',
 			'Wiktionary hanya memberi glos Inggris "well, then"; padanan Indonesia "dong/deh" berasal dari HaiBunda dan contoh Mamikos.'
 		],
 		sources: ['wiktionary-atuh', 'mamikos-kalimat', 'haibunda-110', 'wahya-2021-fatis']
@@ -230,7 +230,7 @@ export const particles: Particle[] = [
 				su: 'Euy, geuning euweuh manuk di dieu mah.',
 				id: 'Wah, ternyata tidak ada burung di sini.',
 				literal: 'EUY, GEUNING tidak ada burung di sini MAH',
-				note: 'Dari Wahya 2019 (data 6): euy di awal.'
+				note: 'Dari Wahya 2019 (data 6): *euy* di awal.'
 			},
 			{
 				su: 'Ah, piraku euy, budak sagedé kitu geus wani maling.',
@@ -241,7 +241,7 @@ export const particles: Particle[] = [
 		],
 		pitfalls: [
 			'Jangan dipakai ke orang tua atau orang yang dihormati.',
-			'Di media sosial "euy" sering ditulis sebagai ciri khas Sunda; di percakapan nyata dipakai antarteman.'
+			'Di media sosial "*euy*" sering ditulis sebagai ciri khas Sunda; di percakapan nyata dipakai antarteman.'
 		],
 		sources: ['wahya-2019-euy', 'haibunda-110']
 	},
@@ -250,14 +250,14 @@ export const particles: Particle[] = [
 		word: 'wé / waé',
 		idEquivalent: 'aja, saja, terus (melulu)',
 		function:
-			'waé = "saja"; wé adalah bentuk pendeknya yang sangat sering dalam percakapan santai. Sesudah kata kerja yang berulang, waé bisa berarti "terus-terusan". Sesudah enya: "enya wé" = iya deh.',
+			'*waé* = "saja"; *wé* adalah bentuk pendeknya yang sangat sering dalam percakapan santai. Sesudah kata kerja yang berulang, *waé* bisa berarti "terus-terusan". Sesudah *enya*: "*enya wé*" = iya deh.',
 		register: 'netral',
 		examples: [
 			{
 				su: 'Kumaha anjeun wé.',
 				id: 'Terserah kamu aja.',
 				literal: 'bagaimana kamu WÉ',
-				note: 'Dari HaiBunda (ditulis "weh").'
+				note: 'Dari HaiBunda (ditulis "*weh*").'
 			},
 			{
 				su: 'Ka ditu ka dieu waé.',
@@ -279,8 +279,8 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Ejaan beragam: wé, weh, waé, wae, bae (Wahya 2021: "balik bae"). Semuanya varian kata yang sama.',
-			'Bentuk lemes yang dianjurkan biasanya "waé"; "wé" terasa sangat santai (pengetahuan umum, perlu cek).'
+			'Ejaan beragam: *wé*, *weh*, *waé*, *wae*, *bae* (Wahya 2021: "*balik bae*"). Semuanya varian kata yang sama.',
+			'Bentuk lemes yang dianjurkan biasanya "*waé*"; "*wé*" terasa sangat santai (pengetahuan umum, perlu cek).'
 		],
 		sources: ['haibunda-110', 'mamikos-kalimat', 'wisatajabar-mah-teh-tea', 'wahya-2021-fatis']
 	},
@@ -312,7 +312,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Mojok hanya menyebut da tanpa definisi. Fungsi di atas berdasar pengetahuan umum dan harus dicek penutur asli.',
+			'Mojok hanya menyebut *da* tanpa definisi. Fungsi di atas berdasar pengetahuan umum dan harus dicek penutur asli.',
 			'Jangan samakan dengan "dan" atau "di".'
 		],
 		sources: ['mojok-partikel']
@@ -370,8 +370,8 @@ export const particles: Particle[] = [
 			{ su: 'Tipayun nya!', id: 'Duluan ya!', literal: 'duluan NYA', note: 'Dari HaiBunda.' }
 		],
 		pitfalls: [
-			'nya (partikel) berbeda dari akhiran -na (milik): "imahna" = rumahnya. Bahasa Indonesia "rumahnya" diterjemahkan -na, bukan nya.',
-			'Varian "nyah" diminta dalam daftar riset tetapi tidak ditemukan di sumber yang dibaca; perlu cek apakah itu varian dialek atau salah ketik.'
+			'*nya* (partikel) berbeda dari akhiran -na (milik): "*imahna*" = rumahnya. Bahasa Indonesia "rumahnya" diterjemahkan -na, bukan *nya*.',
+			'Varian "*nyah*" diminta dalam daftar riset tetapi tidak ditemukan di sumber yang dibaca; perlu cek apakah itu varian dialek atau salah ketik.'
 		],
 		sources: ['mamikos-kalimat', 'haibunda-110']
 	},
@@ -409,7 +409,7 @@ export const particles: Particle[] = [
 		word: 'ari / dupi',
 		idEquivalent: 'kalau (soal), adapun',
 		function:
-			'Membuka topik atau pertanyaan: "Ari X ..." = "Kalau X, ...". dupi adalah bentuk lemesnya. Juga bisa berarti "kalau/jika".',
+			'Membuka topik atau pertanyaan: "*Ari X ...*" = "Kalau X, ...". *dupi* adalah bentuk lemesnya. Juga bisa berarti "kalau/jika".',
 		register: 'netral',
 		examples: [
 			{
@@ -432,7 +432,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Wikipedia menyebut dupi (sopan) dan ari sebagai pembuka pertanyaan ya/tidak. Tabel Arifin 2016 memberi ari = dupi = "jika".'
+			'Wikipedia menyebut *dupi* (sopan) dan *ari* sebagai pembuka pertanyaan ya/tidak. Tabel Arifin 2016 memberi *ari* = *dupi* = "jika".'
 		],
 		sources: [
 			'wikipedia-sundanese',
@@ -464,7 +464,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Tidak ditemukan definisi kétang di sumber yang berhasil dibaca (pencarian khusus juga gagal). Seluruh entri ini dari pengetahuan umum dan wajib dicek penutur asli.'
+			'Tidak ditemukan definisi *kétang* di sumber yang berhasil dibaca (pencarian khusus juga gagal). Seluruh entri ini dari pengetahuan umum dan wajib dicek penutur asli.'
 		],
 		sources: ['haibunda-110']
 	},
@@ -473,7 +473,7 @@ export const particles: Particle[] = [
 		word: 'pisan',
 		idEquivalent: 'sekali, banget',
 		function:
-			'Penguat sesudah kata sifat atau kata kerja: "X pisan" = "X sekali". Netral, dipakai di semua tingkat.',
+			'Penguat sesudah kata sifat atau kata kerja: "*X pisan*" = "X sekali". Netral, dipakai di semua tingkat.',
 		register: 'netral',
 		examples: [
 			{
@@ -496,8 +496,8 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Posisi pisan sesudah kata yang dikuatkan, bukan sebelum (beda dengan "sangat" di Indonesia).',
-			'"mani" atau "meni" di depan kata sifat juga menguatkan: "mani capé pisan" (Mamikos).'
+			'Posisi *pisan* sesudah kata yang dikuatkan, bukan sebelum (beda dengan "sangat" di Indonesia).',
+			'"*mani*" atau "*meni*" di depan kata sifat juga menguatkan: "*mani capé pisan*" (Mamikos).'
 		],
 		sources: ['haibunda-110', 'mamikos-kalimat']
 	},
@@ -506,7 +506,7 @@ export const particles: Particle[] = [
 		word: 'teuing',
 		idEquivalent: 'terlalu; (sendirian) entah',
 		function:
-			'Sesudah kata sifat berarti "terlalu": mahal teuing = terlalu mahal. Diucapkan sendiri ("Teuing!") berarti "entah/nggak tahu".',
+			'Sesudah kata sifat berarti "terlalu": *mahal teuing* = terlalu mahal. Diucapkan sendiri ("*Teuing*!") berarti "entah/nggak tahu".',
 		register: 'netral',
 		examples: [
 			{
@@ -563,7 +563,7 @@ export const particles: Particle[] = [
 		id: 'meureun',
 		word: 'meureun',
 		idEquivalent: 'mungkin, barangkali, kali',
-		function: 'Menyatakan dugaan. Bentuk lemesnya panginten.',
+		function: 'Menyatakan dugaan. Bentuk lemesnya *panginten*.',
 		register: 'loma',
 		examples: [
 			{
@@ -576,7 +576,7 @@ export const particles: Particle[] = [
 				su: 'Panginten nuju di jalan.',
 				id: 'Mungkin sedang di jalan.',
 				literal: 'mungkin (lemes) sedang di jalan',
-				note: 'Contoh disusun memakai panginten dari tabel Arifin 2016.'
+				note: 'Contoh disusun memakai *panginten* dari tabel Arifin 2016.'
 			}
 		],
 		sources: ['wahya-2019-euy', 'arifin-2016-undak-usuk']
@@ -586,14 +586,14 @@ export const particles: Particle[] = [
 		word: 'sok',
 		idEquivalent: '(1) suka, sering; (2) silakan, ayo',
 		function:
-			'Dua fungsi: sebelum kata kerja berarti kebiasaan ("sering, suka"); di awal kalimat berarti mempersilakan ("sok atuh" = silakan dong).',
+			'Dua fungsi: sebelum kata kerja berarti kebiasaan ("sering, suka"); di awal kalimat berarti mempersilakan ("*sok atuh*" = silakan dong).',
 		register: 'netral',
 		examples: [
 			{
 				su: 'Indung kuring sok ngambek.',
 				id: 'Ibu saya suka marah.',
 				literal: 'ibu saya SOK marah',
-				note: 'Diadaptasi dari Wahya 2019 (data 8, "indung dewek sok ngambek").'
+				note: 'Diadaptasi dari Wahya 2019 (data 8, "*indung dewek sok ngambek*").'
 			},
 			{
 				su: 'Sok atuh cobi ku anjeun dibaca heula.',
@@ -609,7 +609,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'"sok" Sunda bukan "sok (sombong)" dalam bahasa Indonesia gaul. "Tong sok..." = jangan suka/sering...'
+			'"*sok*" Sunda bukan "*sok* (sombong)" dalam bahasa Indonesia gaul. "*Tong sok...*" = jangan suka/sering...'
 		],
 		sources: ['wahya-2019-euy', 'mamikos-kalimat', 'haibunda-110']
 	},
@@ -618,7 +618,7 @@ export const particles: Particle[] = [
 		word: 'mangga',
 		idEquivalent: 'silakan; ya, baik (setuju); mari (pamit)',
 		function:
-			'Kata sopan serbaguna: mempersilakan, menyetujui permintaan, atau pamit ("Mangga, abdi tipayun"). Tabel Arifin mencatat mangga sebagai lemes dari geura/pék/heug.',
+			'Kata sopan serbaguna: mempersilakan, menyetujui permintaan, atau pamit ("*Mangga, abdi tipayun*"). Tabel Arifin mencatat *mangga* sebagai lemes dari *geura*/*pék*/*heug*.',
 		register: 'lemes',
 		examples: [
 			{
@@ -641,8 +641,8 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'mangga bukan buah mangga (buah mangga = buah "mangga" juga di Sunda, konteks yang membedakan).',
-			'Jawaban atas "Punten" biasanya "Mangga".'
+			'*mangga* bukan buah *mangga* (buah *mangga* = buah "*mangga*" juga di Sunda, konteks yang membedakan).',
+			'Jawaban atas "*Punten*" biasanya "*Mangga*".'
 		],
 		sources: ['detik-lemes-30', 'mamikos-kalimat', 'arifin-2016-undak-usuk']
 	},
@@ -650,7 +650,7 @@ export const particles: Particle[] = [
 		id: 'hayu',
 		word: 'hayu / yu',
 		idEquivalent: 'ayo, yuk',
-		function: 'Ajakan. "Hayu" di awal, "yu" (pendek) sering di akhir.',
+		function: 'Ajakan. "*Hayu*" di awal, "*yu*" (pendek) sering di akhir.',
 		register: 'netral',
 		examples: [
 			{
@@ -695,7 +695,7 @@ export const particles: Particle[] = [
 		id: 'cing',
 		word: 'cing / cik',
 		idEquivalent: 'coba, tolong',
-		function: 'Pembuka permintaan atau perintah halus: "coba...". Lemes: cobi (Arifin 2016).',
+		function: 'Pembuka permintaan atau perintah halus: "coba...". Lemes: *cobi* (Arifin 2016).',
 		register: 'loma',
 		examples: [
 			{
@@ -718,7 +718,7 @@ export const particles: Particle[] = [
 		word: 'kapan',
 		idEquivalent: 'kan, bukankah',
 		function:
-			'Mengingatkan hal yang seharusnya sudah diketahui lawan bicara: "Kapan..." = "Kan...". Bukan kata tanya waktu (itu iraha).',
+			'Mengingatkan hal yang seharusnya sudah diketahui lawan bicara: "*Kapan...*" = "Kan...". Bukan kata tanya waktu (itu *iraha*).',
 		register: 'netral',
 		examples: [
 			{
@@ -735,7 +735,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Jebakan besar: "kapan" Sunda = "kan", sedangkan "kapan?" Indonesia = "iraha?" dalam Sunda.',
+			'Jebakan besar: "*kapan*" Sunda = "kan", sedangkan "kapan?" Indonesia = "*iraha*?" dalam Sunda.',
 			'Tidak ditemukan di sumber yang dibaca; arti dari pengetahuan umum.'
 		],
 		sources: ['haibunda-110']
@@ -745,7 +745,7 @@ export const particles: Particle[] = [
 		word: 'lah',
 		idEquivalent: 'lah, deh',
 		function:
-			'Penegas ringan atau pasrah, dipakai mirip "lah" Indonesia, sering di akhir ("Nya enggeus lah"). Kemungkinan pengaruh bahasa Indonesia.',
+			'Penegas ringan atau pasrah, dipakai mirip "lah" Indonesia, sering di akhir ("*Nya enggeus lah*"). Kemungkinan pengaruh bahasa Indonesia.',
 		register: 'loma',
 		examples: [
 			{
@@ -756,7 +756,7 @@ export const particles: Particle[] = [
 			}
 		],
 		pitfalls: [
-			'Tidak ditemukan di sumber yang dibaca. Penutur asli mungkin lebih memilih atuh atau wé. Wajib dicek.'
+			'Tidak ditemukan di sumber yang dibaca. Penutur asli mungkin lebih memilih *atuh* atau *wé*. Wajib dicek.'
 		],
 		sources: ['wahya-2021-fatis']
 	},
@@ -765,30 +765,30 @@ export const particles: Particle[] = [
 		word: 'heug / tuluy',
 		idEquivalent: 'silakan / lalu, terus',
 		function:
-			'heug (juga seug, pék) = silakan, mempersilakan secara loma; lemesnya mangga. tuluy = lalu, kemudian (lemes: teras, lajeng), penting saat bercerita urutan kejadian.',
+			'*heug* (juga *seug*, *pék*) = silakan, mempersilakan secara loma; lemesnya *mangga*. *tuluy* = lalu, kemudian (lemes: *teras*, *lajeng*), penting saat bercerita urutan kejadian.',
 		register: 'loma',
 		examples: [
 			{
 				su: 'Pék candak buku nu éta di méja!',
 				id: 'Silakan ambil buku yang itu di meja!',
 				literal: 'PÉK ambil buku yang itu di meja',
-				note: 'Dari Mamikos (pék, sejenis heug).'
+				note: 'Dari Mamikos (*pék*, sejenis *heug*).'
 			},
 			{
 				su: 'Kuring dahar, tuluy saré.',
 				id: 'Saya makan, lalu tidur.',
 				literal: 'saya makan, TULUY tidur',
-				note: 'Contoh disusun; kata tuluy dan padanan lemesnya dari Arifin 2016.'
+				note: 'Contoh disusun; kata *tuluy* dan padanan lemesnya dari Arifin 2016.'
 			},
 			{
 				su: 'Ti dieu lempeng, teras mengkol ka kénca.',
 				id: 'Dari sini lurus, terus belok ke kiri.',
 				literal: 'dari sini lurus, TERAS belok ke kiri',
-				note: 'Contoh disusun memakai teras (lemes).'
+				note: 'Contoh disusun memakai *teras* (lemes).'
 			}
 		],
 		pitfalls: [
-			'Arifin 2016 menulis "heug, seug" dan "geura, pek, heg" sebagai loma untuk mangga. Ejaan heg/heug beragam.'
+			'Arifin 2016 menulis "*heug*, *seug*" dan "*geura*, *pek*, *heg*" sebagai loma untuk *mangga*. Ejaan *heg*/*heug* beragam.'
 		],
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
@@ -820,7 +820,7 @@ export const particles: Particle[] = [
 		word: 'ah, ih, beu, is, euh, leuh, duh',
 		idEquivalent: 'ah, ih, wah, aduh, oh',
 		function:
-			'Fatis pengungkap emosi di awal kalimat. Wahya dkk. 2021 menemukan pola seruan + penegas: "ah, nya", "ih, atuh", "is, enya", "beu, atuh".',
+			'Fatis pengungkap emosi di awal kalimat. Wahya dkk. 2021 menemukan pola seruan + penegas: "*ah, nya*", "*ih, atuh*", "*is, enya*", "*beu, atuh*".',
 		register: 'loma',
 		examples: [
 			{
