@@ -251,7 +251,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bajunya putih bersih sekali, baru dicuci.',
 					note: DISUSUN
 				},
-				note: 'Bahasasundajr: putihnya rata, tidak tercampur warna lain sedikit pun. Kompasiana menyebut ngeplak lebih putih daripada nyacas.'
+				note: 'Bahasasundajr: putihnya rata, tidak tercampur warna lain sedikit pun. Kompasiana menyebut *ngeplak* lebih putih daripada *nyacas*.'
 			},
 			{
 				su: 'bodas nyacas',
@@ -263,7 +263,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Temboknya dicat ulang, sekarang putih bersih cemerlang.',
 					note: DISUSUN
 				},
-				note: 'Bahasasundajr: sama dengan bodas ngeplak. Coolsma: nyacas = jernih, terang.'
+				note: 'Bahasasundajr: sama dengan *bodas ngeplak*. Coolsma: *nyacas* = jernih, terang.'
 			},
 			{
 				su: 'hideung lestreng',
@@ -275,7 +275,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Wajan Dian hitam legam, belum digosok.',
 					note: 'Wikikamus Sunda.'
 				},
-				note: 'Sering untuk kulit yang gosong kena matahari (wisatabdg). Coolsma: léstréng = lentréng (varian).'
+				note: 'Sering untuk kulit yang gosong kena matahari (wisatabdg). Coolsma: *léstréng* = *lentréng* (varian).'
 			},
 			{
 				su: 'hideung meles',
@@ -311,7 +311,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Kulitnya hitam kusam, berbeda dengan kakaknya yang hitam manis.',
 					note: DISUSUN
 				},
-				note: 'Bukan penguat "sekali", tetapi nuansa negatif. Bahasasundajr: untuk kulit orang, kebalikan hideung santen. Wisatabdg: hitam lusuh seperti pakaian yang terlalu lama dipakai. Detik: hitam kotor berdebu.'
+				note: 'Bukan penguat "sekali", tetapi nuansa negatif. Bahasasundajr: untuk kulit orang, kebalikan *hideung santen*. Wisatabdg: hitam lusuh seperti pakaian yang terlalu lama dipakai. Detik: hitam kotor berdebu.'
 			},
 			{
 				su: 'hideung santen',
@@ -323,7 +323,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gadis itu hitam manis, tampak manis dipandang.',
 					note: DISUSUN
 				},
-				note: 'Pujian, bukan penguat. Bahasasundajr: kulit hitam bersih, manis kacirina (tampak manis). Manis = menarik dipandang; amis = manis di lidah.'
+				note: 'Pujian, bukan penguat. Bahasasundajr: kulit hitam bersih, *manis kacirina* (tampak manis). Manis = menarik dipandang; *amis* = manis di lidah.'
 			},
 			{
 				su: 'beureum euceuy',
@@ -347,7 +347,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pipinya merah merona terkena matahari.',
 					note: DISUSUN
 				},
-				note: 'Detik: merah merona; Akmal menulis "beureum euceuy (burahay)". Coolsma justru mencatat burahay untuk kilau kuning. Sumber tidak sepakat, perlu cek penutur.'
+				note: 'Detik: merah merona; Akmal menulis "*beureum euceuy (burahay)*". Coolsma justru mencatat *burahay* untuk kilau kuning. Sumber tidak sepakat, perlu cek penutur.'
 			},
 			{
 				su: 'beureum obroy',
@@ -359,7 +359,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Cabainya sudah matang, merah cerah berkilau.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: obroy = merah terang dan berkilau, merah murni. Kompasiana memasukkannya ke gradasi "sangat merah".'
+				note: 'Coolsma: *obroy* = merah terang dan berkilau, merah murni. Kompasiana memasukkannya ke gradasi "sangat merah".'
 			},
 			{
 				su: 'konéng enay',
@@ -371,7 +371,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pisangnya sudah matang, kuning cerah mengilap.',
 					note: DISUSUN
 				},
-				note: 'Bahasasundajr: konéng pisan. Coolsma: kuning terang keemasan, terutama pisang matang dan kulit.'
+				note: 'Bahasasundajr: *konéng pisan*. Coolsma: kuning terang keemasan, terutama pisang matang dan kulit.'
 			},
 			{
 				su: 'konéng umyang',
@@ -381,9 +381,9 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Tiung umyang jeung baju beureum nu merenah warnana.',
 					id: 'Kerudung kuning cerah dan baju merah yang serasi warnanya.',
-					note: 'Wikikamus Sunda. Kalimat sumber hanya memakai umyang tanpa konéng.'
+					note: 'Wikikamus Sunda. Kalimat sumber hanya memakai *umyang* tanpa *konéng*.'
 				},
-				note: 'Varian: konéng omyang (Wikikamus, bahasasundajr). Sadulur: dipakai untuk warna kulit orang. Detik menerjemahkan "kuning langsat".'
+				note: 'Varian: *konéng omyang* (Wikikamus, bahasasundajr). Sadulur: dipakai untuk warna kulit orang. Detik menerjemahkan "kuning langsat".'
 			},
 			{
 				su: 'héjo ngagedod',
@@ -395,7 +395,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sawahnya hijau sekali setelah hujan.',
 					note: DISUSUN
 				},
-				note: 'Varian: héjo bagedod dan héjo binetot, arti sama (bahasasundajr).'
+				note: 'Varian: *héjo bagedod* dan *héjo binetot*, arti sama (bahasasundajr).'
 			},
 			{
 				su: 'héjo lémbok',
@@ -407,7 +407,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tanaman di kebun tumbuh subur.',
 					note: DISUSUN
 				},
-				note: 'Ungkapan, bukan penguat warna. Coolsma: ungkapan untuk tanaman tumbuh subur; untuk orang berarti hidup berkecukupan. Kompasiana: paribasa héjo lémbok leubeut daun = daerah makmur. Untuk "hijau sekali" pakai héjo ngagedod. Perlu dicek: Coolsma dan Kompasiana menulis lembok tanpa é.'
+				note: 'Ungkapan, bukan penguat warna. Coolsma: ungkapan untuk tanaman tumbuh subur; untuk orang berarti hidup berkecukupan. Kompasiana: paribasa *héjo lémbok leubeut daun* = daerah makmur. Untuk "hijau sekali" pakai *héjo ngagedod*. Perlu dicek: Coolsma dan Kompasiana menulis *lembok* tanpa é.'
 			},
 			{
 				su: 'beureum saulas',
@@ -419,7 +419,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Langit sore agak kemerahan.',
 					note: DISUSUN
 				},
-				note: 'Kebalikan penguat: saulas = agak, bisa dipakai untuk banyak warna (bodas saulas, héjo saulas). Wisatabdg, Detik, Kompasiana.'
+				note: 'Kebalikan penguat: *saulas* = agak, bisa dipakai untuk banyak warna (*bodas saulas*, *héjo saulas*). Wisatabdg, Detik, Kompasiana.'
 			}
 		],
 		sources: [
@@ -454,7 +454,7 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Buah aromanis téh meuni kareueut.',
 					id: 'Mangga arumanis itu manis sekali.',
-					note: 'Wikikamus Sunda (ejaan "meuni" sesuai sumber). Kalimat sumber hanya memakai kareueut tanpa amis.'
+					note: 'Wikikamus Sunda (ejaan "*meuni*" sesuai sumber). Kalimat sumber hanya memakai *kareueut* tanpa *amis*.'
 				},
 				note: 'Coolsma: manis sampai meleleh di mulut.'
 			},
@@ -468,7 +468,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Jeruk nipis itu asam sekali.',
 					note: DISUSUN
 				},
-				note: 'Varian: haseum ngadengil. Sundanologi menulis ngagendil, Sadulur menulis ngadengil. Bentuk yang benar perlu dicek penutur.'
+				note: 'Varian: *haseum ngadengil*. Sundanologi menulis *ngagendil*, Sadulur menulis *ngadengil*. Bentuk yang benar perlu dicek penutur.'
 			},
 			{
 				su: 'lada néwéwét',
@@ -480,7 +480,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sambalnya pedas menyengat sampai berkeringat.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: newewet = rasa menyengat di kulit atau di lidah karena cabai.'
+				note: 'Coolsma: *newewet* = rasa menyengat di kulit atau di lidah karena cabai.'
 			},
 			{
 				su: 'pait molélél',
@@ -488,7 +488,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'netral',
 				class: 'anteuran',
 				example: { su: 'Ubarna pait molélél.', id: 'Obatnya pahit sekali.', note: DISUSUN },
-				note: 'Ada di Sundanologi dan Coolsma (pait molélél = pahit melebihi segala gambaran); tidak ada di daftar Sadulur.'
+				note: 'Ada di Sundanologi dan Coolsma (*pait molélél* = pahit melebihi segala gambaran); tidak ada di daftar Sadulur.'
 			},
 			{
 				su: 'pangsét moléték',
@@ -500,7 +500,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ikan asinnya asin sekali.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: pangsét = asin. Pasangan hanya dari daftar Peperenian; arti penguat dari pengetahuan umum. Jangan tertukar dengan "sangit".'
+				note: 'Coolsma: *pangsét* = asin. Pasangan hanya dari daftar Peperenian; arti penguat dari pengetahuan umum. Jangan tertukar dengan "sangit".'
 			},
 			{
 				su: 'panas néréptép',
@@ -512,7 +512,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pasir di pantai panas membakar.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: néréptép = menghanguskan, panas terik (api, matahari, pasir).'
+				note: 'Coolsma: *néréptép* = menghanguskan, panas terik (api, matahari, pasir).'
 			},
 			{
 				su: 'seungit melenghir',
@@ -524,7 +524,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bunga melatinya harum semerbak.',
 					note: DISUSUN
 				},
-				note: 'Coolsma merujuk melenghir ke pélénghir.'
+				note: 'Coolsma merujuk *melenghir* ke *pélénghir*.'
 			},
 			{
 				su: 'seungit meleber',
@@ -536,7 +536,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Nasi liwet harumnya menyebar ke mana-mana.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: meléber = seperti ngadalingding tapi lebih kuat, menyebarkan harum. Sumber menulis meleber.'
+				note: 'Coolsma: *meléber* = seperti *ngadalingding* tapi lebih kuat, menyebarkan harum. Sumber menulis *meleber*.'
 			},
 			{
 				su: 'seungit ngadalingding',
@@ -548,7 +548,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Angin malam membawa aroma bunga, harum lembut.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngadalingding = berembus pelan; juga harum bunga (seungit ngadalingding).'
+				note: 'Coolsma: *ngadalingding* = berembus pelan; juga harum bunga (*seungit ngadalingding*).'
 			},
 			{
 				su: 'bau meledos',
@@ -560,7 +560,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sampah yang tidak dibuang itu baunya busuk menyengat.',
 					note: DISUSUN
 				},
-				note: 'Bau dalam bahasa Sunda berarti bau tidak sedap. Pasangan dari Peperenian; beda meledos dan meledek tidak dijelaskan sumber. Perlu dicek: arti tidak dijelaskan sumber; Wikipédia (peledek bau hitut) dan Wacana (peledos = bunyi kentut) mengaitkannya dengan bau kentut, jadi contoh sampah ini mungkin kurang tepat.'
+				note: 'Bau dalam bahasa Sunda berarti bau tidak sedap. Pasangan dari Peperenian; beda *meledos* dan *meledek* tidak dijelaskan sumber. Perlu dicek: arti tidak dijelaskan sumber; Wikipédia (*peledek bau hitut*) dan Wacana (*peledos* = bunyi kentut) mengaitkannya dengan bau kentut, jadi contoh sampah ini mungkin kurang tepat.'
 			},
 			{
 				su: 'bau meledek',
@@ -572,7 +572,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ikan busuk baunya busuk sekali.',
 					note: DISUSUN
 				},
-				note: 'Wikipédia Sunda juga mencatat "peledek bau hitut" (bau kentut). Perlu dicek: arti tidak dijelaskan sumber; Wikipédia dan Wacana (peledos = bunyi kentut) mengaitkannya dengan kentut, jadi contoh ikan busuk ini mungkin kurang tepat.'
+				note: 'Wikipédia Sunda juga mencatat "*peledek bau hitut*" (bau kentut). Perlu dicek: arti tidak dijelaskan sumber; Wikipédia dan Wacana (peledos = bunyi kentut) mengaitkannya dengan kentut, jadi contoh ikan busuk ini mungkin kurang tepat.'
 			},
 			{
 				su: 'hangseur meleding',
@@ -584,7 +584,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pojok terminal pesing menyengat.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: hangseur = bau pesing. Meleding hanya dari daftar Peperenian; arti penguat dari pengetahuan umum.'
+				note: 'Coolsma: *hangseur* = bau pesing. *Meleding* hanya dari daftar Peperenian; arti penguat dari pengetahuan umum.'
 			},
 			{
 				su: 'hérang ngagenclang',
@@ -596,7 +596,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Lampu masjid terang benderang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngagenclang = menyala, bersinar (lampu).'
+				note: 'Coolsma: *ngagenclang* = menyala, bersinar (lampu).'
 			},
 			{
 				su: 'hérang ngagenyas',
@@ -608,7 +608,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Air sungai di hulu bening berkilau.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngagenyas = jernih tembus pandang (air), berkilau (daun licin).'
+				note: 'Coolsma: *ngagenyas* = jernih tembus pandang (air), berkilau (daun licin).'
 			},
 			{
 				su: 'poék mongkléng',
@@ -620,7 +620,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Listrik padam, rumah gelap gulita.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: poék mongkléng = gelap pekat; kamongklengan = kegelapan pekat.'
+				note: 'Coolsma: *poék mongkléng* = gelap pekat; *kamongklengan* = kegelapan pekat.'
 			},
 			{
 				su: 'poék meredong',
@@ -632,7 +632,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Langit gelap muram, mau hujan besar.',
 					note: DISUSUN
 				},
-				note: 'Wikikamus: meredong = poék alias angkeub (mendung).'
+				note: 'Wikikamus: *meredong* = *poék* alias *angkeub* (mendung).'
 			},
 			{
 				su: 'caang mabra',
@@ -644,7 +644,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bulannya terang benderang, seperti siang saja.',
 					note: 'Diadaptasi dari contoh Coolsma (ejaan dimodernkan).'
 				},
-				note: 'Coolsma: mabra = terang sekali, jelas terlihat.'
+				note: 'Coolsma: *mabra* = terang sekali, jelas terlihat.'
 			},
 			{
 				su: 'kandel kedeplik',
@@ -652,7 +652,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'netral',
 				class: 'anteuran',
 				example: { su: 'Bukuna kandel kedeplik.', id: 'Bukunya tebal sekali.', note: DISUSUN },
-				note: 'Wikikamus: kedeplik = kandel pisan.'
+				note: 'Wikikamus: *kedeplik* = *kandel pisan*.'
 			},
 			{
 				su: 'ipis nyempring',
@@ -668,7 +668,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'netral',
 				class: 'anteuran',
 				example: { su: 'Awakna pendék pécékrék.', id: 'Badannya pendek sekali.', note: DISUSUN },
-				note: 'Varian: pendék pédéklék (Sadulur, Sundanologi). Pécékrék ada di Muhsin dan Sadulur. Nuansa "gemuk" dari pengetahuan umum, perlu cek.'
+				note: 'Varian: *pendék pédéklék* (Sadulur, Sundanologi). *Pécékrék* ada di Muhsin dan Sadulur. Nuansa "gemuk" dari pengetahuan umum, perlu cek.'
 			},
 			{
 				su: 'panjang ngagebay',
@@ -680,7 +680,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Rambutnya panjang menjuntai sampai pinggang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngagebay = (rambut perempuan, ekor kuda) menjuntai berat.'
+				note: 'Coolsma: *ngagebay* = (rambut perempuan, ekor kuda) menjuntai berat.'
 			},
 			{
 				su: 'gedé ngajegir',
@@ -692,7 +692,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gedung baru itu besar menjulang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngajegir = berdiri (benda besar, orang gemuk).'
+				note: 'Coolsma: *ngajegir* = berdiri (benda besar, orang gemuk).'
 			},
 			{
 				su: 'leutik camperenik',
@@ -704,7 +704,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Kemarin kakak saya membeli oleh-oleh mungil dari Bali.',
 					note: 'Wikikamus Sunda (kalimat lemes).'
 				},
-				note: 'Wikikamus: leutik tapi lucu.'
+				note: 'Wikikamus: *leutik* tapi lucu.'
 			},
 			{
 				su: 'geulis kawanti-wanti',
@@ -740,7 +740,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Kakek masih sehat bugar.',
 					note: DISUSUN
 				},
-				note: 'Muhsin; Coolsma: waringkas biasanya dalam jagjag waringkas = segar, sehat, kuat.'
+				note: 'Muhsin; Coolsma: *waringkas* biasanya dalam *jagjag waringkas* = segar, sehat, kuat.'
 			}
 		],
 		sources: [
@@ -774,7 +774,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pulang dari sekolah, langsung duduk di kursi.',
 					note: DISUSUN
 				},
-				note: 'Rigg 1862: "gék baé diuk". Pitfall dari soal SMP: "gék nginum" salah, gék hanya untuk duduk. Padanan lemes "rampuyuk": Coolsma menandainya l. (lemes); belum ada sumber modern.'
+				note: 'Rigg 1862: "*gék baé diuk*". Pitfall dari soal SMP: "*gék nginum*" salah, *gék* hanya untuk duduk. Padanan lemes "*rampuyuk*": Coolsma menandainya l. (lemes); belum ada sumber modern.'
 			},
 			{
 				su: 'jung nangtung',
@@ -787,7 +787,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Begitu guru masuk, anak-anak langsung berdiri.',
 					note: DISUSUN
 				},
-				note: 'Wacana 2025: jung menguatkan aspek mulai (inkoatif). Coolsma: jung juga untuk mengangkat dan beranjak pergi. "Jung solat" salah (soal SMP).'
+				note: 'Wacana 2025: *jung* menguatkan aspek mulai (inkoatif). Coolsma: *jung* juga untuk mengangkat dan beranjak pergi. "*Jung solat*" salah (soal SMP).'
 			},
 			{
 				su: 'kuniang hudang',
@@ -800,7 +800,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sudah siang, baru bangun dengan malas.',
 					note: DISUSUN
 				},
-				note: 'Wacana dan Mahmud-Ampera: kuniang = bangun lambat dan malas.'
+				note: 'Wacana dan Mahmud-Ampera: *kuniang* = bangun lambat dan malas.'
 			},
 			{
 				su: 'koréjat hudang',
@@ -812,7 +812,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Terdengar ada yang berteriak, dia langsung melompat bangun.',
 					note: DISUSUN
 				},
-				note: 'Wacana: kebalikan kuniang (cepat, tiba-tiba). Coolsma: koréjat hudang = melompat berdiri.'
+				note: 'Wacana: kebalikan kuniang (cepat, tiba-tiba). Coolsma: *koréjat hudang* = melompat berdiri.'
 			},
 			{
 				su: 'am dahar',
@@ -824,7 +824,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Hap, dia makan.',
 					note: 'Mahmud-Ampera 2017 (diakritik ditambahkan).'
 				},
-				note: 'Soal SMP: "am dahar cacamuilan" = pemakaian yang benar. Coolsma: "am!" juga dipakai menyuruh anak makan.'
+				note: 'Soal SMP: "*am dahar cacamuilan*" = pemakaian yang benar. Coolsma: "*am*!" juga dipakai menyuruh anak makan.'
 			},
 			{
 				su: 'regot nginum',
@@ -836,7 +836,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia langsung minum dengan tegukan besar.',
 					note: 'Soal PAS kelas VI (diakritik ditambahkan).'
 				},
-				note: 'Wacana: regot lebih keras dan sedikit lebih lambat daripada rot. Lemes nginum = ngaleueut.'
+				note: 'Wacana: *regot* lebih keras dan sedikit lebih lambat daripada *rot*. Lemes *nginum* = *ngaleueut*.'
 			},
 			{
 				su: 'leguk nginum',
@@ -846,9 +846,9 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Ku kuring diinum sakali leguk.',
 					id: 'Saya minum sekali tenggak.',
-					note: 'Wacana 2025, data (35). Di sini leguk dipakai sebagai ukuran (sakali leguk); pola panganteur: Leguk baé nginum.'
+					note: 'Wacana 2025, data (35). Di sini *leguk* dipakai sebagai ukuran (*sakali leguk*); pola panganteur: *Leguk baé nginum*.'
 				},
-				note: 'Wikipédia Sunda: leguk/regot nginum. Coolsma: léguk = régot, satu teguk. Lemes nginum = ngaleueut.'
+				note: 'Wikipédia Sunda: *leguk/regot nginum*. Coolsma: *léguk* = *régot*, satu teguk. Lemes nginum = *ngaleueut*.'
 			},
 			{
 				su: 'pok ngomong',
@@ -861,7 +861,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Setelah lama diam, dia pun berkata.',
 					note: DISUSUN
 				},
-				note: 'Sangat sering dalam cerita: "pokna" = katanya. Tabel undak-usuk memberi nyanggem untuk diri sendiri; gabungan "pok nyanggem" tidak ditemukan di sumber. Padanan lemes "sur": Coolsma menandainya l. (lemes); belum ada sumber modern.'
+				note: 'Sangat sering dalam cerita: "*pokna*" = katanya. Tabel undak-usuk memberi *nyanggem* untuk diri sendiri; gabungan "*pok nyanggem*" tidak ditemukan di sumber. Padanan lemes "*sur*": Coolsma menandainya l. (lemes); belum ada sumber modern.'
 			},
 			{
 				su: 'jol datang',
@@ -874,7 +874,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sedang mengobrol, tiba-tiba Asep datang.',
 					note: DISUSUN
 				},
-				note: 'Rigg: "jol baé datang" = and pop he came. Tabel undak-usuk memberi dongkap untuk diri sendiri.'
+				note: 'Rigg: "*jol baé datang*" = and pop he came. Tabel undak-usuk memberi *dongkap* untuk diri sendiri.'
 			},
 			{
 				su: 'bus asup',
@@ -887,7 +887,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Langsung masuk ke rumah.',
 					note: 'Rigg 1862 (ejaan dimodernkan).'
 				},
-				note: 'Rigg: bus = ungkapan mendorong atau memasukkan sesuatu. Gabungan lemes bus lebet disusun dari tabel undak-usuk.'
+				note: 'Rigg: *bus* = ungkapan mendorong atau memasukkan sesuatu. Gabungan lemes *bus lebet* disusun dari tabel undak-usuk.'
 			},
 			{
 				su: 'léos indit',
@@ -899,7 +899,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tanpa pamit, ngeloyor pergi begitu saja.',
 					note: DISUSUN
 				},
-				note: 'Lemes kata kerjanya: S mios, B angkat; gabungan dengan léos belum ditemukan di sumber.'
+				note: 'Lemes kata kerjanya: S *mios*, B *angkat*; gabungan dengan *léos* belum ditemukan di sumber.'
 			},
 			{
 				su: 'bral miang',
@@ -911,7 +911,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pagi-pagi rombongan berangkat ke Bandung.',
 					note: DISUSUN
 				},
-				note: 'Muhsin; Coolsma: bral = berangkat, pergi (diperjelas dengan indit, leumpang). Lemes kata kerjanya: S mios, B angkat; gabungan dengan bral belum ditemukan di sumber.'
+				note: 'Muhsin; Coolsma: *bral* = berangkat, pergi (diperjelas dengan *indit*, *leumpang*). Lemes kata kerjanya: S *mios*, B *angkat*; gabungan dengan *bral* belum ditemukan di sumber.'
 			},
 			{
 				su: 'gebeg reuwas',
@@ -923,7 +923,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Saya terperanjat, ada yang menepuk dari belakang.',
 					note: DISUSUN
 				},
-				note: 'Pasangan hanya dari Coolsma (gebeg kaget, ngagebeg reuwas). Coolsma juga mencatat séblak untuk kaget.'
+				note: 'Pasangan hanya dari Coolsma (*gebeg* kaget, *ngagebeg reuwas*). Coolsma juga mencatat *séblak* untuk kaget.'
 			},
 			{
 				su: 'berebet lumpat',
@@ -935,7 +935,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Melihat anjing, anak itu langsung lari.',
 					note: DISUSUN
 				},
-				note: 'Varian: beretek lumpat (Wikipédia: beretek/berebet). Wacana: berebet = lari secara umum. "Berebet diuk" salah (soal SMP).'
+				note: 'Varian: *beretek lumpat* (Wikipédia: *beretek*/*berebet*). Wacana: *berebet* = lari secara umum. "*Berebet diuk*" salah (soal SMP).'
 			},
 			{
 				su: 'jleng luncat',
@@ -958,7 +958,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak itu cepat memanjat pohon jambu.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: térékél = memanjat cepat; nérékél = memanjat seperti kucing.'
+				note: 'Coolsma: *térékél* = memanjat cepat; *nérékél* = memanjat seperti kucing.'
 			},
 			{
 				su: 'jrut turun',
@@ -970,7 +970,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Langsung turun dari angkot.',
 					note: DISUSUN
 				},
-				note: 'Rigg mencatat bentuk "jut" untuk turun. Lemes kata kerjanya: B lungsur.'
+				note: 'Rigg mencatat bentuk "*jut*" untuk turun. Lemes kata kerjanya: B *lungsur*.'
 			},
 			{
 				su: 'reup peureum',
@@ -982,7 +982,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Capek sekali, langsung terpejam.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: reup juga untuk malam turun dan jatuh tertidur (muhsin: reup saré).'
+				note: 'Coolsma: *reup* juga untuk malam turun dan jatuh tertidur (muhsin: *reup saré*).'
 			},
 			{
 				su: 'dug saré',
@@ -995,7 +995,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pulang kerja, langsung rebahan tidur.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: dug = berbaring. Muhsin menulis "dug ngedeng". Tabel undak-usuk memberi mondok untuk diri sendiri.'
+				note: 'Coolsma: *dug* = berbaring. Muhsin menulis "*dug ngedeng*". Tabel undak-usuk memberi *mondok* untuk diri sendiri.'
 			},
 			{
 				su: 'nyéh imut',
@@ -1007,7 +1007,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Melihat saya, dia tersenyum.',
 					note: 'Wacana 2025.'
 				},
-				note: 'Varian: belenyéh imut (Wikipédia: belenyéh/nyéh). Lemes imut untuk orang lain: mésem (tabel undak-usuk); gabungan nyéh mésem belum ditemukan di sumber.'
+				note: 'Varian: *belenyéh imut* (Wikipédia: *belenyéh*/*nyéh*). Lemes *imut* untuk orang lain: *mésem* (tabel undak-usuk); gabungan *nyéh mésem* belum ditemukan di sumber.'
 			},
 			{
 				su: 'cikikik seuri',
@@ -1019,7 +1019,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak-anak perempuan tertawa cekikikan di pojok kelas.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: nyikikik = tertawa terkikik-kikik.'
+				note: 'Coolsma: *nyikikik* = tertawa terkikik-kikik.'
 			},
 			{
 				su: 'barakatak seuri',
@@ -1031,7 +1031,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Mendengar lelucon Si Kabayan, tertawa terbahak-bahak.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngabarakatak = tertawa terbahak. Wikipédia Sunda juga memberi cakakak dan ceuleukeuteuk untuk seuri.'
+				note: 'Coolsma: *ngabarakatak* = tertawa terbahak. Wikipédia Sunda juga memberi *cakakak* dan *ceuleukeuteuk* untuk *seuri*.'
 			},
 			{
 				su: 'hing ceurik',
@@ -1043,7 +1043,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Karena terus diganggu, akhirnya anak itu menangis.',
 					note: 'Soal sumatif SD kelas 6 (jawaban D).'
 				},
-				note: 'Varian: nging ceurik (Wikipédia: nging/hing). Wacana: nging = tangis pelan anak-anak; ngék = tangis bayi.'
+				note: 'Varian: *nging ceurik* (Wikipédia: *nging*/*hing*). Wacana: *nging* = tangis pelan anak-anak; *ngék* = tangis bayi.'
 			},
 			{
 				su: 'segruk ceurik',
@@ -1054,9 +1054,9 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Ceu Mila segruk nangis teu kuat ningali kaayaan adina.',
 					id: 'Ceu Mila menangis tersedu-sedu, tidak tahan melihat keadaan adiknya.',
-					note: 'Wacana 2025, data (45), memakai nangis.'
+					note: 'Wacana 2025, data (45), memakai *nangis*.'
 				},
-				note: 'Wacana: tangis tertahan, biasanya orang dewasa. Coolsma: segruk = pecah tangis.'
+				note: 'Wacana: tangis tertahan, biasanya orang dewasa. Coolsma: *segruk* = pecah tangis.'
 			},
 			{
 				su: 'blug labuh',
@@ -1068,7 +1068,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Baru saja lari, sudah jatuh berdebum.',
 					note: 'Wacana 2025, data (1).'
 				},
-				note: 'Labuh untuk orang, murag atau ragrag untuk benda. Wacana: blug = orang, berat, keras, di tanah kering. Mahmud-Ampera juga memakai blug untuk benda berat (kamus) dengan ragrag. Lemes labuh: B geubis.'
+				note: '*Labuh* untuk orang, *murag* atau *ragrag* untuk benda. Wacana: *blug* = orang, berat, keras, di tanah kering. Mahmud-Ampera juga memakai *blug* untuk benda berat (kamus) dengan *ragrag*. Lemes *labuh*: B *geubis*.'
 			},
 			{
 				su: 'rét nénjo',
@@ -1081,7 +1081,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia melirik ke belakang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: rét = mengangkat mata, melirik (diperjelas dengan ngarérét, nénjo, ningali). Rigg menulis "rék". Tabel undak-usuk memberi ningal untuk diri sendiri.'
+				note: 'Coolsma: *rét* = mengangkat mata, melirik (diperjelas dengan *ngarérét*, *nénjo*, *ningali*). Rigg menulis "*rék*". Tabel undak-usuk memberi *ningal* untuk diri sendiri.'
 			}
 		],
 		sources: [
@@ -1116,7 +1116,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Burung terbang mengepak dari dahan.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: geleber = terbang, datang atau pergi terbang.'
+				note: 'Coolsma: *geleber* = terbang, datang atau pergi terbang.'
 			},
 			{
 				su: 'biur ngapung',
@@ -1128,7 +1128,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dikejutkan, burung-burung terbang berhamburan.',
 					note: DISUSUN
 				},
-				note: 'Rigg: biyur = burung terbang bersama dalam kawanan.'
+				note: 'Rigg: *biyur* = burung terbang bersama dalam kawanan.'
 			},
 			{
 				su: 'belewer malédog',
@@ -1140,7 +1140,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Wus, dia melempar batu ke sungai.',
 					note: DISUSUN
 				},
-				note: 'Wacana memakai belewer untuk suara granat dilempar.'
+				note: 'Wacana memakai *belewer* untuk suara granat dilempar.'
 			},
 			{
 				su: 'gampleng nampiling',
@@ -1150,9 +1150,9 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Harita kénéh ngan gampleng baé budak téh diteunggeul.',
 					id: 'Saat itu juga, plak, anak itu dipukul.',
-					note: 'Wacana 2025, data (21). Contoh sumber memakai diteunggeul, bukan nampiling.'
+					note: 'Wacana 2025, data (21). Contoh sumber memakai *diteunggeul*, bukan *nampiling*.'
 				},
-				note: 'Wacana: kekuatan kaplok < gaplok < gampleng < jeprot.'
+				note: 'Wacana: kekuatan *kaplok* < *gaplok* < *gampleng* < *jeprot*.'
 			},
 			{
 				su: 'gaplok nyabok',
@@ -1175,7 +1175,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tiba-tiba, buk, ada yang memukul tengkuk.',
 					note: 'Wacana 2025, data (25).'
 				},
-				note: 'Wacana: satu pukulan sekuat tenaga. Coolsma: habek = bek (pepet), memukul, menghajar (er op los slaan, ranselen). Perlu dicek: nuansa satu pukulan atau bertubi-tubi.'
+				note: 'Wacana: satu pukulan sekuat tenaga. Coolsma: *habek* = *bek* (pepet), memukul, menghajar (er op los slaan, ranselen). Perlu dicek: nuansa satu pukulan atau bertubi-tubi.'
 			},
 			{
 				su: 'sebrut narajang',
@@ -1198,7 +1198,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Elang menyambar anak ayam dengan cakarnya.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: kerewek = mencengkeram, terutama dengan paruh atau cakar.'
+				note: 'Coolsma: *kerewek* = mencengkeram, terutama dengan paruh atau cakar.'
 			},
 			{
 				su: 'kop nyokot',
@@ -1210,7 +1210,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia langsung mengambil buku dari meja.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: kop punya dua arti, makan (kop dadaharan) dan memegang (= top). Rigg: kop untuk makan.'
+				note: 'Coolsma: *kop* punya dua arti, makan (*kop dadaharan*) dan memegang (= *top*). Rigg: *kop* untuk makan.'
 			},
 			{
 				su: 'gap nyagap',
@@ -1218,7 +1218,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'loma',
 				class: 'panganteur',
 				example: { su: 'Gap ucing nyagap lauk.', id: 'Hap, kucing menyambar ikan.', note: DISUSUN },
-				note: 'Rigg dan Coolsma: gap = menggigit atau menyambar, seperti anjing.'
+				note: 'Rigg dan Coolsma: *gap* = menggigit atau menyambar, seperti anjing.'
 			},
 			{
 				su: 'lek neureuy',
@@ -1226,7 +1226,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'loma',
 				class: 'panganteur',
 				example: { su: 'Lek ubarna diteureuy.', id: 'Glek, obatnya ditelan.', note: DISUSUN },
-				note: 'Rigg: "leg" = menelan. Coolsma: lég (taling); Wikipédia: lek. Perlu dicek: vokal dan bunyi akhir.'
+				note: 'Rigg: "*leg*" = menelan. Coolsma: *lég* (taling); Wikipédia: *lek*. Perlu dicek: vokal dan bunyi akhir.'
 			},
 			{
 				su: 'lar ngaliwat',
@@ -1238,7 +1238,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Mobil lewat begitu saja, sama sekali tidak berhenti.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: lar = lewat, diperjelas dengan ngaliwat.'
+				note: 'Coolsma: *lar* = lewat, diperjelas dengan *ngaliwat*.'
 			},
 			{
 				su: 'rég eureun',
@@ -1250,7 +1250,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Motor itu berhenti mendadak di depan rumah.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: rég = berhenti, diperjelas dengan ngarandég. Wikipédia Sunda menulis tanpa diakritik (reg).'
+				note: 'Coolsma: *rég* = berhenti, diperjelas dengan *ngarandég*. Wikipédia Sunda menulis tanpa diakritik (*reg*).'
 			},
 			{
 				su: 'trét nulis',
@@ -1262,7 +1262,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sret, dia menulis namanya.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: trét = bunyi pena menggores. Lemes kata kerjanya: B nyerat.'
+				note: 'Coolsma: *trét* = bunyi pena menggores. Lemes kata kerjanya: B *nyerat*.'
 			},
 			{
 				su: 'cong nyembah',
@@ -1274,7 +1274,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia menyembah (sungkem) kepada ibunya.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: cong untuk membuat sembah.'
+				note: 'Coolsma: *cong* untuk membuat sembah.'
 			},
 			{
 				su: 'gantawang nyarékan',
@@ -1286,7 +1286,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ayahnya langsung memarahi dengan suara keras.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: gantawang = berkata tergesa dan keras.'
+				note: 'Coolsma: *gantawang* = berkata tergesa dan keras.'
 			},
 			{
 				su: 'celengok nyium',
@@ -1318,7 +1318,7 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Golédag waé anjeunna ngagolér.',
 					id: 'Dia rebahan telentang begitu saja.',
-					note: 'Wacana 2025, data (59), memakai ngagolér.'
+					note: 'Wacana 2025, data (59), memakai *ngagolér*.'
 				},
 				note: 'Wacana dan Coolsma: telentang di lantai tanpa bantal.'
 			},
@@ -1332,7 +1332,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gedebuk, jatuh telentang.',
 					note: 'Wacana 2025, data (4) (diakritik ditambahkan).'
 				},
-				note: 'Coolsma: nangkarak béngkang = telentang dengan kaki ditekuk ke atas.'
+				note: 'Coolsma: *nangkarak béngkang* = telentang dengan kaki ditekuk ke atas.'
 			},
 			{
 				su: 'bluk nyuuh',
@@ -1344,7 +1344,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tersandung, jatuh tertelungkup di tanah.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: bluk = bunyi tubuh jatuh, lalu menjatuhkan diri tertelungkup. Wikipédia juga mencatat bluk ngangkuban sebagai pasangan terpisah.'
+				note: 'Coolsma: *bluk* = bunyi tubuh jatuh, lalu menjatuhkan diri tertelungkup. Wikipédia juga mencatat *bluk ngangkuban* sebagai pasangan terpisah.'
 			},
 			{
 				su: 'deker digawé',
@@ -1356,7 +1356,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pagi-pagi langsung bekerja giat di sawah.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: deker = prak, pék (mulai mengerjakan).'
+				note: 'Coolsma: *deker* = *prak*, *pék* (mulai mengerjakan).'
 			},
 			{
 				su: 'brak dalahar',
@@ -1368,7 +1368,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Nasi sudah matang, semua langsung makan bersama.',
 					note: DISUSUN
 				},
-				note: 'Muhsin; Coolsma: brak dadaharan = mereka mulai makan. Dalahar = bentuk jamak dahar.'
+				note: 'Muhsin; Coolsma: *brak dadaharan* = mereka mulai makan. *Dalahar* = bentuk jamak *dahar*.'
 			},
 			{
 				su: 'gér seuri',
@@ -1376,7 +1376,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'loma',
 				class: 'panganteur',
 				example: { su: 'Gér saréréa seuri.', id: 'Semua orang tertawa serentak.', note: DISUSUN },
-				note: 'Hanya dari Coolsma (gér seuseurian = semua tertawa; gér hujan = hujan deras turun). Perlu dicek: kepala entri Coolsma bertaling (GÈR), tetapi contohnya tertulis dengan pepet.'
+				note: 'Hanya dari Coolsma (*gér seuseurian* = semua tertawa; *gér hujan* = hujan deras turun). Perlu dicek: kepala entri Coolsma bertaling (GÈR), tetapi contohnya tertulis dengan pepet.'
 			}
 		],
 		sources: [
@@ -1405,7 +1405,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Sejak pagi dia duduk termenung di beranda.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: jentul tidak dipakai sendiri; ngajentul = duduk membungkuk, tenggelam dalam pikiran; juga benda besar yang berdiri diam. Kantétan huleng jentul (termenung) ada di blog Linuhung Sunda. Lemes diuk: S calik, B linggih.'
+				note: 'Coolsma: *jentul* tidak dipakai sendiri; *ngajentul* = duduk membungkuk, tenggelam dalam pikiran; juga benda besar yang berdiri diam. Kantétan *huleng jentul* (termenung) ada di blog Linuhung Sunda. Lemes *diuk*: S *calik*, B *linggih*.'
 			},
 			{
 				su: 'lumpat ngabecir',
@@ -1417,7 +1417,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pencurinya kepergok, lalu lari kabur sekencang-kencangnya.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: ngabecir = lari cepat menjauh, kabur. Gabungan "lumpat ngabecir" dari pengetahuan umum; tidak ditemukan utuh di sumber.'
+				note: 'Coolsma: *ngabecir* = lari cepat menjauh, kabur. Gabungan "*lumpat ngabecir*" dari pengetahuan umum; tidak ditemukan utuh di sumber.'
 			},
 			{
 				su: 'ceurik ngabangingik',
@@ -1429,7 +1429,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak itu menangis terisak-isak di kamar.',
 					note: DISUSUN
 				},
-				note: 'Muhsin memasukkan ceurik ngabangingik ke kecap panganteb (karena itu kelas anteuran); Wacana menyebut ngabangingik kata kerja tangis dengan suara pelan dan durasi lama.'
+				note: 'Muhsin memasukkan *ceurik ngabangingik* ke *kecap panganteb* (karena itu kelas anteuran); Wacana menyebut *ngabangingik* kata kerja tangis dengan suara pelan dan durasi lama.'
 			},
 			{
 				su: 'ceurik ngadingdiut',
@@ -1441,7 +1441,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ingin jajan, anak itu menangis merengek terus.',
 					note: DISUSUN
 				},
-				note: 'Wacana (kata kerja tangis): mirip ngabangingik, khusus anak-anak.'
+				note: 'Wacana (kata kerja tangis): mirip *ngabangingik*, khusus anak-anak.'
 			},
 			{
 				su: 'ceurik ngageungeuik',
@@ -1465,7 +1465,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Usep dongkol tidak enak hati karena anaknya ditolak.',
 					note: 'Wacana 2025, data (55).'
 				},
-				note: 'Masuk data kecap anteuran Djajasudarma (Wacana data 55, Tabel 4), walau teks Wacana juga menyebutnya kata kerja. Wacana sendiri tidak konsisten: teks = kesal berkepanjangan, Tabel 4 = marah hebat (kaatt, okoru). Wikipédia Sunda mencatat pasangan terpisah "pédénghél keuheul" (panganteur kaayaan); hubungan médénghél dan pédénghél perlu dicek.'
+				note: 'Masuk data kecap anteuran Djajasudarma (Wacana data 55, Tabel 4), walau teks Wacana juga menyebutnya kata kerja. Wacana sendiri tidak konsisten: teks = kesal berkepanjangan, Tabel 4 = marah hebat (kaatt, okoru). Wikipédia Sunda mencatat pasangan terpisah "*pédénghél keuheul*" (panganteur kaayaan); hubungan *médénghél* dan *pédénghél* perlu dicek.'
 			},
 			{
 				su: 'ngageremet',
@@ -1489,7 +1489,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Jangan suka memendam ganjalan, lebih baik diceritakan.',
 					note: DISUSUN
 				},
-				note: 'Wacana 2025 (daftar kata kerja rasa kesal). Wacana juga mencatat neuteuli = dendam lama.'
+				note: 'Wacana 2025 (daftar kata kerja rasa kesal). Wacana juga mencatat *neuteuli* = dendam lama.'
 			}
 		],
 		sources: [
@@ -1517,7 +1517,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tidak terasa mengobrol, tahu-tahu hari sudah terang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: bray beurang (atau bray saja) = hari mulai terang. Rigg: brai = fajar menyingsing, juga mulai berangkat.'
+				note: 'Coolsma: *bray beurang* (atau *bray* saja) = hari mulai terang. Rigg: *brai* = fajar menyingsing, juga mulai berangkat.'
 			},
 			{
 				su: 'bray caang',
@@ -1548,7 +1548,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Malam tiba, anak-anak masuk ke rumah.',
 					note: DISUSUN
 				},
-				note: 'Dari Coolsma (reup peuting = malam tiba; kebalikan bray). Tidak ada di tabel Wikipédia.'
+				note: 'Dari Coolsma (*reup peuting* = malam tiba; kebalikan *bray*). Tidak ada di tabel Wikipédia.'
 			},
 			{
 				su: 'breg hujan',
@@ -1560,7 +1560,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Baru berangkat, hujan deras langsung turun.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: breg juga untuk menyerbu beramai-ramai (breg narajang).'
+				note: 'Coolsma: *breg* juga untuk menyerbu beramai-ramai (*breg narajang*).'
 			},
 			{
 				su: 'paralak hujan',
@@ -1572,7 +1572,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Hujan mulai turun, jemuran belum diangkat.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: paralak = bunyi tetes hujan besar yang jatuh.'
+				note: 'Coolsma: *paralak* = bunyi tetes hujan besar yang jatuh.'
 			},
 			{
 				su: 'lés leungit',
@@ -1584,7 +1584,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ditinggal sebentar, dompetnya lenyap.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: lés = hilang dari pandangan, juga pingsan. Wikipédia Sunda menulis tanpa diakritik (les). Lemes leungit: B ical.'
+				note: 'Coolsma: *lés* = hilang dari pandangan, juga pingsan. Wikipédia Sunda menulis tanpa diakritik (*les*). Lemes *leungit*: B *ical*.'
 			},
 			{
 				su: 'pés pareum',
@@ -1592,7 +1592,7 @@ export const anteuranVocab: VocabTheme[] = [
 				register: 'netral',
 				class: 'panganteur',
 				example: { su: 'Pés lampu pareum.', id: 'Lampu langsung padam.', note: DISUSUN },
-				note: 'Coolsma: pés juga untuk meninggal dunia. Wikipédia Sunda menulis tanpa diakritik (pes).'
+				note: 'Coolsma: *pés* juga untuk meninggal dunia. Wikipédia Sunda menulis tanpa diakritik (*pes*).'
 			},
 			{
 				su: 'jep jempé',
@@ -1604,7 +1604,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ssst, diam! Sudah malam, jangan bicara terus.',
 					note: 'Mahmud-Ampera 2017 (diakritik ditambahkan).'
 				},
-				note: 'Coolsma: jep jempé-rehe = langsung sunyi senyap.'
+				note: 'Coolsma: *jep jempé-rehe* = langsung sunyi senyap.'
 			},
 			{
 				su: 'plong ngemplong',
@@ -1616,7 +1616,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pepohonan sudah ditebang, pemandangan langsung terbuka lapang.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: plong = (pemandangan) lapang, terang, leluasa. Pemakaian terpisah "haté plong" = hati lega (pengetahuan umum).'
+				note: 'Coolsma: *plong* = (pemandangan) lapang, terang, leluasa. Pemakaian terpisah "*haté plong*" = hati lega (pengetahuan umum).'
 			},
 			{
 				su: 'prung ngamimitian',
@@ -1628,7 +1628,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak-anak langsung mulai bermain.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: prung juga berarti berangkat lari, dan bercerai (prung pegat).'
+				note: 'Coolsma: *prung* juga berarti berangkat lari, dan bercerai (*prung pegat*).'
 			},
 			{
 				su: 'jeprut pegat',
@@ -1663,7 +1663,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gelasnya jatuh, prak, pecah.',
 					note: DISUSUN
 				},
-				note: 'Wikikamus: peupeus untuk barang kaca atau gerabah yang pecah.'
+				note: 'Wikikamus: *peupeus* untuk barang kaca atau gerabah yang pecah.'
 			},
 			{
 				su: 'beletok potong',
@@ -1686,7 +1686,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ban motor meletus di jalan.',
 					note: DISUSUN
 				},
-				note: 'Wacana: beledug juga bunyi tembakan senapan.'
+				note: 'Wacana: *beledug* juga bunyi tembakan senapan.'
 			},
 			{
 				su: 'rob ngarogrog',
@@ -1698,7 +1698,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak-anak beramai-ramai mengerumuni penjual balon.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: rob = menyerbu beramai-ramai.'
+				note: 'Coolsma: *rob* = menyerbu beramai-ramai.'
 			},
 			{
 				su: 'rup dirungkupan',
@@ -1710,7 +1710,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Makanan langsung ditutup dengan tudung saji.',
 					note: DISUSUN
 				},
-				note: 'Coolsma: rup = menutupkan, menudungi.'
+				note: 'Coolsma: *rup* = menutupkan, menudungi.'
 			},
 			{
 				su: 'nyel ambek',
@@ -1720,9 +1720,9 @@ export const anteuranVocab: VocabTheme[] = [
 				example: {
 					su: 'Siswa téh geus kabeurangan deui, nyel wéh manéhna (guru) téh ambek.',
 					id: 'Murid itu kesiangan lagi, dia (guru) pun langsung naik darah.',
-					note: 'Wacana 2025, data (54); dalam sumber, manéhna = guru.'
+					note: 'Wacana 2025, data (54); dalam sumber, *manéhna* = guru.'
 				},
-				note: 'Tidak ada di tabel Wikipédia (tabel memberi pudigdig ambek); pasangan dari Wacana 2025 data (54).'
+				note: 'Tidak ada di tabel Wikipédia (tabel memberi *pudigdig ambek*); pasangan dari Wacana 2025 data (54).'
 			}
 		],
 		sources: [
@@ -1753,7 +1753,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Guk! Anjing itu menggonggong ke orang yang lewat.',
 					note: DISUSUN
 				},
-				note: 'Wikipédia: jegug sora anjing. Wacana: juga gog-gog.'
+				note: 'Wikipédia: *jegug* sora anjing. Wacana: juga *gog-gog*.'
 			},
 			{
 				su: 'jegur',
@@ -1777,7 +1777,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Duar, suara meriam keras sekali.',
 					note: 'Wacana 2025, data (42).'
 				},
-				note: 'Wacana: lebih keras dan lebih lambat daripada jegur.'
+				note: 'Wacana: lebih keras dan lebih lambat daripada *jegur*.'
 			},
 			{
 				su: 'dor',
@@ -1789,7 +1789,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dor, dor, senapan ditembakkan.',
 					note: 'Wacana 2025, data (37).'
 				},
-				note: 'Mahmud-Ampera: dor dibedil.'
+				note: 'Mahmud-Ampera: *dor dibedil*.'
 			},
 			{
 				su: 'beledag',
@@ -1801,7 +1801,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Suara peluru meledak di mana-mana, saling berlomba keras.',
 					note: 'Wacana 2025, data (39).'
 				},
-				note: 'Wacana: lebih keras dan lebih panjang daripada beledug.'
+				note: 'Wacana: lebih keras dan lebih panjang daripada *beledug*.'
 			},
 			{
 				su: 'kérésék',
@@ -1904,7 +1904,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Plung, tercebur jatuh ke kolam.',
 					note: 'Wacana 2025, data (6).'
 				},
-				note: 'Wacana: benda ringan, bunyi lembut, jatuh ke air. Mahmud-Ampera: plung kecemplung kana walungan (benda berat tapi kecil jatuh ke air). Sumber tidak sepakat soal berat benda.'
+				note: 'Wacana: benda ringan, bunyi lembut, jatuh ke air. Mahmud-Ampera: *plung kecemplung kana walungan* (benda berat tapi kecil jatuh ke air). Sumber tidak sepakat soal berat benda.'
 			},
 			{
 				su: 'gubrag',
@@ -1916,7 +1916,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gubrak, kayu dibanting.',
 					note: 'Wacana 2025, data (9).'
 				},
-				note: 'Wacana: gudubrag lebih keras lagi.'
+				note: 'Wacana: *gudubrag* lebih keras lagi.'
 			},
 			{
 				su: 'guprak',
@@ -1939,7 +1939,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Lalu setetes air mata mengalir di wajah.',
 					note: 'Wacana 2025, data (15).'
 				},
-				note: 'Coolsma: bunyi tetesan. Wikipédia juga mencatat "clak tumpak" (naik kendaraan).'
+				note: 'Coolsma: bunyi tetesan. Wikipédia juga mencatat "*clak tumpak*" (naik kendaraan).'
 			},
 			{
 				su: 'curulung',
@@ -1962,7 +1962,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Uhuk-uhuk, Mang Nana batuk.',
 					note: 'Wacana 2025, data (46).'
 				},
-				note: 'Wacana: uhu-uhu = batuk kering; éhé-éhé = batuk anak.'
+				note: 'Wacana: *uhu-uhu* = batuk kering; *éhé-éhé* = batuk anak.'
 			},
 			{
 				su: 'hiliwir',
@@ -2023,7 +2023,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Selesai lari, terengah-engah kecapekan.',
 					note: DISUSUN
 				},
-				note: 'Trilingga (Linuhung Sunda). Coolsma: ha-he-ho = mengeluarkan bunyi orang terengah-engah; hah = tiruan bunyi terengah.'
+				note: 'Trilingga (Linuhung Sunda). Coolsma: *ha-he-ho* = mengeluarkan bunyi orang terengah-engah; *hah* = tiruan bunyi terengah.'
 			},
 			{
 				su: 'pak-pik-pek',
@@ -2035,7 +2035,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ibu cekatan mengerjakan macam-macam di dapur.',
 					note: DISUSUN
 				},
-				note: 'Trilingga (Linuhung Sunda, hanya bentuk). Perlu dicek: tidak ada sumber yang memberi arti pak-pik-pek; arti disimpulkan dari Coolsma (pek = mulai mengerjakan, puk-pek = berulang).'
+				note: 'Trilingga (Linuhung Sunda, hanya bentuk). Perlu dicek: tidak ada sumber yang memberi arti *pak-pik-pek*; arti disimpulkan dari Coolsma (*pek* = mulai mengerjakan, *puk-pek* = berulang).'
 			},
 			{
 				su: 'tang-ting-tung',
@@ -2059,7 +2059,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bunyi angklung berdencing dari halaman.',
 					note: DISUSUN
 				},
-				note: 'Dwireka (Linuhung Sunda, hanya bentuk, golongan "nuduhkeun ti hiji"). Coolsma: crung = clung, tiruan bunyi angklung. Perlu dicek: tidak ada sumber yang memberi arti crung-creng.'
+				note: 'Dwireka (Linuhung Sunda, hanya bentuk, golongan "nuduhkeun ti hiji"). Coolsma: *crung* = *clung*, tiruan bunyi angklung. Perlu dicek: tidak ada sumber yang memberi arti *crung-creng*.'
 			},
 			{
 				su: 'jul-jol',
@@ -2071,7 +2071,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tamu berdatangan silih berganti sejak pagi.',
 					note: DISUSUN
 				},
-				note: 'Dwireka dari jol (datang). Rigg: jal-jol = datang berulang-ulang.'
+				note: 'Dwireka dari *jol* (datang). Rigg: *jal-jol* = datang berulang-ulang.'
 			},
 			{
 				su: 'luak-lieuk',
@@ -2095,7 +2095,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Di pasar, anak itu melihat ke sana kemari.',
 					note: DISUSUN
 				},
-				note: 'Dwireka dari tempo (lihat).'
+				note: 'Dwireka dari *tempo* (lihat).'
 			},
 			{
 				su: 'pulang-pelong',
@@ -2119,7 +2119,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Jangan colek-colek makanan yang akan dijual.',
 					note: DISUSUN
 				},
-				note: 'Dwireka dari toél (colek). Wikipédia menulis tual-toel.'
+				note: 'Dwireka dari *toél* (colek). Wikipédia menulis *tual-toel*.'
 			},
 			{
 				su: 'unak-anik',
@@ -2167,7 +2167,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia tertawa ngakak sampai sakit perut.',
 					note: DISUSUN
 				},
-				note: 'Dwisasana (Linuhung Sunda); dipakai sebagai panganteur sebelum seuri, pasangan cakakak seuri ada di tabel Wikipédia.'
+				note: 'Dwisasana (Linuhung Sunda); dipakai sebagai panganteur sebelum *seuri*, pasangan *cakakak seuri* ada di tabel Wikipédia.'
 			}
 		],
 		sources: [
@@ -2196,7 +2196,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Buk, seperti terdengar suara nangka jatuh.',
 					note: 'Wacana 2025, data (2).'
 				},
-				note: 'Bandingkan blug (orang, sangat keras) dan bleg (orang, keras).'
+				note: 'Bandingkan *blug* (orang, sangat keras) dan *bleg* (orang, keras).'
 			},
 			{
 				su: 'bleg labuh',
@@ -2208,7 +2208,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bruk, dia jatuh.',
 					note: 'Wacana 2025, data (3).'
 				},
-				note: 'Wacana (dari Djajasudarma): bleg = bunyi benda berat dan keras; bandingkan blek labuh = benda berat tapi lunak. Lemes labuh: B geubis.'
+				note: 'Wacana (dari Djajasudarma): *bleg* = bunyi benda berat dan keras; bandingkan *blek labuh* = benda berat tapi lunak. Lemes *labuh*: B *geubis*.'
 			},
 			{
 				su: 'pluk murag',
@@ -2220,7 +2220,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Pluk, jatuh tepat di depan hidung.',
 					note: 'Wacana 2025, data (5).'
 				},
-				note: 'Bunyi pelan, tidak ke air. Untuk jatuh ke air dipakai plung.'
+				note: 'Bunyi pelan, tidak ke air. Untuk jatuh ke air dipakai *plung*.'
 			},
 			{
 				su: 'gebut labuh',
@@ -2232,7 +2232,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Bruk jatuh ke lumpur, langsung menangis.',
 					note: 'Soal PAS kelas VI (diakritik ditambahkan).'
 				},
-				note: 'Wacana data (7): gebut untuk jatuhnya manusia atau hewan, keras tapi teredam. Lemes labuh: B geubis.'
+				note: 'Wacana data (7): *gebut* untuk jatuhnya manusia atau hewan, keras tapi teredam. Lemes *labuh*: B *geubis*.'
 			},
 			{
 				su: 'kaplok nyabok',
@@ -2244,7 +2244,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Plak, dia menampar laki-laki yang kurang ajar itu.',
 					note: 'Wacana 2025, data (23).'
 				},
-				note: 'Urutan kekuatan menurut Wacana: kaplok < gaplok < gampleng < jeprot.'
+				note: 'Urutan kekuatan menurut Wacana: *kaplok* < *gaplok* < *gampleng* < *jeprot*.'
 			},
 			{
 				su: 'jeprot ditampiling',
@@ -2267,7 +2267,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Buk, pipi kanan ditinju lagi.',
 					note: 'Wacana 2025, data (27).'
 				},
-				note: 'Urutan menurut Wacana: jebét (sedang) < jebot < jebrod (paling keras).'
+				note: 'Urutan menurut Wacana: *jebét* (sedang) < *jebot* < *jebrod* (paling keras).'
 			},
 			{
 				su: 'jebrod',
@@ -2279,7 +2279,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Buk, sebuah tinju nyasar ke kepalanya.',
 					note: 'Wacana 2025, data (28).'
 				},
-				note: 'Rigg mencatat jebrod juga untuk tali yang putus.'
+				note: 'Rigg mencatat *jebrod* juga untuk tali yang putus.'
 			},
 			{
 				su: 'rot diinum',
@@ -2291,7 +2291,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tanpa menunggu lagi, langsung diminum.',
 					note: 'Wacana 2025, data (33).'
 				},
-				note: 'Wacana: rot paling lirih dan paling cepat; regot lebih keras dan sedikit lebih lambat; leguk lebih keras; suruput menyeruput lama.'
+				note: 'Wacana: *rot* paling lirih dan paling cepat; *regot* lebih keras dan sedikit lebih lambat; *leguk* lebih keras; *suruput* menyeruput lama.'
 			},
 			{
 				su: 'suruput nginum',
@@ -2314,7 +2314,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Kepala saya nyut-nyutan sakit.',
 					note: 'Dipendekkan dari Wacana 2025, data (48).'
 				},
-				note: 'Wacana: jedud = sakit sangat hebat; celetit, celetot, cenut lebih ringan. Perlu dicek: teks Wacana = sedang, tetapi Tabel 3 (padanan Jepang zukin) = intensitas tinggi.'
+				note: 'Wacana: *jedud* = sakit sangat hebat; *celetit*, *celetot*, *cenut* lebih ringan. Perlu dicek: teks Wacana = sedang, tetapi Tabel 3 (padanan Jepang zukin) = intensitas tinggi.'
 			},
 			{
 				su: 'celetit nyeri',
@@ -2337,7 +2337,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Anak itu berlari cepat.',
 					note: 'Wacana 2025, data (62).'
 				},
-				note: 'Wacana: tirilik = langkah kecil cepat; torolong = lari seperti hewan; berebet = lari umum.'
+				note: 'Wacana: *tirilik* = langkah kecil cepat; *torolong* = lari seperti hewan; *berebet* = lari umum.'
 			},
 			{
 				su: 'telenjeng',
@@ -2360,7 +2360,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Gadis cantik itu berjalan anggun.',
 					note: 'Wacana 2025, data (60).'
 				},
-				note: 'Mapah = kata yang lebih halus atau sastra untuk berjalan (pengetahuan umum, perlu cek).'
+				note: '*Mapah* = kata yang lebih halus atau sastra untuk berjalan (pengetahuan umum, perlu cek).'
 			},
 			{
 				su: 'gandeuang leumpang',
@@ -2372,7 +2372,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia berjalan gagah diiringi angin semilir.',
 					note: 'Wacana 2025, data (61).'
 				},
-				note: 'Wacana: gidig = berjalan cepat bergegas (Wikipédia: gedig indit).'
+				note: 'Wacana: *gidig* = berjalan cepat bergegas (Wikipédia: *gedig indit*).'
 			},
 			{
 				su: 'séréngéh',
@@ -2384,7 +2384,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Maman nyengir melihat kelakuan Midun.',
 					note: 'Wacana 2025, data (57).'
 				},
-				note: 'Wacana: belenyéh = senyum bahagia; éléngéh = senyum menutupi malu.'
+				note: 'Wacana: *belenyéh* = senyum bahagia; *éléngéh* = senyum menutupi malu.'
 			},
 			{
 				su: 'goléhé saré',
@@ -2396,7 +2396,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Dia tidur berbaring santai di kasur.',
 					note: 'Wacana 2025, data (58).'
 				},
-				note: 'Wacana menyebut goléhé berbaring miring dan golépak telentang (setelah pingsan); keterangannya sedikit berbeda antarbagian, perlu cek.'
+				note: 'Wacana menyebut *goléhé* berbaring miring dan *golépak* telentang (setelah pingsan); keterangannya sedikit berbeda antarbagian, perlu cek.'
 			},
 			{
 				su: 'clo diuk',
@@ -2408,7 +2408,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Tak lama dia sudah duduk (di lantai) dekat kotak.',
 					note: 'Mahmud-Ampera 2017 (diakritik ditambahkan).'
 				},
-				note: 'Mahmud-Ampera: bukan duduk di kursi atau bangku. Bandingkan gék diuk.'
+				note: 'Mahmud-Ampera: bukan duduk di kursi atau bangku. Bandingkan *gék diuk*.'
 			},
 			{
 				su: 'clé',
@@ -2464,7 +2464,7 @@ export const anteuranVocab: VocabTheme[] = [
 					id: 'Ular merayap meliuk di kaki.',
 					note: 'Wacana 2025, data (50).'
 				},
-				note: 'Wacana: gagaranyaman = laba-laba merayap; gegerenyeman = semut merayap.'
+				note: 'Wacana: *gagaranyaman* = laba-laba merayap; *gegerenyeman* = semut merayap.'
 			},
 			{
 				su: 'gegerenyeman',

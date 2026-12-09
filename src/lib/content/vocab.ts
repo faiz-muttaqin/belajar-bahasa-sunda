@@ -14,13 +14,13 @@ export const vocab: VocabTheme[] = [
 				su: 'Sampurasun',
 				id: 'permisi, salam (saat bertamu)',
 				register: 'lemes',
-				note: 'Dijawab "Rampés" (silakan masuk).'
+				note: 'Dijawab "*Rampés*" (silakan masuk).'
 			},
 			{
 				su: 'Rampés',
 				id: 'silakan (jawaban sampurasun)',
 				register: 'lemes',
-				note: 'Arifin 2016 mencatat rampes = mangga.'
+				note: 'Arifin 2016 mencatat *rampes* = *mangga*.'
 			},
 			{ su: 'Wilujeng énjing', id: 'selamat pagi', register: 'lemes' },
 			{ su: 'Wilujeng siang', id: 'selamat siang', register: 'lemes' },
@@ -36,7 +36,7 @@ export const vocab: VocabTheme[] = [
 				su: 'Pangéstu',
 				id: 'baik, sehat (jawaban untuk diri sendiri)',
 				register: 'lemes',
-				note: 'Jangan jawab "damang" untuk diri sendiri dalam bahasa yang sangat halus; dalam praktik "damang" juga terdengar.'
+				note: 'Jangan jawab "*damang*" untuk diri sendiri dalam bahasa yang sangat halus; dalam praktik "*damang*" juga terdengar.'
 			},
 			{ su: 'Hatur nuhun', id: 'terima kasih', register: 'lemes', alt: 'nuhun (lebih santai)' },
 			{ su: 'Sami-sami', id: 'sama-sama', register: 'lemes', alt: 'sawangsulna' },
@@ -44,7 +44,7 @@ export const vocab: VocabTheme[] = [
 				su: 'Punten',
 				id: 'permisi, maaf (mengganggu)',
 				register: 'lemes',
-				note: 'Dijawab "Mangga".'
+				note: 'Dijawab "*Mangga*".'
 			},
 			{ su: 'Mangga', id: 'silakan, mari', register: 'lemes', alt: 'heug, pék (loma)' },
 			{ su: 'Hapunten', id: 'maaf', register: 'lemes', alt: 'hampura (loma)' },
@@ -53,7 +53,7 @@ export const vocab: VocabTheme[] = [
 				id: 'ya',
 				register: 'lemes',
 				alt: 'enya (loma), heueuh (kasar)',
-				note: 'heueuh: Coolsma memberi k.p. (kasar pisan) dan Wikikamus cohag; Mojok juga menyebutnya kasar, tetapi lazim dan akrab di antara teman, adik atau yang lebih muda. Jangan dipakai kepada orang yang dihormati, lebih tua atau belum dikenal.'
+				note: '*heueuh*: Coolsma memberi k.p. (kasar pisan) dan Wikikamus cohag; Mojok juga menyebutnya kasar, tetapi lazim dan akrab di antara teman, adik atau yang lebih muda. Jangan dipakai kepada orang yang dihormati, lebih tua atau belum dikenal.'
 			},
 			{ su: 'Teu', id: 'tidak', register: 'netral', alt: 'henteu' },
 			{
@@ -74,7 +74,7 @@ export const vocab: VocabTheme[] = [
 				su: 'Teu nanaon',
 				id: 'tidak apa-apa',
 				register: 'netral',
-				note: 'Pengetahuan umum; sawios (lemes) ada di Arifin 2016.'
+				note: 'Pengetahuan umum; *sawios* (lemes) ada di Arifin 2016.'
 			}
 		],
 		sources: [
@@ -104,28 +104,28 @@ export const vocab: VocabTheme[] = [
 				id: 'sebelas',
 				register: 'netral',
 				alt: 'sabelas',
-				note: 'Coolsma 1913 (bab Telwoord dan lema WELAS) menulis sawelas; sabelas adalah varian yang ditulis Wikivoyage. Belasan dibentuk dengan welas (11 sampai 19), tilu welas = 13.'
+				note: 'Coolsma 1913 (bab Telwoord dan lema WELAS) menulis *sawelas*; *sabelas* adalah varian yang ditulis Wikivoyage. Belasan dibentuk dengan *welas* (11 sampai 19), *tilu welas* = 13.'
 			},
 			{
 				su: 'dua welas',
 				id: 'dua belas',
 				register: 'netral',
 				alt: 'dua belas',
-				note: 'Coolsma 1913 (lema WELAS) menulis doewa welas untuk 12; belas adalah varian yang kurang lazim di kamus itu. Wikivoyage menulis dua balas.'
+				note: 'Coolsma 1913 (lema WELAS) menulis *doewa welas* untuk 12; *belas* adalah varian yang kurang lazim di kamus itu. Wikivoyage menulis *dua balas*.'
 			},
 			{
 				su: 'tilu welas',
 				id: 'tiga belas',
 				register: 'netral',
 				alt: 'tilu belas',
-				note: 'Welas adalah pembentuk angka 11 sampai 19 (Coolsma 1913, lema WELAS). Lema BELAS di kamus itu hanya merujuk ke welas dengan keterangan welas lebih lazim, jadi belas adalah varian; Wikivoyage menulis tilu belas.'
+				note: '*Welas* adalah pembentuk angka 11 sampai 19 (Coolsma 1913, lema WELAS). Lema BELAS di kamus itu hanya merujuk ke *welas* dengan keterangan *welas* lebih lazim, jadi *belas* adalah varian; Wikivoyage menulis *tilu belas*.'
 			},
 			{
 				su: 'lima welas',
 				id: 'lima belas',
 				register: 'netral',
 				alt: 'lima belas',
-				note: 'Coolsma 1913 mencontohkan tanggal salapan welas (19). Varian belas seperti pada tilu welas.'
+				note: 'Coolsma 1913 mencontohkan tanggal *salapan welas* (19). Varian *belas* seperti pada *tilu welas*.'
 			},
 			{ su: 'dua puluh', id: 'dua puluh', register: 'netral' },
 			{
@@ -133,14 +133,14 @@ export const vocab: VocabTheme[] = [
 				id: 'dua puluh satu',
 				register: 'netral',
 				alt: 'dua likur (22), tilu likur (23)',
-				note: 'Coolsma 1913 (lema LIKOER): likur membentuk 21 sampai 29, salikur = 21, dua likur = 22; Wikivoyage memuat salikur, dua likur, tilu likur.'
+				note: 'Coolsma 1913 (lema LIKOER): *likur* membentuk 21 sampai 29, *salikur* = 21, *dua likur* = 22; Wikivoyage memuat *salikur*, *dua likur*, *tilu likur*.'
 			},
 			{
 				su: 'salawé',
 				id: 'dua puluh lima',
 				register: 'netral',
 				alt: 'lima likur',
-				note: 'Coolsma 1913: 25 punya sebutan sendiri salawe, orang juga berkata lima likur. Wikivoyage memuat salawe.'
+				note: 'Coolsma 1913: 25 punya sebutan sendiri *salawe*, orang juga berkata *lima likur*. Wikivoyage memuat *salawe*.'
 			},
 			{ su: 'saratus', id: 'seratus', register: 'netral' },
 			{ su: 'sarébu', id: 'seribu', register: 'netral' },
@@ -148,7 +148,7 @@ export const vocab: VocabTheme[] = [
 				su: 'dua puluh rébu',
 				id: 'dua puluh ribu',
 				register: 'netral',
-				note: 'rébu = ribu, berguna di pasar.'
+				note: '*rébu* = ribu, berguna di pasar.'
 			},
 			{ su: 'sajuta', id: 'sejuta', register: 'netral', note: 'Pengetahuan umum.' },
 			{ su: 'satengah', id: 'setengah', register: 'netral', note: 'Pengetahuan umum.' },
@@ -184,7 +184,7 @@ export const vocab: VocabTheme[] = [
 				su: 'jam / tabuh',
 				id: 'jam (pukul)',
 				register: 'netral',
-				note: 'Mamikos: "tabuh opat sonten" = jam empat sore.'
+				note: 'Mamikos: "*tabuh opat sonten*" = jam empat sore.'
 			},
 			{ su: 'bulan', id: 'bulan', register: 'loma', alt: 'sasih' },
 			{ su: 'taun', id: 'tahun', register: 'netral' },
@@ -211,7 +211,7 @@ export const vocab: VocabTheme[] = [
 				id: 'ibu',
 				register: 'loma',
 				alt: 'S: pun biang; B: tuang ibu',
-				note: 'Sapaan langsung: Ema, Mamah, Ibu.'
+				note: 'Sapaan langsung: *Ema, Mamah, Ibu*.'
 			},
 			{ su: 'aki', id: 'kakek', register: 'loma', alt: 'S: pun aki; B: tuang eyang' },
 			{ su: 'nini', id: 'nenek', register: 'loma', alt: 'S: pun nini; B: tuang eyang' },
@@ -222,7 +222,7 @@ export const vocab: VocabTheme[] = [
 				su: 'tétéh / téh',
 				id: 'kakak perempuan, mbak (sapaan)',
 				register: 'netral',
-				note: 'Bedakan dengan partikel téh dan minuman téh.'
+				note: 'Bedakan dengan partikel *téh* dan minuman *téh*.'
 			},
 			{ su: 'ujang / jang', id: 'sapaan anak laki-laki', register: 'netral' },
 			{ su: 'enéng / néng', id: 'sapaan anak/perempuan muda', register: 'netral' },
@@ -285,7 +285,7 @@ export const vocab: VocabTheme[] = [
 				su: 'téh',
 				id: 'teh (minuman)',
 				register: 'netral',
-				note: 'Sama bunyinya dengan partikel téh; konteks yang membedakan ("téh manis").'
+				note: 'Sama bunyinya dengan partikel *téh*; konteks yang membedakan ("*téh manis*").'
 			},
 			{ su: 'endog', id: 'telur', register: 'netral' },
 			{ su: 'uyah', id: 'garam', register: 'netral' },
@@ -294,7 +294,7 @@ export const vocab: VocabTheme[] = [
 				su: 'lauk',
 				id: 'ikan; lauk',
 				register: 'netral',
-				note: 'Di Sunda lauk biasanya berarti ikan (pengetahuan umum, perlu cek).'
+				note: 'Di Sunda *lauk* biasanya berarti ikan (pengetahuan umum, perlu cek).'
 			},
 			{ su: 'hayam', id: 'ayam', register: 'netral', note: 'Pengetahuan umum.' },
 			{ su: 'cau', id: 'pisang', register: 'netral' },
@@ -307,7 +307,7 @@ export const vocab: VocabTheme[] = [
 				id: 'comro (gorengan isi oncom)',
 				register: 'loma',
 				alt: 'combét',
-				note: 'detikJabar: dalam lemes disebut combét (oncom di jero).'
+				note: 'detikJabar: dalam lemes disebut *combét* (*oncom di jero*).'
 			},
 			{ su: 'ngeunah', id: 'enak', register: 'loma', alt: 'raos' },
 			{ su: 'amis', id: 'manis', register: 'netral', note: 'Pengetahuan umum.' },
@@ -315,7 +315,7 @@ export const vocab: VocabTheme[] = [
 				su: 'lada',
 				id: 'pedas',
 				register: 'netral',
-				note: 'Pengetahuan umum. Hati-hati: lada di Sunda = pedas, bukan merica.'
+				note: 'Pengetahuan umum. Hati-hati: *lada* di Sunda = pedas, bukan merica.'
 			},
 			{ su: 'haseum', id: 'asam', register: 'netral', note: 'Pengetahuan umum.' },
 			{ su: 'lapar', id: 'lapar', register: 'netral' },
@@ -374,7 +374,7 @@ export const vocab: VocabTheme[] = [
 				su: 'leumpang',
 				id: 'berjalan kaki',
 				register: 'loma',
-				note: 'Wikipedia memberi nyacat sebagai lemes; jarang terdengar, perlu cek.'
+				note: 'Wikipedia memberi *nyacat* sebagai lemes; jarang terdengar, perlu cek.'
 			},
 			{ su: 'lumpat', id: 'lari', register: 'netral' },
 			{ su: 'diuk', id: 'duduk', register: 'loma', alt: 'S: calik; B: linggih' },
@@ -429,7 +429,7 @@ export const vocab: VocabTheme[] = [
 				su: 'tiis',
 				id: 'sejuk, dingin',
 				register: 'netral',
-				note: 'tiris = kedinginan (rasa di badan).'
+				note: '*tiris* = kedinginan (rasa di badan).'
 			},
 			{ su: 'panas', id: 'panas', register: 'netral' }
 		],
@@ -447,7 +447,7 @@ export const vocab: VocabTheme[] = [
 				su: 'sieun',
 				id: 'takut',
 				register: 'netral',
-				note: 'Pengetahuan umum; Arifin memberi inggis/risi dengan lemes rempan.'
+				note: 'Pengetahuan umum; Arifin memberi *inggis*/*risi* dengan lemes *rempan*.'
 			},
 			{ su: 'éra', id: 'malu', register: 'loma', alt: 'S: isin; B: lingsem' },
 			{ su: 'sono', id: 'kangen', register: 'netral', note: 'Pengetahuan umum.' },
@@ -481,26 +481,26 @@ export const vocab: VocabTheme[] = [
 				su: 'iraha',
 				id: 'kapan',
 				register: 'netral',
-				note: 'Sama di loma dan lemes. ti iraha = sejak kapan.'
+				note: 'Sama di loma dan lemes. *ti iraha* = sejak kapan.'
 			},
 			{
 				su: 'di mana',
 				id: 'di mana',
 				register: 'loma',
 				alt: 'di manten',
-				note: 'Wikipedia Inggris memberi (di) manten sebagai bentuk lemes; Wikikamus mengartikan manten "mana".'
+				note: 'Wikipedia Inggris memberi (di) *manten* sebagai bentuk lemes; Wikikamus mengartikan *manten* "mana".'
 			},
 			{
 				su: 'ka mana',
 				id: 'ke mana',
 				register: 'netral',
-				note: 'Pamekar Kelas II: "Ka mana ibuna Randi meuli karcis?"'
+				note: 'Pamekar Kelas II: "*Ka mana ibuna Randi meuli karcis*?"'
 			},
 			{
 				su: 'ti mana',
 				id: 'dari mana',
 				register: 'netral',
-				note: 'Pamekar Kelas II: "Ari cai hujan ti mana asalna?"'
+				note: 'Pamekar Kelas II: "*Ari cai hujan ti mana asalna*?"'
 			},
 			{ su: 'kumaha', id: 'bagaimana', register: 'netral' },
 			{ su: 'sabaraha', id: 'berapa', register: 'netral' },
@@ -508,13 +508,13 @@ export const vocab: VocabTheme[] = [
 				su: 'naha / kunaon',
 				id: 'kenapa',
 				register: 'netral',
-				note: 'Wikipedia Inggris menulis naha, kunaon; Wikikamus dan Wiktionary mengartikan keduanya "mengapa". Pamekar Kelas II: "Ran, kunaon kamari teu sakola?"'
+				note: 'Wikipedia Inggris menulis *naha*, *kunaon*; Wikikamus dan Wiktionary mengartikan keduanya "mengapa". Pamekar Kelas II: "*Ran, kunaon kamari teu sakola*?"'
 			},
 			{
 				su: 'mana',
 				id: 'yang mana',
 				register: 'netral',
-				note: 'Mana tampak dalam di mana, ka mana dan ti mana di sumber. Arti "yang mana" berdiri sendiri belum ditemukan di sumber yang dibaca; berasal dari glos lama g:kalimat-tanya, perlu cek.'
+				note: '*Mana* tampak dalam di mana, *ka mana* dan *ti mana* di sumber. Arti "yang mana" berdiri sendiri belum ditemukan di sumber yang dibaca; berasal dari glos lama g:kalimat-tanya, perlu cek.'
 			}
 		],
 		sources: [
@@ -535,27 +535,32 @@ export const vocab: VocabTheme[] = [
 				su: 'ieu',
 				id: 'ini',
 				register: 'netral',
-				note: 'Wikikamus mencatat dua entri ieu, satu diartikan "ini" dan satu "itu"; yang "itu" tampak keliru karena Wiktionary Inggris dan Wikipedia Inggris ("nu ieu") sepakat "this".'
+				note: 'Wikikamus mencatat dua entri *ieu*, satu diartikan "ini" dan satu "itu"; yang "itu" tampak keliru karena Wiktionary Inggris dan Wikipedia Inggris ("*nu ieu*") sepakat "this".'
 			},
 			{
 				su: 'éta',
 				id: 'itu',
 				register: 'netral',
-				note: 'Wikikamus dan Wiktionary Inggris: "that". Wikikamus juga mencatat ejaan eta.'
+				note: 'Wikikamus dan Wiktionary Inggris: "that". Wikikamus juga mencatat ejaan *eta*.'
 			},
 			{
 				su: 'itu',
 				id: 'itu',
 				register: 'netral',
 				example: { su: 'itu gedong', id: 'gedung itu' },
-				note: 'Wikipédia Sunda (Kecap) mencantumkannya bersama ieu, éta, kitu, kieu sebagai kecap panuduh wacana, dengan contoh "itu gedong". Sumber lain di tema ini memakai éta; itu mungkin juga dikenal sebagai serapan, jadi éta tetap bentuk utama (perlu cek).'
+				note: 'Wikipédia Sunda (Kecap) mencantumkannya bersama *ieu*, *éta*, *kitu*, *kieu* sebagai *kecap panuduh wacana*, dengan contoh "*itu gedong*". Sumber lain di tema ini memakai *éta*; itu mungkin juga dikenal sebagai serapan, jadi *éta* tetap bentuk utama (perlu cek).'
 			},
-			{ su: 'dieu', id: 'sini', register: 'netral', note: 'di dieu = di sini, ka dieu = ke sini.' },
+			{
+				su: 'dieu',
+				id: 'sini',
+				register: 'netral',
+				note: '*di dieu* = di sini, *ka dieu* = ke sini.'
+			},
 			{
 				su: 'dinya',
 				id: 'situ (dekat lawan bicara)',
 				register: 'netral',
-				note: 'Wiktionary Inggris: "there (at some distance from the speaker)"; juga dipakai sebagai kata ganti "kamu" (dinya). Wikikamus: di dinya = di situ.'
+				note: 'Wiktionary Inggris: "there (at some distance from the speaker)"; juga dipakai sebagai kata ganti "kamu" (*dinya*). Wikikamus: *di dinya* = di situ.'
 			},
 			{
 				su: 'ditu',
@@ -567,13 +572,13 @@ export const vocab: VocabTheme[] = [
 				su: 'kieu',
 				id: 'begini',
 				register: 'netral',
-				note: 'Pamekar Kelas II: "Kieu carana mah."'
+				note: 'Pamekar Kelas II: "*Kieu carana mah*."'
 			},
 			{
 				su: 'kitu',
 				id: 'begitu',
 				register: 'netral',
-				note: 'Wiktionary Inggris: "thus; in that way, like that". Pamekar Kelas I: "Da apan kitu dina hirup mah".'
+				note: 'Wiktionary Inggris: "thus; in that way, like that". Pamekar Kelas I: "*Da apan kitu dina hirup mah*".'
 			}
 		],
 		sources: [
@@ -596,40 +601,40 @@ export const vocab: VocabTheme[] = [
 				su: 'di',
 				id: 'di',
 				register: 'netral',
-				note: 'Penanda tempat (di imah = di rumah). Wikipedia Inggris: di untuk posisi.'
+				note: 'Penanda tempat (*di imah* = di rumah). Wikipedia Inggris: di untuk posisi.'
 			},
 			{
 				su: 'ka',
 				id: 'ke',
 				register: 'netral',
-				note: 'Arah menuju tempat atau orang (ka pasar). Wikipedia Inggris dan Wikikamus.'
+				note: 'Arah menuju tempat atau orang (*ka pasar*). Wikipedia Inggris dan Wikikamus.'
 			},
-			{ su: 'ti', id: 'dari', register: 'netral', note: 'Asal (ti Bandung). Wikipedia Inggris.' },
+			{ su: 'ti', id: 'dari', register: 'netral', note: 'Asal (*ti Bandung*). Wikipedia Inggris.' },
 			{
 				su: 'dina',
 				id: 'pada, di (tempat atau waktu khusus)',
 				register: 'netral',
-				note: 'Wikipedia Inggris: dina atau na untuk posisi khusus, dibedakan dari di. Pasangannya kana (ke, pada benda) dan tina (dari, terbuat dari).'
+				note: 'Wikipedia Inggris: *dina* atau *na* untuk posisi khusus, dibedakan dari di. Pasangannya *kana* (ke, pada benda) dan *tina* (dari, terbuat dari).'
 			},
 			{
 				su: 'ku',
 				id: 'oleh; dengan, karena',
 				register: 'netral',
-				note: 'Penanda pelaku pada pasif (dibantun ku abdi = dibawa oleh saya). Wikikamus: "oleh, karena".'
+				note: 'Penanda pelaku pada pasif (*dibantun ku abdi* = dibawa oleh saya). Wikikamus: "oleh, karena".'
 			},
 			{
 				su: 'jeung',
 				id: 'dan, dengan',
 				register: 'loma',
 				alt: 'sareng',
-				note: 'Pasangan lemes menurut Arifin 2016 dan hibersunda (sareng).'
+				note: 'Pasangan lemes menurut Arifin 2016 dan hibersunda (*sareng*).'
 			},
 			{
 				su: 'tur',
 				id: 'dan juga, serta',
 				register: 'netral',
 				alt: 'sarta',
-				note: 'Wiktionary Inggris: tur "and also, as well as"; sarta "and; as well as". Hubungan loma dan lemes keduanya tidak tercatat di sumber.'
+				note: 'Wiktionary Inggris: *tur* "and also, as well as"; *sarta* "and; as well as". Hubungan loma dan lemes keduanya tidak tercatat di sumber.'
 			},
 			{ su: 'atawa', id: 'atau', register: 'netral' },
 			{
@@ -637,21 +642,21 @@ export const vocab: VocabTheme[] = [
 				id: 'tetapi',
 				register: 'loma',
 				alt: 'nanging',
-				note: 'Wikikamus: nanging = tetapi; hibersunda memuat tapi.'
+				note: 'Wikikamus: *nanging* = tetapi; hibersunda memuat *tapi*.'
 			},
 			{
 				su: 'sabab',
 				id: 'sebab, karena',
 				register: 'loma',
 				alt: 'margi',
-				note: 'hibersunda: sabab loma, margi lemes (untuk orang lain).'
+				note: 'hibersunda: *sabab* loma, *margi* lemes (untuk orang lain).'
 			},
 			{
 				su: 'lamun',
 				id: 'kalau, jika',
 				register: 'loma',
 				alt: 'upami',
-				note: 'hibersunda dan Wikikamus: lamun loma, upami lemes.'
+				note: 'hibersunda dan Wikikamus: *lamun* loma, *upami* lemes.'
 			},
 			{
 				su: 'saméméh',
@@ -686,7 +691,7 @@ export const vocab: VocabTheme[] = [
 				su: 'Senén',
 				id: 'Senin',
 				register: 'netral',
-				note: 'Pamekar Kelas II: "Poé Senén tugas pikétna Yudi".'
+				note: 'Pamekar Kelas II: "*Poé Senén tugas pikétna Yudi*".'
 			},
 			{ su: 'Salasa', id: 'Selasa', register: 'netral' },
 			{ su: 'Rebo', id: 'Rabu', register: 'netral' },
@@ -695,7 +700,7 @@ export const vocab: VocabTheme[] = [
 				su: "Juma'ah",
 				id: 'Jumat',
 				register: 'netral',
-				note: "Wikivoyage menulis Juma'ah; Pamekar Kelas II menulis Jumaah."
+				note: "Wikivoyage menulis *Juma'ah*; Pamekar Kelas II menulis *Jumaah*."
 			},
 			{ su: 'Saptu', id: 'Sabtu', register: 'netral' },
 			{
@@ -703,7 +708,7 @@ export const vocab: VocabTheme[] = [
 				id: 'Minggu',
 				register: 'netral',
 				alt: 'Minggu',
-				note: 'Wikivoyage: Ahad / Minggu.'
+				note: 'Wikivoyage: *Ahad* / Minggu.'
 			},
 			{ su: 'Januari', id: 'Januari', register: 'netral' },
 			{ su: 'Pébruari', id: 'Februari', register: 'netral' },
@@ -763,19 +768,19 @@ export const vocab: VocabTheme[] = [
 				su: 'déwék',
 				id: 'saya, aku',
 				register: 'loma',
-				note: 'Loma, sejajar dengan kuring (Wikipédia Sunda).'
+				note: 'Loma, sejajar dengan *kuring* (Wikipédia Sunda).'
 			},
 			{
 				su: 'urang',
 				id: 'saya, aku; kita (inklusif)',
 				register: 'loma',
-				note: 'Loma. Juga berarti "kita" bila lawan bicara ikut termasuk; kata urang lain berarti "orang".'
+				note: 'Loma. Juga berarti "kita" bila lawan bicara ikut termasuk; kata *urang* lain berarti "orang".'
 			},
 			{
 				su: 'kami / kaula',
 				id: 'saya, aku (meninggikan diri)',
 				register: 'loma',
-				note: 'Loma yang "ngaluhurkeun ajén sorangan" (meninggikan nilai diri sendiri). Wikikamus: dipakai kepada orang yang sudah sangat akrab. Bukan "kami" eksklusif seperti di bahasa Indonesia.',
+				note: 'Loma yang "*ngaluhurkeun ajén sorangan*" (meninggikan nilai diri sendiri). Wikikamus: dipakai kepada orang yang sudah sangat akrab. Bukan "kami" eksklusif seperti di bahasa Indonesia.',
 				example: {
 					su: 'Kaula rék nitah ka Patih Lirbaya.',
 					id: 'Aku mau menyuruh Patih Lirbaya.',
@@ -797,7 +802,7 @@ export const vocab: VocabTheme[] = [
 				su: 'sim kuring sadayana',
 				id: 'kami (eksklusif)',
 				register: 'lemes',
-				note: 'Lemes resmi, jamak dari sim kuring; lawan bicara tidak ikut.',
+				note: 'Lemes resmi, jamak dari *sim kuring*; lawan bicara tidak ikut.',
 				example: {
 					su: 'Sim kuring sadayana baris dongkap luyu sareng pamundut.',
 					id: 'Kami semua akan datang sesuai permintaan.',
@@ -808,7 +813,7 @@ export const vocab: VocabTheme[] = [
 				su: 'abdi sadayana',
 				id: 'kami (eksklusif)',
 				register: 'lemes',
-				note: 'Lemes tidak resmi, jamak dari abdi.',
+				note: 'Lemes tidak resmi, jamak dari *abdi*.',
 				example: {
 					su: 'Abdi sadayana nyanggakeun kumaha kasapukan balaréa waé.',
 					id: 'Kami semua menyerahkan kepada kesepakatan bersama saja.',
@@ -825,14 +830,14 @@ export const vocab: VocabTheme[] = [
 				su: 'kuring saréréa',
 				id: 'kami semua (eksklusif)',
 				register: 'loma',
-				note: 'Loma, jamak dari kuring.'
+				note: 'Loma, jamak dari *kuring*.'
 			},
 			{
 				su: 'arurang',
 				id: 'kita (inklusif)',
 				register: 'loma',
 				alt: 'urang',
-				note: 'Wikipedia Inggris: arurang / urang untuk "kita" loma; Wikikamus: arurang = kami, kita.'
+				note: 'Wikipedia Inggris: *arurang* / *urang* untuk "kita" loma; Wikikamus: *arurang* = kami, kita.'
 			},
 			{
 				su: 'aing kabéhan',
@@ -866,7 +871,7 @@ export const vocab: VocabTheme[] = [
 				su: 'hidep',
 				id: 'kamu (kepada yang lebih muda)',
 				register: 'lemes',
-				note: 'Wikipedia Inggris dan Wikikamus: lemes atau biasa kepada yang lebih muda atau anak kecil. Wikipédia Sunda (Citakan Tatakrama) menaruhnya di kolom loma bersama manéh; sumber berbeda.'
+				note: 'Wikipedia Inggris dan Wikikamus: lemes atau biasa kepada yang lebih muda atau anak kecil. Wikipédia Sunda (Citakan Tatakrama) menaruhnya di kolom loma bersama *manéh*; sumber berbeda.'
 			},
 			{
 				su: 'manéh',
@@ -883,13 +888,13 @@ export const vocab: VocabTheme[] = [
 				su: 'silaing',
 				id: 'kamu, engkau',
 				register: 'loma',
-				note: 'Loma, sejajar dengan manéh (Wikipédia Sunda dan Wikipedia Inggris).'
+				note: 'Loma, sejajar dengan *manéh* (Wikipédia Sunda dan Wikipedia Inggris).'
 			},
 			{
 				su: 'sia',
 				id: 'kamu (kasar)',
 				register: 'kasar',
-				note: 'Kasar; sepadan dengan aing.',
+				note: 'Kasar; sepadan dengan *aing*.',
 				example: {
 					su: 'Sia ku aing rék diteunggeul.',
 					id: 'Kamu mau kupukul.',
@@ -900,7 +905,7 @@ export const vocab: VocabTheme[] = [
 				su: 'aranjeun',
 				id: 'kalian',
 				register: 'lemes',
-				note: 'Lemes, jamak dari anjeun.',
+				note: 'Lemes, jamak dari *anjeun*.',
 				example: {
 					su: 'Aranjeun kudu apal yén organisasi mah kudu digawé babarengan.',
 					id: 'Kalian harus tahu bahwa organisasi itu harus dikerjakan bersama.',
@@ -917,7 +922,7 @@ export const vocab: VocabTheme[] = [
 				su: 'hidep saréréa',
 				id: 'kalian semua (kepada yang lebih muda)',
 				register: 'lemes',
-				note: 'Lemes kepada sahandapeun (yang lebih muda atau lebih rendah).',
+				note: 'Lemes kepada *sahandapeun* (yang lebih muda atau lebih rendah).',
 				example: {
 					su: 'Hidep saréréa adi-adi bapa sing junun lamun dialajarna téh.',
 					id: 'Kalian semua, adik-adik Bapak, tekunlah dalam belajar.',
@@ -928,7 +933,7 @@ export const vocab: VocabTheme[] = [
 				su: 'maranéh',
 				id: 'kalian',
 				register: 'loma',
-				note: 'Loma, jamak dari manéh.',
+				note: 'Loma, jamak dari *manéh*.',
 				example: {
 					su: 'Maranéh kudu bener dina nyanghareupan masalah jeung babaturan téh.',
 					id: 'Kalian harus benar dalam menghadapi masalah dengan teman.',
@@ -939,13 +944,13 @@ export const vocab: VocabTheme[] = [
 				su: 'saria / sararia',
 				id: 'kalian (kasar)',
 				register: 'kasar',
-				note: 'Hanya Wikipedia Inggris (saria, sararia, kolom kasar); Wikikamus mengartikan sararia "kalian (lebih banyak lagi)".'
+				note: 'Hanya Wikipedia Inggris (*saria*, *sararia*, kolom kasar); Wikikamus mengartikan *sararia* "kalian (lebih banyak lagi)".'
 			},
 			{
 				su: 'mantenna',
 				id: 'beliau, dia (yang sangat dihormati)',
 				register: 'lemes',
-				note: 'Lemes kepada yang dihormati; lebih tinggi dari anjeunna.',
+				note: 'Lemes kepada yang dihormati; lebih tinggi dari *anjeunna*.',
 				example: {
 					su: 'Mantenna mah parantos jejem ku pangarti jeung pangalaman.',
 					id: 'Beliau sudah matang dengan pengertian dan pengalaman (terjemahan jejem perlu cek).',
@@ -984,7 +989,7 @@ export const vocab: VocabTheme[] = [
 				su: 'aranjeunna',
 				id: 'mereka',
 				register: 'lemes',
-				note: 'Lemes, jamak dari anjeunna.',
+				note: 'Lemes, jamak dari *anjeunna*.',
 				example: {
 					su: 'Aranjeunna mah langkung paos kana pasualan pangajaran di sakola mah.',
 					id: 'Mereka lebih paham soal pengajaran di sekolah (terjemahan paos perlu cek).',
@@ -995,7 +1000,7 @@ export const vocab: VocabTheme[] = [
 				su: 'maranéhna',
 				id: 'mereka',
 				register: 'loma',
-				note: 'Loma, jamak dari manéhna.',
+				note: 'Loma, jamak dari *manéhna*.',
 				example: {
 					su: 'Maranéhna kudu apal kana aturan di pabrik anu teu meunang direumpak.',
 					id: 'Mereka harus tahu aturan di pabrik yang tidak boleh dilanggar.',

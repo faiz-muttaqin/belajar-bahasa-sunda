@@ -150,7 +150,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		meaning: 'kami, kita (jamak)',
 		loma: 'urang, kuring saréréa',
 		lemesSorangan: 'abdi sadayana',
-		note: 'urang bisa berarti "kita" termasuk lawan bicara. Kecap sulur mencatat kami sebagai kata ganti orang pertama tunggal, bukan "kami" seperti bahasa Indonesia.',
+		note: '*urang* bisa berarti "kita" termasuk lawan bicara. Kecap sulur mencatat *kami* sebagai kata ganti orang pertama tunggal, bukan "*kami*" seperti bahasa Indonesia.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-suwiki-kecap-sulur']
 	},
 	{
@@ -159,8 +159,8 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'maranéh, hidep saréréa',
 		lemesBatur: 'aranjeun',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai hidep saréréa lemes dengan keterangan "untuk yang lebih muda"; Kats 1982 menaruh hidep di bagan kata ganti sebagai bentuk orang tua terhadap yang lebih muda, bukan bentuk hormat. Tabel tetap loma karena arahnya ke bawah. ' +
-			'hidep saréréa hanya dipakai orang tua atau guru kepada anak-anak (lihat entri kamu ke anak); ke sebaya pakai maranéh, ke yang dihormati aranjeun. Contoh di Kecap sulur: "Geus waktuna hidep saréréa diajar hirup mandiri." (Sudah waktunya kalian belajar hidup mandiri.)',
+			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai *hidep saréréa* lemes dengan keterangan "untuk yang lebih muda"; Kats 1982 menaruh *hidep* di bagan kata ganti sebagai bentuk orang tua terhadap yang lebih muda, bukan bentuk hormat. Tabel tetap loma karena arahnya ke bawah. ' +
+			'*hidep saréréa* hanya dipakai orang tua atau guru kepada anak-anak (lihat entri kamu ke anak); ke sebaya pakai *maranéh*, ke yang dihormati *aranjeun*. Contoh di Kecap sulur: "*Geus waktuna hidep saréréa diajar hirup mandiri*." (Sudah waktunya kalian belajar hidup mandiri.)',
 		sources: ['uu-os-suwiki-kecap-sulur']
 	},
 	{
@@ -175,7 +175,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		id: 'uu-o-kamu-ke-anak',
 		meaning: 'kamu (dari orang tua atau guru ke anak)',
 		loma: 'hidep',
-		note: 'Tingkatnya diperdebatkan: tabel Wikipédia menaruh hidep di loma, CNN menyebutnya lemes, Wikikamus menyebutnya lebih halus dari manéh. Yang jelas, hidep adalah sapaan dari orang dewasa ke anak (Kecap sulur; buku Pamekar menyapa murid dengan hidep; Kats), jadi hanya untuk ke bawah. Kepada orang tua sendiri pakai sapaan seperti Bapa atau Mamah (Pamekar IV).',
+		note: 'Tingkatnya diperdebatkan: tabel Wikipédia menaruh *hidep* di loma, CNN menyebutnya lemes, Wikikamus menyebutnya lebih halus dari *manéh*. Yang jelas, *hidep* adalah sapaan dari orang dewasa ke anak (Kecap sulur; buku Pamekar menyapa murid dengan *hidep*; Kats), jadi hanya untuk ke bawah. Kepada orang tua sendiri pakai sapaan seperti *Bapa* atau *Mamah* (Pamekar IV).',
 		sources: [
 			'uu-os-suwiki-kecap-sulur',
 			'uu-os-cnn-aing-maneh',
@@ -191,7 +191,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'akang, aa',
 		lemesSorangan: 'akang',
 		lemesBatur: 'engkang',
-		note: 'Aa (kakak laki-laki) dan Tétéh (kakak perempuan) adalah sapaan sehari-hari menurut Mamikos. Engkang hanya ada di tabel Wikipédia dan blog.',
+		note: '*Aa* (kakak laki-laki) dan *Tétéh* (kakak perempuan) adalah sapaan sehari-hari menurut Mamikos. *Engkang* hanya ada di tabel Wikipédia dan blog.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-mamikos-tubuh']
 	},
 	{
@@ -200,7 +200,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'lanceuk',
 		lemesSorangan: 'pun lanceuk',
 		lemesBatur: 'tuang raka',
-		note: 'pun = "milik saya" (merendah), tuang = "milik Anda" (hormat). Menyapa langsung tetap Akang, Aa, atau Tétéh.',
+		note: '*pun* = "milik saya" (merendah), *tuang* = "milik Anda" (hormat). Menyapa langsung tetap *Akang*, *Aa*, atau *Tétéh*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -215,7 +215,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'adi',
 		lemesSorangan: 'pun adi',
 		lemesBatur: 'tuang rai',
-		note: 'Wikipédia: pun adi / tuang rai. Arifin dan blog: untuk diri sendiri "adi", untuk orang lain "rai, rayi". Entri istri menulis rayi; Wikipédia menulis rai untuk adik dan istri.',
+		note: 'Wikipédia: *pun adi* / *tuang rai*. Arifin dan blog: untuk diri sendiri "*adi*", untuk orang lain "*rai*, *rayi*". Entri istri menulis *rayi*; Wikipédia menulis *rai* untuk adik dan istri.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -229,7 +229,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'bapa',
 		lemesSorangan: 'pun bapa',
 		lemesBatur: 'tuang rama',
-		note: 'Menyapa ayah sendiri cukup "Bapa" dengan kata kerja lemes keur batur: buku Pamekar memakai "Bapa angkat ka sakola" dan "Bapa sareng mamah mah parantos kulem".',
+		note: 'Menyapa ayah sendiri cukup "*Bapa*" dengan kata kerja lemes keur batur: buku Pamekar memakai "*Bapa angkat ka sakola*" dan "*Bapa sareng mamah mah parantos kulem*".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -243,7 +243,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'aki',
 		lemesSorangan: 'pun aki',
 		lemesBatur: 'tuang éyang',
-		note: 'Aki juga dipakai sebagai sapaan (kecap sesebutan).',
+		note: '*Aki* juga dipakai sebagai sapaan (kecap sesebutan).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -283,7 +283,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'alo',
 		lemesSorangan: 'pun alo',
 		lemesBatur: 'kapiputra',
-		note: 'detikJabar: alo atau suan = anak kakak atau anak adik.',
+		note: 'detikJabar: *alo* atau *suan* = anak kakak atau anak adik.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -297,7 +297,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'paman, emang',
 		lemesSorangan: 'pun paman',
 		lemesBatur: 'tuang rama',
-		note: 'Wikipédia memberi tuang rama, sama dengan untuk ayah. emang (sapaan Emang, Mang) dari detikJabar dan Kecap sulur. Kakak ayah atau ibu disebut ua (detikJabar); bentuk lemesnya tidak ada di sumber.',
+		note: 'Wikipédia memberi *tuang rama*, sama dengan untuk ayah. *emang* (sapaan *Emang*, *Mang*) dari detikJabar dan Kecap sulur. Kakak ayah atau ibu disebut *ua* (detikJabar); bentuk lemesnya tidak ada di sumber.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-detik-pancakaki', 'uu-os-suwiki-kecap-sulur']
 	},
 	{
@@ -306,7 +306,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'bibi',
 		lemesSorangan: 'pun bibi',
 		lemesBatur: 'tuang ibu, tuang bibi',
-		note: 'Wikipédia: tuang ibu. Arifin dan blog: tuang bibi.',
+		note: 'Wikipédia: *tuang ibu*. Arifin dan blog: *tuang bibi*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -315,7 +315,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'salaki',
 		lemesSorangan: 'pun lanceuk',
 		lemesBatur: 'carogé, tuang raka',
-		note: 'Untuk suami sendiri tabel memberi pun lanceuk (harfiah "kakak saya"). Mamikos 170 memberi carogé (ditulis caroge) dan pameget sebagai lemes untuk suami.',
+		note: 'Untuk suami sendiri tabel memberi *pun lanceuk* (harfiah "kakak saya"). Mamikos 170 memberi *carogé* (ditulis *caroge*) dan *pameget* sebagai lemes untuk suami.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -329,7 +329,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'cikal',
 		lemesSorangan: 'anak cikal',
 		lemesBatur: 'putra pangageungna',
-		note: 'Arifin dan blog: kolom keur sorangan "cikal".',
+		note: 'Arifin dan blog: kolom keur sorangan "*cikal*".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -343,7 +343,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'baraya, dulur',
 		lemesSorangan: 'wargi, réréhan',
 		lemesBatur: 'wargi',
-		note: 'Arifin dan blog: warga, dulur menjadi wargi.',
+		note: 'Arifin dan blog: *warga*, *dulur* menjadi *wargi*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -368,7 +368,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'mitoha',
 		lemesSorangan: 'mertua',
 		lemesBatur: 'mertua',
-		note: 'detikJabar: mitoha = ibu bapak suami atau ibu bapak istri.',
+		note: 'detikJabar: *mitoha* = ibu bapak suami atau ibu bapak istri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-detik-pancakaki']
 	},
 	{
@@ -390,7 +390,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kolot',
 		lemesSorangan: 'kolot',
 		lemesBatur: 'sepuh',
-		note: 'Untuk usia sendiri tetap kolot; untuk orang yang dihormati sepuh.',
+		note: 'Untuk usia sendiri tetap *kolot*; untuk orang yang dihormati *sepuh*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -412,7 +412,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'pantar, sapantar',
 		lemesSorangan: 'sapantar',
 		lemesBatur: 'sayuswa',
-		note: 'sayuswa dari yuswa (umur, lemes).',
+		note: '*sayuswa* dari *yuswa* (umur, lemes).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -421,7 +421,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'batur, babaturan',
 		lemesSorangan: 'babaturan',
 		lemesBatur: 'rérencangan',
-		note: 'batur juga berarti "orang lain". Mamikos 170: réncang, rérencangan = teman.',
+		note: '*batur* juga berarti "orang lain". Mamikos 170: *réncang*, *rérencangan* = teman.',
 		sources: ['uu-os-sastrajingga-2012', 'uu-os-arifin-2016', 'uu-os-mamikos-170']
 	},
 	{
@@ -438,7 +438,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'awéwé',
 		lemesSorangan: 'awéwé',
 		lemesBatur: 'istri',
-		note: 'Dalam lemes istri berarti "perempuan", bukan hanya "istri".',
+		note: 'Dalam lemes *istri* berarti "perempuan", bukan hanya "istri".',
 		sources: ['uu-os-sastrajingga-2012', 'uu-os-arifin-2016', 'uu-os-mamikos-170']
 	},
 	{
@@ -455,7 +455,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'jalma, jelema',
 		lemesSorangan: 'jalmi',
 		lemesBatur: 'jalmi',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: jalma k., jalmi l. Wikikamus memberi label lemes pada glos manusia dan orang; hibersunda: jalma, jelema loma, jalmi lemes. Tabel benar.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *jalma* k., *jalmi* l. Wikikamus memberi label lemes pada glos manusia dan orang; hibersunda: *jalma*, *jelema* loma, *jalmi* lemes. Tabel benar.',
 		sources: ['uu-os-sastrajingga-2012', 'uu-os-arifin-2016', 'uu-os-mamikos-170']
 	},
 	{
@@ -485,7 +485,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'awak, badan, diri',
 		lemesSorangan: 'awak, badan, diri',
 		lemesBatur: 'salira, sarira',
-		note: 'salira juga dipakai sebagai "Anda" (lihat entri kamu di levels).',
+		note: '*salira* juga dipakai sebagai "Anda" (lihat entri kamu di levels).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -502,7 +502,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'beungeut',
 		lemesSorangan: 'beungeut',
 		lemesBatur: 'pameunteu, raray',
-		note: 'Mojok: beungeut bisa dipakai sebagai umpatan ("Beungeut sia!"). Mamikos 170 menaruhnya di daftar kasar. Untuk wajah orang yang dihormati pakai pameunteu atau raray.',
+		note: 'Mojok: *beungeut* bisa dipakai sebagai umpatan ("*Beungeut sia*!"). Mamikos 170 menaruhnya di daftar kasar. Untuk wajah orang yang dihormati pakai *pameunteu* atau *raray*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -517,7 +517,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'beuteung',
 		lemesSorangan: 'beuteung, padaharan',
 		lemesBatur: 'patuangan, lambut',
-		note: 'patuangan dari tuang (makan, lemes). Pamekar kelas II melatih beuteung = patuangan.',
+		note: '*patuangan* dari *tuang* (makan, lemes). Pamekar kelas II melatih *beuteung* = *patuangan*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -548,7 +548,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'biwir',
 		lemesSorangan: 'biwir',
 		lemesBatur: 'lambey',
-		note: 'Mamikos 170 menulis lambé.',
+		note: 'Mamikos 170 menulis *lambé*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -577,7 +577,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'buuk',
 		lemesSorangan: 'buuk',
 		lemesBatur: 'rambut',
-		note: 'Dalam bahasa Sunda rambut adalah kata lemes; kata sehari-harinya buuk.',
+		note: 'Dalam bahasa Sunda rambut adalah kata lemes; kata sehari-harinya *buuk*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-mamikos-tubuh', 'uu-os-pamekar-2']
 	},
 	{
@@ -609,7 +609,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'halis',
 		lemesSorangan: 'halis',
 		lemesBatur: 'kening',
-		note: 'kening di sini berarti alis, bukan dahi seperti bahasa Indonesia.',
+		note: '*kening* di sini berarti alis, bukan dahi seperti bahasa Indonesia.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -624,7 +624,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'haté',
 		lemesSorangan: 'haté',
 		lemesBatur: 'manah',
-		note: 'manah juga lemes untuk pikir (pikiran).',
+		note: '*manah* juga lemes untuk *pikir* (pikiran).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -682,7 +682,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'panon',
 		lemesSorangan: 'panon',
 		lemesBatur: 'soca',
-		note: 'Mamikos menulis loma "mata"; Wikipédia, Arifin, dan Pamekar memakai panon. Latihan Pamekar: "Gunana panon paranti nempo" menjadi "Gunana ____ paranti ningal" (diisi soca).',
+		note: 'Mamikos menulis loma "mata"; Wikipédia, Arifin, dan Pamekar memakai *panon*. Latihan Pamekar: "*Gunana panon paranti nempo*" menjadi "*Gunana ____ paranti ningal*" (diisi *soca*).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -697,7 +697,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'pingping',
 		lemesSorangan: 'pingping',
 		lemesBatur: 'paha',
-		note: 'Dalam bahasa Sunda paha adalah kata lemes; kata sehari-harinya pingping.',
+		note: 'Dalam bahasa Sunda paha adalah kata lemes; kata sehari-harinya *pingping*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -747,7 +747,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'suku',
 		lemesSorangan: 'suku',
 		lemesBatur: 'sampéan',
-		note: 'Latihan Pamekar: "Nana, sukuna titajong kana batu" lalu "Téh Wiwin ____ titajong kana batu" diisi kata lemes. Untuk tubuh sendiri tetap kata loma; kata lemes hanya untuk tubuh orang yang dihormati.',
+		note: 'Latihan Pamekar: "*Nana, sukuna titajong kana batu*" lalu "*Téh Wiwin ____ titajong kana batu*" diisi kata lemes. Untuk tubuh sendiri tetap kata loma; kata lemes hanya untuk tubuh orang yang dihormati.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -763,7 +763,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		lemesSorangan: 'sungut, cangkem',
 		lemesBatur: 'baham',
 		kasar: 'bacot',
-		note: 'Ketiga tabel memberi cangkem untuk diri sendiri (Wikipédia juga sungut). Mamikos 170 menaruh sungut dan ngabangus di daftar kasar. Kats: sungut kata umum, bacot "kasar pisan" (makian, asalnya untuk binatang) sehingga jangan dipakai. Bentuk yang paling sopan untuk mulut sendiri perlu dicek penutur asli.',
+		note: 'Ketiga tabel memberi *cangkem* untuk diri sendiri (Wikipédia juga *sungut*). Mamikos 170 menaruh *sungut* dan *ngabangus* di daftar kasar. Kats: *sungut* kata umum, *bacot* "kasar pisan" (makian, asalnya untuk binatang) sehingga jangan dipakai. Bentuk yang paling sopan untuk mulut sendiri perlu dicek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -806,7 +806,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'tonggong',
 		lemesSorangan: 'tonggong',
 		lemesBatur: 'pungkur',
-		note: 'pungkur juga berarti "belakang" (lemes).',
+		note: '*pungkur* juga berarti "belakang" (lemes).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -820,7 +820,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'tuur',
 		lemesSorangan: 'tuur',
 		lemesBatur: 'deku',
-		note: 'Mamikos memberi tengku; tidak ditemukan di sumber lain, perlu cek.',
+		note: 'Mamikos memberi *tengku*; tidak ditemukan di sumber lain, perlu cek.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-mamikos-tubuh']
 	},
 	{
@@ -869,7 +869,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'cikiih',
 		lemesSorangan: 'cikahampangan',
 		lemesBatur: 'cikahampangan',
-		note: 'Kata kerjanya: kiih menjadi kahampangan.',
+		note: 'Kata kerjanya: *kiih* menjadi *kahampangan*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -894,7 +894,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'baju, pakéan',
 		lemesSorangan: 'baju, anggoan',
 		lemesBatur: 'raksukan, anggoan',
-		note: 'Contoh blog: "Bapa sasauran palay dipanggaleuhkeun raksukan" / "Abdi nyarios hoyong dipangmésérkeun anggoan" / "Kuring nyarita hayang dipangmeulikeun pakéan". anggoan: Arifin dan blog menaruhnya untuk orang lain, husnuliistri memakainya untuk diri sendiri, Wikipédia tidak memuatnya. Aman: raksukan untuk orang lain, baju atau anggoan untuk diri sendiri.',
+		note: 'Contoh blog: "*Bapa sasauran palay dipanggaleuhkeun raksukan*" / "*Abdi nyarios hoyong dipangmésérkeun anggoan*" / "*Kuring nyarita hayang dipangmeulikeun pakéan*". *anggoan*: Arifin dan blog menaruhnya untuk orang lain, husnuliistri memakainya untuk diri sendiri, Wikipédia tidak memuatnya. Aman: *raksukan* untuk orang lain, *baju* atau *anggoan* untuk diri sendiri.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -937,7 +937,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'payung',
 		lemesSorangan: 'payung',
 		lemesBatur: 'pajeng',
-		note: 'pajeng juga lemes untuk "laku, laris".',
+		note: '*pajeng* juga lemes untuk "laku, laris".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -967,7 +967,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'topi, dudukuy',
 		lemesSorangan: 'topi, dudukuy',
 		lemesBatur: 'tudung, langgukan',
-		note: 'Wikipédia hanya memberi topi / topi / tudung; langgukan dan dudukuy dari Arifin dan blog. dudukuy = caping atau topi anyaman (pengetahuan umum).',
+		note: 'Wikipédia hanya memberi *topi* / *topi* / *tudung*; *langgukan* dan *dudukuy* dari Arifin dan blog. *dudukuy* = caping atau *topi* anyaman (pengetahuan umum).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -976,7 +976,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'anggel',
 		lemesSorangan: 'anggel, bantal',
 		lemesBatur: 'bantal',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh bantal di kolom loma pada baris bantal, kajang, mastaka (baris yang kolomnya tampak bergeser). Coolsma 1913: bantal l. van anggel; Wikipédia Sunda dan Wikikamus: anggel loma, bantal lemes. Tabel benar.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh *bantal* di kolom loma pada baris *bantal*, *kajang*, *mastaka* (baris yang kolomnya tampak bergeser). Coolsma 1913: *bantal* l. van *anggel*; Wikipédia Sunda dan Wikikamus: *anggel* loma, *bantal* lemes. Tabel benar.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -985,7 +985,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'ciling, pacilingan',
 		lemesSorangan: 'kakus',
 		lemesBatur: 'jamban',
-		note: 'jamban dalam lemes juga dipakai untuk kamar mandi.',
+		note: '*jamban* dalam lemes juga dipakai untuk kamar mandi.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -994,7 +994,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'pancuran, kamar mandi',
 		lemesSorangan: 'jamban, kamar mandi',
 		lemesBatur: 'jamban',
-		note: 'Pamekar IV: "Wa Jéjén nuju siram di jamban" (orang lain), tetapi "Abdi badé ... di kamer mandi" (diri sendiri).',
+		note: 'Pamekar IV: "*Wa Jéjén nuju siram di jamban*" (orang lain), tetapi "*Abdi badé ... di kamer mandi*" (diri sendiri).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-arifin-2016', 'uu-os-pamekar-4']
 	},
 	{
@@ -1011,7 +1011,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'enggon, kamar',
 		lemesSorangan: 'pamondokan',
 		lemesBatur: 'pangkuleman',
-		note: 'Dari mondok (tidur, diri sendiri) dan kulem (tidur, orang lain).',
+		note: 'Dari *mondok* (tidur, diri sendiri) dan *kulem* (tidur, orang lain).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1020,7 +1020,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sangu, kéjo',
 		lemesSorangan: 'sangu',
 		lemesBatur: 'sangu',
-		note: 'kéjo hanya loma.',
+		note: '*kéjo* hanya loma.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1037,7 +1037,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'batuk',
 		lemesSorangan: 'batuk',
 		lemesBatur: 'gohgoy',
-		note: 'Arifin menulis bantuk dan bohgoy, kemungkinan salah ketik.',
+		note: 'Arifin menulis *bantuk* dan *bohgoy*, kemungkinan salah ketik.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-arifin-2016']
 	},
 	{
@@ -1063,7 +1063,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'obat, ubar',
 		lemesSorangan: 'obat, ubar',
 		lemesBatur: 'landong',
-		note: 'Arifin dan blog menulis landog, kemungkinan salah ketik.',
+		note: 'Arifin dan blog menulis *landog*, kemungkinan salah ketik.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1072,7 +1072,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'parna',
 		lemesSorangan: 'répot',
 		lemesBatur: 'wales',
-		note: 'répot di sini berarti parah (untuk sakit sendiri), bukan hanya repot; lihat entri repot. Pamekar IV: "Bu Guru teu damang wales di rumah sakit".',
+		note: '*répot* di sini berarti parah (untuk sakit sendiri), bukan hanya repot; lihat entri repot. Pamekar IV: "*Bu Guru teu damang wales di rumah sakit*".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1127,7 +1127,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'waras, cageur',
 		lemesSorangan: 'pangéstu',
 		lemesBatur: 'damang',
-		note: 'Sumber berbeda: Arifin dan blog (baris waras) menaruh cageur di kolom diri sendiri; Wikipédia, Wikikamus, Mamikos 170 dan entri sehat menaruh cageur di loma, dengan pangéstu untuk diri sendiri.',
+		note: 'Sumber berbeda: Arifin dan blog (baris waras) menaruh *cageur* di kolom diri sendiri; Wikipédia, Wikikamus, Mamikos 170 dan entri sehat menaruh *cageur* di loma, dengan *pangéstu* untuk diri sendiri.',
 		sources: [
 			'uu-os-sastrajingga-2012',
 			'uu-os-arifin-2016',
@@ -1187,8 +1187,8 @@ export const uuOtherLevels: LevelEntry[] = [
 		lemesSorangan: 'daék, purun',
 		lemesBatur: 'kersa',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: purun s. (sedeng, diri sendiri) untuk wani, sanggup dan daék. Wikikamus juga menandainya sedeng, dan hibersunda memasukkannya ke kolom loma karena ada baris purun | purun | kersa. Tabel tetap di kolom diri sendiri. ' +
-			'Beda dengan hayang (ingin). Lawannya embung / alim / teu kersa (lihat levels). Tabel modalitas Wikipédia juga memuat baris purun / purun / kersa; tabel rasa haté dan blog menaruh purun hanya untuk diri sendiri.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *purun* s. (sedeng, diri sendiri) untuk *wani*, *sanggup* dan *daék*. Wikikamus juga menandainya sedeng, dan hibersunda memasukkannya ke kolom loma karena ada baris *purun* | *purun* | *kersa*. Tabel tetap di kolom diri sendiri. ' +
+			'Beda dengan *hayang* (ingin). Lawannya *embung* / *alim* / *teu kersa* (lihat levels). Tabel modalitas Wikipédia juga memuat baris *purun* / *purun* / *kersa*; tabel rasa haté dan blog menaruh *purun* hanya untuk diri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1197,7 +1197,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'éra',
 		lemesSorangan: 'isin',
 		lemesBatur: 'lingsem',
-		note: 'Kats memberi pola yang sama: éra (umum), isin (sedeng, untuk diri sendiri), lingsem (lemes, untuk orang lain). Wikikamus (dari Coolsma) mencatat ajrih sebagai "lemesna tina éra", dengan contoh ajrihing gawé = sieun ku gawé, kedul. Apakah ajrih juga dipakai sebagai lemes untuk sieun (takut) belum jelas dari sumber; perlu cek penutur asli.',
+		note: 'Kats memberi pola yang sama: *éra* (umum), *isin* (sedeng, untuk diri sendiri), *lingsem* (lemes, untuk orang lain). Wikikamus (dari Coolsma) mencatat *ajrih* sebagai "*lemesna tina éra*", dengan contoh *ajrihing gawé* = *sieun ku gawé*, *kedul*. Apakah *ajrih* juga dipakai sebagai lemes untuk *sieun* (takut) belum jelas dari sumber; perlu cek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1212,7 +1212,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'ngeunah, genah',
 		lemesSorangan: 'raos, ngeunah',
 		lemesBatur: 'raos',
-		note: 'Wikipédia: genah menjadi raos / raos; ngeunah tetap ngeunah untuk diri sendiri dan raos untuk orang lain.',
+		note: 'Wikipédia: *genah* menjadi *raos* / *raos*; *ngeunah* tetap *ngeunah* untuk diri sendiri dan *raos* untuk orang lain.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1221,7 +1221,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'karunya, watir, hawatir',
 		lemesSorangan: 'watir',
 		lemesBatur: 'hawatos',
-		note: 'Wikipédia mengelompokkan hawatir dengan karunya dan watir (kasihan). Kats memberi hawatir menjadi hawatos dengan arti "khawatir", jadi hawatos bisa berarti kasihan atau khawatir sesuai konteks.',
+		note: 'Wikipédia mengelompokkan *hawatir* dengan *karunya* dan *watir* (kasihan). Kats memberi *hawatir* menjadi *hawatos* dengan arti "khawatir", jadi *hawatos* bisa berarti kasihan atau khawatir sesuai konteks.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1243,7 +1243,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'inggis, risi',
 		lemesSorangan: 'inggis, risi',
 		lemesBatur: 'rémpan',
-		note: 'Kata umum untuk takut (sieun) dan bentuk lemesnya tidak ada di tabel yang dibaca.',
+		note: 'Kata umum untuk takut (*sieun*) dan bentuk lemesnya tidak ada di tabel yang dibaca.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1274,7 +1274,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sadia, sayaga',
 		lemesSorangan: 'sayagi, sayogi',
 		lemesBatur: 'sayagi, sayogi',
-		note: 'Wikipédia, Arifin, blog: sayagi. Pamekar VI: "sayaga = sayogi (lemesna)"; Kecap sulur: "Abdi sadayana parantos sayogi". Ejaan berbeda.',
+		note: 'Wikipédia, Arifin, blog: *sayagi*. Pamekar VI: "*sayaga* = *sayogi* (lemesna)"; Kecap sulur: "*Abdi sadayana parantos sayogi*". Ejaan berbeda.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1338,7 +1338,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'deukeut',
 		lemesSorangan: 'caket, deukeut',
 		lemesBatur: 'caket',
-		note: 'Sumber berbeda: Wikipédia memakai deukeut untuk diri sendiri dan caket hanya untuk orang lain; Arifin dan blog memakai caket untuk keduanya.',
+		note: 'Sumber berbeda: Wikipédia memakai *deukeut* untuk diri sendiri dan *caket* hanya untuk orang lain; Arifin dan blog memakai *caket* untuk keduanya.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1355,7 +1355,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'hareup',
 		lemesSorangan: 'payun',
 		lemesBatur: 'payun',
-		note: '"Tipayun nya!" = duluan ya (Mamikos).',
+		note: '"*Tipayun nya*!" = duluan ya (Mamikos).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1377,7 +1377,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'jero',
 		lemesSorangan: 'lebet',
 		lemesBatur: 'lebet',
-		note: 'lebet juga lemes untuk "masuk".',
+		note: '*lebet* juga lemes untuk "masuk".',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1386,7 +1386,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'katuhu',
 		lemesSorangan: 'katuhu',
 		lemesBatur: 'tengen',
-		note: 'Pamekar II: "Bapa tuang ku panangan tengen".',
+		note: 'Pamekar II: "*Bapa tuang ku panangan tengen*".',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-pamekar-2']
 	},
 	{
@@ -1395,7 +1395,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kénca, kédé',
 		lemesSorangan: 'kénca',
 		lemesBatur: 'kiwa',
-		note: 'Tabel memberi kédé untuk loma, tetapi Pamekar II juga memakai kénca dalam kalimat biasa.',
+		note: 'Tabel memberi *kédé* untuk loma, tetapi Pamekar II juga memakai *kénca* dalam kalimat biasa.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1430,7 +1430,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'beurang',
 		lemesSorangan: 'siang',
 		lemesBatur: 'siang',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai halaman siang loma, tetapi templat suword di halaman itu menaruh siang sebagai bentuk hormat untuk beurang. Wikipédia Sunda dan Arifin menaruhnya di kolom lemes. Tabel benar.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai halaman *siang* loma, tetapi templat suword di halaman itu menaruh *siang* sebagai bentuk hormat untuk *beurang*. Wikipédia Sunda dan Arifin menaruhnya di kolom lemes. Tabel benar.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1439,7 +1439,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'bulan',
 		lemesSorangan: 'sasih',
 		lemesBatur: 'sasih',
-		note: 'Mamikos 170: sasih = bulan dalam hitungan waktu. Kats memberi sasih sebagai kata panengah dan lemes sekaligus.',
+		note: 'Mamikos 170: *sasih* = bulan dalam hitungan waktu. Kats memberi *sasih* sebagai kata panengah dan lemes sekaligus.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1462,7 +1462,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'gancang, téréh, geuwat',
 		lemesSorangan: 'énggal, geuwat',
 		lemesBatur: 'énggal',
-		note: 'Wikipédia: geuwat tetap geuwat untuk diri sendiri.',
+		note: 'Wikipédia: *geuwat* tetap *geuwat* untuk diri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1471,7 +1471,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'lila, heubeul, lawas',
 		lemesSorangan: 'lami, heubeul',
 		lemesBatur: 'lami',
-		note: 'Wikipédia: heubeul tetap heubeul untuk diri sendiri.',
+		note: 'Wikipédia: *heubeul* tetap *heubeul* untuk diri sendiri.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1485,7 +1485,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'isuk, isukan',
 		lemesSorangan: 'énjing',
 		lemesBatur: 'énjing',
-		note: 'isuk-isuk (pagi-pagi) menjadi énjing-énjing. "Wilujeng énjing" = selamat pagi (Mamikos).',
+		note: '*isuk-isuk* (pagi-pagi) menjadi *énjing-énjing*. "*Wilujeng énjing*" = selamat pagi (Mamikos).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1499,7 +1499,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kakara, karék',
 		lemesSorangan: 'nembé',
 		lemesBatur: 'nembé',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: kakara k., kakarek dan nembé l. (karék ditulis sebagai singkatan kakarek, l.). Wikipédia Sunda dan Arifin menaruh kakara dan karék di loma; hibersunda menaruh kakara dan karék di kolom orang lain dan nembé di semua kolom. Karék diperlakukan sebagai loma menurut Wikipédia Sunda; Coolsma memberi kemungkinan lemes. Perlu cek penutur asli.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: *kakara* k., *kakarek* dan *nembé* l. (*karék* ditulis sebagai singkatan *kakarek*, l.). Wikipédia Sunda dan Arifin menaruh *kakara* dan *karék* di loma; hibersunda menaruh *kakara* dan *karék* di kolom orang lain dan *nembé* di semua kolom. Karék diperlakukan sebagai loma menurut Wikipédia Sunda; Coolsma memberi kemungkinan lemes. Perlu cek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1521,7 +1521,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'peuting, malem',
 		lemesSorangan: 'wengi',
 		lemesBatur: 'wengi',
-		note: '"Wilujeng wengi" = selamat malam (Mamikos).',
+		note: '"*Wilujeng wengi*" = selamat malam (Mamikos).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1535,7 +1535,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'poé',
 		lemesSorangan: 'dinten',
 		lemesBatur: 'dinten',
-		note: '"dinten ieu" (halus) dan "poé ieu" (loma). Mamikos 170 menulis "ieu poé", urutan yang tidak lazim.',
+		note: '"*dinten ieu*" (halus) dan "*poé ieu*" (loma). Mamikos 170 menulis "*ieu poé*", urutan yang tidak lazim.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1565,7 +1565,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sabot, basa',
 		lemesSorangan: 'waktu, nalika, waktos',
 		lemesBatur: 'nalika, waktos',
-		note: 'Wikipédia menaruh waktu di kolom diri sendiri, padahal di entri waktu kata waktu adalah loma dan lemesnya waktos. Yang aman untuk lemes: nalika atau waktos.',
+		note: 'Wikipédia menaruh waktu di kolom diri sendiri, padahal di entri waktu kata waktu adalah loma dan lemesnya *waktos*. Yang aman untuk lemes: *nalika* atau *waktos*.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -1582,7 +1582,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'méméh, saméméh',
 		lemesSorangan: 'sateuacan',
 		lemesBatur: 'sateuacan',
-		note: 'Arifin dan blog: sateuacanna (sebelumnya).',
+		note: 'Arifin dan blog: *sateuacanna* (sebelumnya).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1625,7 +1625,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'saeutik, saemét',
 		lemesSorangan: 'saeutik, sakedik',
 		lemesBatur: 'saeutik, sakedik',
-		note: 'Wikipédia membolehkan saeutik di kalimat lemes juga.',
+		note: 'Wikipédia membolehkan *saeutik* di kalimat lemes juga.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -1634,7 +1634,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kabéh, kabéhanana, saréréa',
 		lemesSorangan: 'sadayana',
 		lemesBatur: 'sadayana',
-		note: 'saréréa = semua orang.',
+		note: '*saréréa* = semua orang.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1643,7 +1643,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sagala, saniskara',
 		lemesSorangan: 'sagala, saniskanten',
 		lemesBatur: 'saniskanten',
-		note: 'Wikipédia: sagala menjadi sagala atau saniskanten (diri sendiri) dan saniskanten (orang lain). Kats: saniskara menjadi saniskanten ("segalanya"). Dua sumber yang berdiri sendiri.',
+		note: 'Wikipédia: *sagala* menjadi *sagala* atau *saniskanten* (diri sendiri) dan *saniskanten* (orang lain). Kats: *saniskara* menjadi *saniskanten* ("segalanya"). Dua sumber yang berdiri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-kats-1982']
 	},
 	{
@@ -1652,7 +1652,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kurang',
 		lemesSorangan: 'kirang',
 		lemesBatur: 'kirang',
-		note: 'Mojok: "kirang terang" dipakai sebagai ganti halus untuk "teu nyaho".',
+		note: 'Mojok: "*kirang terang*" dipakai sebagai ganti halus untuk "*teu nyaho*".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1707,7 +1707,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'pirang-pirang',
 		lemesSorangan: 'pinten-pinten',
 		lemesBatur: 'pinten-pinten',
-		note: 'Apakah pinten juga dipakai untuk "berapa" (sabaraha) tidak dijelaskan sumber; perlu cek.',
+		note: 'Apakah *pinten* juga dipakai untuk "berapa" (*sabaraha*) tidak dijelaskan sumber; perlu cek.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -1729,7 +1729,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'anyar',
 		lemesSorangan: 'weuteuh',
 		lemesBatur: 'weuteuh',
-		note: 'Wikipédia memberi weuteuh. Dalam ungkapan seperti Taun Énggal dipakai énggal (pengetahuan umum, perlu cek).',
+		note: 'Wikipédia memberi *weuteuh*. Dalam ungkapan seperti *Taun Énggal* dipakai *énggal* (pengetahuan umum, perlu cek).',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -1746,7 +1746,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'babari, gampang',
 		lemesSorangan: 'gampil',
 		lemesBatur: 'gampil',
-		note: '"Gampil pisan" = mudah sekali (Mamikos).',
+		note: '"*Gampil pisan*" = mudah sekali (Mamikos).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1801,7 +1801,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kacida',
 		lemesSorangan: 'kalintang',
 		lemesBatur: 'kalintang',
-		note: 'pisan tetap dipakai dalam kalimat lemes ("Gampil pisan", "Hapunten pisan").',
+		note: '*pisan* tetap dipakai dalam kalimat lemes ("Gampil *pisan*", "*Hapunten pisan*").',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1815,7 +1815,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kuat, duga, kaduga',
 		lemesSorangan: 'kiat, kaduga',
 		lemesBatur: 'kiat',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikipédia Sunda dan hibersunda menaruh duga dan kaduga di kolom loma dan kaduga juga di kolom diri sendiri (duga / kaduga | kaduga | kiat). kaduga ditambahkan ke loma.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikipédia Sunda dan hibersunda menaruh *duga* dan *kaduga* di kolom loma dan *kaduga* juga di kolom diri sendiri (*duga* / *kaduga* | *kaduga* | *kiat*). *kaduga* ditambahkan ke loma.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1830,8 +1830,8 @@ export const uuOtherLevels: LevelEntry[] = [
 		lemesSorangan: 'leungit',
 		lemesBatur: 'ical',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Arifin dan Wikipédia Sunda menaruh ical di kolom orang lain untuk hilang (Arifin menulis leunit di kolom diri sendiri, salah ketik leungit). hibersunda menaruh ical di kolom loma pada baris itu, kemungkinan kolomnya tertukar. Tabel mengikuti Wikipédia Sunda dan Arifin. ' +
-			'ical juga lemes untuk "jual".',
+			'Diperiksa 9 Desember 2026 (kamus-27). Arifin dan Wikipédia Sunda menaruh *ical* di kolom orang lain untuk hilang (Arifin menulis *leunit* di kolom diri sendiri, salah ketik *leungit*). hibersunda menaruh *ical* di kolom loma pada baris itu, kemungkinan kolomnya tertukar. Tabel mengikuti Wikipédia Sunda dan Arifin. ' +
+			'*ical* juga lemes untuk "jual".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1861,7 +1861,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'salah',
 		lemesSorangan: 'lepat',
 		lemesBatur: 'lepat',
-		note: 'Kats memberi luput menjadi lepat ("luput, salah"), jadi lepat juga lemes untuk luput.',
+		note: 'Kats memberi *luput* menjadi *lepat* ("*luput*, salah"), jadi *lepat* juga lemes untuk *luput*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1875,7 +1875,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'salamet',
 		lemesSorangan: 'salamet',
 		lemesBatur: 'wilujeng',
-		note: '"Wilujeng énjing" = selamat pagi (Mamikos). Kats memberi waluya ("sehat") menjadi wilujeng.',
+		note: '"*Wilujeng énjing*" = selamat pagi (Mamikos). Kats memberi *waluya* ("sehat") menjadi *wilujeng*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1890,7 +1890,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sésa, kari',
 		lemesSorangan: 'kantun',
 		lemesBatur: 'kantun',
-		note: 'Bentuk lemesnya sama dengan entri tertinggal (kari / kantun).',
+		note: 'Bentuk lemesnya sama dengan entri tertinggal (*kari* / *kantun*).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1913,7 +1913,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'duit',
 		lemesSorangan: 'artos',
 		lemesBatur: 'artos',
-		note: 'Kats memberi arta ("uang") menjadi artos; dalam percakapan loma yang umum adalah duit.',
+		note: 'Kats memberi *arta* ("uang") menjadi *artos*; dalam percakapan loma yang umum adalah *duit*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1928,7 +1928,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'harga',
 		lemesSorangan: 'harga',
 		lemesBatur: 'pangaos',
-		note: 'Mamikos memakai "Sabaraha hargana?" (loma).',
+		note: 'Mamikos memakai "*Sabaraha hargana*?" (loma).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1950,7 +1950,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'béja, warta, iber',
 		lemesSorangan: 'wartos',
 		lemesBatur: 'wartos',
-		note: 'Wikipédia memberi juga wawartos (sorangan) dan pupulih (batur) untuk béja.',
+		note: 'Wikipédia memberi juga *wawartos* (sorangan) dan *pupulih* (batur) untuk *béja*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1964,7 +1964,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'harti',
 		lemesSorangan: 'harti, hartos',
 		lemesBatur: 'hartos',
-		note: 'Wikipédia: harti tetap harti untuk diri sendiri; Arifin dan blog: hartos.',
+		note: 'Wikipédia: *harti* tetap *harti* untuk diri sendiri; Arifin dan blog: *hartos*.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1978,7 +1978,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'naséhat, papatah',
 		lemesSorangan: 'naséhat, papatah',
 		lemesBatur: 'piwuruk, piwejang',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menaruh piwuruk di loma (dengan piwulang dan piwejang sebagai bentuk hormat). Wikipédia Sunda menaruhnya di kolom orang lain, dan Coolsma 1913 memberi woeroek (wuruk) lemes untuk ajar. Tabel mengikuti Wikipédia Sunda dan Coolsma.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menaruh *piwuruk* di loma (dengan *piwulang* dan *piwejang* sebagai bentuk hormat). Wikipédia Sunda menaruhnya di kolom orang lain, dan Coolsma 1913 memberi *woeroek* (*wuruk*) lemes untuk ajar. Tabel mengikuti Wikipédia Sunda dan Coolsma.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -2048,7 +2048,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'lebaran',
 		lemesSorangan: 'boboran siam',
 		lemesBatur: 'boboran siam',
-		note: 'Bulan puasa dalam lemes: sasih siam (Wikipédia).',
+		note: 'Bulan puasa dalam lemes: *sasih siam* (Wikipédia).',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -2057,7 +2057,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'arang, langka, carang',
 		lemesSorangan: 'awis, awis-awis',
 		lemesBatur: 'awis, awis-awis',
-		note: 'awis juga berarti mahal.',
+		note: '*awis* juga berarti mahal.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2066,7 +2066,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'beunang',
 		lemesSorangan: 'kénging',
 		lemesBatur: 'kénging',
-		note: 'Bentuk kénging juga dipakai untuk "jangan" (teu kénging).',
+		note: 'Bentuk *kénging* juga dipakai untuk "jangan" (*teu kénging*).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2075,7 +2075,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'boa, palangsiang, bisa jadi',
 		lemesSorangan: 'tiasa jadi',
 		lemesBatur: 'tiasa jadi',
-		note: 'Untuk dugaan ("barangkali") lihat entri meureun / panginten.',
+		note: 'Untuk dugaan ("barangkali") lihat entri *meureun* / *panginten*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2097,7 +2097,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'muga, mangka, sing',
 		lemesSorangan: 'mugi',
 		lemesBatur: 'mugi',
-		note: 'Arifin menulis mugia untuk kolom keur batur.',
+		note: 'Arifin menulis *mugia* untuk kolom keur batur.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2106,7 +2106,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'meureun',
 		lemesSorangan: 'panginten',
 		lemesBatur: 'panginten',
-		note: 'Untuk "bisa jadi" lihat entri boa / tiasa jadi.',
+		note: 'Untuk "bisa jadi" lihat entri *boa* / *tiasa jadi*.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2115,7 +2115,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kira, kira-kira',
 		lemesSorangan: 'kinten, kinten-kinten',
 		lemesBatur: 'kinten, kinten-kinten',
-		note: 'Mamikos 170: kinten-kinten = kira-kira (lemes). Wikipédia: kira, ngira menjadi nginten (kata kerja "mengira") untuk diri sendiri dan orang lain. Kats: kira menjadi kinten. Contoh Wikikamus: "Kinten-kinten naon waé anu badé dicandak ku anjeun?" dan "Abdi kinten anjeunna teu cios dongkap" (saya kira beliau tidak jadi datang; menurut tabel kata, untuk anjeunna lebih tepat sumping). Kats juga memberi watara menjadi watawis.',
+		note: 'Mamikos 170: *kinten-kinten* = *kira*-*kira* (lemes). Wikipédia: *kira*, *ngira* menjadi *nginten* (kata kerja "mengira") untuk diri sendiri dan orang lain. Kats: *kira* menjadi *kinten*. Contoh Wikikamus: "*Kinten-kinten naon waé anu badé dicandak ku anjeun*?" dan "*Abdi kinten anjeunna teu cios dongkap*" (saya *kira* beliau tidak jadi datang; menurut tabel kata, untuk *anjeunna* lebih tepat *sumping*). Kats juga memberi *watara* menjadi *watawis*.',
 		sources: [
 			'uu-os-kats-1982',
 			'uu-os-wikikamus-kinten',
@@ -2158,7 +2158,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'ulah, entong, tong',
 		lemesSorangan: 'teu kénging',
 		lemesBatur: 'teu kénging',
-		note: 'tong dipakai sehari-hari ("Tong hilap nya" di Mamikos; campuran: tong loma, hilap lemes).',
+		note: '*tong* dipakai sehari-hari ("*Tong hilap nya*" di Mamikos; campuran: *tong* loma, *hilap* lemes).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2206,7 +2206,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'lantaran, sabab, alatan, pédah',
 		lemesSorangan: 'jalaran, sabab, ku margi',
 		lemesBatur: 'margi, ku margi, réhing',
-		note: 'Arifin dan blog menulis "mari", kemungkinan salah ketik untuk margi. Kats juga memberi karana menjadi karanten ("karena"), bentuk yang lebih tua.',
+		note: 'Arifin dan blog menulis "*mari*", kemungkinan salah ketik untuk *margi*. Kats juga memberi *karana* menjadi *karanten* ("karena"), bentuk yang lebih tua.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2220,7 +2220,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'iwal, kajaba, jaba',
 		lemesSorangan: 'anging, kajaba',
 		lemesBatur: 'anging, kajabi',
-		note: 'Wikipédia (kecap panyambung): iwal menjadi anging; jaba, kajaba menjadi jabi, kajabi untuk orang lain. Kats juga memberi jaba menjadi jabi ("luar, kecuali").',
+		note: 'Wikipédia (kecap panyambung): *iwal* menjadi *anging*; *jaba*, *kajaba* menjadi *jabi*, *kajabi* untuk orang lain. Kats juga memberi *jaba* menjadi *jabi* ("luar, kecuali").',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2234,7 +2234,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kajeun, keun baé',
 		lemesSorangan: 'sawios',
 		lemesBatur: 'sawios',
-		note: '"Teu sawios" = tidak apa-apa (Arifin, blog).',
+		note: '"*Teu sawios*" = tidak apa-apa (Arifin, blog).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2243,7 +2243,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kawas, saperti, jiga, sabangun',
 		lemesSorangan: 'jiga, sapertos',
 		lemesBatur: 'sapertos, sakarupi',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai sapertos loma, tetapi contohnya sendiri berkalimat lemes ("Hoyong bubur ayam sapertos kamari"). Coolsma 1913: saperti k., sapertos l.; Wikipédia Sunda dan hibersunda menaruhnya di kolom lemes. Label Wikikamus kemungkinan salah; tabel benar.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai *sapertos* loma, tetapi contohnya sendiri berkalimat lemes ("*Hoyong bubur ayam sapertos kamari*"). Coolsma 1913: *saperti* k., *sapertos* l.; Wikipédia Sunda dan hibersunda menaruhnya di kolom lemes. Label Wikikamus kemungkinan salah; tabel benar.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2294,7 +2294,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sugan, manawa',
 		lemesSorangan: 'manawi',
 		lemesBatur: 'manawi',
-		note: '"Sugan téh saha" = kirain siapa (Mamikos).',
+		note: '"*Sugan téh saha*" = kirain siapa (Mamikos).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2332,7 +2332,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'keur, pikeun, ajang',
 		lemesSorangan: 'kanggo',
 		lemesBatur: 'kanggo, haturan',
-		note: 'Wikipédia: keur batur "haturan, kahatur"; Arifin dan blog: "kanggo, haturan". keur juga berarti "sedang" (lihat levels).',
+		note: 'Wikipédia: *keur* batur "*haturan*, *kahatur*"; Arifin dan blog: "*kanggo*, *haturan*". *keur* juga berarti "sedang" (lihat levels).',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2341,7 +2341,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'ari',
 		lemesSorangan: 'dupi',
 		lemesBatur: 'dupi',
-		note: 'Contoh blog: "Ari sia saha?" (kasar), "Ari manéh saha?" (loma), "Dupi salira téh, saha?" (lemes).',
+		note: 'Contoh blog: "*Ari sia saha*?" (kasar), "*Ari manéh saha*?" (loma), "*Dupi salira téh, saha*?" (lemes).',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -2363,7 +2363,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'séjén',
 		lemesSorangan: 'séjén, sanés',
 		lemesBatur: 'sanés',
-		note: 'sanés juga lemes untuk "bukan".',
+		note: '*sanés* juga lemes untuk "bukan".',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -2372,7 +2372,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'naon',
 		lemesSorangan: 'naon',
 		lemesBatur: 'naon',
-		note: '"Nuju milarian naon?" (Mamikos). Kata tanya tidak ada di tabel undak-usuk; yang berubah adalah kata kerja dan kata benda di sekitarnya.',
+		note: '"*Nuju milarian naon*?" (Mamikos). Kata tanya tidak ada di tabel undak-usuk; yang berubah adalah kata kerja dan kata benda di sekitarnya.',
 		sources: ['uu-os-mamikos-tubuh', 'uu-os-pamekar-guru-2']
 	},
 	{
@@ -2381,7 +2381,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'saha',
 		lemesSorangan: 'saha',
 		lemesBatur: 'saha',
-		note: '"Nuju ngantosan saha?", "Namina saha?" (Mamikos); "Dupi salira téh, saha?" (blog).',
+		note: '"*Nuju ngantosan saha*?", "*Namina saha*?" (Mamikos); "*Dupi salira téh, saha*?" (blog).',
 		sources: ['uu-os-mamikos-tubuh', 'uu-os-pamekar-guru-2', 'uu-os-bahasasundajr']
 	},
 	{
@@ -2390,7 +2390,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kumaha',
 		lemesSorangan: 'kumaha',
 		lemesBatur: 'kumaha',
-		note: '"Kumaha, damang?" (Mamikos). Kata tanya tidak ada di tabel undak-usuk; yang berubah adalah kata kerja dan kata benda di sekitarnya.',
+		note: '"*Kumaha, damang*?" (Mamikos). Kata tanya tidak ada di tabel undak-usuk; yang berubah adalah kata kerja dan kata benda di sekitarnya.',
 		sources: ['uu-os-mamikos-tubuh', 'uu-os-mamikos-170']
 	},
 	{
@@ -2399,7 +2399,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'ka mana, di mana, ti mana',
 		lemesSorangan: 'ka mana, di mana, ti mana',
 		lemesBatur: 'ka mana, di mana, ti mana',
-		note: '"Badé ka mana?" (Mamikos). Buku guru Pamekar: (di, ti, ka) mana untuk menanyakan tempat.',
+		note: '"*Badé ka mana*?" (Mamikos). Buku guru Pamekar: (di, ti, ka) mana untuk menanyakan tempat.',
 		sources: ['uu-os-mamikos-tubuh', 'uu-os-pamekar-guru-2']
 	},
 	{
@@ -2417,7 +2417,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'sabaraha',
 		lemesSorangan: 'sabaraha',
 		lemesBatur: 'sabaraha',
-		note: 'Tidak ada sumber yang memberi bentuk lemes; diasumsikan sama (perlu cek). Untuk harga, ganti kata bendanya: pangaos, bukan harga.',
+		note: 'Tidak ada sumber yang memberi bentuk lemes; diasumsikan sama (perlu cek). Untuk harga, ganti kata bendanya: *pangaos*, bukan harga.',
 		sources: ['uu-os-mamikos-tubuh', 'uu-os-suwiki-tatakrama']
 	}
 ];

@@ -198,7 +198,7 @@ const RS = 'uu-vs-rupasundapura';
 
 /** Shared notes, so the same caveat is worded the same everywhere. */
 const NETRAL =
-	'Netral: Coolsma 1913 tidak memberi tanda tingkat, jadi kata ini dipakai sama di semua tingkat; Djajasudarma 1994 juga menyebut adanya kata netral seperti ini. Kesopanan datang dari kata di sekitarnya (badé, nuju, parantos, mangga). Perlu cek apakah kini ada bentuk lemes baru.';
+	'Netral: Coolsma 1913 tidak memberi tanda tingkat, jadi kata ini dipakai sama di semua tingkat; Djajasudarma 1994 juga menyebut adanya kata netral seperti ini. Kesopanan datang dari kata di sekitarnya (*badé*, *nuju*, *parantos*, *mangga*). Perlu cek apakah kini ada bentuk lemes baru.';
 const POLA_PERSONA =
 	'Kolom diri sendiri diisi kata biasa (pola persona I, Djajasudarma 1994), karena sumber hanya memberi satu bentuk lemes.';
 
@@ -210,7 +210,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngaso, reureuh',
 		lemesSorangan: 'ngaso, reureuh',
 		lemesBatur: 'leleson, ngaso',
-		note: 'Wikipédia Sunda memberi dua baris: aso, ngaso, leleson dan reureuh, reureuh, ngaso. Wikikamus: reureuh (loma), ngaso (diri sendiri, sedeng), leleson (orang lain). Jadi ngaso aman untuk diri sendiri; untuk orang tua pakai leleson.',
+		note: 'Wikipédia Sunda memberi dua baris: *aso*, *ngaso*, *leleson* dan *reureuh*, *reureuh*, *ngaso*. Wikikamus: *reureuh* (loma), *ngaso* (diri sendiri, sedeng), *leleson* (orang lain). Jadi *ngaso* aman untuk diri sendiri; untuk orang tua pakai *leleson*.',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -219,7 +219,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'eureun',
 		lemesSorangan: 'lirén',
 		lemesBatur: 'lirén',
-		note: 'Wikikamus dan Coolsma: lirén lemes untuk eureun. Coolsma juga memberi arti beristirahat.',
+		note: 'Wikikamus dan Coolsma: *lirén* lemes untuk *eureun*. Coolsma juga memberi arti beristirahat.',
 		sources: [WK, CG, CD]
 	},
 	{
@@ -228,7 +228,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngedeng',
 		lemesSorangan: 'ngedeng',
 		lemesBatur: 'ébog, ngébog',
-		note: 'ébog ada di Wikipédia Sunda dan Coolsma; Wikikamus memberi ngébog. Mamikos memasukkan ngedeng ke daftar loma dengan arti "tidur".',
+		note: '*ébog* ada di Wikipédia Sunda dan Coolsma; Wikikamus memberi *ngébog*. Mamikos memasukkan *ngedeng* ke daftar loma dengan arti "tidur".',
 		sources: [SW, WK, CG, 'uu-vs-mamikos-170']
 	},
 	{
@@ -246,7 +246,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyaring',
 		lemesSorangan: 'nyaring',
 		lemesBatur: 'teu acan kulem, gugah',
-		note: 'Arifin memberi glos "bangun". gugah tambahan dari Wikipédia Sunda. kulem = tidur (lemes untuk orang lain) menurut detikJabar.',
+		note: 'Arifin memberi glos "bangun". *gugah* tambahan dari Wikipédia Sunda. *kulem* = tidur (lemes untuk orang lain) menurut detikJabar.',
 		sources: [SW, AR, RS, 'uu-vs-detik-kata-tidur']
 	},
 	{
@@ -255,7 +255,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'heuay',
 		lemesSorangan: 'heuay',
 		lemesBatur: 'angob, engab',
-		note: 'engab hanya di Wikikamus.',
+		note: '*engab* hanya di Wikikamus.',
 		sources: [SW, WK, CG, AR, RS]
 	},
 	{
@@ -264,7 +264,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngimpi',
 		lemesSorangan: 'ngimpén',
 		lemesBatur: 'ngimpén',
-		note: 'Mimpi (benda): impi (loma), impén (lemes).',
+		note: 'Mimpi (benda): *impi* (loma), *impén* (lemes).',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -273,7 +273,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'sasarap',
 		lemesSorangan: 'sasarap, neda',
 		lemesBatur: 'tuang',
-		note: 'Wikipédia Sunda menambahkan keterangan waktu: neda énjing-énjing (diri sendiri), tuang énjing-énjing (orang lain). detikJabar: neda untuk diri sendiri, tuang untuk orang lain.',
+		note: 'Wikipédia Sunda menambahkan keterangan waktu: *neda énjing-énjing* (diri sendiri), *tuang énjing-énjing* (orang lain). detikJabar: *neda* untuk diri sendiri, *tuang* untuk orang lain.',
 		sources: [SW, AR, RS, 'uu-vs-detik-istilah-makan']
 	},
 	{
@@ -282,7 +282,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyaneut',
 		lemesSorangan: 'nyaneut',
 		lemesBatur: 'ngaleueut',
-		note: 'Wikipédia Sunda tanpa glos; Wikikamus mengartikan nyaneut "minum kopi" dan menandainya panengah (menengah).',
+		note: 'Wikipédia Sunda tanpa glos; Wikikamus mengartikan *nyaneut* "minum kopi" dan menandainya panengah (menengah).',
 		sources: [SW, WK]
 	},
 	{
@@ -291,7 +291,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'halabhab',
 		lemesSorangan: 'halabhab',
 		lemesBatur: 'palay ngaleueut',
-		note: 'Coolsma: palay ngaleueut lemes untuk halabhab; Wikikamus juga memasukkannya ke kata lemes. Bentuk untuk diri sendiri tidak diberikan sumber; diisi halabhab mengikuti pola lapar (lapar / palay tuang) di Wikipédia Sunda. Asumsi, perlu cek.',
+		note: 'Coolsma: *palay ngaleueut* lemes untuk *halabhab*; Wikikamus juga memasukkannya ke kata lemes. Bentuk untuk diri sendiri tidak diberikan sumber; diisi *halabhab* mengikuti pola lapar (lapar / *palay tuang*) di Wikipédia Sunda. Asumsi, perlu cek.',
 		sources: [CG, WK]
 	},
 	{
@@ -300,7 +300,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'capé',
 		lemesSorangan: 'capé',
 		lemesBatur: 'palay',
-		note: 'Wikipédia Sunda, Coolsma (palay lemes untuk capé) dan Wikikamus (palay: ingin, lapar, lelah) sepakat. palay juga berarti ingin, jadi artinya ditentukan konteks.',
+		note: 'Wikipédia Sunda, Coolsma (*palay* lemes untuk capé) dan Wikikamus (*palay*: ingin, lapar, lelah) sepakat. *palay* juga berarti ingin, jadi artinya ditentukan konteks.',
 		sources: [SW, CG, WK]
 	},
 	{
@@ -318,7 +318,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kumbah, ngumbah',
 		lemesSorangan: 'kumbah',
 		lemesBatur: 'wasuh, ngawasuh',
-		note: 'Wikikamus: ngawasuh lemes untuk ngumbah, dengan contoh "Kumbah heula atuh sayurna!" (loma). Untuk mencuci pakaian lihat entri nyeuseuh.',
+		note: 'Wikikamus: *ngawasuh* lemes untuk *ngumbah*, dengan contoh "*Kumbah heula atuh sayurna*!" (loma). Untuk mencuci pakaian lihat entri *nyeuseuh*.',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -336,7 +336,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'angir, diangir',
 		lemesSorangan: 'dikuramas',
 		lemesBatur: 'dikujamas',
-		note: 'Wikikamus memberi pembagian yang sama (kuramas untuk diri sendiri, kujamas untuk orang lain). Coolsma hanya memberi kuramas sebagai lemes. dikujamas jarang terdengar, perlu cek.',
+		note: 'Wikikamus memberi pembagian yang sama (*kuramas* untuk diri sendiri, *kujamas* untuk orang lain). Coolsma hanya memberi *kuramas* sebagai lemes. *dikujamas* jarang terdengar, perlu cek.',
 		sources: [SW, WK, CG]
 	},
 	{
@@ -347,8 +347,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesBatur: 'kabeuratan',
 		kasar: 'modol',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Halaman Wikikamus ngising menaruh modol sebagai cohag (ch), sedangkan halaman modol sendiri berlabel loma dan memakai modol sebagai l. Dua halaman Wikikamus saling bertentangan, dan Mamikos menaruh modol di daftar kasar, jadi kolom kasar dipertahankan. ' +
-			'Wikipédia Sunda punya dua baris, jadi kabeuratan aman untuk keduanya. Sumber berbeda soal modol: Mamikos menaruhnya di daftar kasar, Wikikamus menaruhnya di kolom loma (dengan bubuang sebagai sedeng). Hindari modol di depan orang tua.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Halaman Wikikamus *ngising* menaruh *modol* sebagai cohag (ch), sedangkan halaman *modol* sendiri berlabel loma dan memakai *modol* sebagai l. Dua halaman Wikikamus saling bertentangan, dan Mamikos menaruh *modol* di daftar kasar, jadi kolom kasar dipertahankan. ' +
+			'Wikipédia Sunda punya dua baris, jadi *kabeuratan* aman untuk keduanya. Sumber berbeda soal *modol*: Mamikos menaruhnya di daftar kasar, Wikikamus menaruhnya di kolom loma (dengan *bubuang* sebagai sedeng). Hindari *modol* di depan orang tua.',
 		sources: [SW, WK, CG, AR, RS, 'uu-vs-mamikos-170']
 	},
 	{
@@ -358,7 +358,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'kahampangan',
 		lemesBatur: 'kahampangan',
 		kasar: 'ngowér',
-		note: 'Air kencing: cikiih (loma), cikahampangan (lemes). ngowér dari Wikikamus (cohag).',
+		note: 'Air kencing: *cikiih* (loma), *cikahampangan* (lemes). *ngowér* dari Wikikamus (cohag).',
 		sources: [SW, WK, WC, CG, AR, RS]
 	},
 	{
@@ -377,7 +377,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'hitut',
 		lemesBatur: 'kabobosan',
 		kasar: 'medut, mejus',
-		note: 'kabobosan dari Wikipédia Sunda dan Wikikamus; Coolsma memberi lolos sebagai lemes. Kasar dari Wikikamus (cohag).',
+		note: '*kabobosan* dari Wikipédia Sunda dan Wikikamus; Coolsma memberi *lolos* sebagai lemes. Kasar dari Wikikamus (cohag).',
 		sources: [SW, WK, WC, CG]
 	},
 	{
@@ -386,7 +386,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyiduh',
 		lemesSorangan: 'nyiduh',
 		lemesBatur: 'ngaludah',
-		note: 'Wikipédia Sunda memberi bentuk dasar ciduh / ciduh / ludah; Wikikamus: ngaludah lemes untuk nyiduh. Ludah (benda) ada di kamus kata lain.',
+		note: 'Wikipédia Sunda memberi bentuk dasar *ciduh* / *ciduh* / ludah; Wikikamus: *ngaludah* lemes untuk *nyiduh*. Ludah (benda) ada di kamus kata lain.',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -395,7 +395,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'teureuy, teleg',
 		lemesSorangan: 'teureuy, teleg',
 		lemesBatur: 'telen',
-		note: 'Sumber memberi bentuk dasar. Arifin hanya memberi teleg di kolom diri sendiri; Coolsma memberi teleg dan telen sebagai lemes untuk teureuy.',
+		note: 'Sumber memberi bentuk dasar. Arifin hanya memberi *teleg* di kolom diri sendiri; Coolsma memberi *teleg* dan *telen* sebagai lemes untuk *teureuy*.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -404,7 +404,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngégél',
 		lemesSorangan: 'ngégél',
 		lemesBatur: 'ngalandep',
-		note: 'Wikipédia Sunda memberi bentuk dasar gégél / gégél / landep; Wikikamus dan Coolsma memberi ngalandep.',
+		note: 'Wikipédia Sunda memberi bentuk dasar *gégél* / *gégél* / *landep*; Wikikamus dan Coolsma memberi *ngalandep*.',
 		sources: [SW, WK, CG]
 	},
 	{
@@ -421,7 +421,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'dangdan',
 		lemesSorangan: 'dangdan',
 		lemesBatur: 'dangdos',
-		note: 'Kats dan Coolsma memasukkan dangdan ke dangdos dalam pola perubahan bunyi -os.',
+		note: 'Kats dan Coolsma memasukkan *dangdan* ke *dangdos* dalam pola perubahan bunyi -os.',
 		sources: [SW, WK, KT, CG, AR, RS]
 	},
 	{
@@ -430,7 +430,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'maké',
 		lemesSorangan: 'nganggo',
 		lemesBatur: 'nganggo',
-		note: 'Coolsma 1913: paké (loma), anggo (lemes). Bajunya sendiri tetap baju; baju orang yang dihormati: raksukan (Wikipédia Sunda).',
+		note: 'Coolsma 1913: *paké* (loma), *anggo* (lemes). Bajunya sendiri tetap *baju*; *baju* orang yang dihormati: *raksukan* (Wikipédia Sunda).',
 		sources: [SW, CD, AR, RS]
 	},
 	{
@@ -447,7 +447,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngaroko, ngudud',
 		lemesSorangan: 'ngaroko',
 		lemesBatur: 'nyesep',
-		note: 'Rokok milik orang yang dihormati: sesepeun. Kats juga memberi ngalelet untuk orang lain. Wikikamus dan Coolsma: sesep juga lemes untuk seuseup (mengisap).',
+		note: 'Rokok milik orang yang dihormati: *sesepeun*. Kats juga memberi *ngalelet* untuk orang lain. Wikikamus dan Coolsma: *sesep* juga lemes untuk *seuseup* (mengisap).',
 		sources: [SW, WK, KT, CG, AR, RS]
 	},
 	{
@@ -465,7 +465,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngambeu',
 		lemesSorangan: 'ngambeu',
 		lemesBatur: 'ngambung, ngangseu',
-		note: 'ngangseu hanya di Wikipédia Sunda. Coolsma: ambung lemes untuk ambeu dan cium.',
+		note: '*ngangseu* hanya di Wikipédia Sunda. Coolsma: *ambung* lemes untuk *ambeu* dan cium.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -491,7 +491,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyabak',
 		lemesSorangan: 'nyabak',
 		lemesBatur: 'nyepeng',
-		note: 'Arifin dan Rupa Sundapura menulis cepeng (bentuk dasar); Wikipédia Sunda nyepeng.',
+		note: 'Arifin dan Rupa Sundapura menulis *cepeng* (bentuk dasar); Wikipédia Sunda *nyepeng*.',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -500,7 +500,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyekel',
 		lemesSorangan: 'nyekel',
 		lemesBatur: 'nyepeng',
-		note: 'Wikikamus dan Coolsma memberi cepeng dan cangking sebagai lemes untuk cekel.',
+		note: 'Wikikamus dan Coolsma memberi *cepeng* dan *cangking* sebagai lemes untuk *cekel*.',
 		sources: [SW, WK, CG, AR, RS]
 	},
 	{
@@ -509,7 +509,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mencétan',
 		lemesSorangan: 'meuseulan',
 		lemesBatur: 'meuseulan',
-		note: 'Coolsma: peuseul lemes untuk pencét.',
+		note: 'Coolsma: *peuseul* lemes untuk *pencét*.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -535,7 +535,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyusu; nyusuan',
 		lemesSorangan: 'nginang; nginangan',
 		lemesBatur: 'minareup, nyesep; minareupan, nyesepan',
-		note: 'Coolsma 1913: susu (loma), inang (sedeng, untuk pihak sendiri), pinareup (lemes). Wikikamus menandai nginang sebagai lemes. Hati-hati: dalam bahasa Jawa nginang berarti menyirih.',
+		note: 'Coolsma 1913: susu (loma), *inang* (sedeng, untuk pihak sendiri), *pinareup* (lemes). Wikikamus menandai *nginang* sebagai lemes. Hati-hati: dalam bahasa Jawa nginang berarti menyirih.',
 		sources: [CD, WK]
 	},
 	{
@@ -544,7 +544,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngéndong',
 		lemesSorangan: 'ngéndong',
 		lemesBatur: 'ngawengi',
-		note: 'Hanya Wikipédia Sunda. Berguna saat orang tua atau mertua menginap: pakai ngawengi untuk mereka (wengi = malam, lemes).',
+		note: 'Hanya Wikipédia Sunda. Berguna saat orang tua atau mertua menginap: pakai *ngawengi* untuk mereka (*wengi* = malam, lemes).',
 		sources: [SW]
 	},
 	{
@@ -553,7 +553,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'teundeun, neundeun',
 		lemesSorangan: 'simpen, nyimpen',
 		lemesBatur: 'simpen, nyimpen',
-		note: 'Kats memberi ngampihan (umum) dan nyimpenan (lemes). Coolsma: simpen lemes untuk teundeun.',
+		note: 'Kats memberi *ngampihan* (umum) dan *nyimpenan* (lemes). Coolsma: *simpen* lemes untuk *teundeun*.',
 		sources: [SW, KT, CG, AR, RS]
 	},
 	{
@@ -570,7 +570,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ulin',
 		lemesSorangan: 'ulin',
 		lemesBatur: 'ameng, ameng-ameng',
-		note: 'ameng-ameng dari Coolsma. ulin juga dipakai untuk main ke rumah orang atau jalan-jalan (pengetahuan umum). Jangan pakai ameng untuk diri sendiri.',
+		note: '*ameng-ameng* dari Coolsma. *ulin* juga dipakai untuk main ke rumah orang atau jalan-jalan (pengetahuan umum). Jangan pakai *ameng* untuk diri sendiri.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -612,7 +612,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'labuh, ragrag',
 		lemesSorangan: 'labuh',
 		lemesBatur: 'geubis',
-		note: 'ragrag dari Kats dan Coolsma. Untuk orang tua yang jatuh, pakai geubis.',
+		note: '*ragrag* dari Kats dan Coolsma. Untuk orang tua yang jatuh, pakai *geubis*.',
 		sources: [SW, WK, KT, CG, AR, RS]
 	},
 	{
@@ -629,7 +629,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mireungeuh, bireungeuh',
 		lemesSorangan: 'mireungeuh',
 		lemesBatur: 'ningali',
-		note: 'Wikikamus menandai mireungeuh sebagai panengah. Untuk melihat biasa (nénjo, ningal, ningali) lihat entri lihat.',
+		note: 'Wikikamus menandai *mireungeuh* sebagai panengah. Untuk melihat biasa (*nénjo*, *ningal*, *ningali*) lihat entri lihat.',
 		sources: [SW, WK]
 	},
 	{
@@ -647,7 +647,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyampak',
 		lemesSorangan: 'nyampak',
 		lemesBatur: 'nyondong, kasondong',
-		note: 'Arifin memberi glos "sedang berada". Wikikamus dan Coolsma: sondong lemes untuk sampak.',
+		note: 'Arifin memberi glos "sedang berada". Wikikamus dan Coolsma: *sondong* lemes untuk *sampak*.',
 		sources: [SW, WK, CG, AR, RS]
 	},
 	{
@@ -665,7 +665,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngabandungan',
 		lemesSorangan: 'ngaregepkeun',
 		lemesBatur: 'ngaregepkeun',
-		note: 'Hanya Wikikamus. Untuk mendengar biasa (ngadéngé, nguping, ngadangu) lihat entri dengar.',
+		note: 'Hanya Wikikamus. Untuk mendengar biasa (*ngadéngé*, *nguping*, *ngadangu*) lihat entri dengar.',
 		sources: [WK]
 	},
 	{
@@ -674,7 +674,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngageuing',
 		lemesSorangan: 'ngageuing',
 		lemesBatur: 'ngémutan',
-		note: 'Hanya Wikipédia Sunda, tanpa glos; arti dari pengetahuan umum. émut = ingat (lemes).',
+		note: 'Hanya Wikipédia Sunda, tanpa glos; arti dari pengetahuan umum. *émut* = ingat (lemes).',
 		sources: [SW]
 	},
 	{
@@ -694,7 +694,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'heureuy',
 		lemesSorangan: 'guyon',
 		lemesBatur: 'guyon',
-		note: 'Wikikamus memberi guyon sebagai hormat umum; Coolsma: heureuy (loma), guyon (lemes).',
+		note: 'Wikikamus memberi *guyon* sebagai hormat umum; Coolsma: *heureuy* (loma), *guyon* (lemes).',
 		sources: [WK, CG, CD]
 	},
 	{
@@ -703,7 +703,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'reuwas',
 		lemesSorangan: 'kagét',
 		lemesBatur: 'kagét',
-		note: 'Coolsma 1913: kagét sebenarnya lemes untuk reuwas, tetapi sering disamakan. Wikikamus memberi kagét sebagai hormat umum.',
+		note: 'Coolsma 1913: *kagét* sebenarnya lemes untuk *reuwas*, tetapi sering disamakan. Wikikamus memberi *kagét* sebagai hormat umum.',
 		sources: [WK, CG, CD]
 	},
 	{
@@ -712,7 +712,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyaah',
 		lemesSorangan: 'nyaah',
 		lemesBatur: 'asih',
-		note: 'Coolsma: asih lemes untuk nyaah. ' + POLA_PERSONA,
+		note: 'Coolsma: *asih* lemes untuk *nyaah*. ' + POLA_PERSONA,
 		sources: [CG, TB]
 	},
 	{
@@ -721,7 +721,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngéléhan',
 		lemesSorangan: 'ngawonan',
 		lemesBatur: 'ngawonan',
-		note: 'Hanya Wikikamus. Kalah: éléh / kawon (lihat kamus kata lain).',
+		note: 'Hanya Wikikamus. Kalah: *éléh* / *kawon* (lihat kamus kata lain).',
 		sources: [WK]
 	},
 	{
@@ -730,7 +730,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'padu, pasea',
 		lemesSorangan: 'paben',
 		lemesBatur: 'paben, sendat',
-		note: 'Wikikamus: paben lemes untuk padu. Coolsma: sendat lemes untuk pasea.',
+		note: 'Wikikamus: *paben* lemes untuk *padu*. Coolsma: *sendat* lemes untuk *pasea*.',
 		sources: [WK, CG]
 	},
 	{
@@ -766,7 +766,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nolak',
 		lemesSorangan: 'nolak',
 		lemesBatur: 'nolak',
-		note: NETRAL + ' Untuk menolak tawaran dengan halus lihat entri tidak mau (alim, teu kersa).',
+		note:
+			NETRAL + ' Untuk menolak tawaran dengan halus lihat entri tidak mau (*alim*, *teu kersa*).',
 		sources: [CD, TB]
 	},
 
@@ -778,7 +779,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'leumpang',
 		lemesBatur: 'angkat, nyacat',
 		kasar: 'nyékér',
-		note: 'Wikipédia Sunda memberi angkat; Wikipedia Indonesia dan Inggris memberi nyacat; Kats memberi keduanya. Ingat angkat juga berarti pergi (lemes batur). nyékér dari Wikikamus (cohag).',
+		note: 'Wikipédia Sunda memberi *angkat*; Wikipedia Indonesia dan Inggris memberi *nyacat*; Kats memberi keduanya. Ingat *angkat* juga berarti pergi (lemes batur). *nyékér* dari Wikikamus (cohag).',
 		sources: [
 			SW,
 			WK,
@@ -821,7 +822,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nganteur',
 		lemesSorangan: 'jajap, ngajajapkeun',
 		lemesBatur: 'nyarengan',
-		note: 'nyarengan = menyertai orang yang dihormati. detikJabar memakai ngajajapkeun untuk mengantar orang yang sebaya. Wikikamus dan Coolsma: jajap lemes untuk anteur.',
+		note: '*nyarengan* = menyertai orang yang dihormati. detikJabar memakai *ngajajapkeun* untuk mengantar orang yang sebaya. Wikikamus dan Coolsma: *jajap* lemes untuk *anteur*.',
 		sources: [SW, WK, CG, AR, RS, 'uu-vs-detik-lemes-30']
 	},
 	{
@@ -830,7 +831,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nungtun',
 		lemesSorangan: 'nungtun',
 		lemesBatur: 'nuyun',
-		note: 'Coolsma (tata bahasa dan kamus): tuyun lemes untuk tungtun. ' + POLA_PERSONA,
+		note: 'Coolsma (tata bahasa dan kamus): *tuyun* lemes untuk *tungtun*. ' + POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
 	{
@@ -840,7 +841,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'mapag, nyampeur',
 		lemesBatur: 'mapag, nyampeur',
 		note:
-			'mapag = pergi menyongsong atau menjemput; nyampeur = mampir menjemput (Coolsma 1913). ' +
+			'*mapag* = pergi menyongsong atau menjemput; *nyampeur* = mampir menjemput (Coolsma 1913). ' +
 			NETRAL,
 		sources: [CD, TB]
 	},
@@ -850,7 +851,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyimpang',
 		lemesSorangan: 'nyimpang',
 		lemesBatur: 'nyindang, nyingkah',
-		note: 'Coolsma: sindang dan singkah lemes untuk simpang. ' + POLA_PERSONA,
+		note: 'Coolsma: *sindang* dan *singkah* lemes untuk *simpang*. ' + POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
 	{
@@ -859,7 +860,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyingkir',
 		lemesSorangan: 'nyingkah',
 		lemesBatur: 'nyingkah',
-		note: 'Wikikamus dan Coolsma: singkah lemes untuk singkir.',
+		note: 'Wikikamus dan Coolsma: *singkah* lemes untuk *singkir*.',
 		sources: [WK, CG]
 	},
 	{
@@ -868,7 +869,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nepi',
 		lemesSorangan: 'cunduk',
 		lemesBatur: 'dugi',
-		note: 'Wikikamus: tepi (loma), cunduk (diri sendiri, ditandai panengah), dugi (orang lain). hibersunda memberi dugi di kedua kolom lemes. Coolsma memberi dongkap sebagai lemes untuk tepi. Di levels.ts cunduk tercatat sebagai loma untuk datang. Sumber berbeda, perlu cek.',
+		note: 'Wikikamus: *tepi* (loma), *cunduk* (diri sendiri, ditandai panengah), *dugi* (orang lain). hibersunda memberi *dugi* di kedua kolom lemes. Coolsma memberi *dongkap* sebagai lemes untuk *tepi*. Di levels.ts *cunduk* tercatat sebagai loma untuk datang. Sumber berbeda, perlu cek.',
 		sources: [WK, CG, 'uu-vs-hibersunda']
 	},
 	{
@@ -878,7 +879,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'matuh, mindel',
 		lemesBatur: 'calik, linggih',
 		kasar: 'ngajedog',
-		note: 'Untuk bertanya alamat orang tua atau mertua pakai linggih. calik dan linggih juga berarti duduk. mindel dari Wikikamus. ngajedog kasar pisan menurut Coolsma dan Wikikamus.',
+		note: 'Untuk bertanya alamat orang tua atau mertua pakai *linggih*. *calik* dan *linggih* juga berarti duduk. *mindel* dari Wikikamus. *ngajedog* kasar pisan menurut Coolsma dan Wikikamus.',
 		sources: [SW, WK, WC, CG, AR, RS]
 	},
 	{
@@ -887,7 +888,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngajugjug, buru',
 		lemesSorangan: 'ngabujeng',
 		lemesBatur: 'ngabujeng',
-		note: 'Kats dan Coolsma: buru menjadi bujeng.',
+		note: 'Kats dan Coolsma: *buru* menjadi *bujeng*.',
 		sources: [SW, KT, CG, AR, RS]
 	},
 	{
@@ -896,7 +897,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kari, tinggal',
 		lemesSorangan: 'kantun, kakantun',
 		lemesBatur: 'kantun, kakantun',
-		note: 'Contoh dialog latihan: "kakantun di rorompok" (tertinggal di rumah). Sisa (benda) ada di kamus kata lain.',
+		note: 'Contoh dialog latihan: "*kakantun di rorompok*" (tertinggal di rumah). Sisa (benda) ada di kamus kata lain.',
 		sources: [SW, KT, SH, RS, 'uu-vs-husnul-latihan']
 	},
 	{
@@ -906,7 +907,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ninggalkeun',
 		lemesBatur: 'ngantunkeun',
 		note:
-			'Wikikamus: ngantunkeun lemes untuk mati, meninggal, meninggalkan. Coolsma: tinggal (loma) menjadi tilar (lemes), seperti dalam tilar dunya. ' +
+			'Wikikamus: *ngantunkeun* lemes untuk mati, meninggal, meninggalkan. Coolsma: tinggal (loma) menjadi *tilar* (lemes), seperti dalam *tilar dunya*. ' +
 			POLA_PERSONA,
 		sources: [WK, CG, CD, TB]
 	},
@@ -916,7 +917,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kaluar, bijil',
 		lemesSorangan: 'kaluar, lugay',
 		lemesBatur: 'medal, lugay',
-		note: 'Wikikamus memberi lugay sebagai hormat umum. Coolsma 1913 memberi medal atau wedal (juga mijos) sebagai lemes untuk bijil. Kolom diri sendiri: kaluar mengikuti pola persona I (Djajasudarma 1994), perlu cek.',
+		note: 'Wikikamus memberi *lugay* sebagai hormat umum. Coolsma 1913 memberi *medal* atau *wedal* (juga *mijos*) sebagai lemes untuk *bijil*. Kolom diri sendiri: *kaluar* mengikuti pola persona I (Djajasudarma 1994), perlu cek.',
 		sources: [WK, CG, CD, TB]
 	},
 	{
@@ -926,7 +927,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'naék',
 		lemesBatur: 'munggah',
 		note:
-			'Coolsma 1913: munggah lemes untuk unggah dan naék. Untuk naik kendaraan lihat entri tumpak. ' +
+			'Coolsma 1913: *munggah* lemes untuk *unggah* dan *naék*. Untuk naik kendaraan lihat entri tumpak. ' +
 			POLA_PERSONA,
 		sources: [CD, TB]
 	},
@@ -944,7 +945,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'pindah',
 		lemesSorangan: 'pindah',
 		lemesBatur: 'ngalih',
-		note: 'Coolsma 1913: pindah (loma), ngalih (lemes).',
+		note: 'Coolsma 1913: *pindah* (loma), *ngalih* (lemes).',
 		sources: [SW, CD, AR, RS]
 	},
 	{
@@ -970,7 +971,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'tumpak, numpak',
 		lemesSorangan: 'tumpak',
 		lemesBatur: 'tunggang, nitih',
-		note: 'nitih dari Kats; Wikikamus menandai titih sebagai lemes pisan.',
+		note: '*nitih* dari Kats; Wikikamus menandai *titih* sebagai lemes pisan.',
 		sources: [SW, WK, KT, CG, AR, RS]
 	},
 	{
@@ -987,7 +988,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kapegat, kagok',
 		lemesSorangan: 'kapegat',
 		lemesBatur: 'kaandeg',
-		note: 'Wikipédia Sunda: pegat, kapegat / kapegat / kaandeg. Coolsma 1913: kagok (loma), kandeg (lemes).',
+		note: 'Wikipédia Sunda: *pegat*, *kapegat* / *kapegat* / *kaandeg*. Coolsma 1913: *kagok* (loma), *kandeg* (lemes).',
 		sources: [SW, CD]
 	},
 	{
@@ -1014,7 +1015,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nganjang',
 		lemesSorangan: 'ngadeuheus',
 		lemesBatur: 'natamu',
-		note: 'ngadeuheus = datang menghadap orang yang lebih tinggi (pengetahuan umum, perlu cek). Coolsma 1913 memberi calik dan linggih sebagai lemes untuk nganjang.',
+		note: '*ngadeuheus* = datang menghadap orang yang lebih tinggi (pengetahuan umum, perlu cek). Coolsma 1913 memberi *calik* dan *linggih* sebagai lemes untuk *nganjang*.',
 		sources: [SW, CD, AR, RS]
 	},
 	{
@@ -1023,7 +1024,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kasanding',
 		lemesSorangan: 'kasanding',
 		lemesBatur: 'kasumpingan',
-		note: 'kasumpingan dibentuk dari sumping (datang, lemes batur).',
+		note: '*kasumpingan* dibentuk dari *sumping* (datang, lemes batur).',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1032,7 +1033,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngondang, ngogan',
 		lemesSorangan: 'ngondang',
 		lemesBatur: 'ngulem, ngahaturanan',
-		note: 'Bentuk pasif menurut Wikipédia Sunda: diondang atau disaur (diri sendiri), diulem atau disaur (orang yang dihormati). Coolsma 1913: ngondang (loma), ngahaturanan (lemes) untuk mengundang makan atau ke pesta.',
+		note: 'Bentuk pasif menurut Wikipédia Sunda: *diondang* atau *disaur* (diri sendiri), *diulem* atau *disaur* (orang yang dihormati). Coolsma 1913: *ngondang* (loma), *ngahaturanan* (lemes) untuk mengundang makan atau ke pesta.',
 		sources: [SW, CD, AR, RS]
 	},
 	{
@@ -1042,7 +1043,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngajak',
 		lemesBatur: 'ngahaturanan',
 		note:
-			'Coolsma 1913: ngajak (loma), ngahaturanan (lemes). Kolom orang lain dipakai bila yang diajak adalah orang yang dihormati. ' +
+			'Coolsma 1913: *ngajak* (loma), *ngahaturanan* (lemes). Kolom orang lain dipakai bila yang diajak adalah orang yang dihormati. ' +
 			POLA_PERSONA,
 		sources: [CD, TB]
 	},
@@ -1068,7 +1069,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'bubar',
 		lemesSorangan: 'gimbar',
 		lemesBatur: 'gimbar',
-		note: 'Wikikamus dan Coolsma: gimbar lemes untuk bubar.',
+		note: 'Wikikamus dan Coolsma: *gimbar* lemes untuk *bubar*.',
 		sources: [WK, CG]
 	},
 	{
@@ -1077,7 +1078,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'tepung, papanggih',
 		lemesSorangan: 'tepang, patepang',
 		lemesBatur: 'tepang, patepang, pependak',
-		note: 'pependak dari Wikikamus; Coolsma: pendak lemes untuk panggih.',
+		note: '*pependak* dari Wikikamus; Coolsma: *pendak* lemes untuk *panggih*.',
 		sources: [SW, WK, KT, SH, CG, RS]
 	},
 	{
@@ -1086,7 +1087,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'wawuh, wanoh',
 		lemesSorangan: 'wanoh, kenal',
 		lemesBatur: 'kenal',
-		note: 'Arifin dan Rupa Sundapura memberi wanoh untuk diri sendiri; Wikikamus menandai wanoh sebagai panengah dan kenal sebagai lemes.',
+		note: 'Arifin dan Rupa Sundapura memberi *wanoh* untuk diri sendiri; Wikikamus menandai *wanoh* sebagai panengah dan *kenal* sebagai lemes.',
 		sources: [WK, AR, RS]
 	},
 	{
@@ -1096,7 +1097,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngalongok',
 		lemesBatur: 'ngalongok',
 		note:
-			'Wikikamus memberi contoh kalimat lemes "Kumaha Ibu parantos ngalongok putrana pak Camat?". ' +
+			'Wikikamus memberi contoh kalimat lemes "*Kumaha Ibu parantos ngalongok putrana pak Camat*?". ' +
 			NETRAL,
 		sources: [CD, WK, TB]
 	},
@@ -1118,7 +1119,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'uluk salam',
 		lemesBatur: 'unjuk salam',
 		note:
-			'Coolsma 1913: uluk salam (loma), unjuk salam (lemes); membalas salam: ngajawab salam (loma), ngawalon salam (lemes); mengirim salam: ngirim salam, tanpa tanda tingkat. Kirim menjadi kintun dalam lemes, jadi ngintun salam masuk akal, tetapi tidak ditemukan di sumber. ' +
+			'Coolsma 1913: *uluk salam* (loma), *unjuk salam* (lemes); membalas salam: *ngajawab salam* (loma), *ngawalon salam* (lemes); mengirim salam: *ngirim salam*, tanpa tanda tingkat. Kirim menjadi *kintun* dalam lemes, jadi *ngintun salam* masuk akal, tetapi tidak ditemukan di sumber. ' +
 			POLA_PERSONA,
 		sources: [CD, TB]
 	},
@@ -1128,7 +1129,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'kawin',
 		lemesSorangan: 'nikah, jatukrami',
 		lemesBatur: 'jatukrami, réndéngan, nikah',
-		note: 'Coolsma 1913: kawin (loma), nikah (lemes). Wikikamus memberi ngadahup (sedeng) untuk diri sendiri dan menandai réndéngan sebagai lemes pisan.',
+		note: 'Coolsma 1913: *kawin* (loma), *nikah* (lemes). Wikikamus memberi *ngadahup* (sedeng) untuk diri sendiri dan menandai *réndéngan* sebagai lemes pisan.',
 		sources: [SW, WK, CG, CD, AR, RS]
 	},
 	{
@@ -1137,7 +1138,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nanyaan',
 		lemesSorangan: 'nanyaan',
 		lemesBatur: 'ngalamar',
-		note: 'Coolsma (tata bahasa dan kamus): ngalamar lemes untuk nanyaan. ' + POLA_PERSONA,
+		note: 'Coolsma (tata bahasa dan kamus): *ngalamar* lemes untuk *nanyaan*. ' + POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
 	{
@@ -1146,7 +1147,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'jangji, ngajangjian',
 		lemesSorangan: 'subaya, nyubayaan',
 		lemesBatur: 'subaya, nyubayaan',
-		note: 'Coolsma 1913: jangji (loma), subaya (lemes); membuat janji: nyieun jangji (loma), ngadamel jangji (lemes). Wikikamus: subaya lemes untuk jangji.',
+		note: 'Coolsma 1913: *jangji* (loma), *subaya* (lemes); membuat janji: *nyieun jangji* (loma), *ngadamel jangji* (lemes). Wikikamus: *subaya* lemes untuk *jangji*.',
 		sources: [CD, WK]
 	},
 	{
@@ -1164,7 +1165,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngasuh',
 		lemesBatur: 'ngatik',
 		note:
-			'Coolsma (tata bahasa dan kamus): atik lemes untuk asuh. Wikipédia Sunda memakai ngatik sebagai bentuk untuk diri sendiri dari ngadidik (lihat entri mendidik). ' +
+			'Coolsma (tata bahasa dan kamus): *atik* lemes untuk *asuh*. Wikipédia Sunda memakai *ngatik* sebagai bentuk untuk diri sendiri dari *ngadidik* (lihat entri mendidik). ' +
 			POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
@@ -1184,8 +1185,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngalahirkeun',
 		lemesBatur: 'babar, ngowo',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: ngowo l. van ngajuru, jadi ngajuru adalah bentuk biasa; label lemes di Wikikamus untuk ngajuru bertentangan dengan Coolsma dan Wikipédia Sunda. ' +
-			'ngowo dari Coolsma (lemes untuk ngajuru). Wikikamus justru menandai ngajuru sebagai lemes. Saat mengabarkan istri sendiri melahirkan kepada mertua, pakai kolom diri sendiri: Ardiansah 2016 mencatat lemes keur sorangan juga dipakai untuk orang di pihak kita saat bicara ke yang lebih tinggi.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *ngowo* l. van *ngajuru*, jadi *ngajuru* adalah bentuk biasa; label lemes di Wikikamus untuk *ngajuru* bertentangan dengan Coolsma dan Wikipédia Sunda. ' +
+			'*ngowo* dari Coolsma (lemes untuk *ngajuru*). Wikikamus justru menandai *ngajuru* sebagai lemes. Saat mengabarkan istri sendiri melahirkan kepada mertua, pakai kolom diri sendiri: Ardiansah 2016 mencatat lemes keur sorangan juga dipakai untuk orang di pihak kita saat bicara ke yang lebih tinggi.',
 		sources: [SW, CG, CD, WK, AR, RS, 'uu-vs-ardiansah-2016']
 	},
 	{
@@ -1194,7 +1195,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'udul',
 		lemesSorangan: 'udul',
 		lemesBatur: 'kaluron',
-		note: 'Coolsma (tata bahasa dan kamus): kaluron lemes untuk udul. ' + POLA_PERSONA,
+		note: 'Coolsma (tata bahasa dan kamus): *kaluron* lemes untuk *udul*. ' + POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
 	{
@@ -1203,7 +1204,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'wedal',
 		lemesSorangan: 'wedal',
 		lemesBatur: 'weton',
-		note: 'Hanya baris Arifin/Rupa Sundapura, dan barisnya meragukan: Coolsma 1913 memberi wedal atau medal sebagai lemes untuk bijil (keluar), bukan loma. Kata lahir juga umum dipakai (pengetahuan umum). Perlu cek penutur asli.',
+		note: 'Hanya baris Arifin/Rupa Sundapura, dan barisnya meragukan: Coolsma 1913 memberi *wedal* atau *medal* sebagai lemes untuk *bijil* (keluar), bukan loma. Kata lahir juga umum dipakai (pengetahuan umum). Perlu cek penutur asli.',
 		sources: [AR, RS, CD]
 	},
 	{
@@ -1212,7 +1213,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'sunat, nyunatan',
 		lemesSorangan: 'ngabersihan',
 		lemesBatur: 'nyepitan',
-		note: 'Coolsma: sepit lemes untuk sunat. ngabersihan hanya di Arifin dan Rupa Sundapura.',
+		note: 'Coolsma: *sepit* lemes untuk sunat. *ngabersihan* hanya di Arifin dan Rupa Sundapura.',
 		sources: [CG, AR, RS]
 	},
 	{
@@ -1221,7 +1222,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyerahkeun',
 		lemesSorangan: 'mirak',
 		lemesBatur: 'mirak, ngésér',
-		note: 'Arti dari glos Arifin "menceraikan". Jangan tertukar dengan nyéléhkeun atau masrahkeun (menyerahkan barang).',
+		note: 'Arti dari glos Arifin "menceraikan". Jangan tertukar dengan *nyéléhkeun* atau *masrahkeun* (menyerahkan barang).',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1240,7 +1241,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'sidekah',
 		lemesBatur: 'hajat',
 		note:
-			'Coolsma (tata bahasa dan kamus): hajat lemes untuk sidekah (sedekah, selamatan, jamuan). ' +
+			'Coolsma (tata bahasa dan kamus): *hajat* lemes untuk *sidekah* (sedekah, selamatan, jamuan). ' +
 			POLA_PERSONA,
 		sources: [CG, CD, TB]
 	},
@@ -1262,7 +1263,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'solat, salat',
 		lemesSorangan: 'sambéang',
 		lemesBatur: 'netepan',
-		note: 'Untuk bertanya ke orang tua apakah sudah salat, pakai netepan; untuk diri sendiri sambéang. Wikikamus menandai sambéang sebagai sedeng. Baris yang sama ada di kamus kata lain sebagai kata benda.',
+		note: 'Untuk bertanya ke orang tua apakah sudah salat, pakai *netepan*; untuk diri sendiri *sambéang*. Wikikamus menandai *sambéang* sebagai sedeng. Baris yang sama ada di kamus kata lain sebagai kata benda.',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -1279,7 +1280,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngaji',
 		lemesSorangan: 'ngaji',
 		lemesBatur: 'ngaos',
-		note: 'ngaos juga lemes untuk membaca.',
+		note: '*ngaos* juga lemes untuk membaca.',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1297,7 +1298,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'puasa',
 		lemesSorangan: 'puasa',
 		lemesBatur: 'saum',
-		note: 'Bulan puasa: sasih siam (lemes). Baris yang sama ada di kamus kata lain sebagai kata benda.',
+		note: 'Bulan puasa: *sasih siam* (lemes). Baris yang sama ada di kamus kata lain sebagai kata benda.',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1306,7 +1307,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'buka',
 		lemesSorangan: 'buka',
 		lemesBatur: 'bobor',
-		note: 'Lebaran: boboran siam (lemes).',
+		note: 'Lebaran: *boboran siam* (lemes).',
 		sources: [SW, AR, RS]
 	},
 
@@ -1317,7 +1318,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ceuk',
 		lemesSorangan: 'sanggem',
 		lemesBatur: 'saur',
-		note: 'Suherman menulis sangem dan sanggem; dinormalkan ke sanggem. Jadi "ceuk Bapa" menjadi "saur Bapa", "ceuk kuring" menjadi "sanggem abdi". sanggem juga berarti sanggup.',
+		note: 'Suherman menulis *sangem* dan *sanggem*; dinormalkan ke *sanggem*. Jadi "*ceuk Bapa*" menjadi "*saur Bapa*", "*ceuk kuring*" menjadi "*sanggem abdi*". *sanggem* juga berarti sanggup.',
 		sources: [SH]
 	},
 	{
@@ -1326,7 +1327,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyaritakeun; kacaritakeun',
 		lemesSorangan: 'nyarioskeun; kacarioskeun',
 		lemesBatur: 'nyarioskeun; kacarioskeun',
-		note: 'Wikipédia Sunda memberi kacaritakeun menjadi kacarioskeun di kedua kolom; Coolsma: carita (loma), carios (lemes). Untuk berbicara biasa lihat entri bicara.',
+		note: 'Wikipédia Sunda memberi *kacaritakeun* menjadi *kacarioskeun* di kedua kolom; Coolsma: *carita* (loma), *carios* (lemes). Untuk berbicara biasa lihat entri bicara.',
 		sources: [SW, CG, CD]
 	},
 	{
@@ -1344,7 +1345,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'bébéja, ngabéjaan',
 		lemesSorangan: 'wawartos, popoyan',
 		lemesBatur: 'wawartos, pupulih',
-		note: 'Arifin dan Rupa Sundapura hanya memberi wawartos di dua kolom. Wikikamus menandai unjuk dan ngunjukkeun (memberi tahu) sebagai lemes pisan. Kabar (benda) ada di kamus kata lain.',
+		note: 'Arifin dan Rupa Sundapura hanya memberi *wawartos* di dua kolom. Wikikamus menandai *unjuk* dan *ngunjukkeun* (memberi tahu) sebagai lemes pisan. Kabar (benda) ada di kamus kata lain.',
 		sources: [SW, WK, SH, AR, RS]
 	},
 	{
@@ -1353,7 +1354,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyeluk, ngageroan',
 		lemesSorangan: 'nyauran',
 		lemesBatur: 'ngagentraan',
-		note: 'Wikikamus: digentra dan digentraan lemes untuk digero dan digeroan (dipanggil).',
+		note: 'Wikikamus: *digentra* dan *digentraan* lemes untuk *digero* dan *digeroan* (dipanggil).',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -1362,7 +1363,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngajawab',
 		lemesSorangan: 'ngawalon',
 		lemesBatur: 'ngawaler',
-		note: 'Sumber memberi bentuk dasar jawab, walon, waler. Jadi "Bapa ngawaler" tetapi "abdi ngawalon". Coolsma tidak membedakan dan memberi walon sebagai lemes umum.',
+		note: 'Sumber memberi bentuk dasar *jawab*, *walon*, *waler*. Jadi "*Bapa ngawaler*" tetapi "*abdi ngawalon*". Coolsma tidak membedakan dan memberi *walon* sebagai lemes umum.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -1371,7 +1372,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'badami, barempug',
 		lemesSorangan: 'badanten',
 		lemesBatur: 'badanten, barempag',
-		note: 'barempag dari Wikikamus.',
+		note: '*barempag* dari Wikikamus.',
 		sources: [SW, WK, SH, AR, RS]
 	},
 	{
@@ -1380,7 +1381,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'rempug, mupakat, satuju',
 		lemesSorangan: 'rempug, mupakat',
 		lemesBatur: 'rempag, sapagodos',
-		note: 'Kats dan Coolsma: rempug menjadi rempag. sapagodos dari Wikikamus (lemes untuk satuju, sapuk).',
+		note: 'Kats dan Coolsma: *rempug* menjadi *rempag*. *sapagodos* dari Wikikamus (lemes untuk *satuju*, *sapuk*).',
 		sources: [SW, WK, KT, CG, AR, RS]
 	},
 	{
@@ -1398,7 +1399,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'talatah',
 		lemesSorangan: 'wiat sanggem',
 		lemesBatur: 'wiat saur, sangsang piunjuk',
-		note: 'Diperiksa ulang 8 Desember 2026. Tabel Arifin 2016 menulis wiat saur di kedua kolom lemes, tetapi hibersunda (dari Sundapedia) memberi wiat sanggem untuk diri sendiri dan wiat saur untuk orang lain. Pasangan sanggem (diri sendiri) dan saur (orang lain) juga ada di tabel Suherman 2022 untuk kata (ceuk), jadi wiat saur untuk diri sendiri kemungkinan salah tempat di Arifin. Diambil wiat sanggem; perlu cek penutur asli. sangsang piunjuk dari Coolsma (lemes untuk talatah, pesan lisan). Untuk titip salam lihat entri memberi salam.',
+		note: 'Diperiksa ulang 8 Desember 2026. Tabel Arifin 2016 menulis *wiat saur* di kedua kolom lemes, tetapi hibersunda (dari Sundapedia) memberi *wiat sanggem* untuk diri sendiri dan *wiat saur* untuk orang lain. Pasangan *sanggem* (diri sendiri) dan *saur* (orang lain) juga ada di tabel Suherman 2022 untuk kata (*ceuk*), jadi *wiat saur* untuk diri sendiri kemungkinan salah tempat di Arifin. Diambil *wiat sanggem*; perlu cek penutur asli. *sangsang piunjuk* dari Coolsma (lemes untuk *talatah*, pesan lisan). Untuk titip salam lihat entri memberi salam.',
 		sources: [AR, RS, CG, SH, 'uu-vs-hibersunda']
 	},
 	{
@@ -1407,7 +1408,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyebut',
 		lemesSorangan: 'nyebat',
 		lemesBatur: 'nyebat',
-		note: 'Sumber memberi bentuk dasar sebut menjadi sebat.',
+		note: 'Sumber memberi bentuk dasar *sebut* menjadi *sebat*.',
 		sources: [SW, KT, SH, CG, AR, RS]
 	},
 	{
@@ -1434,7 +1435,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesBatur: 'apal',
 		note:
 			NETRAL +
-			' Wikikamus memakai apal sebagai padanan loma untuk tahu (terang, uninga) dan menandai nyaho sebagai kasar; tabel lain memberi nyaho sebagai loma.',
+			' Wikikamus memakai *apal* sebagai padanan loma untuk tahu (*terang*, *uninga*) dan menandai *nyaho* sebagai kasar; tabel lain memberi *nyaho* sebagai loma.',
 		sources: [CD, WK, TB]
 	},
 	{
@@ -1443,7 +1444,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngira, nyangka',
 		lemesSorangan: 'nginten',
 		lemesBatur: 'nginten',
-		note: 'Arifin menulis nginten-nginten (menaksir).',
+		note: 'Arifin menulis *nginten-nginten* (menaksir).',
 		sources: [SW, KT, AR, RS]
 	},
 	{
@@ -1452,7 +1453,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mikir',
 		lemesSorangan: 'mikir',
 		lemesBatur: 'ngamanah',
-		note: 'Wikikamus: ngamanah lemes untuk mikir. Wikipédia Sunda dan Arifin hanya memberi bentuk dasar pikir / manah (manah juga berarti hati).',
+		note: 'Wikikamus: *ngamanah* lemes untuk mikir. Wikipédia Sunda dan Arifin hanya memberi bentuk dasar *pikir* / *manah* (*manah* juga berarti hati).',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -1461,7 +1462,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'maliré, miroséa',
 		lemesSorangan: 'maliré',
 		lemesBatur: 'merhatoskeun',
-		note: 'miroséa dari Wikikamus.',
+		note: '*miroséa* dari Wikikamus.',
 		sources: [SW, WK, AR, RS]
 	},
 	{
@@ -1478,7 +1479,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngajar',
 		lemesSorangan: 'ngajar',
 		lemesBatur: 'ngawulang, ngawurukan',
-		note: 'Arifin menulis bentuk dasar wulang, wuruk. Coolsma 1913: ngajar (loma), ngawuruk (lemes). Wikikamus menandai ngawejang sebagai lemes pisan.',
+		note: 'Arifin menulis bentuk dasar *wulang*, *wuruk*. Coolsma 1913: *ngajar* (loma), *ngawuruk* (lemes). Wikikamus menandai *ngawejang* sebagai lemes pisan.',
 		sources: [SW, WK, CD, AR, RS]
 	},
 	{
@@ -1515,7 +1516,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngabantun',
 		lemesBatur: 'nyandak, ngajayak',
 		kasar: 'ngagubug',
-		note: 'Pasangannya sama dengan bawa. Suherman: nyandak sering salah dipakai untuk diri sendiri. ngajayak dan ngagubug (cohag) dari Wikikamus.',
+		note: 'Pasangannya sama dengan bawa. Suherman: *nyandak* sering salah dipakai untuk diri sendiri. *ngajayak* dan *ngagubug* (cohag) dari Wikikamus.',
 		sources: [SW, WK, WC, KT, SH, AR, RS]
 	},
 	{
@@ -1524,7 +1525,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'narima, nampa',
 		lemesSorangan: 'nampi',
 		lemesBatur: 'nampi',
-		note: 'Sumber memberi bentuk dasar tarima atau tampa menjadi tampi.',
+		note: 'Sumber memberi bentuk dasar *tarima* atau *tampa* menjadi *tampi*.',
 		sources: [SW, KT, CG, AR, RS]
 	},
 	{
@@ -1533,7 +1534,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyéléhkeun',
 		lemesSorangan: 'masrahkeun',
 		lemesBatur: 'nyanggakeun, ngahaturkeun',
-		note: 'Untuk kata kerja dua pihak, kolom batur memuliakan pihak yang dihormati, bisa juga penerima: ngahaturkeun dipakai saat kamu menyerahkan sesuatu kepada orang tua (penafsiran, perlu cek).',
+		note: 'Untuk kata kerja dua pihak, kolom batur memuliakan pihak yang dihormati, bisa juga penerima: *ngahaturkeun* dipakai saat kamu menyerahkan sesuatu kepada orang tua (penafsiran, perlu cek).',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1542,7 +1543,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mihapé',
 		lemesSorangan: 'wiat',
 		lemesBatur: 'ngaweweratan',
-		note: 'Coolsma juga memberi ngaweweratan sebagai lemes untuk mihapé.',
+		note: 'Coolsma juga memberi *ngaweweratan* sebagai lemes untuk *mihapé*.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -1551,7 +1552,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nginjeum',
 		lemesSorangan: 'nambut',
 		lemesBatur: 'nambut',
-		note: 'Contoh dialog latihan: "abdi ogé badé nambut pulpén ka Ibu".',
+		note: 'Contoh dialog latihan: "*abdi ogé badé nambut pulpén ka Ibu*".',
 		sources: [SW, WK, CG, AR, RS, 'uu-vs-husnul-latihan']
 	},
 	{
@@ -1587,7 +1588,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'tukeur, hili',
 		lemesSorangan: 'liron',
 		lemesBatur: 'liron, gentos',
-		note: 'Arifin hanya memberi gentos untuk orang lain; Wikipédia Sunda memberi liron atau gentos. Coolsma juga memberi singlur.',
+		note: 'Arifin hanya memberi *gentos* untuk orang lain; Wikipédia Sunda memberi *liron* atau *gentos*. Coolsma juga memberi *singlur*.',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -1596,7 +1597,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ganti, ngaganti',
 		lemesSorangan: 'ganti',
 		lemesBatur: 'gentos',
-		note: 'Kats: ganti menjadi gentos (perubahan bunyi akhir).',
+		note: 'Kats: *ganti* menjadi *gentos* (perubahan bunyi akhir).',
 		sources: [SW, WK, KT, AR, RS]
 	},
 	{
@@ -1605,7 +1606,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngirim',
 		lemesSorangan: 'ngintun',
 		lemesBatur: 'ngintun',
-		note: 'Kats, Suherman dan Coolsma: kirim menjadi kintun (perubahan bunyi akhir).',
+		note: 'Kats, Suherman dan Coolsma: *kirim* menjadi *kintun* (perubahan bunyi akhir).',
 		sources: [KT, SH, WK, CG]
 	},
 	{
@@ -1623,7 +1624,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'dagang',
 		lemesSorangan: 'dagang',
 		lemesBatur: 'icalan',
-		note: 'Coolsma 1913 tidak memberi tanda tingkat untuk dagang.',
+		note: 'Coolsma 1913 tidak memberi tanda tingkat untuk *dagang*.',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1632,7 +1633,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'laku, payu',
 		lemesSorangan: 'pajeng',
 		lemesBatur: 'pajeng',
-		note: 'Coolsma: payu menjadi pajeng (perubahan bunyi akhir). pajeng juga lemes untuk payung.',
+		note: 'Coolsma: *payu* menjadi *pajeng* (perubahan bunyi akhir). *pajeng* juga lemes untuk *payung*.',
 		sources: [SW, CG]
 	},
 	{
@@ -1641,7 +1642,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'meunang, beunang',
 		lemesSorangan: 'kénging',
 		lemesBatur: 'kénging',
-		note: 'Coolsma: kénging lemes untuk beunang dan meunang. Arti "boleh" ada di kamus kata lain.',
+		note: 'Coolsma: *kénging* lemes untuk *beunang* dan *meunang*. Arti "boleh" ada di kamus kata lain.',
 		sources: [SW, SH, CG, AR, RS]
 	},
 	{
@@ -1666,7 +1667,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nambah',
 		lemesSorangan: 'nambih',
 		lemesBatur: 'nambih, wuwuh',
-		note: 'Wikipédia Sunda memberi tambih di kedua kolom; Arifin memberi wuwuh untuk orang lain.',
+		note: 'Wikipédia Sunda memberi *tambih* di kedua kolom; Arifin memberi *wuwuh* untuk orang lain.',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1675,7 +1676,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyician',
 		lemesSorangan: 'nyician',
 		lemesBatur: 'mairan',
-		note: 'Wikipédia Sunda tanpa glos. Wikikamus memberi pair sebagai lemes untuk cici dengan glos "tuang", yang bisa berarti makan (lemes) atau menuang. Arti mencicipi dari pengetahuan umum, perlu cek.',
+		note: 'Wikipédia Sunda tanpa glos. Wikikamus memberi *pair* sebagai lemes untuk *cici* dengan glos "*tuang*", yang bisa berarti makan (lemes) atau menuang. Arti mencicipi dari pengetahuan umum, perlu cek.',
 		sources: [SW, WK]
 	},
 
@@ -1687,7 +1688,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'nyieun',
 		lemesBatur: 'ngadamel',
 		note:
-			'Coolsma: damel lemes untuk jieun (buat) dan gawé (kerja); contoh kamus: nyieun jangji (loma), ngadamel jangji (lemes). Suherman 2022 mencatat ngadamel sering salah dipakai untuk diri sendiri padahal lemes keur batur. ' +
+			'Coolsma: *damel* lemes untuk *jieun* (buat) dan *gawé* (kerja); contoh kamus: *nyieun jangji* (loma), *ngadamel jangji* (lemes). Suherman 2022 mencatat *ngadamel* sering salah dipakai untuk diri sendiri padahal lemes keur batur. ' +
 			POLA_PERSONA,
 		sources: [CG, CD, SH, TB]
 	},
@@ -1698,7 +1699,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'masak, ngolah',
 		lemesBatur: 'masak, ngolah',
 		note:
-			'Coolsma 1913 memberi ngolah dan ngasakan (memasak) tanpa tanda tingkat; kata masak sendiri tidak ada sebagai lema dan diambil dari pengetahuan umum. ' +
+			'Coolsma 1913 memberi *ngolah* dan *ngasakan* (memasak) tanpa tanda tingkat; kata masak sendiri tidak ada sebagai lema dan diambil dari pengetahuan umum. ' +
 			NETRAL,
 		sources: [CD, TB]
 	},
@@ -1708,7 +1709,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyangu',
 		lemesSorangan: 'nyangu',
 		lemesBatur: 'nyangu',
-		note: 'Wikikamus memberi nyangu sama untuk loma dan lemes, dengan contoh "Mamah keur nyangu di imah nini". Coolsma: sangu adalah lemes untuk kéjo (nasi), jadi kata ini sudah sopan.',
+		note: 'Wikikamus memberi *nyangu* sama untuk loma dan lemes, dengan contoh "*Mamah keur nyangu di imah nini*". Coolsma: *sangu* adalah lemes untuk *kéjo* (nasi), jadi kata ini sudah sopan.',
 		sources: [WK, CD]
 	},
 	{
@@ -1753,7 +1754,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ingkeun',
 		lemesSorangan: 'ingkeun',
 		lemesBatur: 'antep',
-		note: 'Coolsma: antep lemes untuk ingkeun. ' + POLA_PERSONA,
+		note: 'Coolsma: *antep* lemes untuk *ingkeun*. ' + POLA_PERSONA,
 		sources: [CG, TB]
 	},
 	{
@@ -1762,7 +1763,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mimiti',
 		lemesSorangan: 'ngawitan',
 		lemesBatur: 'ngawitan',
-		note: 'Coolsma (tata bahasa dan kamus) memberi bentuk dasar awit sebagai lemes untuk mimiti, tanpa membedakan diri sendiri dan orang lain.',
+		note: 'Coolsma (tata bahasa dan kamus) memberi bentuk dasar *awit* sebagai lemes untuk *mimiti*, tanpa membedakan diri sendiri dan orang lain.',
 		sources: [CG, CD]
 	},
 	{
@@ -1772,8 +1773,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'ngajurung, ngajurungan',
 		lemesBatur: 'miwarang, miwarangan',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: ngajurung s. (sedeng, diri sendiri), nitah k., miwarang l. Ini mendukung tabel; hibersunda menaruh ngajurung di kolom loma pada baris titah, nitah, ngajurung. ' +
-			'Kats dan Arifin: ngajurung untuk diri sendiri, miwarang untuk orang lain. Wikipédia Sunda bergeser satu kolom (nitah, ngajurung). Diambil bentuk mayoritas. Wikikamus menandai nimbalan sebagai lemes pisan.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *ngajurung* s. (sedeng, diri sendiri), *nitah* k., *miwarang* l. Ini mendukung tabel; hibersunda menaruh *ngajurung* di kolom loma pada baris *titah*, *nitah*, *ngajurung*. ' +
+			'Kats dan Arifin: *ngajurung* untuk diri sendiri, *miwarang* untuk orang lain. Wikipédia Sunda bergeser satu kolom (*nitah*, *ngajurung*). Diambil bentuk mayoritas. Wikikamus menandai *nimbalan* sebagai lemes pisan.',
 		sources: [SW, WK, KT, AR, RS]
 	},
 	{
@@ -1782,7 +1783,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngabantu, babantu',
 		lemesSorangan: 'babantu',
 		lemesBatur: 'babantos',
-		note: 'Wikipédia Sunda mencantumkan babantos, tetapi Wikipedia Indonesia menyebut bantos sebagai lemes dusun (tidak baku). Perlu cek.',
+		note: 'Wikipédia Sunda mencantumkan *babantos*, tetapi Wikipedia Indonesia menyebut *bantos* sebagai lemes dusun (tidak baku). Perlu cek.',
 		sources: [SW, 'uu-vs-idwiki-lemes-dusun']
 	},
 	{
@@ -1792,8 +1793,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'pitulung',
 		lemesBatur: 'pitandang',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: tulung k., pitulung dan pitandang l. (keduanya lemes). hibersunda menaruh pitulung di kolom loma pada baris tulung, pitulung; Arifin menaruhnya di kolom diri sendiri. Tabel mengikuti Arifin. ' +
-			'Hanya Arifin dan Rupa Sundapura; pitulung dan pitandang adalah kata benda (pertolongan).',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *tulung* k., *pitulung* dan *pitandang* l. (keduanya lemes). hibersunda menaruh *pitulung* di kolom loma pada baris *tulung*, *pitulung*; Arifin menaruhnya di kolom diri sendiri. Tabel mengikuti Arifin. ' +
+			'Hanya Arifin dan Rupa Sundapura; *pitulung* dan *pitandang* adalah kata benda (pertolongan).',
 		sources: [AR, RS]
 	},
 	{
@@ -1803,8 +1804,8 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'nurut',
 		lemesBatur: 'tumut',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: gugu (ngagugu) tanpa tanda tingkat. Wikikamus melabelinya lemes pada glos hormat. Tabel tetap loma. ' +
-			'Wikikamus menandai ngagugu dan tumut sebagai lemes, berbeda dengan Wikipédia Sunda yang menaruh ngagugu di kolom loma. Coolsma memberi anut sebagai lemes untuk turut.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: *gugu* (*ngagugu*) tanpa tanda tingkat. Wikikamus melabelinya lemes pada glos hormat. Tabel tetap loma. ' +
+			'Wikikamus menandai *ngagugu* dan *tumut* sebagai lemes, berbeda dengan Wikipédia Sunda yang menaruh *ngagugu* di kolom loma. Coolsma memberi *anut* sebagai lemes untuk *turut*.',
 		sources: [SW, WK, CG, AR, RS]
 	},
 	{
@@ -1822,7 +1823,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyaram, nyarék',
 		lemesSorangan: 'nyaram, nyarék',
 		lemesBatur: 'ngawagel, ngalarang',
-		note: 'ngalarang dari Coolsma (larang lemes untuk caram).',
+		note: '*ngalarang* dari Coolsma (*larang* lemes untuk *caram*).',
 		sources: [SW, CG, AR, RS]
 	},
 	{
@@ -1831,7 +1832,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nyarékan',
 		lemesSorangan: 'nyarékan',
 		lemesBatur: 'nyeuseul',
-		note: 'Wikipédia Sunda juga mencantumkan nyauran di kolom orang lain (biasanya berarti memanggil). Coolsma 1913 memberi nyeuseul (lemes pisan) dan nyauran (lemes) untuk arti ini.',
+		note: 'Wikipédia Sunda juga mencantumkan *nyauran* di kolom orang lain (biasanya berarti memanggil). Coolsma 1913 memberi *nyeuseul* (lemes pisan) dan *nyauran* (lemes) untuk arti ini.',
 		sources: [SW, CD, AR, RS]
 	},
 	{
@@ -1840,7 +1841,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mariksa',
 		lemesSorangan: 'mariksa',
 		lemesBatur: 'marios',
-		note: 'mariksa juga lemes keur batur untuk bertanya (lihat entri tanya). Kats memberi mariksa dan marios untuk orang lain yang bertanya.',
+		note: '*mariksa* juga lemes keur batur untuk bertanya (lihat entri tanya). Kats memberi *mariksa* dan *marios* untuk orang lain yang bertanya.',
 		sources: [SW, KT, AR, RS]
 	},
 	{
@@ -1873,7 +1874,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'raksa, ngaraksa',
 		lemesSorangan: 'raksa',
 		lemesBatur: 'tangtayungan',
-		note: 'Arifin memberi bentuk benda pangraksa dan panangtayungan (bimbingan, perlindungan).',
+		note: 'Arifin memberi bentuk benda *pangraksa* dan *panangtayungan* (bimbingan, perlindungan).',
 		sources: [SW, AR, RS]
 	},
 	{
@@ -1891,7 +1892,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'anggeus, enggeus',
 		lemesSorangan: 'réngsé, parantos',
 		lemesBatur: 'parantos',
-		note: 'Lihat juga entri sudah (geus). réngsé hanya untuk diri sendiri; Wikikamus menandainya sedeng.',
+		note: 'Lihat juga entri sudah (*geus*). *réngsé* hanya untuk diri sendiri; Wikikamus menandainya sedeng.',
 		sources: [SW, WK, KT, AR, RS]
 	},
 	{
@@ -1900,7 +1901,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngidinan, diidinan',
 		lemesSorangan: 'ngawidian, diwidian',
 		lemesBatur: 'ngawidian, diwidian',
-		note: 'Sumber memberi bentuk dasar idin menjadi widi; bentuk kata kerja diturunkan dari situ. Suherman mengutip "Upami diwidian" (kalau diizinkan). Izin (benda) ada di kamus kata lain.',
+		note: 'Sumber memberi bentuk dasar *idin* menjadi *widi*; bentuk kata kerja diturunkan dari situ. Suherman mengutip "*Upami diwidian*" (kalau diizinkan). Izin (benda) ada di kamus kata lain.',
 		sources: [SW, SH, AR, RS]
 	},
 	{
@@ -1917,7 +1918,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'rumasa, ngarasa',
 		lemesSorangan: 'rumaos, ngaraos',
 		lemesBatur: 'rumaos, ngaraos',
-		note: 'Kats dan Coolsma: rasa menjadi raos (perubahan bunyi -os).',
+		note: 'Kats dan Coolsma: *rasa* menjadi *raos* (perubahan bunyi -os).',
 		sources: [SW, KT, CG, AR, RS]
 	},
 	{
@@ -1926,7 +1927,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'ngarep-ngarep',
 		lemesSorangan: 'ngajeng-ngajeng',
 		lemesBatur: 'ngajeng-ngajeng',
-		note: 'Kats dan Coolsma: arep menjadi ajeng.',
+		note: 'Kats dan Coolsma: *arep* menjadi *ajeng*.',
 		sources: [SW, KT, SH, CD]
 	},
 	{
@@ -1945,7 +1946,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'nguluwut, nguyung',
 		lemesSorangan: 'nguluwut, nguyung',
 		lemesBatur: 'ngangluh',
-		note: 'Wikipedia Indonesia dan Wikikamus menyebut ngangluh sebagai lemes pisan untuk "sakit".',
+		note: 'Wikipedia Indonesia dan Wikikamus menyebut *ngangluh* sebagai lemes pisan untuk "sakit".',
 		sources: [SW, WK, 'uu-vs-idwiki-lemes-pisan']
 	},
 	{
@@ -1954,7 +1955,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'karugrag',
 		lemesSorangan: 'kanceuh',
 		lemesBatur: 'kaseuit',
-		note: 'Hanya Wikikamus (kanceuh ditandai sedeng). Berguna saat bertanya tentang penyakit orang tua.',
+		note: 'Hanya Wikikamus (*kanceuh* ditandai sedeng). Berguna saat bertanya tentang penyakit orang tua.',
 		sources: [WK]
 	},
 	{
@@ -1972,7 +1973,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		loma: 'mamayu',
 		lemesSorangan: 'mamayu',
 		lemesBatur: 'mamajeng',
-		note: 'Wikipédia Sunda dan Coolsma sepakat. Untuk sembuh atau sehat (cageur, damang) lihat entri sehat di levels.ts dan entri sembuh di kamus kata lain.',
+		note: 'Wikipédia Sunda dan Coolsma sepakat. Untuk sembuh atau sehat (*cageur*, *damang*) lihat entri sehat di levels.ts dan entri sembuh di kamus kata lain.',
 		sources: [SW, CG, CD]
 	},
 	{
@@ -1982,7 +1983,7 @@ export const uuVerbLevels: LevelEntry[] = [
 		lemesSorangan: 'nyageurkeun',
 		lemesBatur: 'ngawaraskeun',
 		note:
-			'Coolsma 1913: waras sama dengan damang, lemes untuk cageur. Arifin justru memberi waras sebagai loma untuk sembuh. Sumber berbeda. ' +
+			'Coolsma 1913: *waras* sama dengan *damang*, lemes untuk *cageur*. Arifin justru memberi *waras* sebagai loma untuk sembuh. Sumber berbeda. ' +
 			POLA_PERSONA,
 		sources: [CD, TB]
 	}

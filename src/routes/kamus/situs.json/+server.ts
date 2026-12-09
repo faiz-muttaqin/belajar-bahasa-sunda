@@ -1,5 +1,6 @@
 import { json } from '@sveltejs/kit';
 import { bangunTabelSitus } from '#lib/server/kamus-situs.js';
+import { tanpaPenandaDalam } from '#lib/components/learning/penanda-sunda.js';
 import type { RequestHandler } from './$types';
 
 // A plain file at /kamus/situs.json, written at build time from the Undak-usuk tables. The
@@ -7,4 +8,4 @@ import type { RequestHandler } from './$types';
 export const prerender = true;
 export const trailingSlash = 'never';
 
-export const GET: RequestHandler = () => json(bangunTabelSitus());
+export const GET: RequestHandler = () => json(tanpaPenandaDalam(bangunTabelSitus()));

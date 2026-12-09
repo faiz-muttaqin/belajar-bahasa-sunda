@@ -14,8 +14,8 @@ export const levels: LevelEntry[] = [
 		lemesSorangan: 'abdi, sim kuring',
 		kasar: 'aing',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). kuring: Coolsma 1913 memberi arti pelayan, juga kata ganti orang pertama; Wikikamus menandainya panengah dan kaikki "(lemes)". Wikipédia Sunda dan Arifin menaruhnya di loma, jadi tabel tetap loma. sim kuring: Wikipédia Sunda dan Suherman 2022 memakainya untuk diri sendiri ("Sim kuring bade mios"); hibersunda menaruhnya di kolom loma, kemungkinan salah ketik. ' +
-			'urang juga berarti "kita" (inklusif). Wikipedia: abdi (informal sopan), simkuring (formal).',
+			'Diperiksa 9 Desember 2026 (kamus-27). *kuring*: Coolsma 1913 memberi arti pelayan, juga kata ganti orang pertama; Wikikamus menandainya panengah dan kaikki "(lemes)". Wikipédia Sunda dan Arifin menaruhnya di loma, jadi tabel tetap loma. *sim kuring*: Wikipédia Sunda dan Suherman 2022 memakainya untuk diri sendiri ("*Sim kuring bade mios*"); hibersunda menaruhnya di kolom loma, kemungkinan salah ketik. ' +
+			'*urang* juga berarti "kita" (inklusif). Wikipedia: *abdi* (informal sopan), *simkuring* (formal).',
 		sources: ['wikipedia-sundanese', 'arifin-2016-undak-usuk']
 	},
 	{
@@ -24,7 +24,7 @@ export const levels: LevelEntry[] = [
 		loma: 'manéh',
 		lemesBatur: 'anjeun, salira',
 		kasar: 'sia',
-		note: 'Dalam praktik, ke orang tua lebih sopan memakai sapaan (Bapa, Ibu, Akang, Tétéh) daripada anjeun (pengetahuan umum, perlu cek).',
+		note: 'Dalam praktik, ke orang tua lebih sopan memakai sapaan (*Bapa, Ibu, Akang, Tétéh*) daripada *anjeun* (pengetahuan umum, perlu cek).',
 		sources: ['wikipedia-sundanese', 'detik-lemes-30']
 	},
 	{
@@ -48,7 +48,7 @@ export const levels: LevelEntry[] = [
 		loma: 'dahar',
 		lemesSorangan: 'neda',
 		lemesBatur: 'tuang',
-		note: 'Contoh paling terkenal: "Bapa badé tuang?" tetapi "Abdi parantos neda".',
+		note: 'Contoh paling terkenal: "*Bapa badé tuang*?" tetapi "*Abdi parantos neda*".',
 		sources: ['arifin-2016-undak-usuk', 'wikipedia-sundanese', 'detik-lemes-30']
 	},
 	{
@@ -81,7 +81,7 @@ export const levels: LevelEntry[] = [
 		loma: 'indit, miang',
 		lemesSorangan: 'mios',
 		lemesBatur: 'angkat, jengkar',
-		note: '"Badé angkat ka mana?" untuk bertanya ke orang lain; jangan pakai angkat untuk diri sendiri.',
+		note: '"*Badé angkat ka mana*?" untuk bertanya ke orang lain; jangan pakai *angkat* untuk diri sendiri.',
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
 	{
@@ -114,7 +114,7 @@ export const levels: LevelEntry[] = [
 		loma: 'ngaran',
 		lemesSorangan: 'wasta, nami',
 		lemesBatur: 'jenengan, kakasih',
-		note: '"nami" untuk diri sendiri berasal dari pengetahuan umum (contoh "namina saha?" di HaiBunda); Arifin hanya memberi wasta.',
+		note: '"*nami*" untuk diri sendiri berasal dari pengetahuan umum (contoh "*namina saha*?" di HaiBunda); Arifin hanya memberi *wasta*.',
 		sources: ['arifin-2016-undak-usuk', 'haibunda-110']
 	},
 	{
@@ -166,8 +166,8 @@ export const levels: LevelEntry[] = [
 		lemesSorangan: 'muhun, sumuhun',
 		lemesBatur: 'muhun, sumuhun',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: enya k., heueuh k.p. (kasar pisan), muhun l. Wikikamus dan kaikki juga menandai heueuh cohag. Karena itu heueuh dipindah dari loma ke kasar; enya tetap loma. ' +
-			'heueuh sangat akrab. sumuhun dicontohkan detikJabar ("Sumuhun ibu, sawangsulna"); muhun dan heueuh dari pengetahuan umum.',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: *enya* k., *heueuh* k.p. (kasar pisan), *muhun* l. Wikikamus dan kaikki juga menandai *heueuh* cohag. Karena itu *heueuh* dipindah dari loma ke kasar; *enya* tetap loma. ' +
+			'*heueuh* sangat akrab. *sumuhun* dicontohkan detikJabar ("*Sumuhun ibu, sawangsulna*"); *muhun* dan *heueuh* dari pengetahuan umum.',
 		sources: ['detik-lemes-30']
 	},
 	{
@@ -184,7 +184,7 @@ export const levels: LevelEntry[] = [
 		loma: 'aya',
 		lemesSorangan: 'aya',
 		lemesBatur: 'aya',
-		note: 'aya sama di semua tingkat menurut sumber yang dibaca.',
+		note: '*aya* sama di semua tingkat menurut sumber yang dibaca.',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{
@@ -201,7 +201,7 @@ export const levels: LevelEntry[] = [
 		loma: 'nyaho',
 		lemesSorangan: 'terang',
 		lemesBatur: 'uninga',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus dan kaikki menandai nyaho cohag atau informal (Wikikamus memakai apal sebagai loma). Coolsma 1913 memberi nyaho k., uninga l.; k. di Coolsma berarti tingkat biasa, bukan kasar pisan. Arifin dan Wikipédia Sunda menaruhnya di loma. Tabel mengikuti Arifin dan Coolsma; hindari kepada orang tua.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus dan kaikki menandai *nyaho* cohag atau informal (Wikikamus memakai *apal* sebagai loma). Coolsma 1913 memberi *nyaho* k., *uninga* l.; k. di Coolsma berarti tingkat biasa, bukan kasar pisan. Arifin dan Wikipédia Sunda menaruhnya di loma. Tabel mengikuti Arifin dan Coolsma; hindari kepada orang tua.',
 		sources: ['arifin-2016-undak-usuk', 'haibunda-110']
 	},
 	{
@@ -210,7 +210,7 @@ export const levels: LevelEntry[] = [
 		loma: 'ngomong, nyarita',
 		lemesSorangan: 'nyanggem',
 		lemesBatur: 'nyarios',
-		note: 'Dalam praktik nyarios juga umum dipakai untuk diri sendiri (perlu cek).',
+		note: 'Dalam praktik *nyarios* juga umum dipakai untuk diri sendiri (perlu cek).',
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
 	{
@@ -227,7 +227,7 @@ export const levels: LevelEntry[] = [
 		loma: 'méré, mikeun',
 		lemesSorangan: 'masihan, maparin',
 		lemesBatur: 'ngahaturanan',
-		note: 'Untuk memberi, kolom menunjuk siapa yang menerima: maparin atau masihan saat yang dihormati memberi kepada kita ("Bapa maparin artos ka abdi"), ngahaturanan atau nyanggakeun saat kita memberi kepada yang dihormati. Pembacaan ini disimpulkan dari tabel Wikipédia Sunda dan Arifin; contoh disusun, perlu cek penutur asli.',
+		note: 'Untuk memberi, kolom menunjuk siapa yang menerima: *maparin* atau *masihan* saat yang dihormati memberi kepada kita ("*Bapa maparin artos ka abdi*"), *ngahaturanan* atau *nyanggakeun* saat kita memberi kepada yang dihormati. Pembacaan ini disimpulkan dari tabel Wikipédia Sunda dan Arifin; contoh disusun, perlu cek penutur asli.',
 		sources: ['arifin-2016-undak-usuk', 'suwiki-tatakrama-mere']
 	},
 	{
@@ -236,7 +236,7 @@ export const levels: LevelEntry[] = [
 		loma: 'nénjo, nempo',
 		lemesSorangan: 'ningal',
 		lemesBatur: 'ningali',
-		note: 'ningali juga sering dipakai dalam loma sehari-hari ("Tingali éta").',
+		note: '*ningali* juga sering dipakai dalam loma sehari-hari ("*Tingali éta*").',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -253,7 +253,7 @@ export const levels: LevelEntry[] = [
 		loma: 'mandi, ibak',
 		lemesSorangan: 'mandi',
 		lemesBatur: 'siram',
-		note: 'Tidak ada di tabel Arifin. ibak dari HaiBunda; siram dari pengetahuan umum, perlu cek.',
+		note: 'Tidak ada di tabel Arifin. *ibak* dari HaiBunda; *siram* dari pengetahuan umum, perlu cek.',
 		sources: ['haibunda-110']
 	},
 	{
@@ -262,7 +262,7 @@ export const levels: LevelEntry[] = [
 		loma: 'gering',
 		lemesSorangan: 'udur',
 		lemesBatur: 'teu damang',
-		note: 'nyeri = sakit (rasa nyeri), mis. "nyeri sirah".',
+		note: '*nyeri* = sakit (rasa nyeri), mis. "*nyeri sirah*".',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{
@@ -272,8 +272,8 @@ export const levels: LevelEntry[] = [
 		lemesSorangan: 'pangéstu',
 		lemesBatur: 'damang',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: cageur k., damang l., jadi cageur loma. Label lemes di halaman Wikikamus cageur ada pada glos damang, bukan pada cageur (suword: l=cageur, h=damang). ' +
-			'"Kumaha damang?" dijawab "Pangéstu".',
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: *cageur* k., *damang* l., jadi *cageur* loma. Label lemes di halaman Wikikamus *cageur* ada pada glos *damang*, bukan pada *cageur* (suword: l=*cageur*, h=*damang*). ' +
+			'"*Kumaha damang*?" dijawab "*Pangéstu*".',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -282,7 +282,7 @@ export const levels: LevelEntry[] = [
 		loma: 'diuk',
 		lemesSorangan: 'calik',
 		lemesBatur: 'linggih',
-		note: 'Wikipedia: calik untuk diri sendiri, linggih untuk orang lain. Arifin memberi "calik, linggih" untuk orang lain. Dalam praktik "Mangga calik" dipakai ke tamu (Mamikos).',
+		note: 'Wikipedia: *calik* untuk diri sendiri, *linggih* untuk orang lain. Arifin memberi "*calik*, *linggih*" untuk orang lain. Dalam praktik "*Mangga calik*" dipakai ke tamu (Mamikos).',
 		sources: ['wikipedia-sundanese', 'arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
 	{
@@ -307,7 +307,7 @@ export const levels: LevelEntry[] = [
 		loma: 'ngajual',
 		lemesSorangan: 'ngical',
 		lemesBatur: 'ngical',
-		note: 'ical juga berarti "hilang" (lemes).',
+		note: '*ical* juga berarti "hilang" (lemes).',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -316,7 +316,7 @@ export const levels: LevelEntry[] = [
 		loma: 'poho',
 		lemesSorangan: 'hilap',
 		lemesBatur: 'lali',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus memuat poho (loma) dan hilap (glos berlabel lemes) di satu halaman; label lemes milik hilap. Tabel benar (Arifin, Wikipédia Sunda).',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus memuat *poho* (loma) dan *hilap* (glos berlabel lemes) di satu halaman; label lemes milik *hilap*. Tabel benar (Arifin, Wikipédia Sunda).',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -341,7 +341,7 @@ export const levels: LevelEntry[] = [
 		loma: 'gawé, digawé',
 		lemesSorangan: 'damel',
 		lemesBatur: 'damel',
-		note: 'Arifin menulis gawé di kolom sorangan; detikJabar memberi damel sebagai lemes umum.',
+		note: 'Arifin menulis *gawé* di kolom sorangan; detikJabar memberi *damel* sebagai lemes umum.',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -398,7 +398,7 @@ export const levels: LevelEntry[] = [
 		loma: 'boga',
 		lemesSorangan: 'gaduh',
 		lemesBatur: 'kagungan',
-		note: 'Mamikos: "Ieu téh kagungan saha motorna?"',
+		note: 'Mamikos: "*Ieu téh kagungan saha motorna*?"',
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
 	{
@@ -407,7 +407,7 @@ export const levels: LevelEntry[] = [
 		loma: 'nanya',
 		lemesSorangan: 'naros',
 		lemesBatur: 'mariksa',
-		note: '"Punten, badé naros" (Mamikos) = permisi, mau tanya.',
+		note: '"*Punten, badé naros*" (Mamikos) = permisi, mau tanya.',
 		sources: ['arifin-2016-undak-usuk', 'mamikos-kalimat']
 	},
 	{
@@ -424,7 +424,7 @@ export const levels: LevelEntry[] = [
 		loma: 'nulis',
 		lemesSorangan: 'nulis',
 		lemesBatur: 'nyerat',
-		note: 'Wikipedia memberi serat sebagai lemes tulis tanpa membedakan sorangan/batur.',
+		note: 'Wikipedia memberi *serat* sebagai lemes tulis tanpa membedakan sorangan/batur.',
 		sources: ['arifin-2016-undak-usuk', 'wikipedia-sundanese']
 	},
 	{
@@ -443,8 +443,8 @@ export const levels: LevelEntry[] = [
 		lemesBatur: 'pupus, tilar dunya',
 		kasar: 'paéh, kojor, modar',
 		note:
-			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus, Wikipedia Indonesia dan Coolsma 1913 (paeh k.) menaruh paéh di tingkat biasa; Wikikamus menambahkan "untuk selain manusia", dan cohag-nya kojor, modar, jeger. Untuk manusia paéh terdengar kasar, jadi tetap di kolom kasar dengan kojor dan modar. ' +
-			'paéh dari pengetahuan umum (kasar).',
+			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus, Wikipedia Indonesia dan Coolsma 1913 (paeh k.) menaruh *paéh* di tingkat biasa; Wikikamus menambahkan "untuk selain manusia", dan cohag-nya *kojor*, *modar*, *jeger*. Untuk manusia *paéh* terdengar kasar, jadi tetap di kolom kasar dengan *kojor* dan *modar*. ' +
+			'*paéh* dari pengetahuan umum (kasar).',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{
@@ -469,7 +469,7 @@ export const levels: LevelEntry[] = [
 		loma: 'indung',
 		lemesSorangan: 'pun biang',
 		lemesBatur: 'tuang ibu',
-		note: 'pun = "milik saya" (merendah), tuang = "milik Anda" (menghormati). Pola ini juga untuk bapa: pun bapa / tuang rama.',
+		note: '*pun* = "milik saya" (merendah), *tuang* = "milik Anda" (menghormati). Pola ini juga untuk bapa: *pun bapa / tuang rama*.',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{
@@ -502,7 +502,7 @@ export const levels: LevelEntry[] = [
 		loma: 'sirah',
 		lemesSorangan: 'sirah',
 		lemesBatur: 'mastaka',
-		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh mastaka di kolom loma pada baris bantal, kajang, mastaka. Wikipédia Sunda (sirah | sirah | mastaka) dan Wikikamus (mastaka hormat) menaruhnya untuk orang lain, jadi tabel benar.',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh *mastaka* di kolom loma pada baris bantal, *kajang*, *mastaka*. Wikipédia Sunda (*sirah* | *sirah* | *mastaka*) dan Wikikamus (*mastaka* hormat) menaruhnya untuk orang lain, jadi tabel benar.',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{

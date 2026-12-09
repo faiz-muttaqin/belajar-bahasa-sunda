@@ -738,7 +738,7 @@ export const dasar: Lesson[] = [
 		dialogueIds: ['warung-nasi'],
 		exerciseIds: ['uu-x-palay-tuang'],
 		review: { from: ['d12', 'd06'] },
-		note: 'Bentuk lemes ngeunah adalah raos; dalam dialog pembeli memakai lemes kepada penjual.',
+		note: 'Bentuk lemes *ngeunah* adalah *raos*; dalam dialog pembeli memakai lemes kepada penjual.',
 		sources: ['mamikos-kalimat', 'denafri-2019-afiks']
 	},
 	{

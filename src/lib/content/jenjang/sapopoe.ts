@@ -160,7 +160,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'eunteung',
 				id: 'cermin',
 				register: 'loma',
-				note: 'Wikikamus menandai loma; Balai: cermin = eunteung. Pasangan lemes tidak ditemukan di sumber yang dibaca.'
+				note: 'Wikikamus menandai loma; Balai: cermin = *eunteung*. Pasangan lemes tidak ditemukan di sumber yang dibaca.'
 			},
 			{
 				su: 'ngeunteung',
@@ -172,19 +172,19 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Sambil bercermin, Yudi melirik ke atas dan ke bawah.',
 					note: 'Pamekar II, "Pancén Yudi".'
 				},
-				note: 'Pamekar II menyamakan ngeunteung dengan ngaca.'
+				note: 'Pamekar II menyamakan *ngeunteung* dengan *ngaca*.'
 			},
 			{
 				su: 'nyisir',
 				id: 'menyisir (rambut)',
 				register: 'netral',
-				note: 'Balai: menyisir = nyisir. Rambut ada di tema Anggota tubuh.'
+				note: 'Balai: menyisir = *nyisir*. Rambut ada di tema Anggota tubuh.'
 			},
 			{
 				su: 'maké baju',
 				id: 'berpakaian',
 				register: 'netral',
-				note: 'Balai: berpakaian = maké baju.',
+				note: 'Balai: berpakaian = *maké baju*.',
 				example: {
 					su: 'Rap maké baju jeung sarung.',
 					id: 'Cepat mengenakan baju dan sarung.',
@@ -198,7 +198,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				example: {
 					su: 'Yudi ngaganti sarung ku calan saragam sakola.',
 					id: 'Yudi mengganti sarung dengan celana seragam sekolah.',
-					note: 'Pamekar II, "Pancén Yudi" (ditulis calan).'
+					note: 'Pamekar II, "Pancén Yudi" (ditulis *calan*).'
 				}
 			}
 		],
@@ -210,35 +210,35 @@ export const sapopoeVocab: VocabTheme[] = [
 		description:
 			'Kata kerja dan alat untuk membersihkan dan merapikan rumah. Ada pasangan kata kerja lemes untuk ngumbah di kamus-pagawean.ts (undak-usuk).',
 		items: [
-			{ su: 'sapu', id: 'sapu', register: 'netral', note: 'Balai: sapu = sapu.' },
+			{ su: 'sapu', id: 'sapu', register: 'netral', note: 'Balai: sapu = *sapu*.' },
 			{ su: 'nyapu', id: 'menyapu', register: 'netral' },
 			{ su: 'ngepél', id: 'mengepel', register: 'netral' },
 			{
 				su: 'kaén pél',
 				id: 'kain pel',
 				register: 'netral',
-				note: 'Balai: pel = kaén pél.'
+				note: 'Balai: pel = *kaén pél*.'
 			},
 			{
 				su: 'ngistrika',
 				id: 'menyetrika',
 				register: 'netral',
 				alt: 'ngalicin',
-				note: 'Balai: menyetrika = ngistrika; ngalicin.'
+				note: 'Balai: menyetrika = *ngistrika*; *ngalicin*.'
 			},
 			{
 				su: 'istrika',
 				id: 'setrika',
 				register: 'netral',
 				alt: 'licinan',
-				note: 'Balai: setrika = istrika; licinan. Wiktionary (kaikki) memuat istrika sebagai alat dan sebagai kata kerja.'
+				note: 'Balai: setrika = *istrika*; *licinan*. Wiktionary (kaikki) memuat *istrika* sebagai alat dan sebagai kata kerja.'
 			},
 			{
 				su: 'moé',
 				id: 'menjemur',
 				register: 'netral',
 				alt: 'poéan (jemuran)',
-				note: 'Balai: menjemur = moé; jemuran = poéan. Bentuk dengan awalan tidak ditemukan di sumber yang dibaca.'
+				note: 'Balai: menjemur = *moé*; jemuran = *poéan*. Bentuk dengan awalan tidak ditemukan di sumber yang dibaca.'
 			},
 			{
 				su: 'ngumbah leungeun',
@@ -249,7 +249,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Mencuci tangan dengan sabun itu sebelum sarapan, sebelum makan.',
 					note: 'Pamekar VI (bacaan kesehatan), dipendekkan.'
 				},
-				note: 'Balai: cuci = nyeuseuh; ngumbah. Pamekar memakai ngumbah untuk tangan.'
+				note: 'Balai: cuci = *nyeuseuh*; *ngumbah*. Pamekar memakai *ngumbah* untuk tangan.'
 			},
 			{ su: 'émbér', id: 'ember', register: 'netral' },
 			{ su: 'gayung', id: 'gayung', register: 'netral', alt: 'siwur' },
@@ -269,13 +269,13 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'beresih',
 				id: 'bersih',
 				register: 'netral',
-				note: 'Balai: bersih = beresih. Wikikamus juga memuat bersih (hégar).'
+				note: 'Balai: bersih = *beresih*. Wikikamus juga memuat *bersih* (*hégar*).'
 			},
 			{
 				su: 'ngaberesihan',
 				id: 'membersihkan',
 				register: 'netral',
-				note: 'Balai: membersihkan = ngaberesihan.'
+				note: 'Balai: membersihkan = *ngaberesihan*.'
 			},
 			{ su: 'kotor', id: 'kotor', register: 'netral' },
 			{ su: 'ngarapihkeun', id: 'merapikan', register: 'netral' },
@@ -284,13 +284,13 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'menyimpan',
 				register: 'netral',
 				alt: 'neundeun',
-				note: 'Balai: menyimpan = nyimpen; neundeun.'
+				note: 'Balai: menyimpan = *nyimpen*; *neundeun*.'
 			},
 			{
 				su: 'ngahurungkeun',
 				id: 'menyalakan',
 				register: 'netral',
-				note: 'Balai: menyalakan = ngahurungkeun. Pamekar III dan IV memuat ngahurungkeun. Kata untuk "mematikan" lampu tidak ditemukan di sumber yang dibaca (Balai memberi maéhan, yang berarti membunuh).'
+				note: 'Balai: menyalakan = *ngahurungkeun*. Pamekar III dan IV memuat *ngahurungkeun*. Kata untuk "mematikan" lampu tidak ditemukan di sumber yang dibaca (Balai memberi *maéhan*, yang berarti membunuh).'
 			},
 			{ su: 'konci', id: 'kunci', register: 'netral' },
 			{ su: 'ngonci', id: 'mengunci', register: 'netral' }
@@ -321,15 +321,15 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Bukankah ibu itu ahli memasak.',
 					note: 'Pamekar I (dialog membeli lauk emas).'
 				},
-				note: 'Balai: memasak = olah; masak.'
+				note: 'Balai: memasak = *olah*; *masak*.'
 			},
 			{
 				su: 'kompor',
 				id: 'kompor',
 				register: 'netral',
-				note: 'Tidak ada di Balai. Pamekar I, III dan IV memuat kompor.'
+				note: 'Tidak ada di Balai. Pamekar I, III dan IV memuat *kompor*.'
 			},
-			{ su: 'seuneu', id: 'api', register: 'netral', note: 'Balai: api = seuneu.' },
+			{ su: 'seuneu', id: 'api', register: 'netral', note: 'Balai: api = *seuneu*.' },
 			{
 				su: 'ngaliwet',
 				id: 'menanak nasi (cara liwet)',
@@ -341,21 +341,21 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'merebus',
 				register: 'netral',
 				alt: 'godogan (rebusan)',
-				note: 'Balai: rebus = ngagodog; rebusan = godogan.'
+				note: 'Balai: rebus = *ngagodog*; rebusan = *godogan*.'
 			},
 			{
 				su: 'minyak',
 				id: 'minyak',
 				register: 'loma',
 				alt: 'lemes: lisah',
-				note: 'Balai: minyak = minyak; (lem) lisah. hibersunda dan Wikikamus mencatat lisah sebagai lemes.'
+				note: 'Balai: minyak = *minyak*; (lem) *lisah*. hibersunda dan Wikikamus mencatat *lisah* sebagai lemes.'
 			},
 			{
 				su: 'kawali',
 				id: 'wajan',
 				register: 'netral',
 				alt: 'katél',
-				note: 'Balai: wajan = katél; kawali.'
+				note: 'Balai: wajan = *katél*; *kawali*.'
 			},
 			{ su: 'panci', id: 'panci', register: 'netral' },
 			{ su: 'piring', id: 'piring', register: 'netral' },
@@ -384,7 +384,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'adan',
 				id: 'azan',
 				register: 'netral',
-				note: 'Balai: azan = adan.'
+				note: 'Balai: azan = *adan*.'
 			},
 			{
 				su: 'ngadua',
@@ -393,16 +393,16 @@ export const sapopoeVocab: VocabTheme[] = [
 				example: {
 					su: 'Saméméh diajar urang kudu ngadu’a heula.',
 					id: 'Sebelum belajar kita harus berdoa dulu.',
-					note: 'Pamekar II, "Pancén Yudi" (ditulis ngadu’a).'
+					note: 'Pamekar II, "Pancén Yudi" (ditulis *ngadu’a*).'
 				},
-				note: 'Balai: berdoa = ngadua; doa = dua (bukan angka dua).'
+				note: 'Balai: berdoa = *ngadua*; doa = *dua* (bukan angka dua).'
 			},
 			{
 				su: 'wulu',
 				id: 'wudu',
 				register: 'loma',
 				alt: 'lemes: abdas',
-				note: 'Balai: wudu = wulu; (lem) abdas. hibersunda mencatat abdas sebagai lemes untuk orang lain.'
+				note: 'Balai: wudu = *wulu*; (lem) *abdas*. hibersunda mencatat *abdas* sebagai lemes untuk orang lain.'
 			},
 			{
 				su: 'sajadah',
@@ -414,7 +414,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					note: 'Pamekar II, "Pancén Yudi".'
 				}
 			},
-			{ su: 'mukena', id: 'mukena', register: 'netral', note: 'Balai: mukena = mukena.' },
+			{ su: 'mukena', id: 'mukena', register: 'netral', note: 'Balai: mukena = *mukena*.' },
 			{
 				su: 'subuh',
 				id: 'waktu subuh',
@@ -444,7 +444,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'ngantor',
 				id: 'berkantor, pergi ke kantor',
 				register: 'netral',
-				note: 'Balai: berkantor = ngantor.'
+				note: 'Balai: berkantor = *ngantor*.'
 			},
 			{ su: 'kantor', id: 'kantor', register: 'netral' },
 			{ su: 'pabrik', id: 'pabrik', register: 'netral' },
@@ -452,39 +452,39 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'pagawé',
 				id: 'karyawan, pekerja',
 				register: 'netral',
-				note: 'Balai: karyawan = pagawé.'
+				note: 'Balai: karyawan = *pagawé*.'
 			},
 			{
 				su: 'buruh',
 				id: 'buruh',
 				register: 'netral',
-				note: 'Balai: buruh = buruh. Balai juga memberi buruh sebagai padanan gaji; arti itu tidak dipakai di sini.'
+				note: 'Balai: buruh = *buruh*. Balai juga memberi *buruh* sebagai padanan gaji; arti itu tidak dipakai di sini.'
 			},
 			{
 				su: 'patani',
 				id: 'petani',
 				register: 'netral',
-				note: 'Balai: petani = patani.'
+				note: 'Balai: petani = *patani*.'
 			},
 			{
 				su: 'gajih',
 				id: 'gaji',
 				register: 'netral',
-				note: 'Balai: gaji = gajih.'
+				note: 'Balai: gaji = *gajih*.'
 			},
 			{
 				su: 'gajihan',
 				id: 'gajian (hari menerima gaji)',
 				register: 'netral',
-				note: 'Balai: gajian = gajihan.'
+				note: 'Balai: gajian = *gajihan*.'
 			},
 			{
 				su: 'peré',
 				id: 'libur',
 				register: 'netral',
-				note: 'Balai: libur = peré. Libur sendiri juga dipakai dalam percakapan, tetapi tidak ditemukan di sumber yang dibaca.'
+				note: 'Balai: libur = *peré*. Libur sendiri juga dipakai dalam percakapan, tetapi tidak ditemukan di sumber yang dibaca.'
 			},
-			{ su: 'rapat', id: 'rapat (pertemuan)', register: 'netral', note: 'Balai: rapat = rapat.' }
+			{ su: 'rapat', id: 'rapat (pertemuan)', register: 'netral', note: 'Balai: rapat = *rapat*.' }
 		],
 		sources: [BALAI]
 	},
@@ -503,57 +503,57 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Di pasar ramai oleh yang berjualan dan yang berbelanja.',
 					note: 'Pamekar III (bacaan tentang pasar).'
 				},
-				note: 'Balai: berbelanja = balanja; belanja (n) = balanja.'
+				note: 'Balai: berbelanja = *balanja*; belanja (n) = *balanja*.'
 			},
 			{
 				su: 'jualan',
 				id: 'berjualan; barang dagangan',
 				register: 'netral',
 				alt: 'icalan',
-				note: 'Balai: berjualan = jualan; icalan.'
+				note: 'Balai: berjualan = *jualan*; *icalan*.'
 			},
 			{
 				su: 'nu meuli',
 				id: 'pembeli',
 				register: 'netral',
-				note: 'Balai: pembeli = nu meuli.'
+				note: 'Balai: pembeli = *nu meuli*.'
 			},
 			{
 				su: 'nu dagang',
 				id: 'pedagang, penjual',
 				register: 'netral',
-				note: 'Balai: pedagang = nu dagang; penjual = nu ngajual; nu ngical.'
+				note: 'Balai: pedagang = *nu dagang*; penjual = *nu ngajual*; *nu ngical*.'
 			},
 			{
 				su: 'nawar',
 				id: 'menawar',
 				register: 'loma',
-				note: 'hibersunda mencatat nawar sebagai loma. Balai memuat tawar hanya untuk rasa hambar, tidak untuk menawar harga.'
+				note: 'hibersunda mencatat *nawar* sebagai loma. Balai memuat tawar hanya untuk rasa hambar, tidak untuk menawar harga.'
 			},
-			{ su: 'ongkos', id: 'ongkos, biaya', register: 'netral', note: 'Balai: ongkos = ongkos.' },
+			{ su: 'ongkos', id: 'ongkos, biaya', register: 'netral', note: 'Balai: ongkos = *ongkos*.' },
 			{
 				su: 'pulangan',
 				id: 'kembalian',
 				register: 'netral',
-				note: 'Balai: kembalian = pulangan.'
+				note: 'Balai: kembalian = *pulangan*.'
 			},
 			{
 				su: 'teundeunan',
 				id: 'tabungan',
 				register: 'netral',
 				alt: 'tabungan',
-				note: 'Balai: tabungan = tabungan; teundeunan.'
+				note: 'Balai: tabungan = *tabungan*; *teundeunan*.'
 			},
 			{
 				su: 'dompét',
 				id: 'dompet',
 				register: 'netral',
-				note: 'Balai: dompet = dompét; tempat duit. Wiktionary (kaikki): dompét = wallet.'
+				note: 'Balai: dompet = *dompét*; *tempat duit*. Wiktionary (kaikki): *dompét* = wallet.'
 			},
-			{ su: 'toko', id: 'toko', register: 'netral', note: 'Balai: toko = warung; toko.' },
+			{ su: 'toko', id: 'toko', register: 'netral', note: 'Balai: toko = *warung*; *toko*.' },
 			{ su: 'kasir', id: 'kasir', register: 'netral' },
 			{ su: 'bank', id: 'bank', register: 'netral' },
-			{ su: 'karcis', id: 'karcis, tiket', register: 'netral', note: 'Balai: karcis = karcis.' }
+			{ su: 'karcis', id: 'karcis, tiket', register: 'netral', note: 'Balai: karcis = *karcis*.' }
 		],
 		sources: [BALAI, 'sapopoe-pamekar-3', 'sapopoe-hibersunda', 'sapopoe-kaikki']
 	},
@@ -563,13 +563,13 @@ export const sapopoeVocab: VocabTheme[] = [
 		description:
 			'Perabot, bagian rumah dan benda kecil di rumah. Imah dan kamar ada di tema Tempat dan arah.',
 		items: [
-			{ su: 'kasur', id: 'kasur', register: 'netral', note: 'Balai: kasur = kasur.' },
-			{ su: 'samak', id: 'tikar', register: 'netral', note: 'Balai: tikar = samak.' },
+			{ su: 'kasur', id: 'kasur', register: 'netral', note: 'Balai: kasur = *kasur*.' },
+			{ su: 'samak', id: 'tikar', register: 'netral', note: 'Balai: tikar = *samak*.' },
 			{ su: 'korsi', id: 'kursi', register: 'netral' },
 			{ su: 'méja', id: 'meja', register: 'netral' },
 			{ su: 'lomari', id: 'lemari', register: 'netral' },
 			{ su: 'jandéla', id: 'jendela', register: 'netral' },
-			{ su: 'panto', id: 'pintu', register: 'netral', note: 'Balai: pintu = panto.' },
+			{ su: 'panto', id: 'pintu', register: 'netral', note: 'Balai: pintu = *panto*.' },
 			{ su: 'hateup', id: 'atap', register: 'netral' },
 			{ su: 'lanté', id: 'lantai', register: 'netral' },
 			{
@@ -577,20 +577,20 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'dinding',
 				register: 'netral',
 				alt: 'pipinding',
-				note: 'Pamekar memakai témbok.'
+				note: 'Pamekar memakai *témbok*.'
 			},
 			{ su: 'pager', id: 'pagar', register: 'netral' },
 			{
 				su: 'buruan',
 				id: 'halaman (rumah)',
 				register: 'netral',
-				note: 'Balai: halaman (pekarangan) = buruan.'
+				note: 'Balai: halaman (pekarangan) = *buruan*.'
 			},
 			{
 				su: 'lampu',
 				id: 'lampu',
 				register: 'netral',
-				note: 'Balai: lampu = lampu. Pamekar I memuatnya sebagai latihan membaca kata.'
+				note: 'Balai: lampu = *lampu*. Pamekar I memuatnya sebagai latihan membaca kata.'
 			},
 			{ su: 'kipas', id: 'kipas', register: 'netral', alt: 'ilir' },
 			{ su: 'radio', id: 'radio', register: 'netral' },
@@ -599,7 +599,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'jam (benda)',
 				register: 'netral',
 				alt: 'béker',
-				note: 'Balai: jam = jam; béker. Jam sebagai waktu ada di tema Waktu.'
+				note: 'Balai: jam = *jam*; *béker*. Jam sebagai waktu ada di tema Waktu.'
 			}
 		],
 		sources: [BALAI, 'sapopoe-pamekar-1', 'sapopoe-idwikt', 'sapopoe-hibersunda']
@@ -619,20 +619,20 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Yang berjualan sayur tidak bergabung dengan yang berjualan pakaian.',
 					note: 'Pamekar III (bacaan tentang pasar).'
 				},
-				note: 'Balai memberi acuk dan baju untuk pakaian (di undak-usuk). Papakéan dikutip dari Pamekar.'
+				note: 'Balai memberi *acuk* dan *baju* untuk pakaian (di undak-usuk). *Papakéan* dikutip dari Pamekar.'
 			},
 			{
 				su: 'kaméja',
 				id: 'kemeja',
 				register: 'netral',
-				note: 'Balai: kemeja = kaméja.'
+				note: 'Balai: kemeja = *kaméja*.'
 			},
-			{ su: 'kaos', id: 'kaus', register: 'netral', note: 'Balai: kaus = kaos.' },
+			{ su: 'kaos', id: 'kaus', register: 'netral', note: 'Balai: kaus = *kaos*.' },
 			{
 				su: 'kaos kaki',
 				id: 'kaus kaki',
 				register: 'netral',
-				note: 'Balai: kaus kaki = kaos kaki.'
+				note: 'Balai: kaus kaki = *kaos kaki*.'
 			},
 			{
 				su: 'sapatu',
@@ -643,7 +643,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Ke sekolah harus memakai sepatu.',
 					note: 'contoh disusun'
 				},
-				note: 'Balai: sepatu = sapatu. Pamekar memuatnya 36 kali.'
+				note: 'Balai: sepatu = *sapatu*. Pamekar memuatnya 36 kali.'
 			},
 			{ su: 'sendal', id: 'sandal', register: 'netral', alt: 'ceplék (sandal jepit)' },
 			{ su: 'jékét', id: 'jaket', register: 'netral' },
@@ -653,7 +653,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'sabuk, ikat pinggang',
 				register: 'netral',
 				alt: 'beulitan',
-				note: 'Balai: sabuk = beubeur; beulitan. Wikikamus dan hibersunda memberi beubeur sebagai loma untuk gesper.'
+				note: 'Balai: sabuk = *beubeur*; *beulitan*. Wikikamus dan hibersunda memberi *beubeur* sebagai loma untuk gesper.'
 			},
 			{ su: 'kancing', id: 'kancing', register: 'netral' },
 			{
@@ -661,7 +661,7 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'saku, kantong baju',
 				register: 'netral',
 				alt: 'saku',
-				note: 'Balai: saku = saku; pésak. Wiktionary (kaikki): pésak = pocket.'
+				note: 'Balai: saku = *saku*; *pésak*. Wiktionary (kaikki): *pésak* = pocket.'
 			},
 			{ su: 'tas', id: 'tas', register: 'netral', alt: 'tas tonggong (ransel)' },
 			{
@@ -669,13 +669,13 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'kacamata',
 				register: 'loma',
 				alt: 'lemes: kacapanon',
-				note: 'Balai: kacamata = (lem) kacapanon. Wikikamus menandai kacapanon sebagai loma; di sini mengikuti Balai (lemes).'
+				note: 'Balai: kacamata = (lem) *kacapanon*. Wikikamus menandai *kacapanon* sebagai loma; di sini mengikuti Balai (lemes).'
 			},
 			{
 				su: 'érloji',
 				id: 'arloji, jam tangan',
 				register: 'netral',
-				note: 'Balai: arloji = érloji.'
+				note: 'Balai: arloji = *érloji*.'
 			},
 			{ su: 'kaén', id: 'kain', register: 'netral', alt: 'lawon' }
 		],
@@ -702,7 +702,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Jalan lurus, jalan menanjak, berkelok-kelok.',
 					note: 'Pamekar XI (SMA, bacaan perjalanan), dipendekkan.'
 				},
-				note: 'Balai: lurus = lempeng. Wiktionary (kaikki): lempeng = straight.'
+				note: 'Balai: lurus = *lempeng*. Wiktionary (kaikki): *lempeng* = straight.'
 			},
 			{
 				su: 'méngkol',
@@ -714,7 +714,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Dari sini lurus saja, lalu belok ke kiri.',
 					note: 'contoh disusun'
 				},
-				note: 'Wikikamus: méngkol = berbelok; Pamekar XI: pungkal-péngkol. Balai memuat pengkol (a) = méngkol; péngkolan. Dialog di dialogues.ts menulis mengkol tanpa é; di sini ditulis méngkol seperti di Wikikamus dan Balai.'
+				note: 'Wikikamus: *méngkol* = berbelok; Pamekar XI: *pungkal-péngkol*. Balai memuat *pengkol* (a) = *méngkol*; *péngkolan*. Dialog di dialogues.ts menulis *mengkol* tanpa é; di sini ditulis *méngkol* seperti di Wikikamus dan Balai.'
 			},
 			{
 				su: 'parapatan',
@@ -725,19 +725,19 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Dari sini lurus saja sampai perempatan, lalu belok ke kanan.',
 					note: 'contoh disusun'
 				},
-				note: 'Balai: perempatan = parapatan. Pamekar XI: jalan parapatan Nagarawangi (bacaan Hélaran Jampana Tasikmalaya).'
+				note: 'Balai: perempatan = *parapatan*. Pamekar XI: jalan *parapatan* Nagarawangi (bacaan Hélaran Jampana Tasikmalaya).'
 			},
 			{
 				su: 'simpang',
 				id: 'simpangan jalan, persimpangan',
 				register: 'netral',
-				note: 'Balai: simpang = simpang.'
+				note: 'Balai: simpang = *simpang*.'
 			},
 			{
 				su: 'alun-alun',
 				id: 'alun-alun',
 				register: 'netral',
-				note: 'Balai: alun-alun = alun-alun.'
+				note: 'Balai: alun-alun = *alun-alun*.'
 			},
 			{
 				su: 'setatsion',
@@ -749,7 +749,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Coba perhatikan di pinggir jalan, di terminal, di stasiun.',
 					note: 'Pamekar IV, dipendekkan.'
 				},
-				note: 'Balai: stasiun = setatsion; Pamekar IV menulis setatsion. Dialog dan latihan di situs ini menulis stasion (ejaan serapan, juga di Pamekar sebagai judul drama).'
+				note: 'Balai: stasiun = *setatsion*; Pamekar IV menulis *setatsion*. Dialog dan latihan di situs ini menulis *stasion* (ejaan serapan, juga di Pamekar sebagai judul drama).'
 			},
 			{ su: 'terminal', id: 'terminal', register: 'netral' },
 			{
@@ -757,16 +757,16 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'macet',
 				register: 'netral',
 				alt: 'magol',
-				note: 'Balai: macet = macét; magol. Pamekar memuatnya 11 kali.'
+				note: 'Balai: macet = *macét*; *magol*. Pamekar memuatnya 11 kali.'
 			},
-			{ su: 'gang', id: 'gang', register: 'netral', note: 'Balai: gang = gang.' },
+			{ su: 'gang', id: 'gang', register: 'netral', note: 'Balai: gang = *gang*.' },
 			{ su: 'trotoar', id: 'trotoar', register: 'netral' },
 			{
 				su: 'sasak',
 				id: 'jembatan',
 				register: 'netral',
 				alt: 'jambatan',
-				note: 'Balai: jembatan = jambatan; sasak. Wikikamus: sasak = jembatan.'
+				note: 'Balai: jembatan = *jambatan*; *sasak*. Wikikamus: *sasak* = jembatan.'
 			},
 			{
 				su: 'meuntas',
@@ -777,33 +777,33 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Mereka baru sadar, menyeberang jalan besar kurang hati-hati.',
 					note: 'Pamekar V (bacaan kecelakaan), dipendekkan.'
 				},
-				note: 'Balai: menyeberang = meuntas.'
+				note: 'Balai: menyeberang = *meuntas*.'
 			},
 			{
 				su: 'kasasar',
 				id: 'tersesat, nyasar',
 				register: 'netral',
-				note: 'Balai: tersesat = kasasar.'
+				note: 'Balai: tersesat = *kasasar*.'
 			},
 			{
 				su: 'pituduh',
 				id: 'petunjuk',
 				register: 'netral',
-				note: 'Balai: petunjuk = pituduh.'
+				note: 'Balai: petunjuk = *pituduh*.'
 			},
 			{ su: 'peta', id: 'peta', register: 'netral' },
 			{
 				su: 'ngaliwatan',
 				id: 'melewati',
 				register: 'netral',
-				note: 'Balai: melewati = ngaliwatan; lewat = liwat.'
+				note: 'Balai: melewati = *ngaliwatan*; lewat = *liwat*.'
 			},
 			{
 				su: 'ngajemput',
 				id: 'menjemput',
 				register: 'netral',
 				alt: 'mapag',
-				note: 'Balai: menjemput = ngajemput; mapag.'
+				note: 'Balai: menjemput = *ngajemput*; *mapag*.'
 			},
 			{
 				su: 'angkot',
@@ -814,7 +814,7 @@ export const sapopoeVocab: VocabTheme[] = [
 					id: 'Berangkatnya naik angkot, sengaja menyewa.',
 					note: 'Pamekar III, dipendekkan. Kalimat memakai lemes.'
 				},
-				note: 'Wikipédia Sunda: singgetan tina Angkutan Kota/Perkotaan, sebutan untuk salah satu model kendaraan umum.'
+				note: 'Wikipédia Sunda: *singgetan tina* Angkutan Kota/Perkotaan, sebutan untuk salah satu model kendaraan umum.'
 			},
 			{
 				su: 'beus',
@@ -827,14 +827,14 @@ export const sapopoeVocab: VocabTheme[] = [
 				id: 'kereta',
 				register: 'netral',
 				alt: 'karéta api',
-				note: 'Balai: kereta api = karéta api.'
+				note: 'Balai: kereta api = *karéta api*.'
 			},
 			{ su: 'mobil', id: 'mobil', register: 'netral' },
 			{
 				su: 'motor',
 				id: 'sepeda motor',
 				register: 'netral',
-				note: 'Balai: sepeda motor = motor.'
+				note: 'Balai: sepeda motor = *motor*.'
 			},
 			{
 				su: 'sapédah',
@@ -843,9 +843,9 @@ export const sapopoeVocab: VocabTheme[] = [
 				example: {
 					su: 'Abdi ka sakola ngabantun sapédah.',
 					id: 'Saya ke sekolah membawa sepeda.',
-					note: 'Pamekar II (latihan kalimat). Kalimat memakai lemes (abdi, ngabantun).'
+					note: 'Pamekar II (latihan kalimat). Kalimat memakai lemes (*abdi*, *ngabantun*).'
 				},
-				note: 'Balai: sepeda = sapédah.'
+				note: 'Balai: sepeda = *sapédah*.'
 			},
 			{
 				su: 'ojég',
@@ -860,20 +860,20 @@ export const sapopoeVocab: VocabTheme[] = [
 				su: 'parahu',
 				id: 'perahu',
 				register: 'netral',
-				note: 'Balai: perahu = parahu.'
+				note: 'Balai: perahu = *parahu*.'
 			},
 			{ su: 'kapal', id: 'kapal', register: 'netral', alt: 'kapal terbang (pesawat)' },
 			{
 				su: 'supir',
 				id: 'sopir',
 				register: 'netral',
-				note: 'Balai: sopir = supir.'
+				note: 'Balai: sopir = *supir*.'
 			},
 			{
 				su: 'panumpang',
 				id: 'penumpang',
 				register: 'netral',
-				note: 'Balai: penumpang = panumpang.'
+				note: 'Balai: penumpang = *panumpang*.'
 			}
 		],
 		sources: [
