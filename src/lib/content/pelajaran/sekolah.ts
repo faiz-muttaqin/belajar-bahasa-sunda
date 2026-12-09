@@ -508,7 +508,7 @@ export const sekolah: Lesson[] = [
 		exerciseIds: [],
 		review: { from: [] },
 		unitIds: ['sma-u-x-2', 'sma-u-xi-7'],
-		themeIds: [],
+		themeIds: ['kata-ganti'],
 		sources: ['sma-pamekar-10', 'sma-pamekar-11']
 	},
 	{

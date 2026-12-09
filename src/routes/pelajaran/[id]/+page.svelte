@@ -6,11 +6,11 @@
 	import CaraBadge from '#lib/components/learning/CaraBadge.svelte';
 	import Catatan from '#lib/components/learning/Catatan.svelte';
 	import DengarTiru from '#lib/components/learning/DengarTiru.svelte';
-	import DialogPelajaran from '#lib/components/learning/DialogPelajaran.svelte';
+	import DialogKartu from '#lib/components/learning/DialogKartu.svelte';
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import HafalAksi from '#lib/components/learning/HafalAksi.svelte';
 	import LatihanPola from '#lib/components/learning/LatihanPola.svelte';
-	import LatihanSoal from '#lib/components/learning/LatihanSoal.svelte';
+	import LatihanMembalas from '#lib/components/learning/LatihanMembalas.svelte';
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import ReviewCards from '#lib/components/learning/ReviewCards.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
@@ -368,7 +368,7 @@
 				</p>
 			</div>
 			{#each dialog as d (d.id)}
-				<DialogPelajaran dialog={d} bisaSembunyi={progres.siap} />
+				<DialogKartu dialog={d} varian="pelajaran" saklar={progres.siap} />
 			{/each}
 		</section>
 	{/if}
@@ -383,7 +383,13 @@
 			<noscript><p class="font-semibold">Latihan memerlukan JavaScript.</p></noscript>
 			<ol class="space-y-6">
 				{#each soal as s, n (s.id)}
-					<LatihanSoal soal={s} nomor={n + 1} />
+					<LatihanMembalas
+						soal={s}
+						nomor={n + 1}
+						varian="pelajaran"
+						sebelumnya={progres.siap ? progres.data.latihan[s.id] : undefined}
+						onpilih={(_, benar) => progres.latihan(s.id, benar)}
+					/>
 				{/each}
 			</ol>
 		</section>

@@ -65,3 +65,21 @@ test('a theme word can be marked "Sudah hafal" and shows up in the review box', 
 	);
 	expect(Object.keys(stored.butir).some((k) => k.startsWith('v:alam-sato/'))).toBe(true);
 });
+
+test('the pronoun theme feeds D02 (forms from lemes to kasar) and A02 (all 30 forms)', async ({
+	page
+}) => {
+	await page.goto('/pelajaran/d02/');
+	await expect(page.locator('#hafalkan').getByText('Pelengkap').first()).toBeVisible();
+	await expect(
+		page.locator('#hafalkan tbody th').filter({ hasText: /^\s*anjeunna\s*$/ })
+	).toHaveCount(1);
+	await expect(page.locator('#kenali tbody th').filter({ hasText: /^\s*si éta\s*$/ })).toHaveCount(
+		1
+	);
+
+	await page.goto('/pelajaran/a02/');
+	const theme = page.locator('#tema details').first();
+	await theme.locator('summary').click();
+	await expect(theme.locator('tbody tr')).toHaveCount(30);
+});

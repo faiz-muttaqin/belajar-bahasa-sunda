@@ -21,8 +21,13 @@ HTML dan tangkapan layar halaman yang disebut sama sebelum dan sesudah (kecuali 
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- Komponen bersama baru: `LatihanMembalas.svelte` (latihan "pahami dan balas") dan `DialogKartu.svelte` (satu dialog). Keduanya murni (tanpa impor progres); `varian` (`halaman` atau `pelajaran`) hanya mengatur jarak dan ukuran supaya tampilan tiap tempat tidak berubah. `LatihanSoal.svelte` dan `DialogPelajaran.svelte` dihapus. Progres latihan tetap diurus halaman pelajaran lewat `onpilih`.
+- Perbedaan HTML yang tersisa hanya penanda blok kosong Svelte (`<!--[-1--><!--]-->`, dari `{#if}` yang tak aktif) dan satu spasi; tidak terlihat dan tidak mengubah tata letak.
+- Ukuran JS: halaman latihan dan percakapan tidak berubah berarti; `/pelajaran/d01/` naik dari 339.0 ke 340.1 kB (dua berkas, komponen dibagi ke bongkahan sendiri). Selisih lain 0.1 kB.
+- Kata ganti: tema `kata-ganti` kini dipakai D02 (9 bentuk sebagai pelengkap blok "Kata ganti: loma dan lemes", 5 bentuk kasar sebagai `kenal`, menggantikan `gaul-kasar` di blok itu; butir hafal tetap 10) dan A02 (seluruh tema 30 bentuk). Blok pola "Kata ganti dari lemes sampai kasar" tidak diubah.
+- Uji `latihan-pola` dan jumlah butir tidak berubah (196 uji unit lulus).
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09 (sub sesi jalur-bangun, dipakai ulang): selesai. Perbandingan sebelum dan sesudah (HTML prerender tanpa JavaScript, DOM setelah interaksi, 16 tangkapan layar per halaman set): lihat badan PR. `check`, `lint`, `test:unit` (196), e2e di port 4187 (109) dan `cek:tampilan` (128 halaman, 0 masalah) lulus.

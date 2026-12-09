@@ -1,8 +1,6 @@
 <script lang="ts">
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
-	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
-	import Su from '#lib/components/learning/Su.svelte';
-	import TeksCampur from '#lib/components/learning/TeksCampur.svelte';
+	import LatihanMembalas from '#lib/components/learning/LatihanMembalas.svelte';
 	import { sediakanSumber } from '#lib/content/sumber.js';
 	import type { PageProps } from './$types';
 	import type { ReplyExercise } from '#lib/content/index.js';
@@ -84,41 +82,7 @@
 
 		<ol class="mt-6 max-w-3xl space-y-10">
 			{#each s.items as ex, n (ex.id)}
-				{@const choice = picked[ex.id]}
-				<li class="space-y-4 border-t pt-8">
-					<p class="text-sm text-muted-foreground">{n + 1}. {ex.context}</p>
-					<Su tag="p" gaya="polos" class="text-xl">{ex.prompt.su}</Su>
-					{#if choice !== undefined}<p class="text-muted-foreground">
-							Artinya: {ex.prompt.id}
-						</p>{/if}
-					<fieldset class="space-y-2">
-						<legend class="sr-only">Pilih jawaban</legend>
-						{#each ex.choices as c, i (i)}
-							{@const isPicked = choice === i}
-							<button
-								type="button"
-								disabled={choice !== undefined}
-								onclick={() => (picked[ex.id] = i)}
-								class={[
-									'block w-full rounded-lg border px-4 py-3 text-left disabled:cursor-default',
-									choice === undefined && 'hover:border-primary',
-									choice !== undefined && c.correct && 'border-primary bg-accent',
-									isPicked && !c.correct && 'border-destructive bg-destructive/10'
-								]}
-							>
-								<Su gaya="polos" class="block">{c.su}</Su>
-								{#if choice !== undefined}
-									<span class="block text-sm">{c.id}</span>
-									<span class="mt-1 block text-sm text-muted-foreground">
-										{c.correct ? 'Tepat.' : 'Kurang tepat.'}
-										<TeksCampur teks={c.why} />
-									</span>
-								{/if}
-							</button>
-						{/each}
-					</fieldset>
-					<SourceLinks ids={ex.sources} />
-				</li>
+				<LatihanMembalas soal={ex} nomor={n + 1} bind:pilihan={picked[ex.id]} />
 			{/each}
 		</ol>
 	</section>

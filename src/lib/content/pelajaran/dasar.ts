@@ -84,7 +84,20 @@ export const dasar: Lesson[] = [
 			{
 				cara: 'hafal',
 				title: 'Kata ganti: loma dan lemes',
-				items: level('saya', 'kamu', 'dia', 'mereka')
+				items: level('saya', 'kamu', 'dia', 'mereka'),
+				supplements: [
+					vocab('kata-ganti', [
+						'abdi',
+						'kuring',
+						'urang',
+						'anjeun',
+						'manéh',
+						'anjeunna',
+						'manéhna / inyana',
+						'aranjeun',
+						'maranéh'
+					])
+				]
 			},
 			{
 				cara: 'hafal',
@@ -97,7 +110,7 @@ export const dasar: Lesson[] = [
 			{
 				cara: 'kenal',
 				title: 'Kata kasar: dikenali, tidak dipakai',
-				items: [vocab('gaul-kasar', ['aing', 'sia'])]
+				items: [vocab('kata-ganti', ['aing', 'sia', 'si éta', 'aing kabéhan', 'saria / sararia'])]
 			}
 		],
 		pola: [
