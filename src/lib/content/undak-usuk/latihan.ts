@@ -577,7 +577,7 @@ export const uuDialogues: Dialogue[] = [
 				speaker: 'Salaki',
 				su: 'Heueuh, jeruk wé. Mamah resep jeruk.',
 				id: 'Iya, jeruk saja. Mamah suka jeruk.',
-				note: 'heueuh = iya, sangat akrab; jangan dipakai kepada orang tua.'
+				note: 'heueuh = iya, kasar tetapi lazim antarteman dekat dan pasangan akrab (Coolsma: k.p.; Mojok); jangan dipakai kepada orang tua.'
 			},
 			{
 				speaker: 'Pamajikan',
@@ -602,7 +602,7 @@ export const uuDialogues: Dialogue[] = [
 				note: 'ambéh = supaya (loma); lemesnya supados.'
 			}
 		],
-		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-mojok-akang', 'uu-ps-detik-tidur']
+		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-mojok-akang', 'uu-ps-detik-tidur', 'gaul-mojok-iya']
 	},
 	{
 		id: 'uu-d-lebaran-ua',
@@ -1306,10 +1306,10 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Heueuh, geus.',
 				id: 'Iya, sudah.',
 				correct: false,
-				why: 'heueuh sangat akrab; tidak dipakai kepada nenek.'
+				why: 'heueuh adalah kata kasar yang hanya lazim antarteman dekat; tidak dipakai kepada nenek.'
 			}
 		],
-		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-4']
+		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-pamekar-4', 'gaul-mojok-iya']
 	},
 	{
 		id: 'uu-x-mios',
@@ -1639,10 +1639,10 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Heueuh, kolot kuring di Cimahi kénéh.',
 				id: 'Iya, orang tuaku masih di Cimahi.',
 				correct: false,
-				why: 'heueuh dan kuring adalah loma yang sangat akrab.'
+				why: 'heueuh adalah kata kasar yang hanya lazim antarteman dekat, dan kuring loma; keduanya terlalu akrab untuk orang yang dihormati.'
 			}
 		],
-		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022']
+		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-suherman-2022', 'gaul-mojok-iya']
 	},
 	{
 		id: 'uu-x-sono',
@@ -1691,10 +1691,10 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Heueuh, moal poho.',
 				id: 'Iya, tidak akan lupa.',
 				correct: false,
-				why: 'heueuh dan poho adalah loma.'
+				why: 'heueuh adalah kata kasar dan poho loma.'
 			}
 		],
-		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-detik-makan']
+		sources: ['uu-ps-suwiki-tatakrama', 'uu-ps-detik-makan', 'gaul-mojok-iya']
 	},
 	{
 		id: 'uu-x-terang',
@@ -2457,9 +2457,14 @@ export const uuExercises: ReplyExercise[] = [
 				su: 'Heueuh, nyaho.',
 				id: 'Iya, tahu.',
 				correct: false,
-				why: 'heueuh dan nyaho adalah loma, dan terdengar ketus.'
+				why: 'heueuh adalah kata kasar dan nyaho loma; keduanya terdengar ketus.'
 			}
 		],
-		sources: ['uu-ps-suwiki-sulur', 'uu-ps-tirto-balasan', 'uu-ps-suwiki-tatakrama']
+		sources: [
+			'uu-ps-suwiki-sulur',
+			'uu-ps-tirto-balasan',
+			'uu-ps-suwiki-tatakrama',
+			'gaul-mojok-iya'
+		]
 	}
 ];

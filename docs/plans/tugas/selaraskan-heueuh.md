@@ -17,8 +17,9 @@ Pemeriksaan README lulus, `bun run audit:undak-usuk` tanpa temuan baru, PR dibuk
 
 ## Temuan di luar lingkup
 
-(isi oleh sub sesi)
+- `levels.ts` baris `ya` masih memuat catatan lama "heueuh sangat akrab ... dari pengetahuan umum" di belakang catatan kamus-27; `docs/plans/tugas/celah-kosakata.md` baris 28 masih menyebut `itu` tidak ada di sumber.
 
 ## Log
 
 - 2026-12-09: brief dibuat oleh sesi utama.
+- 2026-12-09: selesai. heueuh diselaraskan di vocab.ts dan lima item latihan.ts (kasar, lazim antarteman menurut Mojok); itu ditambah ke tema penunjuk (Wikipédia Sunda Kecap); catatan celah-kosakata.md dikoreksi.
