@@ -12,7 +12,14 @@
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import VocabTable from '#lib/components/learning/VocabTable.svelte';
-	import { allLevels, familyTerms, uuRules } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+	const allLevels = $derived(data.allLevels);
+	const familyTerms = $derived(data.familyTerms);
+	const uuRules = $derived(data.uuRules);
 
 	let q = $state('');
 	let shown = $derived.by(() => {
@@ -52,7 +59,7 @@
 		wadah?.addEventListener('toggle', sinkronkanAturan, true);
 		return () => wadah?.removeEventListener('toggle', sinkronkanAturan, true);
 	});
-	const jumlahSebutan = familyTerms.reduce((n, t) => n + t.items.length, 0);
+	const jumlahSebutan = $derived(familyTerms.reduce((n, t) => n + t.items.length, 0));
 	$effect(() => {
 		void q;
 		batas = HALAMAN;
@@ -60,8 +67,8 @@
 	let terlihat = $derived(hidup ? shown.slice(0, batas) : shown);
 	let kueriKamus = $derived(encodeURIComponent(q.trim()));
 	/** Kasar form of "makan" from the data, so the summary never states an unsourced word. */
-	const makanKasar = allLevels.find((l) => l.meaning === 'makan' && l.kasar)?.kasar;
-	const tableSources = [...new Set(allLevels.flatMap((l) => l.sources))];
+	const makanKasar = $derived(allLevels.find((l) => l.meaning === 'makan' && l.kasar)?.kasar);
+	const tableSources = $derived([...new Set(allLevels.flatMap((l) => l.sources))]);
 </script>
 
 <PageIntro

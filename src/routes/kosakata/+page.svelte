@@ -1,24 +1,39 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
 	import VocabTable from '#lib/components/learning/VocabTable.svelte';
-	import { allVocab, LEVEL_LABELS, LEVELS, levelOf } from '#lib/content/index.js';
+	import type { VocabItem } from '#lib/content/index.js';
+	import { LEVEL_LABELS, LEVELS } from '#lib/content/labels.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
 
 	const MAX_RESULTS = 150;
-	const total = allVocab.reduce((n, t) => n + t.items.length, 0);
-	const groups = LEVELS.map((level) => ({
-		level,
-		themes: allVocab.filter((t) => levelOf(t) === level)
-	})).filter((g) => g.themes.length > 0);
+	const total = $derived(data.temas.reduce((n, t) => n + t.jumlah, 0));
+	const groups = $derived(
+		LEVELS.map((level) => ({
+			level,
+			themes: data.temas.filter((t) => t.level === level)
+		})).filter((g) => g.themes.length > 0)
+	);
+
+	// Every word, for the search box only. Fetched as soon as the page is live (it is a plain file
+	// written at build time), so the page itself carries just the theme list.
+	let semua = $state.raw<VocabItem[]>([]);
+	onMount(() => {
+		fetch(resolve('/kosakata/semua.json'))
+			.then((r) => (r.ok ? (r.json() as Promise<VocabItem[]>) : []))
+			.then((items) => (semua = items))
+			.catch(() => undefined);
+	});
 
 	let q = $state('');
 	let matches = $derived.by(() => {
 		const k = q.trim().toLowerCase();
 		if (k.length < 2) return [];
-		return allVocab.flatMap((t) =>
-			t.items.filter((i) => [i.su, i.id, i.alt].some((s) => s?.toLowerCase().includes(k)))
-		);
+		return semua.filter((i) => [i.su, i.id, i.alt].some((s) => s?.toLowerCase().includes(k)));
 	});
 </script>
 
@@ -29,7 +44,7 @@
 >
 	{#snippet lead()}
 		<p>
-			{total} kata dalam {allVocab.length} tema. Mulai dari tema sehari-hari, lalu ikuti jenjang sekolah
+			{total} kata dalam {data.temas.length} tema. Mulai dari tema sehari-hari, lalu ikuti jenjang sekolah
 			untuk memperdalam.
 		</p>
 	{/snippet}
@@ -65,7 +80,7 @@
 							class="flex h-full flex-col rounded-xl border bg-card p-4 transition-colors hover:border-primary"
 						>
 							<span class="font-semibold">{t.title}</span>
-							<span class="text-sm text-muted-foreground">{t.items.length} kata</span>
+							<span class="text-sm text-muted-foreground">{t.jumlah} kata</span>
 							{#if t.description}
 								<span class="mt-1 text-sm text-pretty text-muted-foreground">{t.description}</span>
 							{/if}

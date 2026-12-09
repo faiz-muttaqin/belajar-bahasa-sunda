@@ -1,12 +1,11 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
-	import { curriculum, LEVEL_LABELS, LEVEL_SUMMARIES } from '#lib/content/index.js';
+	import type { PageProps } from './$types';
+	import { LEVEL_LABELS, LEVEL_SUMMARIES } from '#lib/content/labels.js';
 
-	const levels = (['sd', 'smp', 'sma', 'kuliah'] as const).map((level) => {
-		const units = curriculum.filter((u) => u.level === level);
-		return { level, units: units.length, grades: [...new Set(units.map((u) => u.grade))].length };
-	});
+	let { data }: PageProps = $props();
+	const levels = $derived(data.levels);
 </script>
 
 <PageIntro

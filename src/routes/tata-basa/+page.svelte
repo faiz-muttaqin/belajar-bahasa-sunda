@@ -3,12 +3,19 @@
 	import ExampleList from '#lib/components/learning/ExampleList.svelte';
 	import Penjelasan from '#lib/components/learning/Penjelasan.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
-	import { allGrammar, LEVEL_LABELS, LEVELS, levelOf } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
+	import { LEVEL_LABELS, LEVELS, levelOf } from '#lib/content/labels.js';
 
-	const groups = LEVELS.map((level) => ({
-		level,
-		items: allGrammar.filter((g) => levelOf(g) === level)
-	})).filter((g) => g.items.length > 0);
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+
+	const groups = $derived(
+		LEVELS.map((level) => ({
+			level,
+			items: data.allGrammar.filter((g) => levelOf(g) === level)
+		})).filter((g) => g.items.length > 0)
+	);
 </script>
 
 <PageIntro

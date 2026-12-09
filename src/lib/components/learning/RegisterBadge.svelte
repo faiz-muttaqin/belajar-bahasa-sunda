@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { REGISTER_LABELS, type Register } from '#lib/content/index.js';
+	import { type Register } from '#lib/content/index.js';
+	import { REGISTER_LABELS } from '#lib/content/labels.js';
 
 	/** `label` replaces the default text, e.g. "Lemes untuk diri sendiri" in the dictionary. */
 	let { register, label }: { register: Register; label?: string } = $props();

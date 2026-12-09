@@ -1,21 +1,14 @@
 <script lang="ts">
 	import Check from '@lucide/svelte/icons/check';
 	import { resolve } from '$app/paths';
-	import {
-		countHafal,
-		isEnrichment,
-		lessonCode,
-		type Lesson
-	} from '#lib/content/pelajaran/index.js';
+	import type { RingkasPelajaran } from '#lib/content/pelajaran/halaman.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 
 	/** One lesson in the list: code, title, three "bisa" lines, counts and (after mount) status. */
-	let { lesson }: { lesson: Lesson } = $props();
+	let { lesson }: { lesson: RingkasPelajaran } = $props();
 
 	let selesai = $derived(progres.siap && progres.sudahSelesai(lesson.id));
 	let terakhir = $derived(progres.siap && progres.data.terakhir === lesson.id && !selesai);
-	let hafal = $derived(countHafal(lesson));
-	let tema = $derived((lesson.themeIds ?? []).length + (lesson.kenalThemeIds ?? []).length);
 </script>
 
 <a
@@ -24,7 +17,7 @@
 >
 	<span class="flex flex-wrap items-center gap-x-3 gap-y-1">
 		<span class="rounded-md bg-secondary px-2 py-0.5 text-sm font-bold text-secondary-foreground"
-			>{lessonCode(lesson)}</span
+			>{lesson.kode}</span
 		>
 		{#if selesai}
 			<span class="inline-flex items-center gap-1 text-sm font-semibold text-primary">
@@ -37,15 +30,15 @@
 	<span class="text-lg leading-snug font-semibold text-balance">{lesson.title}</span>
 	<span class="text-sm text-muted-foreground">Setelah ini kamu bisa:</span>
 	<ul class="list-disc space-y-0.5 ps-5 text-sm text-pretty">
-		{#each lesson.canDo.slice(0, 3) as bisa (bisa)}
+		{#each lesson.canDo as bisa (bisa)}
 			<li>{bisa}</li>
 		{/each}
 	</ul>
 	<span class="mt-auto pt-2 text-sm text-muted-foreground">
-		{#if isEnrichment(lesson)}
-			{(lesson.unitIds ?? []).length} unit · {tema} tema kosakata · {lesson.pola.length} pola
+		{#if lesson.pengayaan}
+			{lesson.jumlahUnit} unit · {lesson.jumlahTema} tema kosakata · {lesson.jumlahPola} pola
 		{:else}
-			{hafal} butir hafalan · {lesson.pola.length} pola
+			{lesson.jumlahHafal} butir hafalan · {lesson.jumlahPola} pola
 		{/if}
 	</span>
 </a>

@@ -10,7 +10,7 @@
 		TINGKAT_URUTAN,
 		type KamusHasil
 	} from '#lib/kamus.js';
-	import { situsUntukEntri, sumberBedaDariSitus } from '#lib/kamus-situs.js';
+	import { situsUntukEntri, sumberBedaDariSitus, type TabelSitus } from '#lib/kamus-situs.js';
 	import TingkatKamus from './TingkatKamus.svelte';
 
 	/**
@@ -21,9 +21,12 @@
 	 */
 	let {
 		hasil,
+		situs: tabelSitus,
 		onCari
 	}: {
 		hasil: KamusHasil;
+		/** Table level by form (`/kamus/situs.json`). */
+		situs: TabelSitus;
 		/** Search for a form listed under "bentuk lain". */
 		onCari: (kata: string) => void;
 	} = $props();
@@ -31,7 +34,9 @@
 	const uid = $props.id();
 	// Words in the site table get the table level, so the sources' disagreement is only reported for
 	// entries without one.
-	let bentrok = $derived(bentrokTingkat(hasil.entri.filter((e) => !situsUntukEntri(e))));
+	let bentrok = $derived(
+		bentrokTingkat(hasil.entri.filter((e) => !situsUntukEntri(e, tabelSitus)))
+	);
 
 	const rumpunLabel = { loma: 'Loma', lemes: 'Lemes', kasar: 'Kasar' } as const;
 	const sumberLabel = (daftar: readonly KamusSumber[]) =>
@@ -67,7 +72,7 @@
 	<ol class="mt-3 divide-y">
 		{#each hasil.entri as e, n (n)}
 			{@const ket = keteranganLabel(e)}
-			{@const situs = situsUntukEntri(e)}
+			{@const situs = situsUntukEntri(e, tabelSitus)}
 			{@const beda = situs ? sumberBedaDariSitus(e, situs) : undefined}
 			<li class="space-y-2 py-3 first:pt-0 last:pb-0">
 				<div class="flex flex-wrap items-center gap-x-2 gap-y-1">

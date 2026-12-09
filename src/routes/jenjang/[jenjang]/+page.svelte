@@ -3,20 +3,13 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
-	import {
-		allGrammar,
-		allVocab,
-		idioms,
-		LEVEL_LABELS,
-		LEVEL_SUMMARIES
-	} from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import { LEVEL_LABELS, LEVEL_SUMMARIES } from '#lib/content/labels.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 
-	const themeTitle = new Map(allVocab.map((t) => [t.id, t.title]));
-	const grammarTitle = new Map(allGrammar.map((g) => [g.id, g.title]));
-	const idiomText = new Map(idioms.map((i) => [i.id, i.su]));
+	sediakanSumber(() => data.sumber);
 
 	let label = $derived(LEVEL_LABELS[data.level]);
 </script>
@@ -67,21 +60,21 @@
 								<a
 									href={resolve(`kosakata/${id}/`)}
 									class="inline-flex min-h-9 items-center rounded-full bg-secondary px-3 hover:text-primary"
-									>Kosakata: {themeTitle.get(id) ?? id}</a
+									>Kosakata: {data.themeTitle[id] ?? id}</a
 								>
 							{/each}
 							{#each u.grammarIds ?? [] as id (id)}
 								<a
 									href={resolve(`tata-basa/#${id}`)}
 									class="inline-flex min-h-9 items-center rounded-full bg-secondary px-3 hover:text-primary"
-									>Tata basa: {grammarTitle.get(id) ?? id}</a
+									>Tata basa: {data.grammarTitle[id] ?? id}</a
 								>
 							{/each}
 							{#each u.idiomIds ?? [] as id (id)}
 								<a
 									href={resolve(`babasan/#${id}`)}
 									class="inline-flex min-h-9 items-center rounded-full bg-secondary px-3 hover:text-primary"
-									>Babasan: <Su gaya="polos">{idiomText.get(id) ?? id}</Su></a
+									>Babasan: <Su gaya="polos">{data.idiomText[id] ?? id}</Su></a
 								>
 							{/each}
 						</div>

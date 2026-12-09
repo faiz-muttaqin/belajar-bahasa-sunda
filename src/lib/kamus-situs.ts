@@ -1,7 +1,3 @@
-import type { LevelEntry } from '#lib/content/types.js';
-import { levels } from '#lib/content/levels.js';
-import { uuOtherLevels } from '#lib/content/undak-usuk/kamus-lain.js';
-import { uuVerbLevels } from '#lib/content/undak-usuk/kamus-pagawean.js';
 import type { KamusEntri, KamusTingkat } from '#lib/content/kamus/types.js';
 
 /**
@@ -22,71 +18,31 @@ export type SitusInfo = {
 	arti: string[];
 };
 
-/** Same cleaning as the import report: split at , / ; and drop text in brackets. */
-function pecah(teks?: string): string[] {
-	return (teks ?? '')
-		.split(/[,/;]/)
-		.map((t) =>
-			t
-				.replace(/\([^)]*\)/g, '')
-				.normalize('NFC')
-				.replace(/\s+/g, ' ')
-				.trim()
-				.toLowerCase()
-		)
-		.filter(Boolean);
+/**
+ * Table level by form. Built at build time from the tables (`$lib/server/kamus-situs.ts`) and
+ * fetched as `/kamus/situs.json`, so the tables themselves never reach the browser.
+ */
+export type TabelSitus = Record<string, SitusInfo>;
+
+let dimuat: Promise<TabelSitus> | undefined;
+
+/** Fetch the table level file once; a failed download is forgotten so "coba lagi" can retry. */
+export function muatSitus(url: string, ambil: typeof fetch = fetch): Promise<TabelSitus> {
+	dimuat ??= ambil(url)
+		.then((r) => {
+			if (!r.ok) throw new Error(`HTTP ${r.status}`);
+			return r.json() as Promise<TabelSitus>;
+		})
+		.catch((e: unknown) => {
+			dimuat = undefined;
+			throw e;
+		});
+	return dimuat;
 }
-
-const URUTAN: SitusKind[] = ['loma', 'sama', 'lemes', 'lemesSorangan', 'lemesBatur', 'kasar'];
-
-function bangun(): Map<string, { kind: Set<SitusKind>; arti: Set<string> }> {
-	const peta = new Map<string, { kind: Set<SitusKind>; arti: Set<string> }>();
-	const baris: LevelEntry[] = [...levels, ...uuVerbLevels, ...uuOtherLevels];
-	for (const b of baris) {
-		const kolom = {
-			loma: pecah(b.loma),
-			sorangan: pecah(b.lemesSorangan),
-			batur: pecah(b.lemesBatur),
-			kasar: pecah(b.kasar)
-		};
-		const semua = new Set([...kolom.loma, ...kolom.sorangan, ...kolom.batur, ...kolom.kasar]);
-		for (const f of semua) {
-			const l = kolom.loma.includes(f);
-			const s = kolom.sorangan.includes(f);
-			const t = kolom.batur.includes(f);
-			const k = kolom.kasar.includes(f);
-			const jenis: SitusKind[] = [];
-			if (l && (s || t)) jenis.push('sama');
-			else if (l) jenis.push('loma');
-			else if (s && t) jenis.push('lemes');
-			else if (s) jenis.push('lemesSorangan');
-			else if (t) jenis.push('lemesBatur');
-			if (k) jenis.push('kasar');
-			const isi = peta.get(f) ?? { kind: new Set<SitusKind>(), arti: new Set<string>() };
-			for (const j of jenis) isi.kind.add(j);
-			isi.arti.add(b.meaning);
-			peta.set(f, isi);
-		}
-	}
-	return peta;
-}
-
-let peta: ReturnType<typeof bangun> | undefined;
 
 /** Level(s) of a Sundanese form in the site table, or `undefined` when the table lacks it. */
-export function tingkatSitus(sunda: string): SitusInfo | undefined {
-	peta ??= bangun();
-	const isi = peta.get(sunda.normalize('NFC').trim().toLowerCase());
-	if (!isi) return undefined;
-	// "lemes" (both lemes columns) already covers the two single lemes kinds from other rows.
-	const kind = URUTAN.filter(
-		(k) =>
-			isi.kind.has(k) && !(isi.kind.has('lemes') && (k === 'lemesSorangan' || k === 'lemesBatur'))
-	);
-	return {
-		kind,
-		arti: [...isi.arti]
-	};
+export function tingkatSitus(sunda: string, tabel: TabelSitus): SitusInfo | undefined {
+	return tabel[sunda.normalize('NFC').trim().toLowerCase()];
 }
 
 const lipatArti = (s: string) =>
@@ -103,8 +59,8 @@ const lipatArti = (s: string) =>
  * table label is used only when the source itself marks the entry with a speech level, or when the
  * entry's Indonesian meaning is one of the meanings of a table row that holds the form.
  */
-export function situsUntukEntri(entri: KamusEntri): SitusInfo | undefined {
-	const info = tingkatSitus(entri.sunda);
+export function situsUntukEntri(entri: KamusEntri, tabel: TabelSitus): SitusInfo | undefined {
+	const info = tingkatSitus(entri.sunda, tabel);
 	if (!info) return undefined;
 	if (entri.tingkat) return info;
 	const arti = new Set(info.arti.flatMap(lipatArti));

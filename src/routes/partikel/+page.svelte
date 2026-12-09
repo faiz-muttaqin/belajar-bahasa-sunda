@@ -7,7 +7,12 @@
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import TeksCampur from '#lib/components/learning/TeksCampur.svelte';
-	import { particles } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+	const particles = $derived(data.particles);
 
 	let q = $state('');
 	let shown = $derived.by(() => {

@@ -1,12 +1,8 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import {
-		drillKey,
-		grammarHref,
-		isCorrect,
-		type DrillKind,
-		type PatternDrill
-	} from '#lib/content/pelajaran/index.js';
+	import type { DrillTampil } from '#lib/content/pelajaran/halaman.js';
+	import { drillKey, isCorrect } from '#lib/content/pelajaran/jawab.js';
+	import type { DrillKind } from '#lib/content/pelajaran/types.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import SourceLinks from './SourceLinks.svelte';
 	import Su from './Su.svelte';
@@ -18,7 +14,7 @@
 	 * choices become buttons (or a text field for typed drills), feedback appears at once, and the
 	 * result is saved under `pola:<id>`, apart from the reply exercises.
 	 */
-	let { drill, nomor }: { drill: PatternDrill; nomor: number } = $props();
+	let { drill, nomor }: { drill: DrillTampil; nomor: number } = $props();
 
 	const JENIS: Record<DrillKind, string> = {
 		'pilih-bentuk': 'Pilih bentuk',
@@ -156,7 +152,7 @@
 			<p><span class="font-semibold">Alasan:</span> <TeksCampur teks={drill.why} /></p>
 			<p class="text-sm">
 				<a
-					href={resolve(`${grammarHref(drill.grammarId)}#${drill.grammarId}`)}
+					href={resolve(`${drill.href}#${drill.grammarId}`)}
 					class="underline underline-offset-4 hover:text-primary">Baca aturannya</a
 				>
 			</p>

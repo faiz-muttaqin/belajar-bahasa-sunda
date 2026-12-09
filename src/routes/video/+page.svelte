@@ -5,8 +5,7 @@
 	import LangkahTiru from '#lib/components/learning/LangkahTiru.svelte';
 	import TinjauBadge from '#lib/components/learning/TinjauBadge.svelte';
 	import VideoKartu from '#lib/components/learning/VideoKartu.svelte';
-	import { LEVEL_LABELS } from '#lib/content/index.js';
-	import { lessonById } from '#lib/content/pelajaran/index.js';
+	import { LEVEL_LABELS } from '#lib/content/labels.js';
 	import {
 		KATEGORI,
 		KATEGORI_LABELS,
@@ -20,26 +19,34 @@
 		type Kategori
 	} from '#lib/content/video.js';
 
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+
 	const TAHAP = { S: 'sd', M: 'smp', A: 'sma' } as const;
 
 	/** Lesson codes that have videos, in path order, with a label and (for built lessons) a link. */
-	const pelajaran = Object.keys(PETA_PELAJARAN)
-		.filter((kode) => videoUntukPelajaran(kode).length > 0)
-		.sort((a, b) => (a.length === b.length ? a.localeCompare(b) : b.length - a.length))
-		.map((kode) => {
-			const lesson = kode.startsWith('D') ? lessonById(kode.toLowerCase()) : undefined;
-			const tahap = TAHAP[kode as keyof typeof TAHAP];
-			return {
-				kode,
-				id: lesson?.id,
-				label: lesson
-					? `${kode} ${lesson.title}`
-					: tahap
-						? `Tahap ${LEVEL_LABELS[tahap]} (${kode})`
-						: `${kode} (pelajaran belum dibuat)`,
-				jumlah: videoUntukPelajaran(kode).length
-			};
-		});
+	const pelajaran = $derived(
+		Object.keys(PETA_PELAJARAN)
+			.filter((kode) => videoUntukPelajaran(kode).length > 0)
+			.sort((a, b) => (a.length === b.length ? a.localeCompare(b) : b.length - a.length))
+			.map((kode) => {
+				const id = kode.startsWith('D') ? kode.toLowerCase() : undefined;
+				const judul = id === undefined ? undefined : data.judul[id];
+				const tahap = TAHAP[kode as keyof typeof TAHAP];
+				return {
+					kode,
+					id: judul === undefined ? undefined : id,
+					label:
+						judul !== undefined
+							? `${kode} ${judul}`
+							: tahap
+								? `Tahap ${LEVEL_LABELS[tahap]} (${kode})`
+								: `${kode} (pelajaran belum dibuat)`,
+					jumlah: videoUntukPelajaran(kode).length
+				};
+			})
+	);
 
 	const sering = Object.entries(Object.groupBy(videos, (v) => v.channel))
 		.map(([nama, daftar]) => ({ nama, jumlah: daftar?.length ?? 0 }))

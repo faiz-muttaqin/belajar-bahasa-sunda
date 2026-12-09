@@ -4,10 +4,12 @@
 	import FilterInput from '#lib/components/learning/FilterInput.svelte';
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import VocabTable from '#lib/components/learning/VocabTable.svelte';
-	import { LEVEL_LABELS, levelOf } from '#lib/content/index.js';
+	import { LEVEL_LABELS, levelOf } from '#lib/content/labels.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
 	let theme = $derived(data.theme);
 
 	let q = $state('');

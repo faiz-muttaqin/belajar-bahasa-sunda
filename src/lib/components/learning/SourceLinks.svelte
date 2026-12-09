@@ -1,8 +1,9 @@
 <script lang="ts">
-	import { sourcesFor } from '#lib/content/index.js';
+	import { ambilSumber, sumberUntuk } from '#lib/content/sumber.js';
 
 	let { ids }: { ids: readonly string[] } = $props();
-	let list = $derived(sourcesFor(ids));
+	const petaSumber = ambilSumber();
+	let list = $derived(sumberUntuk(ids, petaSumber()));
 </script>
 
 {#if list.length > 0}

@@ -4,19 +4,24 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import CaraBadge from '#lib/components/learning/CaraBadge.svelte';
 	import LessonCard from '#lib/components/learning/LessonCard.svelte';
-	import { LEVEL_LABELS, LEVEL_SUMMARIES, LEVELS } from '#lib/content/index.js';
-	import { lessonById, lessonsByStage } from '#lib/content/pelajaran/index.js';
+	import { LEVEL_LABELS, LEVEL_SUMMARIES } from '#lib/content/labels.js';
 	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
+	import type { PageProps } from './$types';
 
 	onMount(() => progres.start());
 
-	const stages = LEVELS.map((stage) => ({ stage, items: lessonsByStage(stage) }));
+	let { data }: PageProps = $props();
+	const stages = $derived(data.stages);
 	// "Lanjutkan" follows the Dasar path only; the school stages are enrichment.
-	const urutan = lessonsByStage('dasar').map((l) => l.id);
+	const urutan = $derived((stages.find((s) => s.stage === 'dasar')?.items ?? []).map((l) => l.id));
 	let next = $derived(lanjutan(progres.data, urutan));
 	let jatuhTempo = $derived(progres.siap ? jumlahJatuhTempo(progres.data, new Date()) : 0);
-	let nextLesson = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
+	let nextLesson = $derived(
+		next.mode === 'selesai'
+			? undefined
+			: stages.flatMap((s) => s.items).find((l) => l.id === next.id)
+	);
 </script>
 
 <PageIntro

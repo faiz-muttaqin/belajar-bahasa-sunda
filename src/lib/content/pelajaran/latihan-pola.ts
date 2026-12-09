@@ -1003,21 +1003,4 @@ export function drillsForLesson(lessonId: string): PatternDrill[] {
 	return patternDrills.filter((d) => d.lessons.includes(lessonId));
 }
 
-/** Progress key of a drill (kept apart from reply exercises, which use their own ids). */
-export const drillKey = (id: string) => `pola:${id}`;
-
-/** Compare a typed answer: accents, capitals and extra spaces are ignored. */
-export function normaliseAnswer(text: string): string {
-	return text
-		.normalize('NFD')
-		.replace(/\p{Diacritic}/gu, '')
-		.toLowerCase()
-		.trim()
-		.replace(/[.!?]+$/u, '')
-		.replace(/\s+/gu, ' ');
-}
-
-export function isCorrect(drill: PatternDrill, given: string): boolean {
-	const g = normaliseAnswer(given);
-	return g !== '' && drill.answers.some((a) => normaliseAnswer(a) === g);
-}
+export { drillKey, isCorrect, normaliseAnswer } from './jawab.js';

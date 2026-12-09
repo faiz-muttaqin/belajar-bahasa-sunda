@@ -3,28 +3,33 @@
 	import SourceLinks from '#lib/components/learning/SourceLinks.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import TeksCampur from '#lib/components/learning/TeksCampur.svelte';
-	import { replyExercises, uuExercises } from '#lib/content/index.js';
+	import { sediakanSumber } from '#lib/content/sumber.js';
+	import type { PageProps } from './$types';
+	import type { ReplyExercise } from '#lib/content/index.js';
 
-	const sets = [
+	let { data }: PageProps = $props();
+	sediakanSumber(() => data.sumber);
+
+	const sets = $derived([
 		{
 			id: 'membalas',
 			title: 'Membalas percakapan',
 			summary: 'Pahami kalimatnya, lalu pilih balasan yang paling pas.',
-			items: replyExercises
+			items: data.replyExercises
 		},
 		{
 			id: 'undak-usuk',
 			title: 'Tingkat bahasa',
 			summary:
 				'Pilih kata yang sopan untuk orang tua, mertua dan yang dihormati. Awas lemes untuk orang lain yang dipakai untuk diri sendiri.',
-			items: uuExercises
+			items: data.uuExercises
 		}
-	];
+	]);
 
 	/** Chosen choice index per exercise id. Kept in memory only. */
 	let picked = $state<Record<string, number>>({});
 
-	function score(items: typeof replyExercises) {
+	function score(items: ReplyExercise[]) {
 		let answered = 0;
 		let correct = 0;
 		for (const ex of items) {
@@ -36,7 +41,7 @@
 		return { answered, correct };
 	}
 
-	function reset(items: typeof replyExercises) {
+	function reset(items: ReplyExercise[]) {
 		for (const ex of items) delete picked[ex.id];
 	}
 </script>

@@ -4,26 +4,28 @@
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import Su from '#lib/components/learning/Su.svelte';
 	import { sectionIcons } from '#lib/components/layout/section-icons.js';
-	import { lessonById, lessonsByStage } from '#lib/content/pelajaran/index.js';
 	import { sections } from '#lib/navigation.js';
 	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import { SITE_NAME } from '#lib/site.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
 
 	const path = sections.filter((s) => s.id !== 'beranda' && s.id !== 'tentang');
 
 	// Prerendered HTML always offers "Mulai dari D01"; saved progress is read after mount.
 	onMount(() => progres.start());
 	// "Mulai" and "Lanjutkan" follow the Dasar path; the school stages are enrichment.
-	const dasar = lessonsByStage('dasar');
-	const first = dasar[0];
+	const dasar = $derived(data.dasar);
+	const first = $derived(dasar[0]);
 	let next = $derived(
 		lanjutan(
 			progres.data,
 			dasar.map((l) => l.id)
 		)
 	);
-	let target = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
+	let target = $derived(next.mode === 'selesai' ? undefined : dasar.find((l) => l.id === next.id));
 	let jatuhTempo = $derived(progres.siap ? jumlahJatuhTempo(progres.data, new Date()) : 0);
 	let lanjut = $derived(progres.siap && next.mode === 'lanjut');
 </script>
