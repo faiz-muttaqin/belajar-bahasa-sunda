@@ -1,5 +1,7 @@
 # undak-usuk-ponsel: halaman Undak-usuk terlalu panjang di ponsel
 
+**Status: selesai, PR #19.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `ux-teks` dipakai ulang (Sonnet, effort high). Port: 4191. Aturan bersama: [README.md](./README.md).
 
 ## Masalah

@@ -1,5 +1,7 @@
 # ux-teks: pembeda teks Sunda dan Indonesia, penjelasan dan contoh
 
+**Status: selesai, PR #2.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort high. Port: 4191 (cek tampilan), 4192 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

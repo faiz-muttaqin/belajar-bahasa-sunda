@@ -1,5 +1,7 @@
 # video-pasang: "Dengar dan tiru" per pelajaran
 
+**Status: selesai, PR #9.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort high. Port: 4181 (cek tampilan dan e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

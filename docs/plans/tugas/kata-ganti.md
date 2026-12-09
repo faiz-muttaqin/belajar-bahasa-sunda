@@ -1,5 +1,7 @@
 # kata-ganti: tabel kata ganti dari lemes sampai kasar
 
+**Status: selesai, PR #22.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `rapikan-data` dipakai ulang (Sonnet, effort medium). Port: 4186 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Latar

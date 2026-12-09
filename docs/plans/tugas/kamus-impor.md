@@ -1,5 +1,7 @@
 # kamus-impor: impor data kamus
 
+**Status: selesai, PR #4.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Port: 4194 (e2e). Izin unduh ketiga sumber diberikan user pada 8 Desember 2026. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

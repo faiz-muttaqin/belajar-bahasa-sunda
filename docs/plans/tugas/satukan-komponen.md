@@ -1,5 +1,7 @@
 # satukan-komponen: komponen latihan dan dialog yang dobel, kata ganti di D02 dan A02
 
+**Status: selesai, PR #26.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `jalur-bangun` dipakai ulang (Sonnet, effort medium). Port: 4187. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

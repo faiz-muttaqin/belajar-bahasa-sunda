@@ -1,5 +1,7 @@
 # kamus-halaman: halaman kamus dua arah
 
+**Status: selesai, PR #12.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort high. Port: 4195 (cek tampilan dan e2e). `kamus-impor` dan `ux-teks` sudah di-merge. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

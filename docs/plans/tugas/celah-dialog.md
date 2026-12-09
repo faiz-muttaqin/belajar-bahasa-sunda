@@ -1,5 +1,7 @@
 # celah-dialog: dialog sehari-hari tambahan
 
+**Status: selesai, PR #16.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `verif-undak-usuk` dipakai ulang (Sonnet, effort medium). Port: 4185 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

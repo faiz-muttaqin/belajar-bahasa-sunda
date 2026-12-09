@@ -1,5 +1,7 @@
 # jalur-kuliah: pelajaran tahap kuliah K01 sampai K07
 
+**Status: selesai, PR #27.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `verif-kuliah` dipakai ulang (Sonnet, effort high). Port: 4193. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

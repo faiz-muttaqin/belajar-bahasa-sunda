@@ -1,5 +1,7 @@
 # verif-kuliah: verifikasi materi kuliah
 
+**Status: selesai, PR #5.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Port: 4193 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

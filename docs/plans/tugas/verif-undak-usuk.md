@@ -1,5 +1,7 @@
 # verif-undak-usuk: verifikasi kamus dan latihan undak-usuk
 
+**Status: selesai, PR #11.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Port: 4199 (e2e). Sebaiknya setelah `kamus-impor` (untuk pembanding). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

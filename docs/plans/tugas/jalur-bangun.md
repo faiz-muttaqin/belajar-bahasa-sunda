@@ -1,5 +1,7 @@
 # jalur-bangun: halaman pelajaran berjenjang (tahap 1)
 
+**Status: selesai, PR #7.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort high. Port: 4197 (cek tampilan dan e2e). Mulai setelah ada slot kosong (rancangan sudah disetujui user, `ux-teks` sudah di-merge). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

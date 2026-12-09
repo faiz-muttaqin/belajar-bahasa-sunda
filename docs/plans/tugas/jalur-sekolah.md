@@ -1,5 +1,7 @@
 # jalur-sekolah: pelajaran tahap SD, SMP dan SMA
 
+**Status: selesai, PR #21.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `jalur-bangun` dipakai ulang sesudah `jalur-lanjut` di-merge (Sonnet, effort high). Port: 4187. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

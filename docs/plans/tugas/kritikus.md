@@ -1,5 +1,7 @@
 # kritikus: pemeriksa kelengkapan
 
+**Status: selesai, PR #29.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `jalur-desain` dipakai ulang (Sonnet, effort high). Port: 4196 (cek tampilan bila perlu). Aturan bersama: [README.md](./README.md). Dijalankan setelah semua tugas lain di antrean selesai.
 
 ## Tujuan

@@ -1,5 +1,7 @@
 # penanda-sunda: tandai kata Sunda di dalam penjelasan
 
+**Status: selesai, PR #28.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `ux-teks` dipakai ulang (Sonnet). Port: 4188 (cek tampilan dan e2e). Dijalankan sendirian, karena menyentuh hampir semua berkas materi; tidak ada sesi lain yang berjalan bersamaan. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

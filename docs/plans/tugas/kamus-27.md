@@ -1,5 +1,7 @@
 # kamus-27: periksa 27 entri yang labelnya berbeda dari tabel situs
 
+**Status: selesai, PR #23.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `verif-undak-usuk` dipakai ulang (Sonnet, effort medium). Port: 4199 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Masalah

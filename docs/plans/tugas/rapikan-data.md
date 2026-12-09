@@ -1,5 +1,7 @@
 # rapikan-data: rapikan data yang bertentangan
 
+**Status: selesai, PR #8.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Port: 4189 (e2e). `verif-kuliah` sudah di-merge. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

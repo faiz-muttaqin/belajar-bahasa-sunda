@@ -1,5 +1,7 @@
 # kinerja-muatan: halaman hanya memuat materi yang dipakainya
 
+**Status: selesai, PR #24.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `kamus-halaman` dipakai ulang (Sonnet, effort high). Port: 4195. Aturan bersama: [README.md](./README.md).
 
 ## Masalah

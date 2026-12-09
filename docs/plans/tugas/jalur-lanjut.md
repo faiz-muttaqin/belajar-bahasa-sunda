@@ -1,5 +1,7 @@
 # jalur-lanjut: pelajaran D13 sampai D22, ulasan dan ekspor progres
 
+**Status: selesai, PR #20.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `jalur-bangun` dipakai ulang (Sonnet, effort high). Port: 4187 (cek tampilan dan e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

@@ -1,5 +1,7 @@
 # riset-video: video percakapan untuk mendengar dan meniru
 
+**Status: selesai, PR #6.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Tanpa port (hanya dokumen). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

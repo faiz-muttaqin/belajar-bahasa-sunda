@@ -1,5 +1,7 @@
 # video-rapikan: rapikan tampilan video dan siapkan tinjauan user
 
+**Status: selesai, PR #14.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `video-pasang` dipakai ulang (Sonnet, effort medium). Port: 4181. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

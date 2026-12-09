@@ -1,5 +1,7 @@
 # selaraskan-heueuh: heueuh dan itu di berkas materi lain
 
+**Status: selesai, PR #25.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `verif-undak-usuk` dipakai ulang (Sonnet, effort medium). Port: 4199 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

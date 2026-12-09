@@ -1,5 +1,7 @@
 # celah-kosakata: kata tanya, penunjuk, kata depan, hari dan bulan
 
+**Status: selesai, PR #13.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sesi `rapikan-data` dipakai ulang (Sonnet, effort medium). Port: 4186 (e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

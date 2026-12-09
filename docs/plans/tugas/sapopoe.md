@@ -1,5 +1,7 @@
 # sapopoe: kosakata kehidupan sehari-hari
 
+**Status: selesai, PR #10.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort medium. Port: 4198 (e2e). Mulai setelah daftar celah dari `jalur-desain` ada. Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

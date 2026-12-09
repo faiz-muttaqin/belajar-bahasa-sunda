@@ -1,5 +1,7 @@
 # bahan-lokal: olah bahan lokal yang belum dipakai
 
+**Status: selesai, PR #15.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `sapopoe` dipakai ulang (Sonnet, effort medium). Tanpa port (dokumen dan skrip). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

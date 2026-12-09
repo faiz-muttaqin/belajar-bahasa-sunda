@@ -1,5 +1,7 @@
 # latihan-pola: latihan untuk pola, angka dan jam
 
+**Status: selesai, PR #17.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `jalur-bangun` dipakai ulang (Sonnet, effort high). Port: 4184 (cek tampilan dan e2e). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan

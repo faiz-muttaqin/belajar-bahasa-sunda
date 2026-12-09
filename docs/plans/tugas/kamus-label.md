@@ -1,5 +1,7 @@
 # kamus-label: selaraskan label tingkat di kamus dengan tabel situs
 
+**Status: selesai, PR #18.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sesi `kamus-halaman` dipakai ulang (Sonnet, effort medium). Port: 4195. Aturan bersama: [README.md](./README.md).
 
 ## Masalah

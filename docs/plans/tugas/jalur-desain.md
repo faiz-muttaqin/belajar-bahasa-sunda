@@ -1,5 +1,7 @@
 # jalur-desain: rancangan pelajaran berjenjang, hafalan dan pola
 
+**Status: selesai, PR #3.** Brief di bawah adalah catatan saat tugas dibuat.
+
 Sub sesi: Sonnet, effort high. Tanpa port (hanya dokumen). Aturan bersama: [README.md](./README.md).
 
 ## Tujuan
