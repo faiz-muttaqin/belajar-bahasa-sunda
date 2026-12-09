@@ -1,26 +1,42 @@
 <script lang="ts">
 	import type { ReplyExercise } from '#lib/content/index.js';
-	import { progres } from '#lib/pelajaran/progres.svelte.js';
 	import SourceLinks from './SourceLinks.svelte';
 	import Su from './Su.svelte';
 	import TeksCampur from './TeksCampur.svelte';
 
 	/**
-	 * A "pahami dan balas" exercise inside a lesson. Choosing a reply shows feedback and saves the
-	 * result of this attempt (benar or salah) in the lesson progress. Needs JavaScript; the lesson
-	 * page says so for readers without it.
+	 * One "pahami dan balas" exercise: context, the Sundanese prompt, reply choices, feedback with the
+	 * reason of every choice, and sources. Shared by the exercise page and by lessons.
+	 *
+	 * - `varian` sets only the spacing: `halaman` on `/latihan/`, `pelajaran` inside a lesson.
+	 * - `pilihan` is the chosen index. Bind it when the parent needs it (the exercise page counts the
+	 *   score and resets); leave it unbound and the card keeps its own state.
+	 * - `onpilih` runs once when a choice is made (a lesson saves the result in its progress).
+	 * - `sebelumnya` is the result of the last attempt, shown until a new choice is made.
 	 */
-	let { soal, nomor }: { soal: ReplyExercise; nomor: number } = $props();
-	let pilihan = $state<number | undefined>(undefined);
-	let sebelumnya = $derived(progres.siap ? progres.data.latihan[soal.id] : undefined);
+	let {
+		soal,
+		nomor,
+		varian = 'halaman',
+		pilihan = $bindable(undefined),
+		sebelumnya,
+		onpilih
+	}: {
+		soal: ReplyExercise;
+		nomor: number;
+		varian?: 'halaman' | 'pelajaran';
+		pilihan?: number | undefined;
+		sebelumnya?: 'benar' | 'salah';
+		onpilih?: (index: number, benar: boolean) => void;
+	} = $props();
 
 	function pilih(i: number) {
 		pilihan = i;
-		progres.latihan(soal.id, soal.choices[i]?.correct === true);
+		onpilih?.(i, soal.choices[i]?.correct === true);
 	}
 </script>
 
-<li class="space-y-3 border-t pt-6">
+<li class={varian === 'halaman' ? 'space-y-4 border-t pt-8' : 'space-y-3 border-t pt-6'}>
 	<p class="text-sm text-muted-foreground">
 		{nomor}. {soal.context}
 		{#if sebelumnya && pilihan === undefined}
