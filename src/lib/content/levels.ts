@@ -13,7 +13,9 @@ export const levels: LevelEntry[] = [
 		loma: 'kuring, urang',
 		lemesSorangan: 'abdi, sim kuring',
 		kasar: 'aing',
-		note: 'urang juga berarti "kita" (inklusif). Wikipedia: abdi (informal sopan), simkuring (formal).',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). kuring: Coolsma 1913 memberi arti pelayan, juga kata ganti orang pertama; Wikikamus menandainya panengah dan kaikki "(lemes)". Wikipédia Sunda dan Arifin menaruhnya di loma, jadi tabel tetap loma. sim kuring: Wikipédia Sunda dan Suherman 2022 memakainya untuk diri sendiri ("Sim kuring bade mios"); hibersunda menaruhnya di kolom loma, kemungkinan salah ketik. ' +
+			'urang juga berarti "kita" (inklusif). Wikipedia: abdi (informal sopan), simkuring (formal).',
 		sources: ['wikipedia-sundanese', 'arifin-2016-undak-usuk']
 	},
 	{
@@ -159,10 +161,13 @@ export const levels: LevelEntry[] = [
 	{
 		id: 'ya',
 		meaning: 'ya, iya',
-		loma: 'enya, heueuh',
+		loma: 'enya',
+		kasar: 'heueuh',
 		lemesSorangan: 'muhun, sumuhun',
 		lemesBatur: 'muhun, sumuhun',
-		note: 'heueuh sangat akrab. sumuhun dicontohkan detikJabar ("Sumuhun ibu, sawangsulna"); muhun dan heueuh dari pengetahuan umum.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: enya k., heueuh k.p. (kasar pisan), muhun l. Wikikamus dan kaikki juga menandai heueuh cohag. Karena itu heueuh dipindah dari loma ke kasar; enya tetap loma. ' +
+			'heueuh sangat akrab. sumuhun dicontohkan detikJabar ("Sumuhun ibu, sawangsulna"); muhun dan heueuh dari pengetahuan umum.',
 		sources: ['detik-lemes-30']
 	},
 	{
@@ -196,6 +201,7 @@ export const levels: LevelEntry[] = [
 		loma: 'nyaho',
 		lemesSorangan: 'terang',
 		lemesBatur: 'uninga',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus dan kaikki menandai nyaho cohag atau informal (Wikikamus memakai apal sebagai loma). Coolsma 1913 memberi nyaho k., uninga l.; k. di Coolsma berarti tingkat biasa, bukan kasar pisan. Arifin dan Wikipédia Sunda menaruhnya di loma. Tabel mengikuti Arifin dan Coolsma; hindari kepada orang tua.',
 		sources: ['arifin-2016-undak-usuk', 'haibunda-110']
 	},
 	{
@@ -265,7 +271,9 @@ export const levels: LevelEntry[] = [
 		loma: 'cageur',
 		lemesSorangan: 'pangéstu',
 		lemesBatur: 'damang',
-		note: '"Kumaha damang?" dijawab "Pangéstu".',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: cageur k., damang l., jadi cageur loma. Label lemes di halaman Wikikamus cageur ada pada glos damang, bukan pada cageur (suword: l=cageur, h=damang). ' +
+			'"Kumaha damang?" dijawab "Pangéstu".',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -308,6 +316,7 @@ export const levels: LevelEntry[] = [
 		loma: 'poho',
 		lemesSorangan: 'hilap',
 		lemesBatur: 'lali',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus memuat poho (loma) dan hilap (glos berlabel lemes) di satu halaman; label lemes milik hilap. Tabel benar (Arifin, Wikipédia Sunda).',
 		sources: ['arifin-2016-undak-usuk', 'detik-lemes-30']
 	},
 	{
@@ -432,8 +441,10 @@ export const levels: LevelEntry[] = [
 		loma: 'maot',
 		lemesSorangan: 'maot',
 		lemesBatur: 'pupus, tilar dunya',
-		kasar: 'paéh',
-		note: 'paéh dari pengetahuan umum (kasar).',
+		kasar: 'paéh, kojor, modar',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus, Wikipedia Indonesia dan Coolsma 1913 (paeh k.) menaruh paéh di tingkat biasa; Wikikamus menambahkan "untuk selain manusia", dan cohag-nya kojor, modar, jeger. Untuk manusia paéh terdengar kasar, jadi tetap di kolom kasar dengan kojor dan modar. ' +
+			'paéh dari pengetahuan umum (kasar).',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{
@@ -491,6 +502,7 @@ export const levels: LevelEntry[] = [
 		loma: 'sirah',
 		lemesSorangan: 'sirah',
 		lemesBatur: 'mastaka',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh mastaka di kolom loma pada baris bantal, kajang, mastaka. Wikipédia Sunda (sirah | sirah | mastaka) dan Wikikamus (mastaka hormat) menaruhnya untuk orang lain, jadi tabel benar.',
 		sources: ['arifin-2016-undak-usuk']
 	},
 	{

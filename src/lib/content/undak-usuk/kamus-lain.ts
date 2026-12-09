@@ -158,7 +158,9 @@ export const uuOtherLevels: LevelEntry[] = [
 		meaning: 'kalian',
 		loma: 'maranéh, hidep saréréa',
 		lemesBatur: 'aranjeun',
-		note: 'hidep saréréa hanya dipakai orang tua atau guru kepada anak-anak (lihat entri kamu ke anak); ke sebaya pakai maranéh, ke yang dihormati aranjeun. Contoh di Kecap sulur: "Geus waktuna hidep saréréa diajar hirup mandiri." (Sudah waktunya kalian belajar hidup mandiri.)',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai hidep saréréa lemes dengan keterangan "untuk yang lebih muda"; Kats 1982 menaruh hidep di bagan kata ganti sebagai bentuk orang tua terhadap yang lebih muda, bukan bentuk hormat. Tabel tetap loma karena arahnya ke bawah. ' +
+			'hidep saréréa hanya dipakai orang tua atau guru kepada anak-anak (lihat entri kamu ke anak); ke sebaya pakai maranéh, ke yang dihormati aranjeun. Contoh di Kecap sulur: "Geus waktuna hidep saréréa diajar hirup mandiri." (Sudah waktunya kalian belajar hidup mandiri.)',
 		sources: ['uu-os-suwiki-kecap-sulur']
 	},
 	{
@@ -453,6 +455,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'jalma, jelema',
 		lemesSorangan: 'jalmi',
 		lemesBatur: 'jalmi',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: jalma k., jalmi l. Wikikamus memberi label lemes pada glos manusia dan orang; hibersunda: jalma, jelema loma, jalmi lemes. Tabel benar.',
 		sources: ['uu-os-sastrajingga-2012', 'uu-os-arifin-2016', 'uu-os-mamikos-170']
 	},
 	{
@@ -973,6 +976,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'anggel',
 		lemesSorangan: 'anggel, bantal',
 		lemesBatur: 'bantal',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). hibersunda menaruh bantal di kolom loma pada baris bantal, kajang, mastaka (baris yang kolomnya tampak bergeser). Coolsma 1913: bantal l. van anggel; Wikipédia Sunda dan Wikikamus: anggel loma, bantal lemes. Tabel benar.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1182,7 +1186,9 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'daék',
 		lemesSorangan: 'daék, purun',
 		lemesBatur: 'kersa',
-		note: 'Beda dengan hayang (ingin). Lawannya embung / alim / teu kersa (lihat levels). Tabel modalitas Wikipédia juga memuat baris purun / purun / kersa; tabel rasa haté dan blog menaruh purun hanya untuk diri sendiri.',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913: purun s. (sedeng, diri sendiri) untuk wani, sanggup dan daék. Wikikamus juga menandainya sedeng, dan hibersunda memasukkannya ke kolom loma karena ada baris purun | purun | kersa. Tabel tetap di kolom diri sendiri. ' +
+			'Beda dengan hayang (ingin). Lawannya embung / alim / teu kersa (lihat levels). Tabel modalitas Wikipédia juga memuat baris purun / purun / kersa; tabel rasa haté dan blog menaruh purun hanya untuk diri sendiri.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1424,6 +1430,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'beurang',
 		lemesSorangan: 'siang',
 		lemesBatur: 'siang',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai halaman siang loma, tetapi templat suword di halaman itu menaruh siang sebagai bentuk hormat untuk beurang. Wikipédia Sunda dan Arifin menaruhnya di kolom lemes. Tabel benar.',
 		sources: ['uu-os-suwiki-tatakrama', 'uu-os-sastrajingga-2012', 'uu-os-arifin-2016']
 	},
 	{
@@ -1492,6 +1499,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kakara, karék',
 		lemesSorangan: 'nembé',
 		lemesBatur: 'nembé',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Coolsma 1913 dan tata bahasa 1985: kakara k., kakarek dan nembé l. (karék ditulis sebagai singkatan kakarek, l.). Wikipédia Sunda dan Arifin menaruh kakara dan karék di loma; hibersunda menaruh kakara dan karék di kolom orang lain dan nembé di semua kolom. Karék diperlakukan sebagai loma menurut Wikipédia Sunda; Coolsma memberi kemungkinan lemes. Perlu cek penutur asli.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1804,9 +1812,10 @@ export const uuOtherLevels: LevelEntry[] = [
 	{
 		id: 'uu-o-kuat',
 		meaning: 'kuat, mampu',
-		loma: 'kuat, duga',
+		loma: 'kuat, duga, kaduga',
 		lemesSorangan: 'kiat, kaduga',
 		lemesBatur: 'kiat',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikipédia Sunda dan hibersunda menaruh duga dan kaduga di kolom loma dan kaduga juga di kolom diri sendiri (duga / kaduga | kaduga | kiat). kaduga ditambahkan ke loma.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1820,7 +1829,9 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'leungit',
 		lemesSorangan: 'leungit',
 		lemesBatur: 'ical',
-		note: 'ical juga lemes untuk "jual".',
+		note:
+			'Diperiksa 9 Desember 2026 (kamus-27). Arifin dan Wikipédia Sunda menaruh ical di kolom orang lain untuk hilang (Arifin menulis leunit di kolom diri sendiri, salah ketik leungit). hibersunda menaruh ical di kolom loma pada baris itu, kemungkinan kolomnya tertukar. Tabel mengikuti Wikipédia Sunda dan Arifin. ' +
+			'ical juga lemes untuk "jual".',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
@@ -1967,6 +1978,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'naséhat, papatah',
 		lemesSorangan: 'naséhat, papatah',
 		lemesBatur: 'piwuruk, piwejang',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menaruh piwuruk di loma (dengan piwulang dan piwejang sebagai bentuk hormat). Wikipédia Sunda menaruhnya di kolom orang lain, dan Coolsma 1913 memberi woeroek (wuruk) lemes untuk ajar. Tabel mengikuti Wikipédia Sunda dan Coolsma.',
 		sources: ['uu-os-suwiki-tatakrama']
 	},
 	{
@@ -2231,6 +2243,7 @@ export const uuOtherLevels: LevelEntry[] = [
 		loma: 'kawas, saperti, jiga, sabangun',
 		lemesSorangan: 'jiga, sapertos',
 		lemesBatur: 'sapertos, sakarupi',
+		note: 'Diperiksa 9 Desember 2026 (kamus-27). Wikikamus menandai sapertos loma, tetapi contohnya sendiri berkalimat lemes ("Hoyong bubur ayam sapertos kamari"). Coolsma 1913: saperti k., sapertos l.; Wikipédia Sunda dan hibersunda menaruhnya di kolom lemes. Label Wikikamus kemungkinan salah; tabel benar.',
 		sources: [
 			'uu-os-suwiki-tatakrama',
 			'uu-os-sastrajingga-2012',
