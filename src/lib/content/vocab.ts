@@ -48,7 +48,13 @@ export const vocab: VocabTheme[] = [
 			},
 			{ su: 'Mangga', id: 'silakan, mari', register: 'lemes', alt: 'heug, pék (loma)' },
 			{ su: 'Hapunten', id: 'maaf', register: 'lemes', alt: 'hampura (loma)' },
-			{ su: 'Muhun / Sumuhun', id: 'ya', register: 'lemes', alt: 'enya, heueuh (loma)' },
+			{
+				su: 'Muhun / Sumuhun',
+				id: 'ya',
+				register: 'lemes',
+				alt: 'enya (loma), heueuh (kasar)',
+				note: 'heueuh: Coolsma memberi k.p. (kasar pisan) dan Wikikamus cohag; Mojok juga menyebutnya kasar, tetapi lazim dan akrab di antara teman, adik atau yang lebih muda. Jangan dipakai kepada orang yang dihormati, lebih tua atau belum dikenal.'
+			},
 			{ su: 'Teu', id: 'tidak', register: 'netral', alt: 'henteu' },
 			{
 				su: 'Badé ka mana?',
@@ -537,6 +543,13 @@ export const vocab: VocabTheme[] = [
 				register: 'netral',
 				note: 'Wikikamus dan Wiktionary Inggris: "that". Wikikamus juga mencatat ejaan eta.'
 			},
+			{
+				su: 'itu',
+				id: 'itu',
+				register: 'netral',
+				example: { su: 'itu gedong', id: 'gedung itu' },
+				note: 'Wikipédia Sunda (Kecap) mencantumkannya bersama ieu, éta, kitu, kieu sebagai kecap panuduh wacana, dengan contoh "itu gedong". Sumber lain di tema ini memakai éta; itu mungkin juga dikenal sebagai serapan, jadi éta tetap bentuk utama (perlu cek).'
+			},
 			{ su: 'dieu', id: 'sini', register: 'netral', note: 'di dieu = di sini, ka dieu = ke sini.' },
 			{
 				su: 'dinya',
@@ -568,7 +581,9 @@ export const vocab: VocabTheme[] = [
 			'sd-pamekar-2',
 			'sd-pamekar-1',
 			'celah-wikikamus-id',
-			'alam-wikt-kaikki'
+			'alam-wikt-kaikki',
+			'kuliah-wiki-kecap',
+			'gaul-mojok-iya'
 		]
 	},
 	{

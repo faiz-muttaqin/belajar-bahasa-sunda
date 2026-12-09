@@ -46,3 +46,8 @@ Catatan: jumlah baris tabel yang diubah atau diberi catatan 25; sisanya sudah pu
 - `kuring` berada di antara loma dan lemes (sedeng/panengah di dua sumber); tabel tetap loma.
 - Teks latihan (`latihan.ts`, di luar lingkup) menyebut heueuh "loma yang sangat akrab"; setelah perubahan ini lebih tepat "kasar".
 - Semua tetap draf sampai dicek penutur asli.
+
+## Tindak lanjut: heueuh dan itu (9 Desember 2026)
+
+- **heueuh**: dua sumber tampak bertentangan tetapi sebenarnya saling melengkapi. Coolsma (k.p.) dan Wikikamus (cohag) menaruhnya di kasar; Mojok, "kata iya dari halus ke kasar" (2025), juga menyebutnya kasar, dihindari kepada orang yang dihormati, lebih tua atau belum dikenal, tetapi wajar antarteman, adik dan yang lebih muda ("Heueuh euy urang keur geuring"), bahkan `muhun` kepada teman akrab terasa aneh. Keduanya dicatat. Diselaraskan: `vocab.ts` (alt `heueuh (kasar)` dengan catatan), lima item di `latihan.ts` (satu dialog, empat latihan) yang menyebutnya loma, sumber `gaul-mojok-iya` ditambahkan. `gaul.ts` sudah menulis "kasar, hanya teman akrab" dan tidak diubah. Catatan lama di `levels.ts` baris `ya` ("heueuh sangat akrab ... dari pengetahuan umum") masih ada di belakang catatan baru; berkas itu di luar lingkup tugas ini.
+- **itu**: Wikipédia Sunda "Kecap (basa Sunda)" memuat tabel kecap panuduh wacana ieu, éta, itu, kitu, kieu, dengan contoh "itu gedong". `itu` ditambahkan ke tema `penunjuk` dengan catatan bahwa éta tetap bentuk utama; catatan di `docs/research/jenjang/celah-kosakata.md` yang menyebut `itu` tidak ada sudah dikoreksi. Brief `celah-kosakata.md` (baris 28) masih memuat pernyataan lama dan bukan bagian tugas ini.
