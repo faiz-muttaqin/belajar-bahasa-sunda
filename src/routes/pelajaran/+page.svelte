@@ -5,14 +5,15 @@
 	import CaraBadge from '#lib/components/learning/CaraBadge.svelte';
 	import LessonCard from '#lib/components/learning/LessonCard.svelte';
 	import { LEVEL_LABELS, LEVEL_SUMMARIES, LEVELS } from '#lib/content/index.js';
-	import { lessonById, lessons, lessonsByStage } from '#lib/content/pelajaran/index.js';
+	import { lessonById, lessonsByStage } from '#lib/content/pelajaran/index.js';
 	import { jumlahJatuhTempo, lanjutan } from '#lib/pelajaran/progres.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 
 	onMount(() => progres.start());
 
 	const stages = LEVELS.map((stage) => ({ stage, items: lessonsByStage(stage) }));
-	const urutan = lessons.map((l) => l.id);
+	// "Lanjutkan" follows the Dasar path only; the school stages are enrichment.
+	const urutan = lessonsByStage('dasar').map((l) => l.id);
 	let next = $derived(lanjutan(progres.data, urutan));
 	let jatuhTempo = $derived(progres.siap ? jumlahJatuhTempo(progres.data, new Date()) : 0);
 	let nextLesson = $derived(next.mode === 'selesai' ? undefined : lessonById(next.id));
@@ -101,9 +102,20 @@
 			<h2 id="tahap-{s.stage}-h" class="text-3xl font-bold">{LEVEL_LABELS[s.stage]}</h2>
 			<p class="mt-2 max-w-3xl text-muted-foreground">
 				<span class="font-semibold">Pengayaan.</span>
-				{LEVEL_SUMMARIES[s.stage]} Tahap ini tidak menjadi syarat untuk bercakap. Pelajaran berjenjangnya
-				segera hadir.
+				{LEVEL_SUMMARIES[s.stage]} Tahap ini tidak menjadi syarat untuk bercakap.
+				{#if s.items.length > 0}
+					{s.items.length} pelajaran, dibuka sejak awal.
+				{:else}
+					Pelajaran berjenjangnya segera hadir.
+				{/if}
 			</p>
+			{#if s.items.length > 0}
+				<ol class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+					{#each s.items as lesson (lesson.id)}
+						<li><LessonCard {lesson} /></li>
+					{/each}
+				</ol>
+			{/if}
 			<p class="mt-3">
 				<a
 					href={resolve(`jenjang/${s.stage}/`)}

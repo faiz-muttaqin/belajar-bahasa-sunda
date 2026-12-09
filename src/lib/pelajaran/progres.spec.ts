@@ -115,12 +115,17 @@ describe('lanjutan (home button)', () => {
 		expect(lanjutan(p, urutan)).toEqual({ mode: 'lanjut', id: 'd02' });
 	});
 
+	it('ignores lessons outside the path (enrichment) when deciding where to continue', () => {
+		const p = bukaPelajaran(tandaiSelesai(progresKosong(), 's01', hariIni), 's02');
+		expect(lanjutan(p, urutan)).toEqual({ mode: 'mulai', id: 'd01' });
+	});
+
 	it('reports finished when every lesson is done, and ignores unknown ids', () => {
 		let p = progresKosong();
 		for (const id of urutan) p = tandaiSelesai(p, id, hariIni);
 		expect(lanjutan(p, urutan)).toEqual({ mode: 'selesai' });
 		expect(lanjutan({ ...progresKosong(), terakhir: 'x99' }, urutan)).toEqual({
-			mode: 'lanjut',
+			mode: 'mulai',
 			id: 'd01'
 		});
 	});

@@ -104,8 +104,8 @@ describe('lesson map', () => {
 
 	it('maps lesson page ids to map codes', () => {
 		expect(kodeDariId('d04')).toBe('D04');
-		expect(kodeDariId('s02')).toBe('S');
-		expect(kodeDariId('m01')).toBe('M');
+		expect(kodeDariId('s02')).toBe('S02');
+		expect(kodeDariId('m01')).toBe('M01');
 		expect(lessons.every((l) => KODE_PELAJARAN.test(kodeDariId(l.id)))).toBe(true);
 	});
 });

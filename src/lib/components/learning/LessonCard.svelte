@@ -1,7 +1,12 @@
 <script lang="ts">
 	import Check from '@lucide/svelte/icons/check';
 	import { resolve } from '$app/paths';
-	import { countHafal, lessonCode, type Lesson } from '#lib/content/pelajaran/index.js';
+	import {
+		countHafal,
+		isEnrichment,
+		lessonCode,
+		type Lesson
+	} from '#lib/content/pelajaran/index.js';
 	import { progres } from '#lib/pelajaran/progres.svelte.js';
 
 	/** One lesson in the list: code, title, three "bisa" lines, counts and (after mount) status. */
@@ -10,6 +15,7 @@
 	let selesai = $derived(progres.siap && progres.sudahSelesai(lesson.id));
 	let terakhir = $derived(progres.siap && progres.data.terakhir === lesson.id && !selesai);
 	let hafal = $derived(countHafal(lesson));
+	let tema = $derived((lesson.themeIds ?? []).length + (lesson.kenalThemeIds ?? []).length);
 </script>
 
 <a
@@ -36,6 +42,10 @@
 		{/each}
 	</ul>
 	<span class="mt-auto pt-2 text-sm text-muted-foreground">
-		{hafal} butir hafalan · {lesson.pola.length} pola
+		{#if isEnrichment(lesson)}
+			{(lesson.unitIds ?? []).length} unit · {tema} tema kosakata · {lesson.pola.length} pola
+		{:else}
+			{hafal} butir hafalan · {lesson.pola.length} pola
+		{/if}
 	</span>
 </a>

@@ -22,10 +22,13 @@
 		drillKey,
 		drillsForLesson,
 		exercisesOf,
+		isEnrichment,
 		lessonById,
 		lessonCode,
 		lessonSources,
 		nextLesson,
+		themesOf,
+		unitsOf,
 		resolvePola,
 		resolveRefs,
 		reviewItems,
@@ -42,6 +45,9 @@
 	let berikutnya = $derived(nextLesson(lesson));
 	let ulasan = $derived(reviewItems(lesson));
 	let hafal = $derived(lesson.hafal.filter((b) => b.cara === 'hafal'));
+	let pengayaan = $derived(isEnrichment(lesson));
+	let temas = $derived(themesOf(lesson));
+	let units = $derived(unitsOf(lesson));
 	let kenal = $derived(lesson.hafal.filter((b) => b.cara === 'kenal'));
 	let pola = $derived(lesson.pola.map(resolvePola));
 	let dialog = $derived(dialoguesOf(lesson));
@@ -76,6 +82,8 @@
 			{ id: 'hafalkan', label: 'Hafalkan', ada: hafal.length > 0 },
 			{ id: 'pola', label: 'Pahami polanya', ada: pola.length > 0 },
 			{ id: 'latih-pola', label: 'Latih polanya', ada: latihPola.length > 0 },
+			{ id: 'unit', label: 'Unit kurikulum', ada: units.length > 0 },
+			{ id: 'tema', label: 'Kosakata tema', ada: temas.length > 0 },
 			{ id: 'kenali', label: 'Kenali', ada: kenal.length > 0 },
 			{ id: 'dialog', label: 'Dialog', ada: dialog.length > 0 },
 			{ id: 'latihan', label: 'Latihan', ada: soal.length > 0 },
@@ -106,6 +114,12 @@
 >
 	{#snippet lead()}
 		<p>Tahap {LEVEL_LABELS[lesson.stage]}, pelajaran ke-{lesson.seq}.</p>
+		{#if pengayaan}
+			<p class="mt-2 text-base">
+				<span class="font-semibold">Pengayaan.</span> Isinya mengikuti kurikulum sekolah untuk penutur
+				asli, jadi tidak menjadi syarat untuk bercakap.
+			</p>
+		{/if}
 	{/snippet}
 </PageIntro>
 
@@ -286,6 +300,63 @@
 					<LatihanPola drill={d} nomor={n + 1} />
 				{/each}
 			</ol>
+		</section>
+	{/if}
+
+	{#if units.length > 0}
+		<section id="unit" class="scroll-mt-20 space-y-3" aria-labelledby="unit-h">
+			<h2 id="unit-h" class="text-2xl font-bold">Unit kurikulum yang dicakup</h2>
+			<p class="text-muted-foreground">
+				Unit ini adalah topik di buku dan kurikulum sekolah; isinya ada pada kosakata dan pola di
+				pelajaran ini.
+			</p>
+			<ul class="space-y-3">
+				{#each units as u (u.id)}
+					<li class="rounded-lg border bg-card p-4">
+						<p class="text-sm font-semibold text-muted-foreground">{u.grade}</p>
+						<p class="font-semibold">{u.title}</p>
+						<p>{u.summary}</p>
+					</li>
+				{/each}
+			</ul>
+			<p>
+				<a
+					href={resolve(`jenjang/${lesson.stage}/` as '/')}
+					class="underline underline-offset-4 hover:text-primary"
+					>Lihat semua unit tahap {LEVEL_LABELS[lesson.stage]}</a
+				>
+			</p>
+		</section>
+	{/if}
+
+	{#if temas.length > 0}
+		<section id="tema" class="scroll-mt-20 space-y-4" aria-labelledby="tema-h">
+			<h2 id="tema-h" class="text-2xl font-bold">Kosakata tema</h2>
+			<p class="text-muted-foreground">
+				Buka satu tema untuk melihat kata-katanya. Tema bertanda “Hafalkan” boleh dihafal sedikit
+				demi sedikit; tema bertanda “Kenali” cukup dikenali saat membaca.
+			</p>
+			{#each temas as t (t.id)}
+				<details class="rounded-xl border bg-card px-4 py-2">
+					<summary class="flex min-h-11 cursor-pointer flex-wrap items-center gap-x-3 gap-y-1 py-2">
+						<span class="font-semibold">{t.title}</span>
+						<span class="text-sm text-muted-foreground">{t.rows.length} kata</span>
+						<CaraBadge cara={t.cara} />
+					</summary>
+					<div class="space-y-3 pb-3">
+						{#if t.description}<p class="text-sm text-muted-foreground">{t.description}</p>{/if}
+						{#if t.cara === 'hafal'}
+							<VocabTable items={t.rows.map((r) => r.item)} caption={t.title} aksiJudul="Hafal">
+								{#snippet aksi(item, n)}
+									<HafalAksi kunci={t.rows[n]?.key ?? ''} kata={item.su} />
+								{/snippet}
+							</VocabTable>
+						{:else}
+							<VocabTable items={t.rows.map((r) => r.item)} caption={t.title} />
+						{/if}
+					</div>
+				</details>
+			{/each}
 		</section>
 	{/if}
 

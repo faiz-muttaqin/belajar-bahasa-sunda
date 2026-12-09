@@ -201,12 +201,6 @@ describe('lessons', () => {
 		for (const e of levels) expect(used.has(e.id), e.id).toBe(true);
 	});
 
-	// Curriculum units are covered by the school stages (S, M, A, K), built by task `jalur-sekolah`.
-	it.skip('every curriculum unit is referenced (needs the school stages)', () => {
-		const units = new Set(lessons.flatMap((l) => l.unitIds ?? []));
-		for (const u of curriculum) expect(units.has(u.id), u.id).toBe(true);
-	});
-
 	it('cite known sources for every pattern, exception and lesson', () => {
 		for (const l of lessons) {
 			expect(l.sources.length, l.id).toBeGreaterThan(0);
@@ -219,15 +213,47 @@ describe('lessons', () => {
 		}
 	});
 
-	it('every lesson has a hafal block, a dialogue, and an exercise or a pattern drill', () => {
-		// D21 (idioms) has neither dialogue nor exercise yet; its note says so.
-		const withoutPractice = ['d21'];
-		for (const l of lessons) {
+	it('every Dasar lesson has a hafal block, a dialogue, and an exercise or a pattern drill', () => {
+		// D21 (idioms) has no dialogue or reply exercise; its drills are textbook-style meaning drills.
+		const withoutDialogue = ['d21'];
+		for (const l of lessons.filter((x) => x.stage === 'dasar')) {
 			expect(l.hafal.length, l.id).toBeGreaterThan(0);
 			expect(l.canDo.length, l.id).toBeGreaterThan(0);
-			if (withoutPractice.includes(l.id)) continue;
-			expect(l.dialogueIds.length, l.id).toBeGreaterThan(0);
+			if (!withoutDialogue.includes(l.id)) expect(l.dialogueIds.length, l.id).toBeGreaterThan(0);
 			expect(l.exerciseIds.length + drillsForLesson(l.id).length, l.id).toBeGreaterThan(0);
+		}
+	});
+
+	it('every school lesson has goals, units, and something to study (themes, patterns or items)', () => {
+		const school = lessons.filter((x) => x.stage !== 'dasar');
+		expect(school.length).toBe(24);
+		for (const l of school) {
+			expect(l.canDo.length, l.id).toBeGreaterThan(0);
+			expect((l.unitIds ?? []).length, l.id).toBeGreaterThan(0);
+			const study =
+				l.hafal.length + l.pola.length + (l.themeIds ?? []).length + (l.kenalThemeIds ?? []).length;
+			expect(study, `${l.id}: nothing to study`).toBeGreaterThan(0);
+		}
+	});
+
+	it('cover every SD, SMP and SMA curriculum unit exactly once, in a lesson of the same stage', () => {
+		const owner = new Map<string, string>();
+		for (const l of lessons)
+			for (const id of l.unitIds ?? []) {
+				expect(owner.get(id), `${id} is in ${owner.get(id)} and ${l.id}`).toBeUndefined();
+				owner.set(id, l.id);
+				expect(curriculum.find((u) => u.id === id)?.level, `${l.id}: ${id}`).toBe(l.stage);
+			}
+		for (const u of curriculum.filter((x) => x.level !== 'kuliah'))
+			expect(owner.has(u.id), `${u.id} is not covered`).toBe(true);
+		expect(owner.size).toBe(45 + 21 + 22);
+	});
+
+	it('use themes that exist and show each theme only once per lesson', () => {
+		for (const l of lessons) {
+			const all = [...(l.themeIds ?? []), ...(l.kenalThemeIds ?? [])];
+			expect(new Set(all).size, l.id).toBe(all.length);
+			for (const id of all) expect(themeById.has(id), `${l.id}: v:${id}`).toBe(true);
 		}
 	});
 
@@ -236,7 +262,7 @@ describe('lessons', () => {
 			const n = reviewItems(l).length;
 			if (l.review.from.length > 0) expect(n, l.id).toBeGreaterThan(0);
 			if (l.review.mixed) expect(n, l.id).toBeLessThanOrEqual(20);
-			expect(hafalItems(l).length, l.id).toBeGreaterThan(0);
+			if (l.stage === 'dasar') expect(hafalItems(l).length, l.id).toBeGreaterThan(0);
 		}
 	});
 
